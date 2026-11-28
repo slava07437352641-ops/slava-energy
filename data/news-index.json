@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-24T09:23:52.000Z",
+  "generated": "2026-11-28T21:10:22.000Z",
   "sourceFilter": [
     "Scotland Against Spin",
     "Environmentalists Against Wind Turbines",
@@ -44,22 +44,25 @@
   "selection": "strict global recency (most recent records first, across all tracked sources)",
   "counts": {
     "records": 18,
-    "Say No To Cato Data Centre": 4,
-    "Scotland Against Spin": 9,
-    "Help Save Mochrum Fell": 1,
-    "Wind Energy's Absurd": 1,
+    "Say No To Cato Data Centre": 1,
+    "Wind Energy's Absurd": 2,
+    "Help Save Mochrum Fell": 5,
+    "Not A Just Transition": 1,
+    "Scotland Against Spin": 3,
     "Our Power": 1,
-    "NO to East Havering Data Centre in Upminster (Residents Group)": 1,
-    "Smart Design Protects Nature - No BESS Or AI Data Centre (Devon)": 1
+    "7000 Acres Group": 1,
+    "Communities B4 Power Companies": 2,
+    "Suffolk Energy Action Solutions (SEAS)": 1,
+    "Mey BESS Action Group": 1
   },
   "dateRange": {
-    "from": "2026-11-23",
-    "to": "2026-11-24"
+    "from": "2026-11-27",
+    "to": "2026-11-28"
   },
   "records": [
     {
-      "id": "1617160453025230",
-      "date": "2026-11-24",
+      "id": "1621552915919317",
+      "date": "2026-11-28",
       "title": "Say No To Cato Data Centre",
       "provenance": {
         "title": {
@@ -79,23 +82,19 @@
         "type": "facebook_group",
         "name": "Say No To Cato Data Centre",
         "label": "Facebook · Say No To Cato Data Centre",
-        "url": "https://www.facebook.com/groups/1472242997516977/posts/1617160453025230/"
+        "url": "https://www.facebook.com/groups/1472242997516977/posts/1621552915919317/"
       },
       "thin": false,
-      "bodyText": "Government response to the petition for public consultation - it’s a “no”\nhttps://petition.parliament.uk/petitions/783905\nPETITION.PARLIAMENT.UK Petition: Hold a UK-wide public consultation before further expansion of AI data centres",
-      "contentFingerprint": "3a1d81673a3f90d4932a4b591f0016a045364a5bcbfbeb64e085220e3b820e86",
+      "bodyText": "A piece of research examining the Cato data centre’s economic and environmental claims is due to be published imminently. The research has been undertaken by the Policy Research Institute, a student-run think tank affiliated with the University of St Andrews.\nTHESAINTNEWSPAPER.CO.UK St Andrews Students Research Controversial Fife Data Centre",
+      "contentFingerprint": "c5df44bb32739c50574e19ebcd3f3e4d3b3bdf2ea6c2ee680324be42e98886c7",
       "photos": [
-        "media/facebook/1617160453025230/photo_1.png"
+        "media/facebook/1621552915919317/photo_1.png"
       ],
       "mediaCount": 1,
       "links": [
         {
-          "text": "https://petition.parliament.uk/petitions/783905",
-          "url": "https://petition.parliament.uk/petitions/783905?utm_id=97758_v0_s00_e0_tv0"
-        },
-        {
-          "text": "PETITION.PARLIAMENT.UK Petition: Hold a UK-wide public consultation before further expansion of AI data centres",
-          "url": "https://petition.parliament.uk/petitions/783905?utm_id=97757_v0_s00_e0_tv2"
+          "text": "THESAINTNEWSPAPER.CO.UK St Andrews Students Research Controversial Fife Data Centre",
+          "url": "https://www.thesaintnewspaper.co.uk/post/st-andrews-students-research-controversial-fife-data-centre"
         }
       ],
       "categories": [
@@ -103,406 +102,8 @@
       ]
     },
     {
-      "id": "30288990847369922",
-      "date": "2026-11-24",
-      "title": "Scotland Against Spin",
-      "provenance": {
-        "title": {
-          "method": "neutral"
-        },
-        "bodyText": {
-          "method": "content_before_first_comment"
-        },
-        "photos": {
-          "method": "screenshot"
-        }
-      },
-      "source": {
-        "type": "facebook_group",
-        "name": "Scotland Against Spin",
-        "label": "Facebook · Scotland Against Spin",
-        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30288990847369922/"
-      },
-      "thin": false,
-      "bodyText": "SCOTLAND is top of a new league table of the 12 UK nations and regions.\nAnd it has the highest share of green jobs in the UK, accounting for 2.8% of full-time-equivalent employment, according to new research.\nIntact Insurance UK’S inaugural business resilience index shows Scotland ranks first overall among the 12 UK nations and regions “but with some notable gaps in businesses’ financial preparedness”.\nHERALDSCOTLAND.COM Scotland is top of a new UK league table",
-      "contentFingerprint": "a4991f1c8e155048d958bd2e9ca3bec305299b1aaad6e7badb1a62178787c825",
-      "photos": [
-        "media/facebook/30288990847369922/photo_1.png"
-      ],
-      "mediaCount": 1,
-      "links": [
-        {
-          "text": "HERALDSCOTLAND.COM Scotland is top of a new UK league table",
-          "url": "https://www.heraldscotland.com/news/26755305.scotland-top-green-jobs-business-resilience-new-league-table/"
-        }
-      ]
-    },
-    {
-      "id": "1617141906360418",
-      "date": "2026-11-24",
-      "title": "Say No To Cato Data Centre",
-      "provenance": {
-        "title": {
-          "method": "neutral"
-        },
-        "bodyText": {
-          "method": "content_before_first_comment"
-        },
-        "photos": {
-          "method": "screenshot"
-        }
-      },
-      "source": {
-        "type": "facebook_group",
-        "name": "Say No To Cato Data Centre",
-        "label": "Facebook · Say No To Cato Data Centre",
-        "url": "https://www.facebook.com/groups/1472242997516977/posts/1617141906360418/"
-      },
-      "thin": false,
-      "bodyText": "So England can hold a public consultation …",
-      "contentFingerprint": "f173df4fc1c4ce14392611aa456f573275dda97b7d7ca2f7ab1f9371957d0975",
-      "photos": [
-        "media/facebook/1617141906360418/photo_1.png"
-      ],
-      "mediaCount": 1
-    },
-    {
-      "id": "30288904284045245",
-      "date": "2026-11-24",
-      "title": "Scotland Against Spin",
-      "provenance": {
-        "title": {
-          "method": "neutral"
-        },
-        "bodyText": {
-          "method": "content_before_first_comment"
-        },
-        "photos": {
-          "method": "screenshot"
-        },
-        "categories": {
-          "method": "keyword"
-        }
-      },
-      "source": {
-        "type": "facebook_group",
-        "name": "Scotland Against Spin",
-        "label": "Facebook · Scotland Against Spin",
-        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30288904284045245/"
-      },
-      "thin": false,
-      "bodyText": "Scotsman letters\nDr Kat Jones, the director Action to Protect Rural Scotland, makes no reference to the need of the SNP for a large number of data centres to be installed in Scotland in your article “Ministers accused of hiding damning data centre report” (18 November).\nThe reason is simple. SNP energy policy has meant a massive output of generation plant that far exceeds consumer demand. Currently there is 18GW of wind power and around 4GW of base-load plant (gas, hydro, pump storage and nuclear ) to meet a maximum winter demand of only 5GW.\nNote that, once Berwick Bank is in service, the estimated constraint payment bill will be £8 billion by 2029. An Independent Scotland would therefore mean an annual consumer bill increase of around £3,000 a year as english and Welsh consumers would no longer pay 92 per cent of the debt.\nData centres are therefore like manna from heaven for the SNP. At a stroke these units will mop up the excess power, eliminate any constraint payment costs and ensure the party can add the 45GW of floating wind turbines and 25GW of hydrogen-fuelled power plant to meet the vast electricity requirements of the technology.\nIt’s time for Indyref2 Scots to choose between data centres or £3,000 increases in constraint payment bills.\nIan Moir Castle Douglas, Dumfries and\nGalloway",
-      "contentFingerprint": "9a042e18d33bc25c3932dae4aa73c420e0369de754ba84c06b9b6bba7c65491f",
-      "photos": [
-        "media/facebook/30288904284045245/photo_1.png"
-      ],
-      "mediaCount": 1,
-      "categories": [
-        "Data Centre",
-        "Onshore Wind"
-      ]
-    },
-    {
-      "id": "30288684174067256",
-      "date": "2026-11-24",
-      "title": "Scotland Against Spin",
-      "provenance": {
-        "title": {
-          "method": "neutral"
-        },
-        "bodyText": {
-          "method": "content_before_first_comment"
-        },
-        "photos": {
-          "method": "screenshot"
-        },
-        "categories": {
-          "method": "keyword"
-        }
-      },
-      "source": {
-        "type": "facebook_group",
-        "name": "Scotland Against Spin",
-        "label": "Facebook · Scotland Against Spin",
-        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30288684174067256/"
-      },
-      "thin": false,
-      "bodyText": "A leading Angus councillor has put up a wall of silence over his connection to the area’s largest green energy plan and personal future in local government.\nMontrose Conservative Iain Gall is in a family farming operation whose land could form part of the site of the giant 490-acre Craigo Glenskinno solar farm and battery energy storage development overlooking Montrose.\nTHECOURIER.CO.UK EXCLUSIVE: Angus councillor silent on connection to giant solar scheme and political future",
-      "contentFingerprint": "40c9e8c51c9bb203d84e8dbeb8afe01f409d5570522a972390a1e65faf35bbcc",
-      "photos": [
-        "media/facebook/30288684174067256/photo_1.png"
-      ],
-      "mediaCount": 1,
-      "links": [
-        {
-          "text": "THECOURIER.CO.UK EXCLUSIVE: Angus councillor silent on connection to giant solar scheme and political future",
-          "url": "https://www.thecourier.co.uk/fp/news/5623038/montrose-councillor-solar-scheme-link/"
-        }
-      ],
-      "categories": [
-        "BESS",
-        "Hybrid",
-        "Solar"
-      ]
-    },
-    {
-      "id": "30288647460737594",
-      "date": "2026-11-24",
-      "title": "Scotland Against Spin",
-      "provenance": {
-        "title": {
-          "method": "neutral"
-        },
-        "bodyText": {
-          "method": "content_before_first_comment"
-        },
-        "photos": {
-          "method": "screenshot"
-        },
-        "categories": {
-          "method": "keyword"
-        }
-      },
-      "source": {
-        "type": "facebook_group",
-        "name": "Scotland Against Spin",
-        "label": "Facebook · Scotland Against Spin",
-        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30288647460737594/"
-      },
-      "thin": false,
-      "bodyText": "Well done that Council.\nBBC.CO.UK Northamptonshire council's solar farm legal challenge moves ahead",
-      "contentFingerprint": "6ad0b5a67d2704df9e5d3646d322777cbddd3e2c0e6e20da8d41c5c9c22aa3c2",
-      "photos": [
-        "media/facebook/30288647460737594/photo_1.png"
-      ],
-      "mediaCount": 1,
-      "links": [
-        {
-          "text": "BBC.CO.UK Northamptonshire council's solar farm legal challenge moves ahead",
-          "url": "https://www.bbc.co.uk/news/articles/c6205xx804v4o"
-        }
-      ],
-      "categories": [
-        "Solar"
-      ]
-    },
-    {
-      "id": "30288356857433321",
-      "date": "2026-11-24",
-      "title": "Scotland Against Spin",
-      "provenance": {
-        "title": {
-          "method": "neutral"
-        },
-        "bodyText": {
-          "method": "content_before_first_comment"
-        },
-        "photos": {
-          "method": "screenshot"
-        }
-      },
-      "source": {
-        "type": "facebook_group",
-        "name": "Scotland Against Spin",
-        "label": "Facebook · Scotland Against Spin",
-        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30288356857433321/"
-      },
-      "thin": false,
-      "bodyText": "Half of Great Britain’s grid connections queue has undergone a dramatic reconstruction. The other half continues to lag.\nENERGYVOICE.COM Demand queue needs attention to tackle grid bloat",
-      "contentFingerprint": "e356281221f34fdadaf9db61ea06265c62d9538f6af9211af7946d232378df63",
-      "photos": [
-        "media/facebook/30288356857433321/photo_1.png"
-      ],
-      "mediaCount": 1,
-      "links": [
-        {
-          "text": "ENERGYVOICE.COM Demand queue needs attention to tackle grid bloat",
-          "url": "https://www.energyvoice.com/renewables-energy-transition/grid-retail/607486/demand-queue-grid-reform-is-only-half-done/"
-        }
-      ]
-    },
-    {
-      "id": "30282099271392413",
-      "date": "2026-11-23",
-      "title": "Scotland Against Spin",
-      "provenance": {
-        "title": {
-          "method": "neutral"
-        },
-        "bodyText": {
-          "method": "content_before_first_comment"
-        },
-        "photos": {
-          "method": "screenshot"
-        }
-      },
-      "source": {
-        "type": "facebook_group",
-        "name": "Scotland Against Spin",
-        "label": "Facebook · Scotland Against Spin",
-        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30282099271392413/"
-      },
-      "thin": false,
-      "bodyText": "Ofgem and NESO's attempt to reform the grid connections queue has gone backwards.\nDoes anyone find it concerning that Ofgem refers to generators as their customers?\nhttps://www.ofgem.gov.uk/.../grid-connections-delays...\nOFGEM.GOV.UK Grid connections delays: inquiry into phase 1 projects to drive delivery and accountability",
-      "contentFingerprint": "6a9076cac217ad91650e2acbd04cf2d6f6c4ddc8aa84b7c65014b1a4cbc57c3f",
-      "photos": [
-        "media/facebook/30282099271392413/photo_1.png"
-      ],
-      "mediaCount": 1,
-      "links": [
-        {
-          "text": "https://www.ofgem.gov.uk/.../grid-connections-delays...",
-          "url": "https://www.ofgem.gov.uk/news/grid-connections-delays-inquiry-phase-1-projects-drive-delivery-and-accountability"
-        },
-        {
-          "text": "OFGEM.GOV.UK Grid connections delays: inquiry into phase 1 projects to drive delivery and accountability",
-          "url": "https://www.ofgem.gov.uk/news/grid-connections-delays-inquiry-phase-1-projects-drive-delivery-and-accountability"
-        }
-      ]
-    },
-    {
-      "id": "3658903707590765",
-      "date": "2026-11-23",
-      "title": "Help Save Mochrum Fell",
-      "provenance": {
-        "title": {
-          "method": "neutral"
-        },
-        "bodyText": {
-          "method": "content_before_first_comment"
-        },
-        "photos": {
-          "method": "screenshot"
-        }
-      },
-      "source": {
-        "type": "facebook_group",
-        "name": "Help Save Mochrum Fell",
-        "label": "Facebook · Help Save Mochrum Fell",
-        "url": "https://www.facebook.com/groups/1730785547069267/posts/3658903707590765/"
-      },
-      "thin": false,
-      "bodyText": "https://petition.parliament.uk/petitions/780321...\nPETITION.PARLIAMENT.UK Petition: Suspend Climate Change Act targets & undertake a full national impact assessment",
-      "contentFingerprint": "f779ee86be2b69a38e0cca07ca900b506c14b8825c25d7aa4a319a7aa047034c",
-      "photos": [
-        "media/facebook/3658903707590765/photo_1.png"
-      ],
-      "mediaCount": 1,
-      "links": [
-        {
-          "text": "https://petition.parliament.uk/petitions/780321...",
-          "url": "https://petition.parliament.uk/petitions/780321?utm_id=97758_v0_s00_e0_tv2"
-        },
-        {
-          "text": "PETITION.PARLIAMENT.UK Petition: Suspend Climate Change Act targets & undertake a full national impact assessment",
-          "url": "https://petition.parliament.uk/petitions/780321?utm_id=97758_v0_s00_e0_tv2"
-        }
-      ]
-    },
-    {
-      "id": "30280768141525526",
-      "date": "2026-11-23",
-      "title": "Scotland Against Spin",
-      "provenance": {
-        "title": {
-          "method": "neutral"
-        },
-        "bodyText": {
-          "method": "content_before_first_comment"
-        },
-        "photos": {
-          "method": "screenshot"
-        },
-        "categories": {
-          "method": "keyword"
-        }
-      },
-      "source": {
-        "type": "facebook_group",
-        "name": "Scotland Against Spin",
-        "label": "Facebook · Scotland Against Spin",
-        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30280768141525526/"
-      },
-      "thin": false,
-      "bodyText": "Cruach Bhreac Wind Farm - Consultation\nlocated on land to the south of Loch Fyne\napproximately 1.5 kilometres (km) to the south and south-east of Lephinmore, and 2.9 km north-\neast of Largiemore on the Cowal Peninsula. \nConstruction and operation of a wind farm development comprising up to 12 wind turbines with a blade tip height of up to 200m and ancillary infrastructure.",
-      "contentFingerprint": "eb938da0a4bc589fca3e9296a7926f48a8689d5763e41448e6bd0cecaef8cce1",
-      "photos": [
-        "media/facebook/30280768141525526/photo_1.png"
-      ],
-      "mediaCount": 1,
-      "categories": [
-        "Onshore Wind"
-      ]
-    },
-    {
-      "id": "30280708094864864",
-      "date": "2026-11-23",
-      "title": "Scotland Against Spin",
-      "provenance": {
-        "title": {
-          "method": "neutral"
-        },
-        "bodyText": {
-          "method": "content_before_first_comment"
-        },
-        "photos": {
-          "method": "screenshot"
-        },
-        "categories": {
-          "method": "keyword"
-        }
-      },
-      "source": {
-        "type": "facebook_group",
-        "name": "Scotland Against Spin",
-        "label": "Facebook · Scotland Against Spin",
-        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30280708094864864/"
-      },
-      "thin": false,
-      "bodyText": "Section 36 EIA Construction for the Teviot Wind Farm comprising 23 wind turbines with a maximum blade tip height of 240m and a generating capacity of approximately 188MW, a Battery Energy Storage System facility with an installed capacity of 100MW and ancillary infrastructure. - Pre application\n8km southwest of Hawick",
-      "contentFingerprint": "0fe60708bd5d74271e7e5344de292fa00de18e616b754f84968fc9433a0f6b42",
-      "photos": [
-        "media/facebook/30280708094864864/photo_1.png"
-      ],
-      "mediaCount": 1,
-      "categories": [
-        "BESS",
-        "Hybrid",
-        "Onshore Wind"
-      ]
-    },
-    {
-      "id": "1616415126433096",
-      "date": "2026-11-23",
-      "title": "Say No To Cato Data Centre",
-      "provenance": {
-        "title": {
-          "method": "neutral"
-        },
-        "bodyText": {
-          "method": "content_before_first_comment"
-        },
-        "photos": {
-          "method": "screenshot"
-        }
-      },
-      "source": {
-        "type": "facebook_group",
-        "name": "Say No To Cato Data Centre",
-        "label": "Facebook · Say No To Cato Data Centre",
-        "url": "https://www.facebook.com/groups/1472242997516977/posts/1616415126433096/"
-      },
-      "thin": false,
-      "bodyText": "We marched to send this message to our political leaders. Hopefully, they will realise that money has absolutely NO value when our home planet, the beautiful Earth, is at a tipping point.",
-      "contentFingerprint": "e7b7b4f6b2be8a90f2be2f27d1203da8b4f23c5195f9bbdc422f39d8c83cbfcf",
-      "photos": [
-        "media/facebook/1616415126433096/photo_1.png"
-      ],
-      "mediaCount": 1
-    },
-    {
-      "id": "1583870967103531",
-      "date": "2026-11-23",
+      "id": "1589918866498741",
+      "date": "2026-11-28",
       "title": "Wind Energy's Absurd",
       "provenance": {
         "title": {
@@ -513,6 +114,35 @@
         },
         "photos": {
           "method": "screenshot"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Wind Energy's Absurd",
+        "label": "Facebook · Wind Energy's Absurd",
+        "url": "https://www.facebook.com/WindEnergysAbsurd/posts/1589918866498741"
+      },
+      "thin": false,
+      "bodyText": "Andrew Neil, nailing it.",
+      "contentFingerprint": "63004a4615d51f206afecda3b54425f81178d16fea1e95f1b889a42347fafbfd",
+      "photos": [
+        "media/facebook/1589918866498741/photo_1.png"
+      ],
+      "mediaCount": 1
+    },
+    {
+      "id": "3666694576811678",
+      "date": "2026-11-28",
+      "title": "Help Save Mochrum Fell",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
         },
         "categories": {
           "method": "keyword"
@@ -520,21 +150,25 @@
       },
       "source": {
         "type": "facebook_group",
-        "name": "Wind Energy's Absurd",
-        "label": "Facebook · Wind Energy's Absurd",
-        "url": "https://www.facebook.com/WindEnergysAbsurd/posts/1583870967103531"
+        "name": "Help Save Mochrum Fell",
+        "label": "Facebook · Help Save Mochrum Fell",
+        "url": "https://www.facebook.com/groups/1730785547069267/posts/3666694576811678/"
       },
       "thin": false,
-      "bodyText": "'...𝐭𝐡𝐞 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐧𝐞𝐞𝐝𝐬 𝐭𝐞𝐧𝐬 𝐢𝐟 𝐧𝐨𝐭 𝐡𝐮𝐧𝐝𝐫𝐞𝐝𝐬 𝐨𝐟 𝐦𝐢𝐥𝐥𝐢𝐨𝐧𝐬 𝐨𝐟 𝐩𝐨𝐮𝐧𝐝𝐬 𝐟𝐫𝐨𝐦 𝐭𝐡𝐞 𝐁𝐫𝐢𝐭𝐢𝐬𝐡 𝐠𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐭𝐨 𝐦𝐨𝐯𝐞 𝐟𝐨𝐫𝐰𝐚𝐫𝐝'.  \nWhat project is this, given that the country's finances are stretched to capacity, and beyond?\nThe clue is in the begging bowl.  The comment was, according to Traders Union News, said by Nikolas Rigas, the MD of Enearth - a subsidiary of the Greek Energean, principally an oil and gas company.  \nEnearth have bought a 30% stake in Acorn, Storegga's share having been put up for sale. Shell and Harbour Energy own 30% each and the remaining 10% is owned by North Sea Midstream Partners who, in turn, is owned by Wren House Infrastructure Management, the infrastructure investment arm of the Kuwait Investment Authority, alongside institutional investors advised by JP Morgan.\nThe Acorn carbon capture and storage initiative has been the subject of much argument between the Scottish and the Westminster governments.\nIt would use carbon capture and storage technology to trap harmful emissions and transport them, either by pipeline or shipping, for permanent storage about 2.5 km underground.\nAnd therein lies the first bone of contention.  It's in the same area as Scottish Power's Marram wind farm proposal - up to 225 floating turbines, up to 350m in height; it's awaiting consents and a Gate 2 grid connection.\nIn June last year, there was this interchange at First Minister's Questions:\nMercedes Villalbra, Labour, said this: 𝐓𝐡𝐞 𝐒𝐜𝐨𝐭𝐭𝐢𝐬𝐡 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐝𝐨𝐞𝐬 𝐦𝐲 𝐜𝐨𝐧𝐬𝐭𝐢𝐭𝐮𝐞𝐧𝐭𝐬 𝐢𝐧 𝐭𝐡𝐞 𝐧𝐨𝐫𝐭𝐡-𝐞𝐚𝐬𝐭 𝐧𝐨 𝐟𝐚𝐯𝐨𝐮𝐫𝐬 𝐛𝐲 𝐦𝐚𝐤𝐢𝐧𝐠 𝐩𝐫𝐨𝐦𝐢𝐬𝐞𝐬 𝐭𝐡𝐚𝐭 𝐢𝐭 𝐰𝐢𝐥𝐥 𝐧𝐨𝐭 𝐤𝐞𝐞𝐩. 𝐈𝐟 𝐭𝐡𝐞 𝐅𝐢𝐫𝐬𝐭 𝐌𝐢𝐧𝐢𝐬𝐭𝐞𝐫 𝐢𝐬 𝐬𝐞𝐫𝐢𝐨𝐮𝐬 𝐚𝐧𝐝 𝐡𝐚𝐬 𝐛𝐞𝐞𝐧 𝐬𝐞𝐫𝐢𝐨𝐮𝐬 𝐟𝐨𝐫 𝐬𝐞𝐯𝐞𝐫𝐚𝐥 𝐲𝐞𝐚𝐫𝐬 𝐚𝐛𝐨𝐮𝐭 𝐭𝐡𝐞 𝐮𝐬𝐞 𝐨𝐟 𝐭𝐡𝐚𝐭 𝐭𝐞𝐜𝐡𝐧𝐨𝐥𝐨𝐠𝐲 𝐢𝐧 𝐭𝐡𝐚𝐭 𝐬𝐢𝐭𝐞, 𝐰𝐡𝐲 𝐝𝐢𝐝 𝐭𝐡𝐞 𝐒𝐜𝐨𝐭𝐖𝐢𝐧𝐝 𝐥𝐞𝐚𝐬𝐢𝐧𝐠 𝐫𝐨𝐮𝐧𝐝 𝐚𝐰𝐚𝐫𝐝 𝐬𝐞𝐚𝐛𝐞𝐝 𝐫𝐢𝐠𝐡𝐭𝐬 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐌𝐚𝐫𝐫𝐚𝐦𝐖𝐢𝐧𝐝 𝐰𝐢𝐧𝐝 𝐟𝐚𝐫𝐦 𝐨𝐧 𝐭𝐡𝐞 𝐯𝐞𝐫𝐲 𝐬𝐚𝐦𝐞 𝐬𝐢𝐭𝐞 𝐚𝐬 𝐭𝐡𝐞 𝐀𝐜𝐨𝐫𝐧 𝐩𝐫𝐨𝐣𝐞𝐜𝐭? 𝐖𝐡𝐚𝐭 𝐢𝐬 𝐡𝐞 𝐝𝐨𝐢𝐧𝐠 𝐭𝐨 𝐫𝐞𝐦𝐞𝐝𝐲 𝐭𝐡𝐚𝐭?\nThis was Swinney's response:\n𝐈 𝐰𝐢𝐥𝐥 𝐡𝐚𝐯𝐞 𝐭𝐨 𝐭𝐚𝐤𝐞 𝐚𝐰𝐚𝐲 𝐭𝐡𝐞 𝐢𝐬𝐬𝐮𝐞 𝐭𝐡𝐚𝐭 𝐌𝐞𝐫𝐜𝐞𝐝𝐞𝐬 𝐕𝐢𝐥𝐥𝐚𝐥𝐛𝐚 𝐡𝐚𝐬 𝐫𝐚𝐢𝐬𝐞𝐝 𝐰𝐢𝐭𝐡 𝐦𝐞. 𝐓𝐡𝐞 𝐒𝐜𝐨𝐭𝐖𝐢𝐧𝐝 𝐥𝐞𝐚𝐬𝐢𝐧𝐠 𝐫𝐨𝐮𝐧𝐝 𝐰𝐚𝐬 𝐜𝐨𝐦𝐩𝐥𝐞𝐭𝐞𝐝 𝐢𝐧 𝐚𝐧 𝐨𝐫𝐝𝐞𝐫𝐥𝐲 𝐩𝐫𝐨𝐜𝐞𝐬𝐬, 𝐰𝐢𝐭𝐡 𝐝𝐞𝐜𝐢𝐬𝐢𝐨𝐧𝐬 𝐦𝐚𝐝𝐞 𝐛𝐚𝐬𝐞𝐝 𝐨𝐧 𝐭𝐡𝐞 𝐞𝐯𝐢𝐝𝐞𝐧𝐜𝐞 𝐭𝐡𝐚𝐭 𝐢𝐬 𝐚𝐯𝐚𝐢𝐥𝐚𝐛𝐥𝐞 𝐭𝐨 𝐭𝐡𝐞 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭. 𝐈 𝐰𝐢𝐥𝐥 𝐜𝐚𝐫𝐞𝐟𝐮𝐥𝐥𝐲 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫 𝐭𝐡𝐞 𝐩𝐨𝐢𝐧𝐭 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞 𝐦𝐞𝐦𝐛𝐞𝐫 𝐡𝐚𝐬 𝐦𝐚𝐝𝐞 𝐭𝐨 𝐦𝐞, 𝐛𝐮𝐭 𝐈 𝐝𝐨 𝐧𝐨𝐭 𝐭𝐡𝐢𝐧𝐤 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞𝐫𝐞 𝐢𝐬 𝐚𝐧𝐲 𝐢𝐧𝐜𝐨𝐦𝐩𝐚𝐭𝐢𝐛𝐢𝐥𝐢𝐭𝐲 𝐛𝐞𝐭𝐰𝐞𝐞𝐧 𝐭𝐡𝐞 𝐚𝐩𝐩𝐫𝐨𝐚𝐜𝐡𝐞𝐬 𝐭𝐡𝐚𝐭 𝐡𝐚𝐯𝐞 𝐛𝐞𝐞𝐧 𝐭𝐚𝐤𝐞𝐧.\nAcorn  was given reserve status after being passed over for funding in 2021 by the previous Tory government in favour of two schemes in England -  Merseyside and Teesside - and in 2024 Keir Starmer  pledged nearly £22 billion to those two clusters, which produced much criticism of and to Miliband when he visited Aberdeen in October 2024.\nSwinney wrote to Starmer:  𝐈 𝐟𝐞𝐞𝐥 𝐈 𝐰𝐚𝐬 𝐟𝐮𝐧𝐝𝐚𝐦𝐞𝐧𝐭𝐚𝐥𝐥𝐲 𝐦𝐢𝐬𝐥𝐞𝐝 𝐨𝐧 𝐭𝐡𝐢𝐬 𝐢𝐬𝐬𝐮𝐞 𝐛𝐲 𝐭𝐡𝐞 𝐩𝐫𝐞𝐯𝐢𝐨𝐮𝐬 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭. 𝐈 𝐚𝐦 𝐭𝐡𝐞𝐫𝐞𝐟𝐨𝐫𝐞 𝐯𝐞𝐫𝐲 𝐚𝐧𝐱𝐢𝐨𝐮𝐬 𝐭𝐨 𝐞𝐧𝐬𝐮𝐫𝐞 𝐬𝐰𝐢𝐟𝐭 𝐚𝐧𝐝 𝐞𝐟𝐟𝐞𝐜𝐭𝐢𝐯𝐞 𝐩𝐫𝐨𝐠𝐫𝐞𝐬𝐬 𝐢𝐬 𝐦𝐚𝐝𝐞 𝐨𝐧 𝐭𝐡𝐢𝐬 𝐚𝐬 𝐬𝐨𝐨𝐧 𝐚𝐬 𝐩𝐨𝐬𝐬𝐢𝐛𝐥𝐞.\n𝐈 𝐰𝐨𝐮𝐥𝐝 𝐥𝐢𝐤𝐞 𝐭𝐨 𝐝𝐢𝐬𝐜𝐮𝐬𝐬 𝐭𝐡𝐞 𝐚𝐛𝐨𝐯𝐞 𝐰𝐢𝐭𝐡 𝐲𝐨𝐮 𝐰𝐡𝐞𝐧 𝐰𝐞 𝐦𝐞𝐞𝐭 𝐧𝐞𝐱𝐭 𝐰𝐞𝐞𝐤.\nWe have no idea if they did discuss this.\nBack to February last year, and this from our archives:\n𝐖𝐚𝐫𝐧𝐞𝐝, 𝐚𝐧𝐝 𝐬𝐞𝐯𝐞𝐫𝐞𝐥𝐲 𝐫𝐞𝐛𝐮𝐤𝐞𝐝, 𝐢𝐧 𝐨𝐮𝐫 𝐯𝐢𝐞𝐰, 𝐛𝐲 𝐭𝐡𝐞 𝐏𝐮𝐛𝐥𝐢𝐜 𝐀𝐜𝐜𝐨𝐮𝐧𝐭𝐬 𝐂𝐨𝐦𝐦𝐢𝐭𝐭𝐞𝐞, 𝐢𝐧 𝐚 𝐫𝐞𝐩𝐨𝐫𝐭 𝐢𝐧𝐭𝐨 𝐂𝐂𝐔𝐒.\n' 𝐏𝐫𝐞𝐯𝐢𝐨𝐮𝐬 𝐠𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭𝐬 𝐡𝐚𝐯𝐞 𝐚𝐭𝐭𝐞𝐦𝐩𝐭𝐞𝐝 𝐭𝐨 𝐥𝐚𝐮𝐧𝐜𝐡 𝐂𝐂𝐔𝐒 𝐢𝐧 𝐭𝐡𝐞 𝐔𝐊 𝐭𝐰𝐢𝐜𝐞 𝐛𝐞𝐟𝐨𝐫𝐞, 𝐛𝐮𝐭 𝐭𝐡𝐞𝐬𝐞 𝐩𝐫𝐨𝐣𝐞𝐜𝐭𝐬 𝐰𝐞𝐫𝐞 𝐜𝐚𝐧𝐜𝐞𝐥𝐥𝐞𝐝 𝐢𝐧 𝟐𝟎𝟏𝟏 𝐚𝐧𝐝 𝟐𝟎𝟏𝟔.'\n'𝐓𝐡𝐞 𝐠𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐬𝐞𝐭 𝐚 𝐭𝐚𝐫𝐠𝐞𝐭 𝐨𝐟 𝐜𝐚𝐩𝐭𝐮𝐫𝐢𝐧𝐠 𝐚𝐧𝐝 𝐬𝐭𝐨𝐫𝐢𝐧𝐠 𝟐𝟎–𝟑𝟎 𝐦𝐢𝐥𝐥𝐢𝐨𝐧 𝐭𝐨𝐧𝐧𝐞𝐬 𝐨𝐟 𝐜𝐚𝐫𝐛𝐨𝐧 𝐩𝐞𝐫 𝐲𝐞𝐚𝐫 𝐛𝐲 𝟐𝟎𝟑𝟎. 𝐈𝐧 𝐃𝐞𝐜𝐞𝐦𝐛𝐞𝐫 𝟐𝟎𝟐𝟒, 𝐢𝐭 𝐜𝐨𝐧𝐜𝐥𝐮𝐝𝐞𝐝 𝐭𝐡𝐚𝐭 𝐭𝐡𝐢𝐬 𝐭𝐚𝐫𝐠𝐞𝐭 𝐰𝐚𝐬 𝐧𝐨𝐭 𝐚𝐜𝐡𝐢𝐞𝐯𝐚𝐛𝐥𝐞. 𝐈𝐭 𝐡𝐚𝐬 𝐧𝐨𝐭 𝐲𝐞𝐭 𝐬𝐞𝐭 𝐫𝐞𝐯𝐢𝐬𝐞𝐝 𝐠𝐨𝐚𝐥𝐬.'\n'𝐓𝐡𝐞 𝐃𝐞𝐩𝐚𝐫𝐭𝐦𝐞𝐧𝐭 𝐢𝐬 𝐭𝐚𝐤𝐢𝐧𝐠 𝐚 𝐡𝐢𝐠𝐡–𝐫𝐢𝐬𝐤 𝐚𝐩𝐩𝐫𝐨𝐚𝐜𝐡 𝐛𝐲 𝐛𝐚𝐜𝐤𝐢𝐧𝐠 𝐟𝐢𝐫𝐬𝐭–𝐨𝐟–𝐚–𝐤𝐢𝐧𝐝, 𝐮𝐧𝐩𝐫𝐨𝐯𝐞𝐧 𝐭𝐞𝐜𝐡𝐧𝐨𝐥𝐨𝐠𝐢𝐞𝐬 𝐰𝐢𝐭𝐡 𝐥𝐚𝐫𝐠𝐞 𝐚𝐦𝐨𝐮𝐧𝐭𝐬 𝐨𝐟 𝐭𝐚𝐱𝐩𝐚𝐲𝐞𝐫 𝐚𝐧𝐝 𝐜𝐨𝐧𝐬𝐮𝐦𝐞𝐫 𝐟𝐮𝐧𝐝𝐢𝐧𝐠'.\n'𝐁𝐮𝐭 𝐭𝐡𝐞𝐫𝐞 𝐚𝐫𝐞 𝐧𝐨𝐭 𝐚𝐧𝐲 𝐞𝐱𝐚𝐦𝐩𝐥𝐞𝐬 𝐨𝐟 𝐂𝐂𝐔𝐒 𝐭𝐞𝐜𝐡𝐧𝐨𝐥𝐨𝐠𝐲 𝐨𝐩𝐞𝐫𝐚𝐭𝐢𝐧𝐠 𝐚𝐭 𝐚 𝐜𝐨𝐦𝐦𝐞𝐫𝐜𝐢𝐚𝐥 𝐬𝐜𝐚𝐥𝐞 𝐢𝐧 𝐭𝐡𝐞 𝐔𝐊, 𝐦𝐞𝐚𝐧𝐢𝐧𝐠 𝐭𝐡𝐞 𝐩𝐞𝐫𝐟𝐨𝐫𝐦𝐚𝐧𝐜𝐞 𝐨𝐟 𝐞𝐚𝐫𝐥𝐲 𝐩𝐫𝐨𝐣𝐞𝐜𝐭𝐬 𝐢𝐬 𝐮𝐧𝐜𝐞𝐫𝐭𝐚𝐢𝐧. 𝐓𝐡𝐞 𝐰𝐫𝐢𝐭𝐭𝐞𝐧 𝐞𝐯𝐢𝐝𝐞𝐧𝐜𝐞 𝐰𝐞 𝐡𝐚𝐯𝐞 𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐫𝐚𝐢𝐬𝐞𝐬 𝐜𝐨𝐧𝐜𝐞𝐫𝐧𝐬 𝐭𝐡𝐚𝐭 𝐂𝐂𝐔𝐒 𝐩𝐫𝐨𝐣𝐞𝐜𝐭𝐬 𝐦𝐚𝐲 𝐧𝐨𝐭 𝐜𝐚𝐩𝐭𝐮𝐫𝐞 𝐚𝐬 𝐦𝐮𝐜𝐡 𝐜𝐚𝐫𝐛𝐨𝐧 𝐚𝐬 𝐞𝐱𝐩𝐞𝐜𝐭𝐞𝐝 𝐚𝐧𝐝 𝐞𝐱𝐩𝐞𝐫𝐢𝐞𝐧𝐜𝐞 𝐟𝐫𝐨𝐦 𝐍𝐨𝐫𝐰𝐚𝐲 𝐬𝐮𝐠𝐠𝐞𝐬𝐭𝐬 𝐭𝐡𝐚𝐭 𝐩𝐞𝐫𝐟𝐨𝐫𝐦𝐚𝐧𝐜𝐞 𝐨𝐧 𝐭𝐡𝐞 𝐬𝐜𝐚𝐥𝐞 𝐞𝐱𝐩𝐞𝐜𝐭𝐞𝐝 𝐛𝐲 𝐭𝐡𝐞 𝐃𝐞𝐩𝐚𝐫𝐭𝐦𝐞𝐧𝐭 𝐢𝐬 𝐟𝐚𝐫 𝐟𝐫𝐨𝐦 𝐠𝐮𝐚𝐫𝐚𝐧𝐭𝐞𝐞𝐝.'\n'𝐍𝐞𝐢𝐭𝐡𝐞𝐫 𝐨𝐟 𝐭𝐡𝐞 𝐭𝐰𝐨 𝐜𝐨𝐧𝐭𝐫𝐚𝐜𝐭𝐬 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞 𝐃𝐞𝐩𝐚𝐫𝐭𝐦𝐞𝐧𝐭 𝐡𝐚𝐬 𝐚𝐥𝐫𝐞𝐚𝐝𝐲 𝐬𝐢𝐠𝐧𝐞𝐝 𝐢𝐧𝐜𝐥𝐮𝐝𝐞 𝐚𝐧𝐲 𝐩𝐫𝐨𝐯𝐢𝐬𝐢𝐨𝐧 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐠𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐭𝐨 𝐬𝐡𝐚𝐫𝐞 𝐩𝐫𝐨𝐟𝐢𝐭𝐬 𝐨𝐫 𝐭𝐚𝐤𝐞 𝐚𝐧 𝐞𝐪𝐮𝐢𝐭𝐲 𝐬𝐭𝐚𝐤𝐞, 𝐨𝐫 𝐟𝐨𝐫 𝐜𝐨𝐧𝐬𝐮𝐦𝐞𝐫𝐬 𝐭𝐨 𝐛𝐞𝐧𝐞𝐟𝐢𝐭 𝐟𝐫𝐨𝐦 𝐥𝐨𝐰𝐞𝐫 𝐞𝐧𝐞𝐫𝐠𝐲 𝐛𝐢𝐥𝐥𝐬 𝐬𝐡𝐨𝐮𝐥𝐝 𝐭𝐡𝐢𝐧𝐠𝐬 𝐠𝐨 𝐰𝐞𝐥𝐥.'\nAll we would say to EnEarth is 'caveat emptor'.\nhttps://tradersunion.com/.../4367213-enearth-acorn-uk.../",
-      "contentFingerprint": "a5065f63d424789e56feb5f6d43e046bfc8aaddc7dc1374745a5836a8376e6f4",
+      "bodyText": "https://www.wind-watch.org/.../climate-impacts-of-large.../\nWIND-WATCH.ORG Climate Impacts of Large Offshore Wind Farms: The latest research explained",
+      "contentFingerprint": "10c75be79e226e76d123f332d40ba6836e649fecea871165705409924f3fa84a",
       "photos": [
-        "media/facebook/1583870967103531/photo_1.png"
+        "media/facebook/3666694576811678/photo_1.png"
       ],
       "mediaCount": 1,
       "links": [
         {
-          "text": "https://tradersunion.com/.../4367213-enearth-acorn-uk.../",
-          "url": "https://tradersunion.com/news/companies/show/4367213-enearth-acorn-uk-carbon-capture/"
+          "text": "https://www.wind-watch.org/.../climate-impacts-of-large.../",
+          "url": "https://www.wind-watch.org/documents/climate-impacts-of-large-offshore-wind-farms-the-latest-research-explained/"
+        },
+        {
+          "text": "WIND-WATCH.ORG Climate Impacts of Large Offshore Wind Farms: The latest research explained",
+          "url": "https://www.wind-watch.org/documents/climate-impacts-of-large-offshore-wind-farms-the-latest-research-explained/"
         }
       ],
       "categories": [
@@ -542,8 +176,287 @@
       ]
     },
     {
-      "id": "122140616727244466",
-      "date": "2026-11-23",
+      "id": "3666686060145863",
+      "date": "2026-11-28",
+      "title": "Help Save Mochrum Fell",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Help Save Mochrum Fell",
+        "label": "Facebook · Help Save Mochrum Fell",
+        "url": "https://www.facebook.com/groups/1730785547069267/posts/3666686060145863/"
+      },
+      "thin": false,
+      "bodyText": "https://www.wind-watch.org/.../effect-of-tropospheric.../\nWIND-WATCH.ORG Effect of tropospheric moistures and temperature on the interaction between wind farms and low-level clouds",
+      "contentFingerprint": "4f218730307c6b557f0076eba61b00ad79c6850baf9638821f558072d2a581c5",
+      "photos": [
+        "media/facebook/3666686060145863/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "https://www.wind-watch.org/.../effect-of-tropospheric.../",
+          "url": "https://www.wind-watch.org/documents/effect-of-tropospheric-moisture-and-temperature-on-the-interaction-between-wind-farms-and-low-level-clouds/"
+        },
+        {
+          "text": "WIND-WATCH.ORG Effect of tropospheric moistures and temperature on the interaction between wind farms and low-level clouds",
+          "url": "https://www.wind-watch.org/documents/effect-of-tropospheric-moisture-and-temperature-on-the-interaction-between-wind-farms-and-low-level-clouds/"
+        }
+      ],
+      "categories": [
+        "Onshore Wind"
+      ]
+    },
+    {
+      "id": "3666684933479309",
+      "date": "2026-11-28",
+      "title": "Help Save Mochrum Fell",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Help Save Mochrum Fell",
+        "label": "Facebook · Help Save Mochrum Fell",
+        "url": "https://www.facebook.com/groups/1730785547069267/posts/3666684933479309/"
+      },
+      "thin": false,
+      "bodyText": "https://www.wind-watch.org/.../largest-wind-farm-on-skye.../\nWIND-WATCH.ORG Largest wind farm on Skye faces fresh obstacle despite fewer turbines",
+      "contentFingerprint": "ebf8b95a89bd01a12ffae30344bc10befe65ffa7f5bb078906233464a263f0b5",
+      "photos": [
+        "media/facebook/3666684933479309/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "https://www.wind-watch.org/.../largest-wind-farm-on-skye.../",
+          "url": "https://www.wind-watch.org/news/2026/11/22/largest-wind-farm-on-skye-faces-fresh-obstacle-despite-fewer-turbines/"
+        },
+        {
+          "text": "WIND-WATCH.ORG Largest wind farm on Skye faces fresh obstacle despite fewer turbines",
+          "url": "https://www.wind-watch.org/news/2026/11/22/largest-wind-farm-on-skye-faces-fresh-obstacle-despite-fewer-turbines/"
+        }
+      ],
+      "categories": [
+        "Onshore Wind"
+      ]
+    },
+    {
+      "id": "3666678733479929",
+      "date": "2026-11-28",
+      "title": "Help Save Mochrum Fell",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Help Save Mochrum Fell",
+        "label": "Facebook · Help Save Mochrum Fell",
+        "url": "https://www.facebook.com/groups/1730785547069267/posts/3666678733479929/"
+      },
+      "thin": false,
+      "bodyText": "https://www.wind-watch.org/.../ocean-impacts-of-large.../\nWIND-WATCH.ORG Ocean Impacts of Large Offshore Wind Farms: A deep dive",
+      "contentFingerprint": "ed1b10398fb14f9ec53e19a9e4b144e36a6920d427a91deec2a4d76d135c395c",
+      "photos": [
+        "media/facebook/3666678733479929/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "https://www.wind-watch.org/.../ocean-impacts-of-large.../",
+          "url": "https://www.wind-watch.org/documents/ocean-impacts-of-large-offshore-wind-farms-a-deep-dive/"
+        },
+        {
+          "text": "WIND-WATCH.ORG Ocean Impacts of Large Offshore Wind Farms: A deep dive",
+          "url": "https://www.wind-watch.org/documents/ocean-impacts-of-large-offshore-wind-farms-a-deep-dive/"
+        }
+      ],
+      "categories": [
+        "Onshore Wind"
+      ]
+    },
+    {
+      "id": "3666672540147215",
+      "date": "2026-11-28",
+      "title": "Help Save Mochrum Fell",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Help Save Mochrum Fell",
+        "label": "Facebook · Help Save Mochrum Fell",
+        "url": "https://www.facebook.com/groups/1730785547069267/posts/3666672540147215/"
+      },
+      "thin": false,
+      "bodyText": "https://www.wind-watch.org/.../large-scale-impact-of.../\nWIND-WATCH.ORG Large-scale impact of anthropogenic mixing by offshore wind turbine foundations in the shallow North Sea",
+      "contentFingerprint": "dfb0a65ba85716eeb541477b1dc0e360555d2a80f32ef73dbb6fb7685863a6cb",
+      "photos": [
+        "media/facebook/3666672540147215/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "https://www.wind-watch.org/.../large-scale-impact-of.../",
+          "url": "https://www.wind-watch.org/documents/large-scale-impact-of-anthropogenic-mixing-by-offshore-wind-turbine-foundations-in-the-shallow-north-sea/"
+        },
+        {
+          "text": "WIND-WATCH.ORG Large-scale impact of anthropogenic mixing by offshore wind turbine foundations in the shallow North Sea",
+          "url": "https://www.wind-watch.org/documents/large-scale-impact-of-anthropogenic-mixing-by-offshore-wind-turbine-foundations-in-the-shallow-north-sea/"
+        }
+      ],
+      "categories": [
+        "Onshore Wind"
+      ]
+    },
+    {
+      "id": "1165607965869751",
+      "date": "2026-11-28",
+      "title": "Not A Just Transition",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Not A Just Transition",
+        "label": "Facebook · Not A Just Transition",
+        "url": "https://www.facebook.com/groups/427061409724414/posts/1165607965869751/"
+      },
+      "thin": false,
+      "bodyText": "Great conversation with a real engineer about why we are at this point and why it’s not working.  I’m off to get more wood …\nYOUTUBE.COM If You Knew Why They Really Want You To Stockpile...",
+      "contentFingerprint": "c2f88e7daf514fad752d16aedfb93a7986a4db7b6d5e7c18dfdb88e1bebba120",
+      "photos": [
+        "media/facebook/1165607965869751/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "YOUTUBE.COM If You Knew Why They Really Want You To Stockpile...",
+          "url": "https://youtube.com/watch?v=liIddBMf4ko&si=DDKP9ZaGf75sTE7v"
+        }
+      ]
+    },
+    {
+      "id": "30338283069107366",
+      "date": "2026-11-28",
+      "title": "Scotland Against Spin",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Scotland Against Spin",
+        "label": "Facebook · Scotland Against Spin",
+        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30338283069107366/"
+      },
+      "thin": false,
+      "bodyText": "Instead of a £300 cut, we’ve had an increase twice as big.\nFor Labour now to fulfil its election promise, so solemnly given, it would have to cut domestic energy bills by £900 from their 2027 level. I have to tell you, dear reader, you have more chance of spending Christmas on Mars than that ever happening.\nDAILYMAIL.COM We're in the midst of a crippling bout of self-harm over Net Zero",
+      "contentFingerprint": "4937084c1258ba8988f499bc93808d1827d04f28cc400278e963213725a5f632",
+      "photos": [
+        "media/facebook/30338283069107366/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "DAILYMAIL.COM We're in the midst of a crippling bout of self-harm over Net Zero",
+          "url": "https://www.dailymail.com/opinion/uk/article-16327945/Midst-Labour-crippling-Net-Zero-truth-hidden.html"
+        }
+      ]
+    },
+    {
+      "id": "30337725892496417",
+      "date": "2026-11-28",
+      "title": "Scotland Against Spin",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Scotland Against Spin",
+        "label": "Facebook · Scotland Against Spin",
+        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30337725892496417/"
+      },
+      "thin": false,
+      "bodyText": "Scotsman letters\nIt is easy to understand that gas prices have an impact on electricity prices when we need gas-fired power stations to back up other energy sources when they do not provide sufficient power to meet demand. However, wind prices have not increased, solar prices have\nnot increased, hydro-power prices have not increased and nuclear power prices have not increased. It brings into question why the “backup solution” of gas, where prices have risen significantly, has resulted in such a massive 26 per cent increase in electricity prices from 1 January.\nThe time surely has come to disconnect electricity prices from the price of gas such that the backup solution only affects electricity prices to the extent it depends on them?\nThis connection with the price of gas, combined with our near-lunacy in driving forward net zero when we have made such progress already will only increase inflation, kill off manufacturing and leave people poorer. Slowing down the drive to net zero will have a much better impact than Labour’s £100 give-away which the rest of us must pay for. Time for a rethink on the speed at which we progress to net zero as a country.\nAnd let’s challenge the Energy Secretary’s comment that approving Rosebank for drilling would have no impact on oil prices as these are set by the market. I have news for her. When market supply increases and demand remains constant, prices fall. Drilling in Rosebank will maintain jobs and skills as we transition to net zero, will increase tax revenue, and supply oil into the international market, thereby increasing energy security and helping stabilise prices. There has been far too much prevarication. Drill, please drill.\nBrian Barbour Haddington, East Lothian",
+      "contentFingerprint": "f818e4ba97ce8f8cf5624cedee39350e49e4ad5f4d06a5f74b348c5d4055cabc",
+      "photos": [
+        "media/facebook/30337725892496417/photo_1.png"
+      ],
+      "mediaCount": 1
+    },
+    {
+      "id": "122141212695244466",
+      "date": "2026-11-28",
       "title": "Our Power",
       "provenance": {
         "title": {
@@ -560,140 +473,19 @@
         "type": "facebook_group",
         "name": "Our Power",
         "label": "Facebook · Our Power",
-        "url": "https://www.facebook.com/ourpower.scot/posts/122140616727244466"
+        "url": "https://www.facebook.com/ourpower.scot/posts/122141212695244466"
       },
       "thin": false,
-      "bodyText": "40,000 emails sent. 30 MSPs signed up. Now, see where your representatives stand with our brand-new MSP Tracker! \nBecause of people like you taking action and writing to Holyrood, 30 MSPs have now pledged to fight for a fairer energy system, one that keeps Scotland’s renewable wealth in local communities instead of repeating the missed opportunities of the 1970s oil boom.\nCheck out what MSPs Heather Anderson, Kristopher Leask, Dawn Black, and Karen Adam are saying about the campaign, then check our new tracker to see if your local representative has signed up yet \nNot seeing your MSP on the list? Tag them in the comments or use the tracker to send them a message today!",
-      "contentFingerprint": "f3a8e3d33b77dc301e8b88f0bc409c8118eceb644ecce8c3615997a644b4b082",
+      "bodyText": "In a country with Scotland’s vast energy-producing capacity, nobody should have to worry about how they’re going to afford their basic needs.\nKatie Hagmann, MSP for Carrick, Cumnock and Doon Valley, is joining the call to keep more of our renewable energy wealth in public hands—creating real opportunities for community ownership and allowing local councils to invest in renewables to transform and fund vital public services.\nAs she puts it: \"Scotland’s energy must be in Scotland’s hands!\"\nHow would you like to see renewable energy wealth invested in your local community? Let us know in the comments!",
+      "contentFingerprint": "4ed78c0fdd66b121046c983e54ebf07df6e07eb656e33434943ec782ef5d40fd",
       "photos": [
-        "media/facebook/122140616727244466/photo_1.png"
+        "media/facebook/122141212695244466/photo_1.png"
       ],
       "mediaCount": 1
     },
     {
-      "id": "1076511022080362",
-      "date": "2026-11-23",
-      "title": "NO to East Havering Data Centre in Upminster (Residents Group)",
-      "provenance": {
-        "title": {
-          "method": "neutral"
-        },
-        "bodyText": {
-          "method": "content_before_first_comment"
-        },
-        "photos": {
-          "method": "screenshot"
-        }
-      },
-      "source": {
-        "type": "facebook_group",
-        "name": "NO to East Havering Data Centre in Upminster (Residents Group)",
-        "label": "Facebook · NO to East Havering Data Centre in Upminster (Residents Group)",
-        "url": "https://www.facebook.com/groups/366637746401030/posts/1076511022080362/"
-      },
-      "thin": false,
-      "bodyText": "A great article featuring one of neighbouring affected areas, Epping Forest.\nhttps://futureintelligence.co.uk/.../the-aliens-on.../...\nFUTUREINTELLIGENCE.CO.UK The aliens on the edge of town - Future Intelligence",
-      "contentFingerprint": "bf9d9adfdc7be38f353a61d56a6a22ce8fc3d4f06e71e92fca9c6f911a5e0682",
-      "photos": [
-        "media/facebook/1076511022080362/photo_1.png"
-      ],
-      "mediaCount": 1,
-      "links": [
-        {
-          "text": "https://futureintelligence.co.uk/.../the-aliens-on.../...",
-          "url": "https://futureintelligence.co.uk/2026/11/23/the-aliens-on-the-edge-of-town/"
-        },
-        {
-          "text": "FUTUREINTELLIGENCE.CO.UK The aliens on the edge of town - Future Intelligence",
-          "url": "https://futureintelligence.co.uk/2026/11/23/the-aliens-on-the-edge-of-town/"
-        }
-      ]
-    },
-    {
-      "id": "1490685683195863",
-      "date": "2026-11-23",
-      "title": "Smart Design Protects Nature - No BESS Or AI Data Centre (Devon)",
-      "provenance": {
-        "title": {
-          "method": "neutral"
-        },
-        "bodyText": {
-          "method": "content_before_first_comment"
-        },
-        "photos": {
-          "method": "screenshot"
-        },
-        "categories": {
-          "method": "keyword"
-        }
-      },
-      "source": {
-        "type": "facebook_group",
-        "name": "Smart Design Protects Nature - No BESS Or AI Data Centre (Devon)",
-        "label": "Facebook · Smart Design Protects Nature - No BESS Or AI Data Centre (Devon)",
-        "url": "https://www.facebook.com/groups/1367957378802028/posts/1490685683195863/"
-      },
-      "thin": false,
-      "bodyText": "BUSINESSINSIDER.COM Elon Musk warns data center delays could leave AI companies short on cash: 'Going to be nuts'",
-      "contentFingerprint": "aac0f061062fd57a6c9fbd7325dc600d6c52a0ef7a0c67ab52d6f76399311355",
-      "photos": [
-        "media/facebook/1490685683195863/photo_1.png"
-      ],
-      "mediaCount": 1,
-      "links": [
-        {
-          "text": "BUSINESSINSIDER.COM Elon Musk warns data center delays could leave AI companies short on cash: 'Going to be nuts'",
-          "url": "https://share.google/gORI0eJBWKOQYiGio"
-        }
-      ],
-      "categories": [
-        "Data Centre"
-      ]
-    },
-    {
-      "id": "1616112803129995",
-      "date": "2026-11-23",
-      "title": "Say No To Cato Data Centre",
-      "provenance": {
-        "title": {
-          "method": "neutral"
-        },
-        "bodyText": {
-          "method": "content_before_first_comment"
-        },
-        "photos": {
-          "method": "screenshot"
-        },
-        "categories": {
-          "method": "keyword"
-        }
-      },
-      "source": {
-        "type": "facebook_group",
-        "name": "Say No To Cato Data Centre",
-        "label": "Facebook · Say No To Cato Data Centre",
-        "url": "https://www.facebook.com/groups/1472242997516977/posts/1616112803129995/"
-      },
-      "thin": false,
-      "bodyText": "Ministers have cited independent scientists to justify new rules governing Scotland’s booming data centre industry while refusing to reveal what those experts actually told them, campaigners have revealed.\nThe Scottish Government has redacted in full the substantive advice it received from the Scottish Science Advisory Council (SSAC) before introducing a new 50MW threshold at which proposed data centres require an Environmental Impact Assessment.\nThe documents, obtained through freedom of information request by Stop Climate Chaos Scotland (SCCS), confirm that officials consulted the independent scientific body over the threshold shortly before the new rule was introduced.\nBut the Government has withheld the scientists’ recommendations, meaning the public cannot establish whether they supported the eventual 50MW figure.\nPublic Finance Minister Hannah Mary Goodlad previously said the rule had been developed “with input from the Scottish Science Advisory Council”.\nFraser Sutherland, coalition manager at SCCS, said: “Ministers told communities that independent scientists shaped the new data centre rules. They now refuse to show the public a single line of what those scientists said.\n(Image: Apatura)\n“People facing hyperscale data centres on their doorsteps deserve to know whether the 50MW threshold has scientific backing. If the advice supports the government's approach, there is no reason to hide it.”\nThe released correspondence shows officials sent SSAC a paper marked “Official-sensitive” and asked the body to treat it in confidence.\n.On September 9, SSAC provided advice produced by a short-life working group, described by its chair as “high level outputs, provided at pace”.\nAn “Immediate” briefing on the scientific advice was sent to the minister the following day, and the new 50MW direction was issued on September 16.\nBut the Government has redacted the advice, the questions posed to SSAC and the briefing subsequently given to the minister.\nREAD MORE:\n7 reveals from Government AI data centre information request\nThe Future of AI and Data Centres: a deep dive series\nCan communities benefit from hyperscale data centre boom?\nIt has relied on exemptions covering internal communications and personal data and said disclosure could “undermine or constrain” its consideration of policy which remained “under discussion and development”.\nSCCS contests that argument, pointing out that the 50MW EIA rule is already in force.\nKat Jones, director of Action to Protect Rural Scotland, a rural charity that has campaigned against hyperscale data centres, said: \"There is absolutely no reason at all that scientific advice received by Ministers on hyperscale AI data centres should not be in the public domain.\n\"The secrecy surrounding this information makes it look like the government has something to hide. They should immediately release this advice and any other advice and reports they have received so their decision making can be properly scrutinised.\n\"Taken together with other information know by government that has come to light in the past couple of weeks, it shows how important it is for them to halt the plans to rush out guidance by Christmas. The Scottish Government must set up an independent and transparent process for researching what impacts hyperscale AI data centres will have on Scotland, the grid, climate targets, land and local communities. And all this information should be published before any guidance or strategic approach is produced.\"\n(Image: PA)\nThe row comes as Scotland faces a surge of proposed data centre developments, accompanied by concerns over their electricity consumption, impact on the power network and implications for communities and the environment.\nIt also comes weeks after First Minister John Swinney restated the importance of transparency in government.\nWriting in the foreword to the Scottish Ministerial Code published on October 2, Swinney said “citizens rightly expect transparency in decision-making”. The code states that information should not be withheld from the public “unless there are clear and lawful reasons”.\nSutherland said: “The EIA rules are already in force, so there is no live policy debate left to protect.\n“Six weeks ago the First Minister told the public they rightly expect transparency in decision-making. His government has now hidden the science behind a new national planning rule.”\nSCCS has called for the SSAC recommendations to be published in full.\nIts environmental information request was submitted on October 9. The statutory deadline for a response was November 6, but the Government replied on November 12 and apologised for the delay.\nThe Scottish Government said it held no correspondence between SSAC and ministers or special advisers over data centres. It also said the scientific council did not contribute to the separate notification direction for data centre applications or the Programme for Government's strategic approach to green data centres.\nA Scottish Government spokesperson said: “Scotland’s freedom of information laws are the strongest in the UK and the Scottish Government has responded to more than 3,800 FoI and EIR requests since the start of this year, with more than 96% on time.\n“Exemptions do apply to Freedom of Information and environmental information, including where disclosure would make available internal communications and where the public interest is served by protecting uninhibited discussion of policy development within government.\n”The Scottish Government will be publishing new planning guidance on data centres before the end of the year and, in parallel, is developing a strategic approach to maximise the economic and public benefit from data centre investment in Scotland.”\nHERALDSCOTLAND.COM Scottish ministers withhold science advice on 50MW data rule",
-      "contentFingerprint": "33fad86f8d24c6aeaa4bc97eb95816b4d594538158e9e485caa1981d24cb98ff",
-      "photos": [
-        "media/facebook/1616112803129995/photo_1.png"
-      ],
-      "mediaCount": 1,
-      "links": [
-        {
-          "text": "HERALDSCOTLAND.COM Scottish ministers withhold science advice on 50MW data rule",
-          "url": "https://www.heraldscotland.com/news/26751516.scottish-ministers-withhold-science-advice-50mw-data-rule/?ref=fbshr"
-        }
-      ],
-      "categories": [
-        "Data Centre"
-      ]
-    },
-    {
-      "id": "30276472321955108",
-      "date": "2026-11-23",
+      "id": "30337570972511909",
+      "date": "2026-11-28",
       "title": "Scotland Against Spin",
       "provenance": {
         "title": {
@@ -713,39 +505,248 @@
         "type": "facebook_group",
         "name": "Scotland Against Spin",
         "label": "Facebook · Scotland Against Spin",
-        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30276472321955108/"
+        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30337570972511909/"
       },
       "thin": false,
-      "bodyText": "Thirty hyperscale AI data centres planned for Scotland could raise [household energy bills](https://www.dailyrecord.co.uk/all-about/fuel-bills) by over £300 a year it has been warned.\nResearchers from the [Scottish Greens](https://www.dailyrecord.co.uk/all-about/scottish-green-party) calculate the controversial schemes will require so much power they would raise wholesale electricity prices across the UK due to increased demand on the grid.\nA Sunday Mail investigation has also uncovered a briefing from the Scottish Parliament’s own research centre which reveals just one of the proposed developments - the 600MW monster site in Auchtertool, Fife - would consume the same [energy](https://www.dailyrecord.co.uk/all-about/energy) as 1.6million households.  https://www.dailyrecord.co.uk/.../controversial-ai-data...\nDAILYRECORD.CO.UK Controversial AI data centres 'could add £300 a year to Scottish fuel bills'",
-      "contentFingerprint": "dbb3d45d3aededf567d9c83f5a50dacf1c29a4c36c449628edde2e067dfb092a",
+      "bodyText": "The Courier reported on protests by Montrose Basin nature reserve chiefs and local campaigners against the proposed 120MW Craigo Glenskinno solar and battery storage scheme near Montrose. Campaigners argued the scheme threatens migrating pink-footed geese and claimed that existing offshore wind farms already supply far more energy, making the onshore development unnecessary. https://www.thecourier.co.uk/fp/news/5627469/wildlife-groups-montrose-basin-solar-farm-comments/\nTHECOURIER.CO.UK Montrose Basin nature reserve chiefs fly objection over giant Angus energy project",
+      "contentFingerprint": "e1e632ca6d3cd3946b1b53ef91271d2613f518cff2f61c051505030f4fe8f18b",
       "photos": [
-        "media/facebook/30276472321955108/photo_1.png"
+        "media/facebook/30337570972511909/photo_1.png"
       ],
       "mediaCount": 1,
       "links": [
         {
-          "text": "https://www.dailyrecord.co.uk/all-about/fuel-bills",
-          "url": "https://www.dailyrecord.co.uk/all-about/fuel-bills"
+          "text": "THECOURIER.CO.UK Montrose Basin nature reserve chiefs fly objection over giant Angus energy project",
+          "url": "https://www.thecourier.co.uk/fp/news/5627469/wildlife-groups-montrose-basin-solar-farm-comments/"
         },
         {
-          "text": "https://www.dailyrecord.co.uk/all-about/scottish-green-party",
-          "url": "https://www.dailyrecord.co.uk/all-about/scottish-green-party"
-        },
-        {
-          "text": "https://www.dailyrecord.co.uk/all-about/energy",
-          "url": "https://www.dailyrecord.co.uk/all-about/energy"
-        },
-        {
-          "text": "https://www.dailyrecord.co.uk/.../controversial-ai-data...",
-          "url": "https://www.dailyrecord.co.uk/news/scottish-news/controversial-ai-data-centres-could-37902201"
-        },
-        {
-          "text": "DAILYRECORD.CO.UK Controversial AI data centres 'could add £300 a year to Scottish fuel bills'",
-          "url": "https://www.dailyrecord.co.uk/news/scottish-news/controversial-ai-data-centres-could-37902201"
+          "text": "https://www.thecourier.co.uk/fp/news/5627469/wildlife-groups-montrose-basin-solar-farm-comments/",
+          "url": "https://www.thecourier.co.uk/fp/news/5627469/wildlife-groups-montrose-basin-solar-farm-comments/"
         }
       ],
       "categories": [
-        "Data Centre"
+        "BESS",
+        "Hybrid",
+        "Onshore Wind"
+      ]
+    },
+    {
+      "id": "1840808190326781",
+      "date": "2026-11-28",
+      "title": "7000 Acres Group",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "7000 Acres Group",
+        "label": "Facebook · 7000 Acres Group",
+        "url": "https://www.facebook.com/groups/7000a/posts/1840808190326781/"
+      },
+      "thin": false,
+      "bodyText": "Update:\nEDF power solutions have announced a public drop-in event for residents concerning the Gate Burton Energy Park.\nEvent details:\nDate: Friday 4 December 2026\nTime: 4.00pm – 7.30pm\nVenue: Marton and Gate Burton Village Hall, Trent Port Road, Marton, DN21 5AR\nEDF states that the event will provide an opportunity to meet the project team, view plans and timelines, and ask questions about the development and its next phases.\nThe information provided confirms that preliminary enabling and site preparation works are planned from early 2027, with construction expected to begin in autumn 2027.\nGate Burton is a consented 500MW solar energy development incorporating battery storage.\nMembers may wish to attend to raise questions and seek further information directly from EDF on issues relating to the development and its potential impact on local communities.\nFurther information is available on the EDF website:\nhttps://www.edf-powersolutions.uk/our-sites/gate-burton/",
+      "contentFingerprint": "9d6a3a492298e12b1b764f032440d5e6abdaac3c427d9179b19816149f20ae28",
+      "photos": [
+        "media/facebook/1840808190326781/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "https://www.edf-powersolutions.uk/our-sites/gate-burton/",
+          "url": "https://www.edf-powersolutions.uk/our-sites/gate-burton/"
+        }
+      ],
+      "categories": [
+        "BESS"
+      ]
+    },
+    {
+      "id": "1154559670307147",
+      "date": "2026-11-27",
+      "title": "Communities B4 Power Companies",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Communities B4 Power Companies",
+        "label": "Facebook · Communities B4 Power Companies",
+        "url": "https://www.facebook.com/groups/221782186918238/posts/1154559670307147/"
+      },
+      "thin": false,
+      "bodyText": "When did the black bridge get closed? Ssen blocking the road .chaos with no permission.",
+      "contentFingerprint": "3bfb17db3afd98975f538583a3fccdc2583fd956e9868da10b8966bf1114b7e0",
+      "photos": [
+        "media/facebook/1154559670307147/photo_1.png"
+      ],
+      "mediaCount": 1
+    },
+    {
+      "id": "1154613213635126",
+      "date": "2026-11-27",
+      "title": "Communities B4 Power Companies",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Communities B4 Power Companies",
+        "label": "Facebook · Communities B4 Power Companies",
+        "url": "https://www.facebook.com/groups/221782186918238/posts/1154613213635126/"
+      },
+      "thin": false,
+      "bodyText": "URGENT: DALFAD WIND FARM OBJECTIONS\nDEADLINE: TUESDAY 1 DECEMBER 2026\nONLY DAYS LEFT TO OBJECT! PLEASE SHARE.\n ALREADY OBJECTED BEFORE THE FORMAL APPLICATION? You need to submit a new objection to the ECU. Your earlier objection does not automatically count.\nBrockwell Energy has submitted its formal application for Dalfad Wind Farm, proposing 14 turbines, up to 200 metres high, a 40 MW battery storage installation and extensive associated infrastructure, affecting Lugar, Cronberry, Logan and surrounding communities.\nThere are substantial legal, environmental, planning, safety and economic concerns about this development and the continued industrialisation of an already heavily affected part of East Ayrshire.\nIMPORTANT POINTS TO CONSIDER IN YOUR OBJECTION\n- Grid connection and the Raeshaw judgment: Dalfad's EIA assesses an assumed 8 km overhead connection to Glenmuckloch Substation. However, the actual connection point, route and date remain unknown pending an offer from Scottish Power Energy Networks. Despite this, Brockwell concludes that no likely significant environmental effects have been identified. No route-specific ecological surveys were undertaken. The Raeshaw Farms judgment [2026] CSIH 10 requires proper consideration of whether the wind farm and its essential grid connection form one project for environmental assessment purposes. Reliance on separate future applications or multi-stage planning conditions should not be used to avoid necessary environmental assessment and public scrutiny before consent is granted.\n- Lammermuirs legal precedent: Scottish Borders Council challenged the ECU's approval of Ditcher Law Wind Farm over inadequate assessment of its necessary grid connection. The consent was quashed in 2026. This demonstrates the serious legal consequences of failing to assess essential infrastructure adequately.\n- NESO and project deliverability: Brockwell anticipates construction commencing around 2030, yet acknowledges that the grid connection point, route and date remain unknown. Dalfad has not been identified in NESO's published list of approximately 3,500 Gate 2 projects, despite references to its Gate 2 status in the Planning Statement. Brockwell should provide evidence of any Gate 2 offer and a confirmed connection timetable. Without such an offer, significant delays, potentially beyond 2035, could leave constructed infrastructure unused for years, undermine the claimed carbon savings and effectively sterilise land without delivering the promised benefits. These uncertainties require proper investigation before consent is granted.\n- Cumulative industrialisation: The wider Cumnock, New Cumnock, Lugar, Cronberry and Muirkirk area is already heavily burdened by existing, consented and proposed wind developments. Dalfad would not be an isolated addition, but a further escalation of an already heavily developed rural landscape. The cumulative impacts on residential amenity, agricultural land, habitats, landscape character and local communities must be properly assessed.\n- Residential and visual impacts: Brockwell's own EIA acknowledges significant adverse visual effects around Cronberry, parts of the A70 and B743, and significant night-time effects from aviation lighting. Despite this, it concludes that effects on Lugar would not be significant, relying partly on screening by buildings, vegetation and topography. This may underestimate impacts on more exposed properties. The Residential Visual Amenity Assessment also identifies six properties experiencing large visual impacts, yet concludes that no residential visual amenity threshold is breached. These conclusions require independent scrutiny, including impacts on sheltered accommodation and isolated rural homes.\n- Noise and shadow flicker: Brockwell acknowledges that unrestricted turbine operation would exceed proposed noise limits at certain properties, with compliance dependent upon future mitigation or different criteria for financially involved residents. Financial involvement does not reduce actual noise. Its shadow flicker assessment identifies 35 residential receptors, with theoretical effects at 31. Adequate protection must not depend solely on mitigation arrangements to be finalised later. Cumulative noise, shadow flicker and visual intrusion require proper assessment and enforceable safeguards.\n- Potential loss of a home: Brockwell states that High Glenmuir will cease being used as a residence throughout the development's operational life and consequently excludes it from certain residential amenity assessments. It remains unclear whether any occupants would be displaced, whether arrangements are voluntary or coerced, and how non-occupation would be legally secured. The potential loss of an existing rural home requires investigation and justification.\n- Peat, hydrology, water supplies and historic mining: Brockwell estimates excavation of approximately 18,347 cubic metres of peat and carbon-rich soils, proposing reuse on site. However, this does not establish that peat degradation, drying, carbon loss or restoration failures can be avoided. The site also contains deep peat, sensitive wet habitats, watercourses and areas of flood risk. Potential impacts on groundwater, private water supplies and downstream water quality require careful assessment and enforceable protection. The applicant's Mining Stability Report also identifies high-risk areas associated with historic workings and uncertainties over ground stability.\n- Wildlife and protected habitats: The development lies close to, and partly overlaps with, the Muirkirk and North Lowther Uplands SPA, with the Muirkirk Uplands SSSI and other sensitive habitats also requiring consideration. NatureScot has previously raised concerns about likely significant effects and protected species. Potential impacts on birds, bats, otters, water voles, ancient woodland, peatland and ecological connectivity must be thoroughly examined, including cumulative effects and reliance on future mitigation.\n- Battery storage and additional industrial infrastructure: The proposed 40 MW battery storage installation and associated substation represent substantial permanent industrial infrastructure. A serious battery fire could release highly toxic gases and contaminated firefighting water. Significantly, Brockwell's own Outline Battery Safety Management Plan expressly proposes venting hazardous gases into the outside atmosphere. The applicant must demonstrate how surrounding communities and watercourses would be protected, including from toxic emissions, flooding and contaminated runoff.\n- Turbine repositioning and aviation lighting: The proposed 100-metre turbine repositioning allowance could result in infrastructure being moved closer to sensitive habitats, peatland, water catchments or residential properties. The adequacy of existing environmental assessments must not be undermined by subsequent changes. Brockwell's acknowledged significant night-time visual effects from aviation lighting must also receive appropriate weight.\n- Environmental, energy and economic justification: Scotland generated renewable electricity equivalent to 113% of its gross electricity consumption in 2022, exceeding its former annual-equivalence target. Against this background, further large-scale wind development requires careful justification, particularly given intermittency, grid constraints, environmental damage, infrastructure costs and the financial burden on the public. Renewable energy policy support does not automatically establish that an individual development is environmentally beneficial, reliable, financially viable or appropriate. NPF4 Policy 11 supports renewable energy, but the claimed benefits of Dalfad must still be critically examined against its adverse impacts.\n- Local economic benefits: Brockwell forecasts up to 158 jobs supported in East Ayrshire during construction and 27 annually during operation, including indirect and induced employment. These figures require substantiation. Temporary and indirect employment should not be presented as equivalent to permanent local jobs. Claimed community benefits, regeneration and economic gains must be tested against actual long-term outcomes, particularly in an area already experiencing economic and demographic decline.\nHOW TO OBJECT\nSubmit your formal objection to the Scottish Government's Energy Consents Unit (ECU):\nhttps://www.energyconsents.scot/RepresentationSearch.aspx\nSearch for Dalfad Wind Farm, ECU00006322.\nYou don't need to cover every issue. Explain the concerns relevant to you, preferably in your own words, and request that Scottish Ministers consider them before making a decision.\nEast Ayrshire Council is also a statutory consultee, and its formal response is particularly important.\n DEADLINE: TUESDAY 1 DECEMBER 2026.\nPlease share to ensure local communities know about the proposal and the deadline to make their views known.",
+      "contentFingerprint": "c533c70e44aab2e4dc8de899e9d0bb948db0994fad8b444d35f839fcb9f30e15",
+      "photos": [
+        "media/facebook/1154613213635126/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "https://www.energyconsents.scot/RepresentationSearch.aspx",
+          "url": "https://www.energyconsents.scot/RepresentationSearch.aspx"
+        }
+      ],
+      "categories": [
+        "BESS",
+        "Hybrid",
+        "Onshore Wind",
+        "Substation"
+      ]
+    },
+    {
+      "id": "1198892476135672",
+      "date": "2026-11-27",
+      "title": "Suffolk Energy Action Solutions (SEAS)",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Suffolk Energy Action Solutions (SEAS)",
+        "label": "Facebook · Suffolk Energy Action Solutions (SEAS)",
+        "url": "https://www.facebook.com/SuffolkEnergyActionSolutions/posts/1198892476135672"
+      },
+      "thin": false,
+      "bodyText": "SEAS UPDATE 249 – Featuring \nSEA LINK LEGAL ADVICE AND NEXT STEPS.\nVisit the link below to read \nhttps://us14.campaign-archive.com/... \n#stopsealink #news #energynews #update #suffolk",
+      "contentFingerprint": "928576d59946b28723c043b8d1bde0483db3da2152aa768571f09972b0fde9fe",
+      "photos": [
+        "media/facebook/1198892476135672/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "https://us14.campaign-archive.com/...",
+          "url": "https://us14.campaign-archive.com/?u=06a29fcfc31e27244d0a4320f&id=1ab6885873"
+        }
+      ]
+    },
+    {
+      "id": "1178219231545559",
+      "date": "2026-11-27",
+      "title": "Mey BESS Action Group",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Mey BESS Action Group",
+        "label": "Facebook · Mey BESS Action Group",
+        "url": "https://www.facebook.com/groups/711813121519508/posts/1178219231545559/"
+      },
+      "thin": false,
+      "bodyText": "AMAZON.CO.UK Fighting the Energy Developers: A practical guide for communities challenging energy infrastructure developments, planning and consenting systems, ... public consultation and community rights.,",
+      "contentFingerprint": "6792629cdca6a93016978e0b9394c24025138631c09887141f8b72730ad482b8",
+      "photos": [
+        "media/facebook/1178219231545559/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "AMAZON.CO.UK Fighting the Energy Developers: A practical guide for communities challenging energy infrastructure developments, planning and consenting systems, ... public consultation and community rights.,",
+          "url": "https://amzn.eu/d/0gplHwMK"
+        }
+      ]
+    },
+    {
+      "id": "1588697999954161",
+      "date": "2026-11-27",
+      "title": "Wind Energy's Absurd",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Wind Energy's Absurd",
+        "label": "Facebook · Wind Energy's Absurd",
+        "url": "https://www.facebook.com/WindEnergysAbsurd/posts/1588697999954161"
+      },
+      "thin": false,
+      "bodyText": "This is well worth 52 minutes of time - Richard Lyon covering so much on energy in discussion with Andrew Gold.\nThis is the intro:\n𝐓𝐡𝐞𝐲'𝐫𝐞 𝐭𝐞𝐥𝐥𝐢𝐧𝐠 𝐲𝐨𝐮 𝐭𝐨 𝐬𝐭𝐨𝐜𝐤𝐩𝐢𝐥𝐞 𝐞𝐦𝐞𝐫𝐠𝐞𝐧𝐜𝐲 𝐬𝐮𝐩𝐩𝐥𝐢𝐞𝐬...𝐛𝐮𝐭 𝐰𝐡𝐚𝐭 𝐡𝐚𝐩𝐩𝐞𝐧𝐬 𝐢𝐟 𝐭𝐡𝐞 𝐞𝐥𝐞𝐜𝐭𝐫𝐢𝐜𝐢𝐭𝐲 𝐠𝐫𝐢𝐝 𝐠𝐨𝐞𝐬 𝐝𝐨𝐰𝐧? \n𝐈𝐟 𝐢𝐭 𝐠𝐨𝐞𝐬 𝐝𝐨𝐰𝐧 𝐟𝐨𝐫 𝐟𝐢𝐯𝐞 𝐝𝐚𝐲𝐬, 𝐰𝐡𝐨'𝐬 𝐫𝐞𝐬𝐩𝐨𝐧𝐬𝐢𝐛𝐥𝐞 𝐢𝐟 𝐭𝐡𝐞 𝐥𝐢𝐠𝐡𝐭𝐬 𝐝𝐨𝐧'𝐭 𝐜𝐨𝐦𝐞 𝐛𝐚𝐜𝐤 𝐨𝐧 𝐚𝐧𝐝 𝐰𝐞 𝐡𝐚𝐯𝐞 𝐚 𝐛𝐥𝐚𝐜𝐤𝐨𝐮𝐭?\n𝐎𝐧 𝐇𝐞𝐫𝐞𝐭𝐢𝐜𝐬, 𝐀𝐧𝐝𝐫𝐞𝐰 𝐆𝐨𝐥𝐝 𝐬𝐩𝐞𝐚𝐤𝐬 𝐭𝐨 𝐑𝐢𝐜𝐡𝐚𝐫𝐝 𝐋𝐲𝐨𝐧, 𝐞𝐧𝐞𝐫𝐠𝐲 𝐞𝐱𝐩𝐞𝐫𝐭, 𝐟𝐨𝐫𝐦𝐞𝐫 𝐨𝐢𝐥 𝐚𝐧𝐝 𝐠𝐚𝐬 𝐨𝐩𝐞𝐫𝐚𝐭𝐢𝐨𝐧𝐬 𝐞𝐱𝐞𝐜𝐮𝐭𝐢𝐯𝐞 𝐚𝐧𝐝 𝐚𝐮𝐭𝐡𝐨𝐫 𝐨𝐟 𝐓𝐡𝐞 𝐄𝐧𝐞𝐫𝐠𝐲 𝐓𝐫𝐚𝐩, 𝐚𝐛𝐨𝐮𝐭 𝐭𝐡𝐞 𝐠𝐫𝐨𝐰𝐢𝐧𝐠 𝐫𝐢𝐬𝐤 𝐨𝐟 𝐛𝐥𝐚𝐜𝐤𝐨𝐮𝐭𝐬 𝐢𝐧 𝐁𝐫𝐢𝐭𝐚𝐢𝐧 𝐚𝐧𝐝 𝐰𝐡𝐞𝐭𝐡𝐞𝐫 𝐭𝐡𝐞 𝐠𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭'𝐬 𝐧𝐞𝐭 𝐳𝐞𝐫𝐨 𝐩𝐨𝐥𝐢𝐜𝐢𝐞𝐬 𝐜𝐨𝐮𝐥𝐝 𝐛𝐞 𝐦𝐚𝐤𝐢𝐧𝐠 𝐨𝐮𝐫 𝐞𝐧𝐞𝐫𝐠𝐲 𝐬𝐲𝐬𝐭𝐞𝐦 𝐝𝐚𝐧𝐠𝐞𝐫𝐨𝐮𝐬𝐥𝐲 𝐮𝐧𝐬𝐭𝐚𝐛𝐥𝐞.\n𝐑𝐢𝐜𝐡𝐚𝐫𝐝 𝐰𝐚𝐫𝐧𝐬 𝐭𝐡𝐚𝐭 𝐚 𝐩𝐫𝐨𝐥𝐨𝐧𝐠𝐞𝐝 𝐔𝐊 𝐩𝐨𝐰𝐞𝐫 𝐜𝐮𝐭 𝐜𝐨𝐮𝐥𝐝 𝐥𝐞𝐚𝐯𝐞 𝐡𝐨𝐦𝐞𝐬 𝐰𝐢𝐭𝐡𝐨𝐮𝐭 𝐜𝐥𝐞𝐚𝐧 𝐰𝐚𝐭𝐞𝐫, 𝐬𝐮𝐩𝐞𝐫𝐦𝐚𝐫𝐤𝐞𝐭𝐬 𝐰𝐢𝐭𝐡𝐨𝐮𝐭 𝐟𝐨𝐨𝐝 𝐚𝐧𝐝 𝐯𝐮𝐥𝐧𝐞𝐫𝐚𝐛𝐥𝐞 𝐍𝐇𝐒 𝐩𝐚𝐭𝐢𝐞𝐧𝐭𝐬 𝐰𝐢𝐭𝐡𝐨𝐮𝐭 𝐯𝐢𝐭𝐚𝐥 𝐦𝐞𝐝𝐢𝐜𝐚𝐥 𝐞𝐪𝐮𝐢𝐩𝐦𝐞𝐧𝐭. 𝐇𝐞 𝐞𝐱𝐩𝐥𝐚𝐢𝐧𝐬 𝐰𝐡𝐚𝐭 𝐡𝐚𝐩𝐩𝐞𝐧𝐞𝐝 𝐝𝐮𝐫𝐢𝐧𝐠 𝐭𝐡𝐞 𝐒𝐩𝐚𝐢𝐧 𝐚𝐧𝐝 𝐏𝐨𝐫𝐭𝐮𝐠𝐚𝐥 𝐛𝐥𝐚𝐜𝐤𝐨𝐮𝐭, 𝐰𝐡𝐲 𝐁𝐫𝐢𝐭𝐚𝐢𝐧'𝐬 𝐞𝐥𝐞𝐜𝐭𝐫𝐢𝐜𝐢𝐭𝐲 𝐠𝐫𝐢𝐝 𝐜𝐨𝐮𝐥𝐝 𝐛𝐞 𝐯𝐮𝐥𝐧𝐞𝐫𝐚𝐛𝐥𝐞, 𝐚𝐧𝐝 𝐰𝐡𝐚𝐭 𝐚 𝐧𝐚𝐭𝐢𝐨𝐧𝐰𝐢𝐝𝐞 𝐩𝐨𝐰𝐞𝐫 𝐟𝐚𝐢𝐥𝐮𝐫𝐞 𝐦𝐢𝐠𝐡𝐭 𝐚𝐜𝐭𝐮𝐚𝐥𝐥𝐲 𝐥𝐨𝐨𝐤 𝐥𝐢𝐤𝐞.\n𝐁𝐮𝐭 𝐭𝐡𝐞𝐫𝐞'𝐬 𝐚 𝐛𝐢𝐠𝐠𝐞𝐫 𝐪𝐮𝐞𝐬𝐭𝐢𝐨𝐧. 𝐇𝐚𝐬 𝐁𝐫𝐢𝐭𝐚𝐢𝐧'𝐬 𝐫𝐮𝐬𝐡 𝐭𝐨𝐰𝐚𝐫𝐝𝐬 𝐰𝐢𝐧𝐝 𝐚𝐧𝐝 𝐬𝐨𝐥𝐚𝐫 𝐜𝐨𝐦𝐞 𝐚𝐭 𝐭𝐡𝐞 𝐞𝐱𝐩𝐞𝐧𝐬𝐞 𝐨𝐟 𝐫𝐞𝐥𝐢𝐚𝐛𝐥𝐞 𝐞𝐧𝐞𝐫𝐠𝐲? 𝐑𝐢𝐜𝐡𝐚𝐫𝐝 𝐚𝐫𝐠𝐮𝐞𝐬 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞 𝐜𝐮𝐫𝐫𝐞𝐧𝐭 𝐧𝐞𝐭 𝐳𝐞𝐫𝐨 𝐬𝐭𝐫𝐚𝐭𝐞𝐠𝐲 𝐜𝐚𝐧𝐧𝐨𝐭 𝐰𝐨𝐫𝐤 𝐚𝐬 𝐩𝐥𝐚𝐧𝐧𝐞𝐝, 𝐫𝐚𝐢𝐬𝐞𝐬 𝐪𝐮𝐞𝐬𝐭𝐢𝐨𝐧𝐬 𝐚𝐛𝐨𝐮𝐭 𝐛𝐢𝐥𝐥𝐢𝐨𝐧𝐚𝐢𝐫𝐞 𝐢𝐧𝐯𝐞𝐬𝐭𝐨𝐫𝐬 𝐚𝐧𝐝 𝐜𝐥𝐢𝐦𝐚𝐭𝐞 𝐥𝐨𝐛𝐛𝐲𝐢𝐧𝐠, 𝐚𝐧𝐝 𝐞𝐱𝐩𝐥𝐚𝐢𝐧𝐬 𝐰𝐡𝐲 𝐧𝐮𝐜𝐥𝐞𝐚𝐫 𝐩𝐨𝐰𝐞𝐫 𝐜𝐨𝐮𝐥𝐝 𝐛𝐞 𝐜𝐞𝐧𝐭𝐫𝐚𝐥 𝐭𝐨 𝐁𝐫𝐢𝐭𝐚𝐢𝐧'𝐬 𝐟𝐮𝐭𝐮𝐫𝐞.\n𝐖𝐞 𝐚𝐥𝐬𝐨 𝐞𝐱𝐩𝐥𝐨𝐫𝐞 𝐁𝐫𝐢𝐭𝐚𝐢𝐧'𝐬 𝐠𝐚𝐬 𝐫𝐞𝐬𝐞𝐫𝐯𝐞𝐬, 𝐩𝐞𝐚𝐤 𝐨𝐢𝐥, 𝐭𝐡𝐞 𝐒𝐭𝐫𝐚𝐢𝐭 𝐨𝐟 𝐇𝐨𝐫𝐦𝐮𝐳, 𝐀𝐈'𝐬 𝐞𝐧𝐨𝐫𝐦𝐨𝐮𝐬 𝐞𝐧𝐞𝐫𝐠𝐲 𝐝𝐞𝐦𝐚𝐧𝐝𝐬 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐬𝐮𝐫𝐩𝐫𝐢𝐬𝐢𝐧𝐠 𝐜𝐨𝐧𝐧𝐞𝐜𝐭𝐢𝐨𝐧𝐬 𝐛𝐞𝐭𝐰𝐞𝐞𝐧 𝐞𝐧𝐞𝐫𝐠𝐲, 𝐦𝐨𝐧𝐞𝐲 𝐚𝐧𝐝 𝐠𝐞𝐨𝐩𝐨𝐥𝐢𝐭𝐢𝐜𝐚𝐥 𝐩𝐨𝐰𝐞𝐫.\n𝐈𝐬 𝐁𝐫𝐢𝐭𝐚𝐢𝐧 𝐡𝐞𝐚𝐝𝐢𝐧𝐠 𝐭𝐨𝐰𝐚𝐫𝐝𝐬 𝐚𝐧 𝐞𝐧𝐞𝐫𝐠𝐲 𝐜𝐫𝐢𝐬𝐢𝐬 𝐭𝐡𝐚𝐭 𝐩𝐨𝐥𝐢𝐭𝐢𝐜𝐢𝐚𝐧𝐬 𝐚𝐫𝐞𝐧'𝐭 𝐩𝐫𝐞𝐩𝐚𝐫𝐞𝐝 𝐟𝐨𝐫?\nSome snippets where we took notes:\n𝐓𝐡𝐞 𝐠𝐫𝐢𝐝 𝐢𝐬 𝐧𝐨𝐭 𝐚 𝐮𝐭𝐢𝐥𝐢𝐭𝐲, 𝐚𝐬 𝐊𝐚𝐭𝐡𝐫𝐲𝐧 𝐏𝐨𝐫𝐭𝐞𝐫 𝐬𝐚𝐲𝐬.  \n𝐌𝐚𝐫𝐠𝐢𝐧𝐬 𝐚𝐫𝐞 𝐧𝐚𝐫𝐫𝐨𝐰𝐢𝐧𝐠.\n𝐀𝐬 𝐊𝐚𝐭𝐡𝐫𝐲𝐧 𝐏𝐨𝐫𝐭𝐞𝐫 𝐩𝐨𝐢𝐧𝐭𝐬 𝐨𝐮𝐭 - 𝐟𝐫𝐞𝐪𝐮𝐞𝐧𝐜𝐲 𝐝𝐫𝐨𝐩𝐬 𝐚𝐫𝐞 𝐨𝐜𝐜𝐮𝐫𝐫𝐢𝐧𝐠.\n𝐁𝐫𝐢𝐭𝐚𝐢𝐧 𝐡𝐚𝐬 𝐧𝐞𝐯𝐞𝐫 𝐡𝐚𝐝 𝐭𝐨 𝐫𝐞-𝐬𝐭𝐚𝐫𝐭.  𝐓𝐡𝐢𝐬 𝐦𝐢𝐠𝐡𝐭 𝐭𝐚𝐤𝐞 𝐚 𝐟𝐨𝐫𝐭𝐧𝐢𝐠𝐡𝐭.\n(We have said before that Paul Burgess estimated that it would take a week; however other experts have put it at nearer to two weeks.)\n𝐈𝐧 𝐭𝐡𝐞 𝐨𝐢𝐥 𝐚𝐧𝐝 𝐠𝐚𝐬 𝐰𝐨𝐫𝐥𝐝, 𝐚𝐧 𝐢𝐧𝐜𝐢𝐝𝐞𝐧𝐭 𝐰𝐡𝐢𝐜𝐡 𝐡𝐚𝐝𝐧'𝐭 𝐚𝐜𝐭𝐮𝐚𝐥𝐥𝐲 𝐫𝐞𝐬𝐮𝐥𝐭𝐞𝐝 𝐢𝐧 𝐚 𝐜𝐚𝐭𝐚𝐬𝐭𝐫𝐨𝐩𝐡𝐞 𝐰𝐨𝐮𝐥𝐝 𝐛𝐞 𝐢𝐧𝐯𝐞𝐬𝐭𝐢𝐠𝐚𝐭𝐞𝐝 𝐚𝐬 𝐢𝐟 𝐢𝐭 𝐡𝐚𝐝 𝐡𝐚𝐩𝐩𝐞𝐧𝐞𝐝.  \n𝐎𝐟𝐠𝐞𝐦 𝐢𝐧𝐯𝐞𝐬𝐭𝐢𝐠𝐚𝐭𝐢𝐧𝐠 𝐢𝐬 𝐥𝐢𝐤𝐞 𝐚𝐬𝐤𝐢𝐧𝐠 𝐭𝐡𝐞 𝐟𝐨𝐱 𝐰𝐡𝐲 𝐜𝐡𝐢𝐜𝐤𝐞𝐧𝐬 𝐡𝐚𝐯𝐞 𝐠𝐨𝐧𝐞 𝐦𝐢𝐬𝐬𝐢𝐧𝐠.\n𝐖𝐡𝐨𝐬𝐞 𝐣𝐨𝐛 𝐢𝐬 𝐢𝐭 𝐭𝐨 𝐞𝐧𝐬𝐮𝐫𝐞 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞 𝐥𝐢𝐠𝐡𝐭𝐬 𝐝𝐨𝐧'𝐭 𝐠𝐨 𝐨𝐮𝐭?  𝐓𝐡𝐞𝐫𝐞 𝐢𝐬 𝐧𝐨𝐛𝐨𝐝𝐲 𝐰𝐢𝐭𝐡 𝐚 𝐬𝐢𝐧𝐠𝐥𝐞 𝐩𝐨𝐢𝐧𝐭 𝐨𝐟 𝐚𝐜𝐜𝐨𝐮𝐧𝐭𝐚𝐛𝐢𝐥𝐢𝐭𝐲.\n𝐍𝐞𝐭 𝐳𝐞𝐫𝐨 = 𝐩𝐫𝐢𝐨𝐫𝐢𝐭𝐲 𝐢𝐬 𝐞𝐦𝐢𝐬𝐬𝐢𝐨𝐧𝐬 𝐭𝐡𝐞𝐫𝐞𝐟𝐨𝐫𝐞 𝐧𝐨 𝐛𝐮𝐢𝐥𝐭 𝐢𝐧 𝐩𝐡𝐲𝐬𝐢𝐜𝐬 𝐥𝐢𝐦𝐢𝐭𝐚𝐭𝐢𝐨𝐧𝐬.\n𝐓𝐡𝐞 𝐃𝐮𝐧𝐧𝐢𝐧𝐠-𝐊𝐫𝐮𝐠𝐞𝐫 𝐞𝐟𝐟𝐞𝐜𝐭 𝐚𝐬 𝐚𝐩𝐩𝐥𝐢𝐞𝐝 𝐭𝐨 𝐃𝐄𝐒𝐍𝐙, 𝐭𝐡𝐞 𝐂𝐥𝐢𝐦𝐚𝐭𝐞 𝐂𝐡𝐚𝐧𝐠𝐞 𝐂𝐨𝐦𝐦𝐢𝐭𝐭𝐞𝐞 𝐚𝐧𝐝 𝐥𝐨𝐛𝐛𝐲𝐢𝐬𝐭𝐬.\nAnd so much  more.\nYOUTUBE.COM If You Knew Why They Really Want You To Stockpile...",
+      "contentFingerprint": "d10d29aceea9bdbcc9174ed93d6ebdf8c76b048c8112b5e75ac73d68bb257f7b",
+      "photos": [
+        "media/facebook/1588697999954161/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "YOUTUBE.COM If You Knew Why They Really Want You To Stockpile...",
+          "url": "https://www.youtube.com/watch?v=liIddBMf4ko&t=3s"
+        }
       ]
     }
   ]
