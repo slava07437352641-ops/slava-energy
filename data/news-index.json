@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T09:33:25.000Z",
+  "generated": "2026-12-04T14:59:05.000Z",
   "sourceFilter": [
     "Scotland Against Spin",
     "Environmentalists Against Wind Turbines",
@@ -44,25 +44,26 @@
   "selection": "strict global recency (most recent records first, across all tracked sources)",
   "counts": {
     "records": 18,
-    "Wind Energy's Absurd": 5,
-    "Say No To Cato Data Centre": 1,
-    "Deeside Against Pylons": 1,
-    "Scotland Against Spin": 5,
-    "LEAVE OUR HILLS ALONE!": 1,
-    "Environmentalists Against Wind Turbines": 1,
+    "NO to East Havering Data Centre in Upminster (Residents Group)": 2,
+    "Worth Valley against Walshaw Moor Wind Farm": 1,
+    "Wind Energy's Absurd": 4,
+    "Our Power": 1,
     "Help Save Mochrum Fell": 1,
-    "Sunnica Community Action Group": 1,
-    "Communities B4 Power Companies": 2
+    "Communities B4 Power Companies": 2,
+    "Scotland Against Spin": 4,
+    "Essex Suffolk Norfolk Pylons": 1,
+    "Say No To Cato Data Centre": 1,
+    "Better Cable Route (Strathpeffer & Contin)": 1
   },
   "dateRange": {
-    "from": "2026-11-29",
-    "to": "2026-11-30"
+    "from": "2026-12-03",
+    "to": "2026-12-04"
   },
   "records": [
     {
-      "id": "1591833569640604",
-      "date": "2026-11-30",
-      "title": "Wind Energy's Absurd",
+      "id": "1088524640879000",
+      "date": "2026-12-04",
+      "title": "NO to East Havering Data Centre in Upminster (Residents Group)",
       "provenance": {
         "title": {
           "method": "neutral"
@@ -79,162 +80,25 @@
       },
       "source": {
         "type": "facebook_group",
-        "name": "Wind Energy's Absurd",
-        "label": "Facebook · Wind Energy's Absurd",
-        "url": "https://www.facebook.com/WindEnergysAbsurd/posts/1591833569640604"
+        "name": "NO to East Havering Data Centre in Upminster (Residents Group)",
+        "label": "Facebook · NO to East Havering Data Centre in Upminster (Residents Group)",
+        "url": "https://www.facebook.com/groups/366637746401030/posts/1088524640879000/"
       },
       "thin": false,
-      "bodyText": "The Telegraph today has a piece entitled 'Grid operator ‘may be losing control’ of electricity system'.\nIt covers what Kathryn Porter - and Richard Tice who follows Kathryn and comments on her tweets - have said about last week's EMNs.  It also briefly covers Kathryn's gas report and her last one on 'phantom wind', as well as a quote from Andrew Bowie who wrote the foreword to today's report.\nAnd it goes on to remind readers  about the parlous state of NESO as seen by the whistleblowers. \nThis is what NESO has said about the EMNs:\n𝐖𝐞 𝐡𝐚𝐯𝐞 𝐢𝐬𝐬𝐮𝐞𝐝 𝐄𝐌𝐍𝐬 𝐭𝐡𝐢𝐬 𝐰𝐞𝐞𝐤 𝐝𝐮𝐞 𝐭𝐨 𝐦𝐚𝐫𝐤𝐞𝐭 𝐜𝐨𝐧𝐝𝐢𝐭𝐢𝐨𝐧𝐬 𝐚𝐧𝐝 𝐬𝐢𝐠𝐧𝐢𝐟𝐢𝐜𝐚𝐧𝐭 𝐜𝐨𝐧𝐬𝐭𝐫𝐚𝐢𝐧𝐭𝐬 𝐨𝐧 𝐭𝐡𝐞 𝐧𝐞𝐭𝐰𝐨𝐫𝐤 𝐜𝐚𝐮𝐬𝐞𝐝 𝐛𝐲 𝐦𝐚𝐢𝐧𝐭𝐞𝐧𝐚𝐧𝐜𝐞 𝐚𝐧𝐝 𝐫𝐞𝐢𝐧𝐟𝐨𝐫𝐜𝐞𝐦𝐞𝐧𝐭 𝐰𝐨𝐫𝐤 𝐛𝐲 𝐭𝐫𝐚𝐧𝐬𝐦𝐢𝐬𝐬𝐢𝐨𝐧 𝐨𝐰𝐧𝐞𝐫𝐬.\n“𝐓𝐡𝐞𝐬𝐞 𝐧𝐨𝐭𝐢𝐜𝐞𝐬 𝐡𝐚𝐯𝐞 𝐛𝐞𝐞𝐧 𝐯𝐢𝐭𝐚𝐥 𝐢𝐧 𝐬𝐞𝐧𝐝𝐢𝐧𝐠 𝐚 𝐬𝐢𝐠𝐧𝐚𝐥 𝐭𝐨 𝐭𝐡𝐞 𝐦𝐚𝐫𝐤𝐞𝐭 𝐭𝐨 𝐩𝐫𝐨𝐯𝐢𝐝𝐞 𝐚𝐝𝐝𝐢𝐭𝐢𝐨𝐧𝐚𝐥 𝐠𝐞𝐧𝐞𝐫𝐚𝐭𝐢𝐨𝐧 𝐚𝐧𝐝 𝐡𝐚𝐯𝐞 𝐬𝐮𝐜𝐜𝐞𝐞𝐝𝐞𝐝 𝐢𝐧 𝐦𝐚𝐢𝐧𝐭𝐚𝐢𝐧𝐢𝐧𝐠 𝐭𝐡𝐞 𝐬𝐚𝐟𝐞𝐭𝐲 𝐜𝐮𝐬𝐡𝐢𝐨𝐧 𝐰𝐞 𝐰𝐞𝐫𝐞 𝐥𝐨𝐨𝐤𝐢𝐧𝐠 𝐟𝐨𝐫. 𝐓𝐡𝐞𝐲 𝐚𝐫𝐞 𝐧𝐨𝐭 𝐚 𝐰𝐚𝐫𝐧𝐢𝐧𝐠 𝐨𝐟 𝐩𝐨𝐰𝐞𝐫 𝐜𝐮𝐭𝐬 𝐚𝐧𝐝 𝐜𝐮𝐬𝐭𝐨𝐦𝐞𝐫𝐬 𝐝𝐨 𝐧𝐨𝐭 𝐧𝐞𝐞𝐝 𝐭𝐨 𝐭𝐚𝐤𝐞 𝐚𝐧𝐲 𝐚𝐜𝐭𝐢𝐨𝐧.”\n1.  Maintenance and reinforcement work would have been known beforehand - and the statement does not explain why NESO - as Kathryn Porter said repeatedly - had left it until the last minute to call for additional generation.\n2.  It's perfectly true that NESO succeeded in getting the additional generation - at tremendous cost to consumers - an average of almost £50 million for those four days.\nhttps://www.telegraph.co.uk/.../grid-operator-may-be.../...\nBritain’s energy system operator may be losing control of the power grid after an unprecedented number of emergency warnings, it has been claimed.\nKathryn Porter, of consultancy Watt-Logic, said the rising number of short-term alerts and the escalating cost of balancing supply and demand showed a “marked deterioration in the quality of system operation since the summer”.\nMs Porter warned that the government-owned grid operator was “increasingly reacting to events rather than anticipating and managing them, and indeed may be losing control of the grid”.\nThe National Energy System Operator (Neso) issued electricity margin notices (EMNs) on four consecutive days last week, which Ms Porter described as “unprecedented”.\nThe alerts are used to tell power generators at short notice to either make more electricity available or generate less to stop the grid being overwhelmed.\nMargin notices have been issued on 11 days so far this year, which is more than in the last five years put together.\nNeso, which was nationalised by Labour in 2024, blamed last week’s flurry on pylon maintenance, which forced it to replace wind power that could not be transported.\nHowever, Richard Tice, Reform’s deputy leader and the party’s energy spokesman, said: “Neso can no longer efficiently control the large amount of renewables on the grid. It is now panicking on an almost daily basis.\n“To keep the lights on, it has to waste tens of millions of pounds on some days. Next year, this may add an extra £200 per household bill.”\nNeso was forced to spend almost £200m on so-called balancing costs for the grid on days last week when EMNs were issued. This involved paying wind farms to switch off in instances where their power couldn’t be transported and paying gas-fired generators to turn on to provide power elsewhere within the network.\nMs Porter warned that last week’s weather did not justify scrambling to secure supplies: “What makes this week’s events particularly worrying is that there was no fundamental shortage of generation in Britain.\n“Wind output was decent – not high, but certainly not low. But on four consecutive days, Neso struggled to secure adequate system margins, spending extreme sums of consumers’ money in the process.”\nWriting in a blog post, Ms Porter said: “The frequency of margin notices, the escalating costs of balancing the grid and the nature of the actions being taken in the balancing mechanism suggest that Neso is increasingly reacting to events rather than anticipating and managing them, and indeed may be losing control of the grid.”\nRepeated tight margins mean Britain must lean more on imports from its neighbours to ensure there is sufficient energy for households and businesses. However, Ms Porter cautioned that European neighbours “might not be able or willing to provide” assistance in future.\nIn a separate report, Watt-Logic said a third of Britain’s gas-fired power stations were likely to close by the end of 2030, rising to half by 2032.\nThe report warned the fleet is older, less reliable and closer to retirement than the Government and Neso assumed. Any earlier-than-expected closures would raise fresh questions about the energy security of the grid.\nMs Porter said: “Policy treats the gas fleet as a fixed back-up that will be there whenever the wind drops, but the operating record tells a different story. These stations are old, they are being worked harder than they were designed for, and most have no contract beyond 2030.\n“Owners will not commit to major overhauls on 1-year agreements at today’s prices, and when those decisions come, many stations will close.”\nAndrew Bowie MP, shadow secretary of state for energy security, added in the foreword to the report: “This should serve as an alarm call to all those who blithely talk of clean power and net zero, as if it is easy, or that refuse to countenance investment in our gas power stations.”\nIt follows a bruising year for the grid operator, which has faced an independent investigation into its culture following whistleblower allegations.\nNeso’s management was cleared of deliberately altering records or interfering with control room operations to cover up the risk of blackouts over the summer. However, an independent review warned of “high levels of stress and concern” among staff “given the challenges of the net-zero transition and increased reliance on renewables”.\nThe report said some staff believed that it was misleading to issue a press release in June insisting that the electricity network’s stability was never “at risk” throughout a record-breaking heatwave, despite a strain on supplies.\nAn Ofgem investigation into the incident is expected to report early next year.\nA Neso spokesman said: “We have issued EMNs this week due to market conditions and significant constraints on the network caused by maintenance and reinforcement work by transmission owners.\n“These notices have been vital in sending a signal to the market to provide additional generation and have succeeded in maintaining the safety cushion we were looking for. They are not a warning of power cuts and customers do not need to take any action.”",
-      "contentFingerprint": "322f1f64d2a3abd83f732c98b3924a2846642e60188f75c8a17f217d1a92241a",
+      "bodyText": "Engage ECF\n(https://engagecf.co.uk)\nwant to do a documentary and webinar on our situation with the data centre.\nThey will be here on Monday and Tuesday (7th and 8th) and have asked if anyone is available locally for them to do some sound bites, they also want local business perspectives as well as residents.\nIf you are located in Havering they can come to you as they will be using our place as a base.\nCan you please let me know who can be available please? It would be great to get some different perspectives. @everyone\nThanks.\nENGAGECF.CO.UK Home - E.C.F",
+      "contentFingerprint": "94f9eeba44dc0641499c702f35e56179a362a5e17ca15323890b8f86b0c1a2c6",
       "photos": [
-        "media/facebook/1591833569640604/photo_1.png"
+        "media/facebook/1088524640879000/photo_1.png"
       ],
       "mediaCount": 1,
       "links": [
         {
-          "text": "https://www.telegraph.co.uk/.../grid-operator-may-be.../...",
-          "url": "https://www.telegraph.co.uk/business/2026/11/29/grid-operator-may-be-losing-control-of-electricity-system/?WT.mc_id=e_DM1151634&WT.tsrc=email&etype=Edi_Cit_New_v2&utmsource=email"
-        }
-      ],
-      "categories": [
-        "OHL (Pylons)",
-        "Onshore Wind"
-      ]
-    },
-    {
-      "id": "1591818259642135",
-      "date": "2026-11-30",
-      "title": "Wind Energy's Absurd",
-      "provenance": {
-        "title": {
-          "method": "neutral"
+          "text": "https://engagecf.co.uk",
+          "url": "https://engagecf.co.uk/"
         },
-        "bodyText": {
-          "method": "content_before_first_comment"
-        },
-        "photos": {
-          "method": "screenshot"
-        }
-      },
-      "source": {
-        "type": "facebook_group",
-        "name": "Wind Energy's Absurd",
-        "label": "Facebook · Wind Energy's Absurd",
-        "url": "https://www.facebook.com/WindEnergysAbsurd/posts/1591818259642135"
-      },
-      "thin": false,
-      "bodyText": "𝐏𝐞𝐭𝐞𝐫𝐡𝐞𝐚𝐝 𝐚𝐧𝐝 𝐀𝐜𝐨𝐫𝐧 – 𝐚 𝐩𝐚𝐫𝐭𝐢𝐜𝐮𝐥𝐚𝐫 𝐒𝐜𝐨𝐭𝐭𝐢𝐬𝐡 𝐬𝐞𝐜𝐮𝐫𝐢𝐭𝐲 𝐨𝐟 𝐬𝐮𝐩𝐩𝐥𝐲 𝐜𝐨𝐧𝐜𝐞𝐫𝐧\nOur final summary of Kathryn Porter's report looks at Peterhead Power Station and the uncertainty surrounding its future replacement.\nThis is particularly important for Scotland because Peterhead is one of only two large thermal generating stations in Scotland, the other being Torness nuclear power station.\nPeterhead has an existing combined-cycle generating capacity of 1,180 MW. Although its CCGT plant was commissioned in 2000, its steam turbine dates from 1982, making that component 44 years old.\nKathryn assesses Peterhead as having a high retirement risk.\nHer examination of the station's operational record identifies recurring maintenance difficulties, major outage overruns and periods of reduced availability.\nIn 2025, one gas turbine was unavailable for 12 weeks. Availability has fallen to approximately 70–80% in years when major outages have occurred.\nThe age of the steam turbine is particularly significant. A major failure could require repairs costing tens of millions of pounds and potentially take a year or more. Replacement components, including turbine rotors and large transformers, can have lead times of several years.\n𝐓𝐡𝐞 𝐂𝐚𝐩𝐚𝐜𝐢𝐭𝐲 𝐌𝐚𝐫𝐤𝐞𝐭 𝐩𝐨𝐬𝐢𝐭𝐢𝐨𝐧\nPeterhead has held one-year Capacity Market agreements from 2020/21 through to 2028/29.\nFor 2029/30, SSE entered the station as a refurbishing unit eligible for a longer agreement, but bid only for the existing plant on a one-year basis. It did not secure an agreement.\nKathryn notes that Peterhead was the only existing CCGT to lose a one-year bid in that auction.\nShe estimates a central retirement date of 2031, although the plausible range extends from 2029 to the mid-2030s.\n𝐓𝐡𝐞 𝐩𝐫𝐨𝐩𝐨𝐬𝐞𝐝 𝐫𝐞𝐩𝐥𝐚𝐜𝐞𝐦𝐞𝐧𝐭 𝐬𝐭𝐚𝐭𝐢𝐨𝐧\nIn October 2026, the Scottish Government granted consent for a new generating station at Peterhead, with a capacity of approximately 900 MW, designed to capture at least 90% of its emissions.\nThe proposed station would replace the existing 1,180 MW plant and use its existing grid connections.\nHowever, its delivery depends on progress with the Scottish carbon capture cluster and the associated transport and storage infrastructure.\n𝐓𝐡𝐢𝐬 𝐛𝐫𝐢𝐧𝐠𝐬 𝐮𝐬 𝐭𝐨 𝐀𝐜𝐨𝐫𝐧.\nThe report specifically identifies the uncertainty surrounding development funding for the Acorn carbon capture and storage project in north-east Scotland.\nThe consent for the replacement station and the uncertainty over Acorn's future pull in opposite directions.\nIf the replacement station proceeds, the existing Peterhead plant would close and the new station would take over its connections.\nIf carbon capture and storage infrastructure is delayed, however, the existing station may be required to operate for longer than SSE's current Capacity Market position suggests.\nThat would mean maintaining a steam turbine dating from 1982 potentially into its fifties.\n𝐓𝐡𝐞 𝐰𝐢𝐝𝐞𝐫 𝐒𝐜𝐨𝐭𝐭𝐢𝐬𝐡 𝐢𝐦𝐩𝐥𝐢𝐜𝐚𝐭𝐢𝐨𝐧𝐬\nThe report highlights the particular importance of Peterhead to the Scottish electricity system.\nIt provides not only generating capacity, but also inertia, voltage support and operational flexibility.\nThese services become particularly important in a system increasingly dominated by wind generation and subject to transmission constraints.\nTorness is currently scheduled to close in March 2030, although EDF hopes to extend its operation.\nKathryn warns that if Peterhead and Torness were both to close around the same period, Scotland could lose approximately 2.4 GW of firm generating capacity.\nShe considers that this would materially weaken Scottish security of supply and system stability, requiring NESO to secure these services by other means.\n𝐓𝐡𝐞 𝐪𝐮𝐞𝐬𝐭𝐢𝐨𝐧 𝐭𝐡𝐢𝐬 𝐫𝐚𝐢𝐬𝐞𝐬\nScotland is investing heavily in renewable generation and the transmission infrastructure required to connect it.\nBut the future of existing dispatchable generation cannot be treated as a separate issue.\nPeterhead illustrates the potential consequences of allowing an existing generating station to approach retirement while its proposed replacement depends on infrastructure and funding which are not yet assured.\nThe issue is not simply whether the replacement station has planning consent. It is whether the carbon capture cluster, transport and storage infrastructure and associated investment will be delivered in time.\nIf they are not, Scotland could face a difficult choice: retain an ageing station with increasingly challenging maintenance requirements, or lose an important source of firm generating capacity and system support.\nKathryn Porter's assessment provides a useful examination of the technical, commercial and infrastructure risks surrounding that decision.\nhttps://watt-logic.com/.../new-report-retirement-risks.../",
-      "contentFingerprint": "7d00ea48a401e89576528f7ef6d03e7c5884b3abee4fd2b2bcb37c8e5d549d42",
-      "photos": [
-        "media/facebook/1591818259642135/photo_1.png"
-      ],
-      "mediaCount": 1,
-      "links": [
         {
-          "text": "https://watt-logic.com/.../new-report-retirement-risks.../",
-          "url": "https://watt-logic.com/2026/11/30/new-report-retirement-risks-in-the-gb-ccgt-fleet/"
-        }
-      ]
-    },
-    {
-      "id": "1623143749093567",
-      "date": "2026-11-30",
-      "title": "Say No To Cato Data Centre",
-      "provenance": {
-        "title": {
-          "method": "neutral"
-        },
-        "bodyText": {
-          "method": "content_before_first_comment"
-        },
-        "photos": {
-          "method": "screenshot"
-        }
-      },
-      "source": {
-        "type": "facebook_group",
-        "name": "Say No To Cato Data Centre",
-        "label": "Facebook · Say No To Cato Data Centre",
-        "url": "https://www.facebook.com/groups/1472242997516977/posts/1623143749093567/"
-      },
-      "thin": false,
-      "bodyText": "In the DM today. What we were concerned about confirmed by the Scottish Fire Service…",
-      "contentFingerprint": "750021eb989eb67982bc74274c6dfcbfdfb4b26e2bb0f556fe43c85547b082c9",
-      "photos": [
-        "media/facebook/1623143749093567/photo_1.png"
-      ],
-      "mediaCount": 1
-    },
-    {
-      "id": "2458970888242223",
-      "date": "2026-11-30",
-      "title": "Deeside Against Pylons",
-      "provenance": {
-        "title": {
-          "method": "neutral"
-        },
-        "bodyText": {
-          "method": "content_before_first_comment"
-        },
-        "photos": {
-          "method": "screenshot"
-        },
-        "categories": {
-          "method": "keyword"
-        }
-      },
-      "source": {
-        "type": "facebook_group",
-        "name": "Deeside Against Pylons",
-        "label": "Facebook · Deeside Against Pylons",
-        "url": "https://www.facebook.com/groups/deesideagainstpylons/posts/2458970888242223/"
-      },
-      "thin": false,
-      "bodyText": "Our fragile, ancient roads didn’t appear to need consideration and protection this time last year when SSEN submitted their application for the Kintore to Tealing 400kV OHL which would mean 𝐇𝐆𝐕 𝐦𝐨𝐯𝐞𝐦𝐞𝐧𝐭𝐬, 𝐦𝐨𝐬𝐭𝐥𝐲 𝐨𝐧 𝐬𝐢𝐧𝐠𝐥𝐞-𝐭𝐫𝐚𝐜𝐤 𝐫𝐨𝐚𝐝𝐬 𝐟𝐫𝐨𝐦 𝟕𝐚𝐦 𝐭𝐨 𝟕𝐩𝐦 𝐞𝐯𝐞𝐫𝐲 𝐭𝐰𝐨 𝐦𝐢𝐧𝐮𝐭𝐞𝐬 𝐟𝐨𝐫 𝐮𝐩 𝐭𝐨 𝟓 𝐲𝐞𝐚𝐫𝐬. \nNow they do?  Something awry with the decision making process within our local authority!\nPress & Journal today.\n@everyone",
-      "contentFingerprint": "2596afcdc7e100ced0daa69e0bce59baee8c91e649754f54ed103df3b5c9aaea",
-      "photos": [
-        "media/facebook/2458970888242223/photo_1.png"
-      ],
-      "mediaCount": 1,
-      "categories": [
-        "OHL (Pylons)"
-      ]
-    },
-    {
-      "id": "30360787376856935",
-      "date": "2026-11-30",
-      "title": "Scotland Against Spin",
-      "provenance": {
-        "title": {
-          "method": "neutral"
-        },
-        "bodyText": {
-          "method": "content_before_first_comment"
-        },
-        "photos": {
-          "method": "screenshot"
-        },
-        "categories": {
-          "method": "keyword"
-        }
-      },
-      "source": {
-        "type": "facebook_group",
-        "name": "Scotland Against Spin",
-        "label": "Facebook · Scotland Against Spin",
-        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30360787376856935/"
-      },
-      "thin": false,
-      "bodyText": "THE Scottish Greens have called on Dumfries and Galloway Council to reject plans for the world’s largest data centre campus. It comes as almost 16,000 people have lodged objections to the Chapelcross development through the party’s online campaign as the consultation period comes to a close.\nIf approved, CX Tech Limited’s development would be the largest data centre campus in the world, with a capacity of 1000MW, and would use seven million MWh of energy a year when at full capacity.\nTHENATIONAL.SCOT Scottish council urged to reject ‘world’s largest’ data centre amid 15,500 objections",
-      "contentFingerprint": "8ff38afe9fe067a98725a2197df3b16d39d8e3d9fa078ce4ab939d7d3dc057dc",
-      "photos": [
-        "media/facebook/30360787376856935/photo_1.png"
-      ],
-      "mediaCount": 1,
-      "links": [
-        {
-          "text": "THENATIONAL.SCOT Scottish council urged to reject ‘world’s largest’ data centre amid 15,500 objections",
-          "url": "https://www.thenational.scot/news/26772324.scottish-council-urged-reject-worlds-largest-ai-data-centre/"
+          "text": "ENGAGECF.CO.UK Home - E.C.F",
+          "url": "https://engagecf.co.uk/"
         }
       ],
       "categories": [
@@ -242,188 +106,9 @@
       ]
     },
     {
-      "id": "30360574036878269",
-      "date": "2026-11-30",
-      "title": "Scotland Against Spin",
-      "provenance": {
-        "title": {
-          "method": "neutral"
-        },
-        "bodyText": {
-          "method": "content_before_first_comment"
-        },
-        "photos": {
-          "method": "screenshot"
-        }
-      },
-      "source": {
-        "type": "facebook_group",
-        "name": "Scotland Against Spin",
-        "label": "Facebook · Scotland Against Spin",
-        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30360574036878269/"
-      },
-      "thin": false,
-      "bodyText": "A new feasibility study by gas network operator SGN shows that regional \"biomethane islands\" could produce enough renewable gas to meet local demand in Inverness, Ayrshire, and Edinburgh, offering a blueprint to help Scotland reach its 2045 net zero target.\nScotland already has 27 bio methane plants connected to the gas network, with production capacity to meet the equivalent annual gas demand of more than 15 per cent of Scottish homes connected to mains gas\nhttps://www.scotsman.com/business/biomethane-islands-could-produce-enough-renewable-gas-for-homes-in-three-scottish-regions-9380834\nSCOTSMAN.COM ‘Biomethane islands’ could produce enough renewable gas for three Scots regions",
-      "contentFingerprint": "793072686fad0cb83f5ed72a37531ec5fc04dd1b4b81b066e2075c83f004a793",
-      "photos": [
-        "media/facebook/30360574036878269/photo_1.png"
-      ],
-      "mediaCount": 1,
-      "links": [
-        {
-          "text": "SCOTSMAN.COM ‘Biomethane islands’ could produce enough renewable gas for three Scots regions",
-          "url": "https://www.scotsman.com/business/biomethane-islands-could-produce-enough-renewable-gas-for-homes-in-three-scottish-regions-9380834"
-        },
-        {
-          "text": "https://www.scotsman.com/business/biomethane-islands-could-produce-enough-renewable-gas-for-homes-in-three-scottish-regions-9380834",
-          "url": "https://www.scotsman.com/business/biomethane-islands-could-produce-enough-renewable-gas-for-homes-in-three-scottish-regions-9380834"
-        }
-      ]
-    },
-    {
-      "id": "1591770892980205",
-      "date": "2026-11-30",
-      "title": "Wind Energy's Absurd",
-      "provenance": {
-        "title": {
-          "method": "neutral"
-        },
-        "bodyText": {
-          "method": "content_before_first_comment"
-        },
-        "photos": {
-          "method": "screenshot"
-        }
-      },
-      "source": {
-        "type": "facebook_group",
-        "name": "Wind Energy's Absurd",
-        "label": "Facebook · Wind Energy's Absurd",
-        "url": "https://www.facebook.com/WindEnergysAbsurd/posts/1591770892980205"
-      },
-      "thin": false,
-      "bodyText": "𝐓𝐡𝐞 𝐂𝐚𝐩𝐚𝐜𝐢𝐭𝐲 𝐌𝐚𝐫𝐤𝐞𝐭 - 𝐏𝐚𝐫𝐭 𝟐 𝐨𝐟 𝐊𝐚𝐭𝐡𝐫𝐲𝐧 𝐏𝐨𝐫𝐭𝐞𝐫'𝐬 𝐫𝐞𝐩𝐨𝐫𝐭 𝐨𝐧 𝐁𝐫𝐢𝐭𝐚𝐢𝐧'𝐬 𝐂𝐂𝐆𝐓𝐬\nIn the second summary of Kathryn Porter's November 2026 report, we look at one of the underlying reasons why Britain's ageing gas-fired power stations may close before the Government expects them to.\nThe issue is the Capacity Market and, in particular, whether it provides sufficient financial incentive for operators to invest in the major refurbishment required to keep ageing stations operational.\nThe Government's Clean Power 2030 Action Plan assumes that approximately 35 GW of unabated gas capacity will remain available as reserve capacity. NESO also expects gas-fired generation to remain necessary throughout the 2030s, potentially until 2040.\nHowever,  Kathryn Porter's analysis suggests that much of the existing fleet may retire considerably earlier.\nHer central estimate is that:\n9.5 GW, approximately one-third of the fleet, will retire by the end of 2030.\nHalf the fleet will have retired by 2032.\nThree-quarters will have retired by 2035.\n90% will have retired by 2038.\nThese are Watt-Logic estimates based on individual station assessments, rather than announced closure dates.\nThe Capacity Market provides some of the clearest indications of the investment problem.\nMost existing CCGTs hold one-year capacity agreements which end in September 2030. These agreements provide a payment for making capacity available, but do not necessarily provide the longer-term revenue certainty required to justify substantial refurbishment expenditure.\nFor the 2029/30 delivery year, the Capacity Market clearing price was £27.10/kW per year.\nSeveral operators sought longer refurbishment agreements in the auction, including agreements which could have supported investment in ageing equipment. However, a number were awarded only one-year agreements or no agreement at all.\nOnly two stations, South Humber Bank 2 and Langage, secured 15-year refurbishment agreements.\nOther stations securing three-year agreements included Great Yarmouth, one Staythorpe unit and two Pembroke units.\nKathryn argues that one-year agreements at these prices do little to fund major investment in stations which may require expensive turbine overhauls, component replacements and other substantial work.\nThere is also an operational difficulty.\nThese stations were originally designed for relatively continuous generation. As wind and solar generation have increased, they are increasingly required to operate flexibly, starting and stopping more frequently and sometimes remaining idle for weeks.\nThat cycling creates additional thermal stress on major components, increasing maintenance costs and the risk of forced outages.\nConsequently, operators face the prospect of spending substantial sums to maintain stations which may operate for relatively few hours and for which the available capacity payments may not justify the investment.\nWhat happens when these stations retire?\nThe replacement pipeline is extremely limited.\nKeadby 2, commissioned in 2023, is the only new CCGT to have entered service since Carrington in 2016.\nThe proposed Eggborough CCGT project, comprising two 850 MW units, secured 15-year Capacity Market agreements in 2023. However, the agreement for Unit 2 was terminated in January 2025, and neither unit had been built at today's date.\nIn the T-4 auctions for 2027/28 to 2029/30, no new CCGT or large open-cycle gas turbine secured an agreement.\nThere is also a growing constraint on the supply of gas turbines themselves.\nThe report cites global orders of approximately 110 GW against manufacturing capacity of 60–70 GW. Lead times of five to seven years are being reported, with manufacturers' order books increasingly committed well into the next decade.\nThis means that replacement capacity cannot simply be ordered when an existing station announces its closure.\n𝐓𝐡𝐞 𝐰𝐢𝐝𝐞𝐫 𝐩𝐨𝐥𝐢𝐜𝐲 𝐪𝐮𝐞𝐬𝐭𝐢𝐨𝐧\nThe Government expects gas generation to remain available as back-up, but the commercial arrangements may not be providing sufficient incentive for operators to maintain and refurbish the stations needed to fulfil that role.\nThe Capacity Market is intended to support security of supply. Yet Kathryn's findings raise questions about whether its current structure is capable of securing the long-term investment required.\nThere is a significant difference between paying for capacity to be available in the short term and providing sufficient certainty to maintain or replace generating assets over the longer term.\nIf the existing fleet retires before replacement capacity is commissioned, the consequences could be considerable.\nThis is not simply an argument about the future of gas generation. It is a question of whether Government policy, the Capacity Market and the practical requirements of electricity security are properly aligned.\nhttps://watt-logic.com/.../new-report-retirement-risks.../",
-      "contentFingerprint": "5ae1dc9cdee4b981b783dfe530ee131af396d75757e9bae78f7e3a3ef5ea8244",
-      "photos": [
-        "media/facebook/1591770892980205/photo_1.png"
-      ],
-      "mediaCount": 1,
-      "links": [
-        {
-          "text": "https://watt-logic.com/.../new-report-retirement-risks.../",
-          "url": "https://watt-logic.com/2026/11/30/new-report-retirement-risks-in-the-gb-ccgt-fleet/"
-        }
-      ]
-    },
-    {
-      "id": "1591761949647766",
-      "date": "2026-11-30",
-      "title": "Wind Energy's Absurd",
-      "provenance": {
-        "title": {
-          "method": "neutral"
-        },
-        "bodyText": {
-          "method": "content_before_first_comment"
-        },
-        "photos": {
-          "method": "screenshot"
-        }
-      },
-      "source": {
-        "type": "facebook_group",
-        "name": "Wind Energy's Absurd",
-        "label": "Facebook · Wind Energy's Absurd",
-        "url": "https://www.facebook.com/WindEnergysAbsurd/posts/1591761949647766"
-      },
-      "thin": false,
-      "bodyText": "Knowing that this morning Kathryn Porter would publish her report on Britain's gas fleet, examining the condition, reliability and likely retirement of the country's combined-cycle gas turbine (CCGT) power stations, we rose before the birds to study it.  The report is a tour de force.  \nWe've decided that it's too big, with so much detail, to summarise in one post, and so we have split it into three sections:\n1.  The ageing gas fleet and the autumn maintenance problem.\n2.  The capacity market.\n3.  Peterhead, Acorn and Scotland's security of supply.\n 𝐓𝐡𝐞 𝐚𝐠𝐞𝐢𝐧𝐠 𝐠𝐚𝐬 𝐟𝐥𝐞𝐞𝐭\nThe existing GB CCGT fleet comprises 31 stations with a combined capacity of approximately 29.2 GW. Its capacity-weighted average age is 22 years. More than half the capacity, 15.3 GW, is at least 25 years old, while 4.3 GW has passed 30 years.\nThe report examines the maintenance and outage records of the stations, using REMIT notifications and Elexon's operational data.\nOne of its most significant findings concerns the increasing maintenance burden.\nPlanned maintenance and extensions accounted for 9–11% of fleet capacity annually in 2018–2020. This had increased to 15–19% between 2022 and 2026. During the peak summer months, approximately 30% of capacity is now unavailable through planned maintenance and extensions, compared with 17% in the earlier period.\nHowever, it is the movement of maintenance into the autumn which is particularly concerning.\nHistorically, maintenance was concentrated in the summer when electricity demand was lower. Kathryn's analysis shows that planned outages and extensions took:\n13–16% of fleet capacity out of service in September during 2018–2020.\n34% in September 2026.\n7–8% out of service in October during 2018–2020.\n15–20% in October 2026.\nWhen unplanned outages are included, an average of 42% of Britain's CCGT capacity was unavailable during September 2026, rising to 30% in October. On the worst days, 15.1 GW was unavailable in September and 12.5 GW in October.\nMaintenance overruns are an important part of the problem. In 2025, 26 of 28 major maintenance outages overran their planned return dates. Some outages originally scheduled to finish in autumn have extended into November and even the following spring.\nThe consequences are not simply a matter of national generating capacity. Location matters too.\nThe report highlights the concentration of gas stations in London and the South East, where generating capacity is particularly important because of constraints on the transmission network and the location of the main electricity interconnectors.\nIn October 2026, more than half of the region's CCGT capacity was unavailable on average.\nOn 12 October, NESO requested 700 MW and subsequently a further 1,200 MW of emergency assistance from France. On 14 and 15 October, it also traded against the flow on interconnectors, beyond published trading limits, to prevent exports from the region.\nKathryn argues that the autumn shoulder months are becoming a period of structural tightness in their own right, something which is not adequately reflected in conventional winter security assessments.\nWhy does this matter?\nThe Government and NESO expect gas-fired generation to remain available as back-up, even as its contribution to annual electricity generation falls.\nBut there is a fundamental difference between having generating capacity on paper and having generating stations which are maintained, operational and capable of responding when required.\nThe report examines that distinction in considerable detail, and the findings raise important questions about how the existing fleet will be maintained while replacement capacity is developed, bearing in mind that Government policy assumes that around 35 GW of unabated gas capacity will remain available as back-up throughout the transition.\nhttps://watt-logic.com/.../new-report-retirement-risks.../",
-      "contentFingerprint": "961e3af0c7fd39ba860b2c3390699fa13c345e3daa2e174b18c926590c6c41a8",
-      "photos": [
-        "media/facebook/1591761949647766/photo_1.png"
-      ],
-      "mediaCount": 1,
-      "links": [
-        {
-          "text": "https://watt-logic.com/.../new-report-retirement-risks.../",
-          "url": "https://watt-logic.com/2026/11/30/new-report-retirement-risks-in-the-gb-ccgt-fleet/"
-        }
-      ]
-    },
-    {
-      "id": "30360288040240202",
-      "date": "2026-11-30",
-      "title": "Scotland Against Spin",
-      "provenance": {
-        "title": {
-          "method": "neutral"
-        },
-        "bodyText": {
-          "method": "content_before_first_comment"
-        },
-        "photos": {
-          "method": "screenshot"
-        }
-      },
-      "source": {
-        "type": "facebook_group",
-        "name": "Scotland Against Spin",
-        "label": "Facebook · Scotland Against Spin",
-        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30360288040240202/"
-      },
-      "thin": false,
-      "bodyText": "Scottish wind projects bidding into allocation round 8 (AR8) carry a risk premium their English rivals do not face, because no one can say what they will pay to use the grid.\nNick Civetta, a project leader at Aurora Energy Research, said uncertainty over transmission network use of system (TNUoS) charges pushes developers in the north to raise their bids.\nThis round is under way, with results expected early next year. But as Great Britain struggles with constraints – with supply too far from demand – attention is turning to whether the next round, AR9, should give location more weight.\nENERGYVOICE.COM AR8 a tough challenge for Scotland, but AR9 could be worse",
-      "contentFingerprint": "0d6a9def5492917fb19b12cf2152dfe59f73a445dc3c5d7c6ca5b097326896c1",
-      "photos": [
-        "media/facebook/30360288040240202/photo_1.png"
-      ],
-      "mediaCount": 1,
-      "links": [
-        {
-          "text": "ENERGYVOICE.COM AR8 a tough challenge for Scotland, but AR9 could be worse",
-          "url": "https://www.energyvoice.com/renewables-energy-transition/wind/607691/ar8-scotland-offshore-wind-tnuos-aurora/"
-        }
-      ]
-    },
-    {
-      "id": "30360229693579370",
-      "date": "2026-11-30",
-      "title": "Scotland Against Spin",
-      "provenance": {
-        "title": {
-          "method": "neutral"
-        },
-        "bodyText": {
-          "method": "content_before_first_comment"
-        },
-        "photos": {
-          "method": "screenshot"
-        }
-      },
-      "source": {
-        "type": "facebook_group",
-        "name": "Scotland Against Spin",
-        "label": "Facebook · Scotland Against Spin",
-        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30360229693579370/"
-      },
-      "thin": false,
-      "bodyText": "Great Britain’s electricity market is much smaller those in Germany and France. The average level of GB system demand in 2025-26 was 28.6 GW as compared to 53.6 GW for Germany and 49.9 for France. In addition, Great Britain relies heavily on imports to balance the system. It was a net importer of electricity for 84% of hours in 2025-26. In contrast, France exported electricity for 99% of hours and Germany for 45% of hours.\nCLOUDWISDOM.SUBSTACK.COM Variability in market prices and net exports in Great Britain",
-      "contentFingerprint": "d93d111d732da41bb90a6b344f7850eb8dad7eed52551851ad3f2dfa53e502e2",
-      "photos": [
-        "media/facebook/30360229693579370/photo_1.png"
-      ],
-      "mediaCount": 1,
-      "links": [
-        {
-          "text": "CLOUDWISDOM.SUBSTACK.COM Variability in market prices and net exports in Great Britain",
-          "url": "https://cloudwisdom.substack.com/p/variability-in-market-prices-and-a36?publication_id=1028331&post_id=227053512&isFreemail=true&r=6cjna4&triedRedirect=true&utm_id=97757_v0_s00_e0_tv2"
-        }
-      ]
-    },
-    {
-      "id": "1497250118967983",
-      "date": "2026-11-29",
-      "title": "LEAVE OUR HILLS ALONE!",
+      "id": "1459290575776382",
+      "date": "2026-12-04",
+      "title": "Worth Valley against Walshaw Moor Wind Farm",
       "provenance": {
         "title": {
           "method": "neutral"
@@ -440,25 +125,31 @@
       },
       "source": {
         "type": "facebook_group",
-        "name": "LEAVE OUR HILLS ALONE!",
-        "label": "Facebook · LEAVE OUR HILLS ALONE!",
-        "url": "https://www.facebook.com/groups/1203358325023832/posts/1497250118967983/"
+        "name": "Worth Valley against Walshaw Moor Wind Farm",
+        "label": "Facebook · Worth Valley against Walshaw Moor Wind Farm",
+        "url": "https://www.facebook.com/groups/735756034796510/posts/1459290575776382/"
       },
       "thin": false,
-      "bodyText": "Patterns of wind farm developers. \nFirst gain planning consent.... then up the turbine height....",
-      "contentFingerprint": "5e6d0584a11651b0b7b0d54bb0787484af4c1ceccdb2aaf54c85ef7e1e1dbbd4",
+      "bodyText": "This is a long read, and it is available on our website too, but it's Nick MacKinnon's take on what might happen now that CEP have put back their DCO application date to July of next year.\nThe Calderdale Energy Park delay\nWith apologies for the rash of acronyms...\nOn 21 October 2026, CEP Project Director Christian Egal admitted to Stronger Together's Walshaw Turbines Research Group (WTRG) and Haworth with Stanbury Village Council (HwS VC) that there were serious errors in the Preliminary Peat Landslide Hazard and Risk Assessment (PPLHRA) which can be found in Calderdale Wind Farm Ltd.’s (CWFL) Preliminary Environmental Information Report (PEIR). The errors concern the access to the proposal over Crow Hill. The PPLHRA concludes that the bog bursts on Crow Hill all happened in 1824. In fact a huge bog burst, adjacent to the Crow Hill access track happened on 19 May 1989. The bog bursts were not a one-off in 1824; CWFL now admit they are ongoing.\nThere is ample evidence that the proposal was designed on the incorrect basis that Crow Hill had been stable since 1824. Natural England were given this false conclusion by CWFL on 10 July 2025.\nThe errors were formally notified by HwS VC in their response to the CEP's Scoping Report (adopted by the Secretary of State on 10 October 2025); in person by WTRG to the author of the PPLHRA Dr Andy Mills (21 April 2026, meeting and content now admitted); in a Formal Notification (29 April 2026) by WTRG ; and in the HwS VC letter before action (14 September 2026). This proportionate approach justified WTRG in threatening Dr Mills with a complaint to his professional body, the Geological Society of London on 19 October (19:14), which precipitated the admissions on 21 October (12:35).\nOn 26 October 2026, WTRG sent Mustapha Hajjar (CEO of Algihaz) the report “CWFL admit serious errors…” and suggested he delay the proposal and sue the consultants.\nThere are three options available to the investors Algihaz Holding:\nFade away: Sue the consultant’s insurers for the PPLHRA errors and fade away.\nCrow Hill: Produce a credible demonstration of safe access across Crow Hill.\nHalifax: Redesign the whole proposal to use the eastern access via Halifax, Ovenden Moor WF, which is presently only for the export cable haulage.\nFade away is consistent with the action taken so far. DCO submission in July 2027 is the latest date that would enable the wind farm to start electricity generation in 2031. 2031 is a significant date because that is when Algihaz would expect a return on their investment. A realistic engineering date like July 2028 undermines the investment case and puts the board under immediate pressure. The board now has a fiduciary duty to assess how much it can retrieve from the insurers of Logika and OWC (the consultants used by CWFL) for the Crow Hill errors and that legal process is undermined by a hard stop. “July 2027” is not consistent with the engineering constraints on access; it is for the investors and lawyers, not the engineers.\nCrow Hill now requires very significant and necessarily intrusive investigation of the hydrogeology across an area about 1 km wide and 4 km long, because bog bursts are large scale spreading faults not confined to the buffers around the tracks. To carry out this investigation, a drilling rig has to move around on a temporary track made of bog mats and piezo-electric sensors need to be fitted in boreholes. This work has to be consented by Natural England, and it has to be finished by the ground-nesting bird season starting 1 March 2027. CWFL were hoping to push this work into “post-consent”.\nWe will know almost at once if an application for consent for intrusive investigation has been made to Natural England. The work will be hindered by the Pennine winter and must be finished by March 1. It should have been done in Autumn 2026. It will probably find new areas of bog burst-prone peat.\nIf CWFL try to proceed on desk work alone, Crow Hill will be a killing ground for the proposal. WTRG already have more evidence about the conduct of CWFL on Crow Hill and the correct conclusions of the existing desk work were admitted by Christian Egal on 21 October 2026. Egal also has to explain why the errors were not admitted to Natural England, the Environment Agency and Yorkshire Water during the statutory consultation, were only admitted under heavy pressure on 21 October 2026 and have still not been conveyed to those agencies to date. The admissions need not be extensive for now and could read, for example, “There was a large bog burst adjacent to our western access over Crow Hill on 19 May 1989. Our PPLHRA concludes incorrectly that this bog burst occurred in 1824.”\nHalifax requires a major land ownership search to identify all the people on the route whose property will be used, either for purchase (including one demolition) or for the blades to over sail. This work had already been done by land consultants Ardent for the western approach over Crow Hill where it was much simpler, because the public roads are almost straight and the rural section involved only a handful of landowners on the “Laneshaw Bridge bypass” section.\nCEP requires 30,000 lorry-loads of imported hardstone to build the tracks, because the onsite rock is too weak in aggregate. This stone would now have to be brought through Halifax from some rail depot, perhaps Wakefield. This would require extensive consultation with Calderdale Council, who have already noted the inadequacy of the traffic consultation. The turbine deliveries by night are compact in terms of time; the stone is relentless and abnormal; big wind farms usually quarry their stone on site. Upgrading the narrow rural roads beyond Halifax for the two-way aggregate deliveries is more demanding than for the blade deliveries.\nOn Walshaw Moor itself, while the turbines might stay in the same places, the tracks will have to be realigned for an east-west loaded delivery direction. The proposed bridge over Alcomden Water now becomes critical to access the western half. It is at present underspecified. The Yorkshire Water main from the Walshaw reservoirs runs close to what must be a massive eastern bridge abutment. Doubt about this bridge was expressed by CWFL engineer Donald Mackay while explaining the track system on Crow Hill. “I always double up. I might not get that bridge.”\nThe borrow pits would be in the wrong places. The large pit proposed by Watersheddles Reservoir would have to be replaced by an equally large pit on the eastern access by the A6033. The borrow pits are only boxes drawn on a map. Presently, CWFL propose to do the geotechnical investigation of the borrow pits post-consent, but with their desk work credibility ruined by the Crow Hill errors, it is reasonable to require this investigation pre-consent. It would then require the same drilling rig and bog mats as the Crow Hill investigation. What has to be established is whether there is enough suitable rock to make the bulk fill; and whether the hydrogeology is suitable for the empty borrow pit to function as a peat dump, which is the primary purpose of these borrow pits, since the bulk fill coming out of them is available in West Yorkshire and Lancashire as quarry waste.\nAlgihaz might pay for all that work but still face immense problems in the turbine area itself, intensified by the loss of credibility on Crow Hill. As things stand, they don’t have proven access to the site but they do have an engineering credibility problem: they designed CEP on the basis that the bog bursts on Crow Hill were confined to 1824.\nFor these reasons, and many others, a new proposal via Halifax by July 2027 is not realistic even for an efficient company, and an efficient company would not be in CWFL’s position.\nWhat to look for in January\nUnmissable intrusive investigation between Crow Hill and the top of Walshaw Dean, with a bog mat track made of plastic sections and a drilling rig; this must be consented by Natural England.\nHundreds of letters from Ardent to people on the eastern turbine delivery route, and engagement with Calderdale Council.\nIf it’s neither bog mats nor Ardent in January, then Algihaz must either fade away or face humiliation at examination on critical safety errors their Project Director has already admitted.\nWTRG 3 December 2026\nhttps://stopcalderdaleenergypark.com/delay-to-calderdale.../",
+      "contentFingerprint": "32cfa3976550f30d1c82569c739aefc999cad38524998c23bd2694cfb107dde4",
       "photos": [
-        "media/facebook/1497250118967983/photo_1.png"
+        "media/facebook/1459290575776382/photo_1.png"
       ],
       "mediaCount": 1,
+      "links": [
+        {
+          "text": "https://stopcalderdaleenergypark.com/delay-to-calderdale.../",
+          "url": "https://stopcalderdaleenergypark.com/delay-to-calderdale-energy-park/"
+        }
+      ],
       "categories": [
         "Onshore Wind"
       ]
     },
     {
-      "id": "29346896041630474",
-      "date": "2026-11-29",
-      "title": "Environmentalists Against Wind Turbines",
+      "id": "1596426749181286",
+      "date": "2026-12-04",
+      "title": "Wind Energy's Absurd",
       "provenance": {
         "title": {
           "method": "neutral"
@@ -468,25 +159,66 @@
         },
         "photos": {
           "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
         }
       },
       "source": {
         "type": "facebook_group",
-        "name": "Environmentalists Against Wind Turbines",
-        "label": "Facebook · Environmentalists Against Wind Turbines",
-        "url": "https://www.facebook.com/groups/835899539823505/posts/29346896041630474/"
+        "name": "Wind Energy's Absurd",
+        "label": "Facebook · Wind Energy's Absurd",
+        "url": "https://www.facebook.com/WindEnergysAbsurd/posts/1596426749181286"
       },
       "thin": false,
-      "bodyText": "A relevant Sunday read..",
-      "contentFingerprint": "122ee5a613c438eb67aa09c03ff30d83299dcf1ac894292c0a3134e837672185",
+      "bodyText": "Michael Shanks opened the debate with substantially the same statement he had made the day before, but with some minor changes - for example:\n𝐓𝐡𝐞 𝐧𝐞𝐰 𝐚𝐜𝐭𝐢𝐧𝐠 𝐂𝐄𝐎 𝐚𝐧𝐝 𝐈 𝐬𝐩𝐨𝐤𝐞 𝐭𝐡𝐢𝐬 𝐦𝐨𝐫𝐧𝐢𝐧𝐠, 𝐚𝐧𝐝 𝐈 𝐫𝐞𝐢𝐭𝐞𝐫𝐚𝐭𝐞𝐝 𝐭𝐡𝐞 𝐢𝐦𝐩𝐨𝐫𝐭𝐚𝐧𝐜𝐞 𝐨𝐟 𝐝𝐞𝐥𝐢𝐯𝐞𝐫𝐢𝐧𝐠 𝐜𝐮𝐥𝐭𝐮𝐫𝐚𝐥 𝐜𝐡𝐚𝐧𝐠𝐞 𝐚𝐭 𝐍𝐄𝐒𝐎 𝐚𝐧𝐝 𝐝𝐞𝐥𝐢𝐯𝐞𝐫𝐢𝐧𝐠 𝐨𝐧 𝐭𝐡𝐞 𝐚𝐜𝐭𝐢𝐨𝐧 𝐧𝐞𝐞𝐝𝐞𝐝 𝐭𝐨 𝐤𝐞𝐞𝐩 𝐨𝐮𝐫 𝐞𝐧𝐞𝐫𝐠𝐲 𝐬𝐲𝐬𝐭𝐞𝐦 𝐬𝐚𝐟𝐞. 𝐀𝐭 𝐭𝐡𝐢𝐬 𝐩𝐨𝐢𝐧𝐭, 𝐈 𝐫𝐞𝐢𝐭𝐞𝐫𝐚𝐭𝐞 𝐦𝐲 𝐮𝐭𝐦𝐨𝐬𝐭 𝐭𝐡𝐚𝐧𝐤𝐬 𝐭𝐨 𝐭𝐡𝐞 𝐍𝐚𝐭𝐢𝐨𝐧𝐚𝐥 𝐄𝐧𝐞𝐫𝐠𝐲 𝐒𝐲𝐬𝐭𝐞𝐦 𝐎𝐩𝐞𝐫𝐚𝐭𝐨𝐫 𝐜𝐨𝐧𝐭𝐫𝐨𝐥 𝐫𝐨𝐨𝐦 𝐬𝐭𝐚𝐟𝐟 𝐟𝐨𝐫 𝐭𝐡𝐞𝐢𝐫 𝐜𝐨𝐧𝐭𝐢𝐧𝐮𝐞𝐝 𝐰𝐨𝐫𝐤 𝐭𝐨 𝐞𝐧𝐬𝐮𝐫𝐞 𝐭𝐡𝐚𝐭 𝐞𝐥𝐞𝐜𝐭𝐫𝐢𝐜𝐢𝐭𝐲 𝐢𝐬 𝐝𝐞𝐥𝐢𝐯𝐞𝐫𝐞𝐝 𝐭𝐨 𝐭𝐡𝐞 𝐡𝐨𝐦𝐞𝐬 𝐚𝐧𝐝 𝐛𝐮𝐬𝐢𝐧𝐞𝐬𝐬𝐞𝐬 𝐨𝐟 𝐆𝐫𝐞𝐚𝐭 𝐁𝐫𝐢𝐭𝐚𝐢𝐧. 𝐓𝐡𝐞𝐲 𝐝𝐨 𝐚 𝐜𝐨𝐦𝐩𝐥𝐞𝐱 𝐣𝐨𝐛 𝐭𝐨 𝐤𝐞𝐞𝐩 𝐭𝐡𝐞 𝐩𝐨𝐰𝐞𝐫 𝐬𝐲𝐬𝐭𝐞𝐦 𝐫𝐮𝐧𝐧𝐢𝐧𝐠, 𝐚𝐧𝐝 𝐨𝐧𝐜𝐞 𝐚𝐠𝐚𝐢𝐧 𝐈 𝐩𝐥𝐚𝐜𝐞 𝐨𝐧 𝐫𝐞𝐜𝐨𝐫𝐝 𝐦𝐲 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐢𝐨𝐧 𝐟𝐨𝐫 𝐭𝐡𝐞𝐢𝐫 𝐩𝐫𝐨𝐟𝐞𝐬𝐬𝐢𝐨𝐧𝐚𝐥𝐢𝐬𝐦 𝐚𝐧𝐝 𝐝𝐞𝐝𝐢𝐜𝐚𝐭𝐢𝐨𝐧.'\nIf Kayte O'Neill had seen Shanks' tweet yesterday, she may have asked herself some questions about Shanks.  There he was, no tie; sleeves rolled halfway up his forearms, telling people, by way of playing cards laid out on a table, how the parliamentary process worked in relation to the Energy Independence Bill - 1st reading; 2nd reading, etc. After the Royal Assent card, there was another - Pay-Off.  This was when Shanks said what the Bill would do for us, the people.\nHarsh criticism followed, kicked off by Kathryn Porter, who said:\n𝐶ℎ𝑖𝑙𝑑𝑟𝑒𝑛 𝑎𝑟𝑒𝑛'𝑡 𝑎𝑙𝑙𝑜𝑤𝑒𝑑 𝑜𝑛 𝑋 𝑠𝑜 𝑤ℎ𝑜 𝑖𝑠 𝑡ℎ𝑖𝑠 𝑖𝑛𝑓𝑎𝑛𝑡𝑖𝑙𝑒 𝑔𝑎𝑟𝑏𝑎𝑔𝑒 𝑓𝑜𝑟?\n𝑌𝑜𝑢'𝑟𝑒 𝐸𝑛𝑒𝑟𝑔𝑦 𝑀𝑖𝑛𝑖𝑠𝑡𝑒𝑟 𝑓𝑜𝑟 𝑔𝑜𝑜𝑑𝑛𝑒𝑠𝑠 𝑠𝑎𝑘𝑒. 𝑇𝑜𝑑𝑎𝑦 𝑦𝑜𝑢 𝑎𝑑𝑚𝑖𝑡𝑡𝑒𝑑 𝑡𝑜 𝑚𝑖𝑠𝑙𝑒𝑎𝑑𝑖𝑛𝑔 𝑃𝑎𝑟𝑙𝑖𝑎𝑚𝑒𝑛𝑡 𝑎𝑏𝑜𝑢𝑡 𝑔𝑟𝑖𝑑 𝑠𝑒𝑐𝑢𝑟𝑖𝑡𝑦\n𝑆𝑡𝑒𝑝 𝑎𝑤𝑎𝑦 𝑓𝑟𝑜𝑚 𝑡ℎ𝑒 𝑡𝑜𝑦𝑠 𝑎𝑛𝑑 𝑑𝑜 𝑦𝑜𝑢𝑟 𝑗𝑜𝑏\nMany others followed, in similar vein.\nTalking of Kathryn, she has a piece in the Telegraph about NESO and the recent developments - in images.\nBack to the Commons:\nFirst up was 𝐀𝐧𝐝𝐫𝐞𝐰 𝐁𝐨𝐰𝐢𝐞 , Cons Shadow Sec of State who opened with this:\n𝐈 𝐭𝐡𝐚𝐧𝐤 𝐭𝐡𝐞 𝐌𝐢𝐧𝐢𝐬𝐭𝐞𝐫 𝐟𝐨𝐫 𝐚𝐝𝐯𝐚𝐧𝐜𝐞 𝐬𝐢𝐠𝐡𝐭 𝐨𝐟 𝐭𝐡𝐢𝐬 𝐬𝐭𝐚𝐭𝐞𝐦𝐞𝐧𝐭, 𝐰𝐡𝐢𝐜𝐡 𝐩𝐞𝐫𝐡𝐚𝐩𝐬 𝐬𝐡𝐨𝐮𝐥𝐝 𝐡𝐚𝐯𝐞 𝐛𝐞𝐞𝐧 𝐟𝐨𝐫𝐭𝐡𝐜𝐨𝐦𝐢𝐧𝐠 𝐢𝐧 𝐭𝐡𝐞 𝐢𝐦𝐦𝐞𝐝𝐢𝐚𝐭𝐞 𝐚𝐟𝐭𝐞𝐫𝐦𝐚𝐭𝐡 𝐨𝐟 𝐭𝐡𝐞 𝐩𝐮𝐛𝐥𝐢𝐜𝐚𝐭𝐢𝐨𝐧 𝐨𝐟 𝐭𝐡𝐞 𝐄𝐯𝐞𝐫𝐬𝐡𝐞𝐝𝐬 𝐫𝐞𝐩𝐨𝐫𝐭 𝐢𝐧𝐭𝐨 𝐍𝐄𝐒𝐎 𝐨𝐧 𝟏𝟗 𝐎𝐜𝐭𝐨𝐛𝐞𝐫, 𝐧𝐨𝐭 𝐧𝐨𝐰, 𝐧𝐞𝐚𝐫𝐥𝐲 𝐭𝐰𝐨 𝐰𝐡𝐨𝐥𝐞 𝐦𝐨𝐧𝐭𝐡𝐬 𝐥𝐚𝐭𝐞𝐫.\nAnd\n𝐁𝐲 𝐭𝐡𝐞 𝐰𝐚𝐲, 𝐍𝐄𝐒𝐎 𝐚𝐧𝐧𝐨𝐮𝐧𝐜𝐞𝐝 𝐭𝐡𝐚𝐭 𝐭𝐨 𝐭𝐡𝐞 𝐩𝐫𝐞𝐬𝐬 𝐬𝐨𝐦𝐞 𝟐𝟓 𝐦𝐢𝐧𝐮𝐭𝐞𝐬 𝐚𝐠𝐨. 𝐈 𝐦𝐢𝐠𝐡𝐭 𝐬𝐮𝐠𝐠𝐞𝐬𝐭 𝐭𝐡𝐚𝐭 𝐢𝐬 𝐲𝐞𝐭 𝐚𝐧𝐨𝐭𝐡𝐞𝐫 𝐝𝐢𝐬𝐜𝐨𝐮𝐫𝐭𝐞𝐬𝐲 𝐬𝐡𝐨𝐰𝐧 𝐭𝐨 𝐭𝐡𝐢𝐬 𝐩𝐥𝐚𝐜𝐞 𝐛𝐲 𝐚 𝐃𝐞𝐩𝐚𝐫𝐭𝐦𝐞𝐧𝐭 𝐰𝐢𝐭𝐡 𝐚𝐧 𝐢𝐧𝐜𝐫𝐞𝐚𝐬𝐢𝐧𝐠𝐥𝐲 𝐭𝐚𝐰𝐝𝐫𝐲 𝐫𝐞𝐜𝐨𝐫𝐝 𝐰𝐡𝐞𝐧 𝐢𝐭 𝐜𝐨𝐦𝐞𝐬 𝐭𝐨 𝐭𝐡𝐢𝐬 𝐩𝐥𝐚𝐜𝐞 𝐚𝐧𝐝 𝐫𝐞𝐬𝐩𝐞𝐜𝐭 𝐟𝐨𝐫 𝐌𝐞𝐦𝐛𝐞𝐫𝐬.\n𝐓𝐡𝐢𝐬 𝐧𝐞𝐰𝐬 𝐢𝐬 𝐥𝐨𝐧𝐠 𝐨𝐯𝐞𝐫𝐝𝐮𝐞. 𝐀𝐥𝐭𝐡𝐨𝐮𝐠𝐡 𝐰𝐞 𝐰𝐞𝐥𝐜𝐨𝐦𝐞 𝐢𝐭, 𝐈 𝐭𝐡𝐢𝐧𝐤 𝐢𝐭 𝐬𝐡𝐨𝐮𝐥𝐝 𝐛𝐞 𝐫𝐞𝐜𝐨𝐠𝐧𝐢𝐬𝐞𝐝 𝐭𝐡𝐚𝐭 𝐰𝐞 𝐰𝐨𝐮𝐥𝐝 𝐧𝐨𝐭 𝐤𝐧𝐨𝐰 𝐚𝐛𝐨𝐮𝐭 𝐭𝐡𝐞 𝐝𝐢𝐫𝐞 𝐬𝐭𝐚𝐭𝐞 𝐨𝐟 𝐚𝐟𝐟𝐚𝐢𝐫𝐬 𝐰𝐢𝐭𝐡𝐢𝐧 𝐍𝐄𝐒𝐎, 𝐭𝐡𝐞 𝐜𝐮𝐥𝐭𝐮𝐫𝐞 𝐨𝐟 𝐜𝐨𝐯𝐞𝐫-𝐮𝐩 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐟𝐞𝐚𝐫 𝐨𝐟 𝐫𝐚𝐢𝐬𝐢𝐧𝐠 𝐜𝐨𝐧𝐜𝐞𝐫𝐧𝐬 𝐢𝐟 𝐢𝐭 𝐡𝐚𝐝 𝐧𝐨𝐭 𝐛𝐞𝐞𝐧 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐛𝐫𝐚𝐯𝐞 𝐰𝐡𝐢𝐬𝐭𝐥𝐞𝐛𝐥𝐨𝐰𝐞𝐫𝐬 𝐰𝐢𝐥𝐥𝐢𝐧𝐠 𝐭𝐨 𝐫𝐢𝐬𝐤 𝐭𝐡𝐞𝐢𝐫 𝐜𝐚𝐫𝐞𝐞𝐫𝐬 𝐭𝐨 𝐛𝐫𝐢𝐧𝐠 𝐭𝐡𝐞𝐢𝐫 𝐟𝐞𝐚𝐫𝐬 𝐭𝐨 𝐨𝐮𝐫 𝐚𝐭𝐭𝐞𝐧𝐭𝐢𝐨𝐧\nHe praised Claire Coutinho for having brought whistleblower concerns to the House, and said:  𝐈 𝐬𝐮𝐠𝐠𝐞𝐬𝐭 𝐭𝐡𝐚𝐭 𝐚𝐧 𝐚𝐩𝐨𝐥𝐨𝐠𝐲 𝐭𝐨 𝐦𝐲 𝐫𝐢𝐠𝐡𝐭 𝐡𝐨𝐧. 𝐅𝐫𝐢𝐞𝐧𝐝—𝐚𝐧𝐝 𝐞𝐬𝐩𝐞𝐜𝐢𝐚𝐥𝐥𝐲 𝐭𝐨 𝐭𝐡𝐞 𝐰𝐡𝐢𝐬𝐭𝐥𝐞𝐛𝐥𝐨𝐰𝐞𝐫𝐬 𝐭𝐡𝐞𝐲 𝐝𝐢𝐬𝐦𝐢𝐬𝐬𝐞𝐝 𝐨𝐮𝐭 𝐨𝐟 𝐡𝐚𝐧𝐝 𝐢𝐧 𝐚 𝐯𝐚𝐢𝐧 𝐞𝐟𝐟𝐨𝐫𝐭 𝐭𝐨 𝐩𝐫𝐨𝐭𝐞𝐜𝐭 𝐭𝐡𝐞 𝐫𝐞𝐩𝐮𝐭𝐚𝐭𝐢𝐨𝐧 𝐨𝐟 𝐚 𝐟𝐞𝐰 𝐢𝐧𝐝𝐢𝐯𝐢𝐝𝐮𝐚𝐥𝐬, 𝐭𝐡𝐞 𝐧𝐨𝐰 𝐟𝐨𝐫𝐦𝐞𝐫 𝐂𝐄𝐎 𝐢𝐧𝐜𝐥𝐮𝐝𝐞𝐝—𝐦𝐢𝐠𝐡𝐭 𝐛𝐞 𝐢𝐧 𝐨𝐫𝐝𝐞𝐫.\nAnd:\n𝐇𝐨𝐰𝐞𝐯𝐞𝐫, 𝐰𝐞 𝐜𝐚𝐧𝐧𝐨𝐭 𝐚𝐥𝐥𝐨𝐰 𝐅𝐢𝐧𝐭𝐚𝐧 𝐒𝐥𝐲𝐞 𝐭𝐨 𝐛𝐞 𝐭𝐡𝐞 𝐟𝐚𝐥𝐥 𝐠𝐮𝐲 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐛𝐨𝐚𝐫𝐝 𝐨𝐟 𝐍𝐄𝐒𝐎 𝐚𝐧𝐝 𝐢𝐭𝐬 𝐫𝐞𝐦𝐚𝐢𝐧𝐢𝐧𝐠 𝐬𝐞𝐧𝐢𝐨𝐫 𝐦𝐚𝐧𝐚𝐠𝐞𝐦𝐞𝐧𝐭. 𝐇𝐞 𝐨𝐛𝐯𝐢𝐨𝐮𝐬𝐥𝐲 𝐥𝐨𝐬𝐭 𝐭𝐡𝐞 𝐜𝐨𝐧𝐟𝐢𝐝𝐞𝐧𝐜𝐞 𝐨𝐟 𝐜𝐨𝐧𝐭𝐫𝐨𝐥 𝐫𝐨𝐨𝐦 𝐞𝐧𝐠𝐢𝐧𝐞𝐞𝐫𝐬, 𝐚𝐧𝐝 𝐡𝐢𝐬 𝐩𝐨𝐬𝐢𝐭𝐢𝐨𝐧 𝐰𝐚𝐬 𝐮𝐧𝐭𝐞𝐧𝐚𝐛𝐥𝐞, 𝐛𝐮𝐭 𝐭𝐡𝐞 𝐰𝐢𝐝𝐞𝐫 𝐦𝐚𝐧𝐚𝐠𝐞𝐦𝐞𝐧𝐭 𝐭𝐞𝐚𝐦 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐛𝐨𝐚𝐫𝐝 𝐫𝐞𝐦𝐚𝐢𝐧 𝐢𝐧 𝐩𝐥𝐚𝐜𝐞, 𝐢𝐧𝐜𝐥𝐮𝐝𝐢𝐧𝐠 𝐭𝐡𝐨𝐬𝐞 𝐰𝐡𝐨 𝐬𝐚𝐢𝐝 𝐭𝐡𝐚𝐭 𝐰𝐡𝐢𝐬𝐭𝐥𝐞𝐛𝐥𝐨𝐰𝐞𝐫𝐬 𝐡𝐚𝐝 𝐥𝐞𝐭 𝐭𝐡𝐞 𝐜𝐨𝐦𝐩𝐚𝐧𝐲 𝐝𝐨𝐰𝐧, 𝐚𝐥𝐥 𝐮𝐧𝐝𝐞𝐫 𝐭𝐡𝐞 𝐜𝐨𝐯𝐞𝐫 𝐨𝐟 𝐚 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐰𝐡𝐨 𝐫𝐞𝐟𝐮𝐬𝐞𝐝 𝐭𝐨 𝐬𝐭𝐞𝐩 𝐢𝐧—𝐰𝐨𝐫𝐬𝐞, 𝐚 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐰𝐡𝐨 𝐞𝐧𝐚𝐛𝐥𝐞𝐝 𝐭𝐡𝐚𝐭 𝐜𝐮𝐥𝐭𝐮𝐫𝐞 𝐭𝐨 𝐩𝐞𝐫𝐬𝐢𝐬𝐭 𝐚𝐧𝐝 𝐡𝐚𝐯𝐞 𝐛𝐞𝐞𝐧 𝐭𝐨𝐭𝐚𝐥𝐥𝐲 𝐚𝐬𝐥𝐞𝐞𝐩 𝐚𝐭 𝐭𝐡𝐞 𝐰𝐡𝐞𝐞𝐥 𝐭𝐡𝐫𝐨𝐮𝐠𝐡𝐨𝐮𝐭. 𝐌𝐫 𝐒𝐥𝐲𝐞 𝐰𝐚𝐬 𝐝𝐞𝐚𝐥𝐭 𝐚 𝐩𝐨𝐨𝐫 𝐡𝐚𝐧𝐝 𝐚𝐧𝐝 𝐩𝐥𝐚𝐲𝐞𝐝 𝐢𝐭 𝐛𝐚𝐝𝐥𝐲, 𝐛𝐮𝐭 𝐢𝐭 𝐰𝐚𝐬 𝐭𝐡𝐢𝐬 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐰𝐡𝐨 𝐝𝐞𝐚𝐥𝐭 𝐡𝐢𝐦 𝐭𝐡𝐚𝐭 𝐡𝐚𝐧𝐝 𝐚𝐧𝐝 𝐬𝐮𝐩𝐩𝐨𝐫𝐭𝐞𝐝 𝐡𝐢𝐦 𝐭𝐡𝐫𝐨𝐮𝐠𝐡𝐨𝐮𝐭. 𝐀𝐬 𝐫𝐞𝐜𝐞𝐧𝐭𝐥𝐲 𝐚𝐬 𝟐 𝐍𝐨𝐯𝐞𝐦𝐛𝐞𝐫, 𝐢𝐧 𝐫𝐞𝐬𝐩𝐨𝐧𝐬𝐞 𝐭𝐨 𝐚 𝐰𝐫𝐢𝐭𝐭𝐞𝐧 𝐩𝐚𝐫𝐥𝐢𝐚𝐦𝐞𝐧𝐭𝐚𝐫𝐲 𝐪𝐮𝐞𝐬𝐭𝐢𝐨𝐧, 𝐭𝐡𝐞 𝐌𝐢𝐧𝐢𝐬𝐭𝐞𝐫 𝐬𝐚𝐢𝐝:\n“𝐓𝐡𝐞 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐡𝐚𝐬 𝐜𝐨𝐧𝐟𝐢𝐝𝐞𝐧𝐜𝐞 𝐢𝐧 𝐍𝐄𝐒𝐎’𝐬 𝐚𝐛𝐢𝐥𝐢𝐭𝐲 𝐭𝐨 𝐞𝐟𝐟𝐞𝐜𝐭𝐢𝐯𝐞𝐥𝐲 𝐦𝐚𝐧𝐚𝐠𝐞 𝐭𝐡𝐞 𝐞𝐧𝐞𝐫𝐠𝐲 𝐬𝐲𝐬𝐭𝐞𝐦.”  \nKathryn Porter has said the same - it's not simply down to Fintan Slye. \nAndrew Bowie highlighted  the recent huge balancing costs, and asked whether Shanks would apologise for his dismissive attitude, and tell the House what his plans were to 'get on top of the spiralling situation within our national grid?'\nShanks said that he hadn't been dismissive, and that the  allegations were unfounded, but:\n𝐇𝐨𝐰𝐞𝐯𝐞𝐫, 𝐭𝐡𝐞 𝐡𝐨𝐧. 𝐌𝐞𝐦𝐛𝐞𝐫 𝐢𝐬 𝐫𝐢𝐠𝐡𝐭 𝐭𝐨 𝐬𝐚𝐲 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞 𝐜𝐮𝐥𝐭𝐮𝐫𝐚𝐥 𝐢𝐬𝐬𝐮𝐞𝐬 𝐫𝐚𝐢𝐬𝐞𝐝 𝐝𝐮𝐫𝐢𝐧𝐠 𝐭𝐡𝐚𝐭 𝐢𝐧𝐯𝐞𝐬𝐭𝐢𝐠𝐚𝐭𝐢𝐨𝐧, 𝐚𝐧𝐝 𝐬𝐮𝐛𝐬𝐞𝐪𝐮𝐞𝐧𝐭𝐥𝐲, 𝐡𝐚𝐯𝐞 𝐭𝐨 𝐛𝐞 𝐚𝐝𝐝𝐫𝐞𝐬𝐬𝐞𝐝. 𝐓𝐡𝐞 𝐯𝐢𝐞𝐰 𝐧𝐨𝐰 𝐢𝐬 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞𝐫𝐞 𝐢𝐬 𝐚 𝐜𝐡𝐚𝐧𝐜𝐞 𝐟𝐨𝐫 𝐍𝐄𝐒𝐎, 𝐮𝐧𝐝𝐞𝐫 𝐧𝐞𝐰 𝐥𝐞𝐚𝐝𝐞𝐫𝐬𝐡𝐢𝐩, 𝐭𝐨 𝐦𝐨𝐯𝐞 𝐟𝐨𝐫𝐰𝐚𝐫𝐝 𝐨𝐧 𝐭𝐡𝐚𝐭, 𝐬𝐨 𝐭𝐡𝐚𝐭 𝐚𝐥𝐥 𝐍𝐄𝐒𝐎 𝐞𝐦𝐩𝐥𝐨𝐲𝐞𝐞𝐬, 𝐛𝐞𝐜𝐚𝐮𝐬𝐞 𝐨𝐟 𝐭𝐡𝐞𝐢𝐫 𝐜𝐫𝐮𝐜𝐢𝐚𝐥 𝐫𝐨𝐥𝐞, 𝐬𝐡𝐨𝐮𝐥𝐝 𝐟𝐞𝐞𝐥 𝐜𝐨𝐧𝐟𝐢𝐝𝐞𝐧𝐭 𝐚𝐛𝐨𝐮𝐭 𝐫𝐚𝐢𝐬𝐢𝐧𝐠 𝐭𝐡𝐞𝐢𝐫 𝐜𝐨𝐧𝐜𝐞𝐫𝐧𝐬 𝐰𝐢𝐭𝐡𝐢𝐧 𝐍𝐄𝐒𝐎—𝐰𝐢𝐭𝐡𝐨𝐮𝐭 𝐭𝐡𝐞𝐦, 𝐟𝐫𝐚𝐧𝐤𝐥𝐲, 𝐡𝐚𝐯𝐢𝐧𝐠 𝐭𝐨 𝐠𝐨 𝐭𝐨 𝐭𝐡𝐞 𝐬𝐡𝐚𝐝𝐨𝐰 𝐒𝐞𝐜𝐫𝐞𝐭𝐚𝐫𝐲 𝐨𝐟 𝐒𝐭𝐚𝐭𝐞 𝐭𝐨 𝐫𝐚𝐢𝐬𝐞 𝐭𝐡𝐨𝐬𝐞 𝐜𝐨𝐧𝐜𝐞𝐫𝐧𝐬—𝐚𝐧𝐝 𝐬𝐨 𝐭𝐡𝐚𝐭 𝐍𝐄𝐒𝐎 𝐜𝐚𝐧 𝐫𝐞𝐬𝐩𝐨𝐧𝐝, 𝐛𝐞𝐜𝐚𝐮𝐬𝐞 𝐭𝐡𝐞𝐲 𝐬𝐡𝐨𝐮𝐥𝐝 𝐟𝐞𝐞𝐥 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞𝐲 𝐚𝐫𝐞 𝐛𝐞𝐢𝐧𝐠 𝐭𝐚𝐤𝐞𝐧 𝐬𝐞𝐫𝐢𝐨𝐮𝐬𝐥𝐲 𝐞𝐧𝐨𝐮𝐠𝐡. 𝐈 𝐭𝐡𝐞𝐫𝐞𝐟𝐨𝐫𝐞 𝐚𝐠𝐫𝐞𝐞 𝐰𝐢𝐭𝐡 𝐭𝐡𝐞 𝐡𝐨𝐧. 𝐆𝐞𝐧𝐭𝐥𝐞𝐦𝐚𝐧 𝐨𝐧 𝐬𝐨𝐦𝐞 𝐨𝐟 𝐭𝐡𝐨𝐬𝐞 𝐩𝐨𝐢𝐧𝐭𝐬, 𝐚𝐧𝐝 𝐰𝐞 𝐚𝐫𝐞 𝐝𝐞𝐚𝐥𝐢𝐧𝐠 𝐰𝐢𝐭𝐡 𝐭𝐡𝐨𝐬𝐞 𝐢𝐬𝐬𝐮𝐞𝐬, 𝐚𝐧𝐝 𝐈 𝐚𝐬𝐬𝐮𝐫𝐞 𝐡𝐢𝐦 𝐭𝐡𝐚𝐭 𝐈 𝐜𝐨𝐧𝐭𝐢𝐧𝐮𝐞 𝐭𝐨 𝐩𝐫𝐞𝐬𝐬 𝐍𝐄𝐒𝐎 𝐭𝐨 𝐢𝐦𝐩𝐥𝐞𝐦𝐞𝐧𝐭 𝐭𝐡𝐨𝐬𝐞 𝐟𝐢𝐧𝐝𝐢𝐧𝐠𝐬 𝐚𝐬 𝐬𝐨𝐨𝐧 𝐚𝐬 𝐩𝐨𝐬𝐬𝐢𝐛𝐥𝐞.\nOn balancing costs, he blamed the Tory government for not having upgraded the grid.\nHe ended with:  \n𝐋𝐚𝐭𝐞𝐫 𝐭𝐡𝐢𝐬 𝐚𝐟𝐭𝐞𝐫𝐧𝐨𝐨𝐧, 𝐌𝐞𝐦𝐛𝐞𝐫𝐬 𝐰𝐢𝐥𝐥 𝐡𝐚𝐯𝐞 𝐚 𝐜𝐡𝐚𝐧𝐜𝐞 𝐭𝐨 𝐯𝐨𝐭𝐞 𝐨𝐧 𝐚 𝐁𝐢𝐥𝐥 𝐭𝐡𝐚𝐭 𝐰𝐢𝐥𝐥 𝐬𝐩𝐞𝐞𝐝 𝐮𝐩 𝐭𝐡𝐞 𝐛𝐮𝐢𝐥𝐝𝐢𝐧𝐠 𝐨𝐟 𝐧𝐞𝐭𝐰𝐨𝐫𝐤 𝐢𝐧𝐟𝐫𝐚𝐬𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐞, 𝐬𝐨 𝐈 𝐡𝐨𝐩𝐞 𝐚𝐥𝐥 𝐌𝐞𝐦𝐛𝐞𝐫𝐬 𝐰𝐢𝐥𝐥 𝐯𝐨𝐭𝐞 𝐟𝐨𝐫 𝐭𝐡𝐚𝐭.\nThere we have it.  Out of the horse's mouth - is that the 'pay off'?\nLooks like it, because 𝐁𝐢𝐥𝐥 𝐄𝐬𝐭𝐞𝐫𝐬𝐨𝐧 , Chair of the Energy Security & Net Zero Committee, said:\n𝐀𝐬 𝐭𝐡𝐞 𝐌𝐢𝐧𝐢𝐬𝐭𝐞𝐫 𝐬𝐚𝐢𝐝, 𝐢𝐧𝐯𝐞𝐬𝐭𝐦𝐞𝐧𝐭 𝐢𝐧 𝐞𝐱𝐩𝐚𝐧𝐝𝐢𝐧𝐠 𝐭𝐫𝐚𝐧𝐬𝐦𝐢𝐬𝐬𝐢𝐨𝐧 𝐜𝐚𝐩𝐚𝐜𝐢𝐭𝐲 𝐝𝐞𝐜𝐥𝐢𝐧𝐞𝐝 𝐟𝐨𝐫 𝐟𝐨𝐮𝐫 𝐲𝐞𝐚𝐫𝐬 𝐟𝐫𝐨𝐦 𝟐𝟎𝟏𝟔, 𝐚𝐧𝐝 𝐭𝐡𝐢𝐬 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐚𝐫𝐞 𝐭𝐫𝐲𝐢𝐧𝐠 𝐭𝐨 𝐝𝐞𝐚𝐥 𝐰𝐢𝐭𝐡 𝐭𝐡𝐞 𝐜𝐨𝐧𝐬𝐞𝐪𝐮𝐞𝐧𝐜𝐞𝐬. 𝐓𝐡𝐞 𝐛𝐮𝐢𝐥𝐝-𝐨𝐮𝐭 𝐨𝐟 𝐭𝐡𝐞 𝐠𝐫𝐢𝐝 𝐰𝐢𝐥𝐥 𝐫𝐞𝐝𝐮𝐜𝐞 𝐜𝐨𝐧𝐬𝐭𝐫𝐚𝐢𝐧𝐭𝐬 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐜𝐨𝐬𝐭𝐬 𝐭𝐡𝐚𝐭 𝐚𝐜𝐜𝐨𝐦𝐩𝐚𝐧𝐲 𝐭𝐡𝐞𝐦, 𝐰𝐡𝐢𝐜𝐡 𝐢𝐬 𝐞𝐬𝐬𝐞𝐧𝐭𝐢𝐚𝐥 𝐢𝐧 𝐚𝐝𝐝𝐫𝐞𝐬𝐬𝐢𝐧𝐠 𝐰𝐡𝐚𝐭 𝐥𝐞𝐝 𝐭𝐨 𝐭𝐨𝐝𝐚𝐲’𝐬 𝐬𝐭𝐚𝐭𝐞𝐦𝐞𝐧𝐭. 𝐃𝐨𝐞𝐬 𝐭𝐡𝐚𝐭 𝐧𝐨𝐭 𝐣𝐮𝐬𝐭 𝐬𝐡𝐨𝐰 𝐭𝐡𝐚𝐭 𝐰𝐡𝐚𝐭 𝐢𝐬 𝐢𝐧 𝐭𝐡𝐞 𝐄𝐧𝐞𝐫𝐠𝐲 𝐈𝐧𝐝𝐞𝐩𝐞𝐧𝐝𝐞𝐧𝐜𝐞 𝐁𝐢𝐥𝐥 𝐢𝐬 𝐚𝐛𝐬𝐨𝐥𝐮𝐭𝐞𝐥𝐲 𝐫𝐢𝐠𝐡𝐭, 𝐚𝐬 𝐢𝐭 𝐩𝐫𝐢𝐨𝐫𝐢𝐭𝐢𝐬𝐞𝐬 𝐭𝐡𝐞 𝐞𝐱𝐩𝐚𝐧𝐬𝐢𝐨𝐧 𝐨𝐟 𝐭𝐡𝐞 𝐠𝐫𝐢𝐝 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐢𝐦𝐩𝐫𝐨𝐯𝐞𝐝 𝐬𝐞𝐜𝐮𝐫𝐢𝐭𝐲 𝐨𝐟 𝐨𝐮𝐫 𝐞𝐧𝐞𝐫𝐠𝐲 𝐬𝐲𝐬𝐭𝐞𝐦 𝐭𝐡𝐚𝐭 𝐭𝐡𝐚𝐭 𝐰𝐢𝐥𝐥 𝐥𝐞𝐚𝐝 𝐭𝐨?\nShanks agreed.  He did hold his hands up to the previous Labour government having done nothing either.  He ended with:\n𝐖𝐞 𝐚𝐫𝐞 𝐧𝐨𝐰 𝐢𝐧𝐯𝐞𝐬𝐭𝐢𝐧𝐠 𝐢𝐧 𝐩𝐫𝐨𝐛𝐚𝐛𝐥𝐲 𝐭𝐡𝐞 𝐛𝐢𝐠𝐠𝐞𝐬𝐭 𝐮𝐩𝐠𝐫𝐚𝐝𝐞 𝐨𝐟 𝐭𝐡𝐞 𝐧𝐚𝐭𝐢𝐨𝐧𝐚𝐥 𝐠𝐫𝐢𝐝 𝐬𝐢𝐧𝐜𝐞 𝐢𝐭 𝐰𝐚𝐬 𝐜𝐫𝐞𝐚𝐭𝐞𝐝. 𝐓𝐡𝐚𝐭 𝐧𝐞𝐞𝐝𝐬 𝐭𝐨 𝐦𝐨𝐯𝐞 𝐟𝐨𝐫𝐰𝐚𝐫𝐝 𝐚𝐬 𝐪𝐮𝐢𝐜𝐤𝐥𝐲 𝐚𝐬 𝐩𝐨𝐬𝐬𝐢𝐛𝐥𝐞. 𝐓𝐡𝐞 𝐫𝐞𝐟𝐨𝐫𝐦𝐬 𝐢𝐧 𝐭𝐨𝐝𝐚𝐲’𝐬 𝐁𝐢𝐥𝐥 𝐚𝐫𝐞 𝐩𝐚𝐫𝐭𝐥𝐲 𝐚𝐛𝐨𝐮𝐭 𝐡𝐨𝐰 𝐰𝐞 𝐦𝐚𝐧𝐚𝐠𝐞 𝐭𝐡𝐞 𝐠𝐫𝐢𝐝 𝐛𝐞𝐭𝐭𝐞𝐫, 𝐛𝐮𝐭 𝐭𝐡𝐞𝐲 𝐚𝐫𝐞 𝐚𝐥𝐬𝐨 𝐚𝐛𝐨𝐮𝐭 𝐡𝐨𝐰 𝐰𝐞 𝐜𝐚𝐧 𝐛𝐮𝐢𝐥𝐝 𝐢𝐭 𝐞𝐯𝐞𝐧 𝐟𝐚𝐬𝐭𝐞𝐫. 𝐈 𝐡𝐨𝐩𝐞 𝐭𝐡𝐚𝐭 𝐚𝐥𝐥 𝐌𝐞𝐦𝐛𝐞𝐫𝐬 𝐰𝐢𝐥𝐥 𝐬𝐮𝐩𝐩𝐨𝐫𝐭 𝐭𝐡𝐚𝐭\n𝐏𝐢𝐩𝐩𝐚 𝐇𝐞𝐲𝐥𝐢𝐧𝐠𝐬 for the LibDems, agreed and said:\n𝐖𝐢𝐥𝐥 𝐭𝐡𝐞 𝐌𝐢𝐧𝐢𝐬𝐭𝐞𝐫 𝐩𝐮𝐛𝐥𝐢𝐬𝐡 𝐭𝐡𝐞 𝐟𝐮𝐥𝐥 𝐜𝐨𝐬𝐭 𝐨𝐟 𝐍𝐄𝐒𝐎’𝐬 𝐚𝐜𝐭𝐢𝐨𝐧𝐬 𝐥𝐚𝐬𝐭 𝐰𝐞𝐞𝐤? 𝐖𝐢𝐥𝐥 𝐡𝐞 𝐜𝐨𝐦𝐞 𝐛𝐚𝐜𝐤 𝐭𝐨 𝐭𝐡𝐞 𝐇𝐨𝐮𝐬𝐞 𝐭𝐨 𝐩𝐫𝐨𝐯𝐢𝐝𝐞 𝐚𝐧 𝐮𝐩𝐝𝐚𝐭𝐞, 𝐧𝐨𝐭 𝐨𝐧𝐥𝐲 𝐨𝐧 𝐭𝐡𝐞 𝐫𝐞𝐯𝐢𝐞𝐰 𝐛𝐮𝐭 𝐨𝐧 𝐭𝐡𝐞 𝐚𝐜𝐭𝐢𝐨𝐧𝐬 𝐭𝐚𝐤𝐞𝐧 𝐭𝐨 𝐞𝐧𝐬𝐮𝐫𝐞 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞 𝐛𝐮𝐟𝐟𝐞𝐫 𝐩𝐫𝐨𝐯𝐢𝐝𝐞𝐬 𝐭𝐡𝐞 𝐫𝐞𝐬𝐢𝐥𝐢𝐞𝐧𝐜𝐞 𝐚𝐧𝐝 𝐬𝐞𝐜𝐮𝐫𝐢𝐭𝐲 𝐨𝐟 𝐬𝐮𝐩𝐩𝐥𝐲 𝐭𝐡𝐚𝐭 𝐢𝐬 𝐧𝐞𝐞𝐝𝐞𝐝? 𝐖𝐢𝐥𝐥 𝐭𝐡𝐞 𝐌𝐢𝐧𝐢𝐬𝐭𝐞𝐫 𝐢𝐧𝐜𝐥𝐮𝐝𝐞 𝐢𝐧 𝐭𝐡𝐞 𝐄𝐧𝐞𝐫𝐠𝐲 𝐈𝐧𝐝𝐞𝐩𝐞𝐧𝐝𝐞𝐧𝐜𝐞 𝐁𝐢𝐥𝐥 𝐭𝐡𝐞 𝐩𝐨𝐬𝐬𝐢𝐛𝐢𝐥𝐢𝐭𝐲 𝐨𝐟 𝐞𝐥𝐞𝐜𝐭𝐫𝐢𝐜𝐢𝐭𝐲 𝐬𝐭𝐨𝐫𝐚𝐠𝐞 𝐭𝐨 𝐫𝐞𝐝𝐮𝐜𝐞 𝐬𝐲𝐬𝐭𝐞𝐦 𝐜𝐨𝐬𝐭𝐬, 𝐰𝐡𝐞𝐫𝐞 𝐩𝐨𝐬𝐬𝐢𝐛𝐥𝐞?'\nShanks agreed with what she had said about costs, and the control room working to keep the lights on, and included this:\n𝐓𝐡𝐞 𝐡𝐨𝐧. 𝐋𝐚𝐝𝐲’𝐬 𝐛𝐫𝐨𝐚𝐝𝐞𝐫 𝐩𝐨𝐢𝐧𝐭 𝐢𝐬 𝐫𝐢𝐠𝐡𝐭: 𝐰𝐞 𝐡𝐚𝐯𝐞 𝐚𝐧 𝐞𝐧𝐞𝐫𝐠𝐲 𝐬𝐲𝐬𝐭𝐞𝐦 𝐭𝐡𝐚𝐭 𝐢𝐬 𝐧𝐨𝐭 𝐰𝐨𝐫𝐤𝐢𝐧𝐠 𝐟𝐨𝐫 𝐜𝐨𝐧𝐬𝐮𝐦𝐞𝐫𝐬. 𝐓𝐨𝐝𝐚𝐲’𝐬 𝐁𝐢𝐥𝐥 𝐢𝐬 𝐭𝐡𝐞 𝐬𝐭𝐚𝐫𝐭𝐢𝐧𝐠 𝐩𝐨𝐢𝐧𝐭 𝐨𝐟 𝐨𝐮𝐫 𝐩𝐮𝐭𝐭𝐢𝐧𝐠 𝐭𝐡𝐚𝐭 𝐫𝐢𝐠𝐡𝐭 𝐭𝐨 𝐦𝐚𝐤𝐞 𝐭𝐡𝐞 𝐬𝐲𝐬𝐭𝐞𝐦 𝐰𝐨𝐫𝐤 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐩𝐞𝐨𝐩𝐥𝐞 𝐰𝐡𝐨 𝐩𝐚𝐲 𝐟𝐨𝐫 𝐢𝐭 𝐚𝐧𝐝 𝐰𝐡𝐨𝐦 𝐢𝐭 𝐢𝐬 𝐭𝐡𝐞𝐫𝐞 𝐭𝐨 𝐬𝐞𝐫𝐯𝐞. 𝐖𝐞 𝐡𝐚𝐯𝐞 𝐦𝐨𝐫𝐞 𝐬𝐭𝐞𝐩𝐬 𝐭𝐨 𝐭𝐚𝐤𝐞, 𝐰𝐡𝐢𝐜𝐡 𝐰𝐞 𝐰𝐢𝐥𝐥 𝐨𝐮𝐭𝐥𝐢𝐧𝐞 𝐢𝐧 𝐭𝐡𝐞 𝟏𝟎-𝐲𝐞𝐚𝐫 𝐩𝐥𝐚𝐧 𝐥𝐚𝐭𝐞𝐫 𝐭𝐡𝐢𝐬 𝐦𝐨𝐧𝐭𝐡, 𝐛𝐮𝐭 𝐈 𝐚𝐛𝐬𝐨𝐥𝐮𝐭𝐞𝐥𝐲 𝐚𝐠𝐫𝐞𝐞 𝐰𝐢𝐭𝐡 𝐡𝐞𝐫 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞 𝐰𝐢𝐝𝐞𝐫 𝐞𝐧𝐞𝐫𝐠𝐲 𝐬𝐲𝐬𝐭𝐞𝐦 𝐡𝐚𝐬 𝐭𝐨 𝐰𝐨𝐫𝐤 𝐟𝐨𝐫 𝐜𝐨𝐧𝐬𝐮𝐦𝐞𝐫𝐬, 𝐚𝐧𝐝 𝐭𝐡𝐞𝐫𝐞 𝐢𝐬 𝐦𝐨𝐫𝐞 𝐭𝐡𝐚𝐭 𝐰𝐞 𝐧𝐞𝐞𝐝 𝐭𝐨 𝐝𝐨.'\n𝐋𝐢𝐳𝐳𝐢 𝐂𝐨𝐥𝐥𝐢𝐧𝐠𝐞, Lab, asked about storage.\nShanks said:\n𝐖𝐞 𝐧𝐞𝐞𝐝 𝐦𝐮𝐜𝐡 𝐦𝐨𝐫𝐞 𝐬𝐭𝐨𝐫𝐚𝐠𝐞 𝐬𝐨 𝐭𝐡𝐚𝐭 𝐰𝐞 𝐜𝐚𝐧 𝐬𝐚𝐯𝐞 𝐰𝐢𝐧𝐝 𝐚𝐧𝐝 𝐬𝐨𝐥𝐚𝐫 𝐟𝐨𝐫 𝐰𝐡𝐞𝐧 𝐰𝐞 𝐧𝐞𝐞𝐝 𝐢𝐭, 𝐚𝐧𝐝 𝐟𝐥𝐞𝐱𝐢𝐛𝐢𝐥𝐢𝐭𝐲 𝐢𝐬 𝐤𝐞𝐲 𝐭𝐨 𝐭𝐡𝐚𝐭. 𝐖𝐞 𝐧𝐞𝐞𝐝 𝐦𝐮𝐜𝐡 𝐦𝐨𝐫𝐞 𝐥𝐨𝐧𝐠-𝐝𝐮𝐫𝐚𝐭𝐢𝐨𝐧 𝐚𝐧𝐝 𝐬𝐡𝐨𝐫𝐭-𝐝𝐮𝐫𝐚𝐭𝐢𝐨𝐧 𝐬𝐭𝐨𝐫𝐚𝐠𝐞 𝐬𝐨 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞 𝐬𝐲𝐬𝐭𝐞𝐦 𝐜𝐚𝐧 𝐮𝐭𝐢𝐥𝐢𝐬𝐞 𝐭𝐡𝐚𝐭 𝐞𝐧𝐞𝐫𝐠𝐲, 𝐛𝐮𝐭 𝐰𝐞 𝐚𝐫𝐞 𝐚𝐥𝐬𝐨 𝐬𝐞𝐞𝐢𝐧𝐠 𝐦𝐚𝐧𝐲 𝐦𝐨𝐫𝐞 𝐡𝐨𝐮𝐬𝐞𝐡𝐨𝐥𝐝𝐬 𝐦𝐚𝐤𝐢𝐧𝐠 𝐭𝐡𝐞 𝐜𝐡𝐨𝐢𝐜𝐞 𝐭𝐨 𝐢𝐧𝐯𝐞𝐬𝐭 𝐢𝐧 𝐄𝐕𝐬 𝐚𝐧𝐝 𝐨𝐭𝐡𝐞𝐫 𝐭𝐞𝐜𝐡𝐧𝐨𝐥𝐨𝐠𝐢𝐞𝐬 𝐬𝐨 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞𝐲 𝐜𝐚𝐧 𝐛𝐞𝐜𝐨𝐦𝐞 𝐩𝐚𝐫𝐭 𝐨𝐟 𝐭𝐡𝐞 𝐞𝐧𝐞𝐫𝐠𝐲 𝐬𝐲𝐬𝐭𝐞𝐦. 𝐖𝐞 𝐡𝐚𝐯𝐞 𝐭𝐨 𝐤𝐞𝐞𝐩 𝐩𝐚𝐜𝐞 𝐰𝐢𝐭𝐡 𝐭𝐡𝐞 𝐜𝐨𝐦𝐩𝐥𝐞𝐱𝐢𝐭𝐢𝐞𝐬 𝐬𝐨 𝐭𝐡𝐚𝐭 𝐍𝐄𝐒𝐎 𝐡𝐚𝐬 𝐬𝐢𝐠𝐡𝐭 𝐨𝐟 𝐚𝐥𝐥 𝐭𝐡𝐨𝐬𝐞 𝐚𝐬𝐬𝐞𝐭𝐬, 𝐰𝐡𝐢𝐜𝐡 𝐢𝐬 𝐩𝐚𝐫𝐭 𝐨𝐟 𝐭𝐡𝐞 𝐰𝐨𝐫𝐤 𝐭𝐡𝐚𝐭 𝐰𝐞 𝐧𝐞𝐞𝐝 𝐭𝐨 𝐝𝐨 𝐨𝐧 𝐦𝐨𝐝𝐞𝐫𝐧𝐢𝐬𝐢𝐧𝐠 𝐡𝐨𝐰 𝐭𝐡𝐞 𝐜𝐨𝐧𝐭𝐫𝐨𝐥 𝐫𝐨𝐨𝐦 𝐨𝐩𝐞𝐫𝐚𝐭𝐞𝐬. 𝐍𝐄𝐒𝐎 𝐢𝐬 𝐚𝐥𝐫𝐞𝐚𝐝𝐲 𝐩𝐮𝐬𝐡𝐢𝐧𝐠 𝐟𝐨𝐫𝐰𝐚𝐫𝐝 𝐰𝐢𝐭𝐡 𝐭𝐡𝐚𝐭 𝐰𝐨𝐫𝐤. 𝐅𝐥𝐞𝐱𝐢𝐛𝐢𝐥𝐢𝐭𝐲 𝐢𝐬 𝐤𝐞𝐲 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐬𝐲𝐬𝐭𝐞𝐦 𝐛𝐮𝐭 𝐚𝐥𝐬𝐨 𝐟𝐨𝐫 𝐜𝐨𝐧𝐬𝐮𝐦𝐞𝐫𝐬, 𝐬𝐨 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞𝐲 𝐜𝐚𝐧 𝐠𝐞𝐭 𝐭𝐡𝐞 𝐚𝐛𝐬𝐨𝐥𝐮𝐭𝐞 𝐛𝐞𝐬𝐭 𝐨𝐮𝐭 𝐨𝐟 𝐢𝐭 𝐚𝐧𝐝 𝐦𝐚𝐤𝐞 𝐮𝐬𝐞 𝐨𝐟 𝐭𝐢𝐦𝐞-𝐨𝐟-𝐮𝐬𝐞 𝐭𝐚𝐫𝐢𝐟𝐟𝐬 𝐭𝐨 𝐛𝐫𝐢𝐧𝐠 𝐝𝐨𝐰𝐧 𝐭𝐡𝐞𝐢𝐫 𝐛𝐢𝐥𝐥𝐬, 𝐬𝐨 𝐈 𝐜𝐨𝐦𝐩𝐥𝐞𝐭𝐞𝐥𝐲 𝐚𝐠𝐫𝐞𝐞 𝐰𝐢𝐭𝐡 𝐦𝐲 𝐡𝐨𝐧. 𝐅𝐫𝐢𝐞𝐧𝐝.\nThis was the exchange with 𝐒𝐢𝐫 𝐂𝐡𝐫𝐢𝐬𝐭𝐨𝐩𝐡𝐞𝐫 𝐂𝐡𝐨𝐩𝐞:\n𝐈𝐬 𝐭𝐡𝐢𝐬 𝐧𝐨𝐭 𝐚 𝐜𝐥𝐚𝐬𝐬𝐢𝐜 𝐞𝐱𝐚𝐦𝐩𝐥𝐞 𝐨𝐟 𝐭𝐡𝐞 𝐟𝐚𝐢𝐥𝐮𝐫𝐞 𝐨𝐟 𝐧𝐚𝐭𝐢𝐨𝐧𝐚𝐥𝐢𝐬𝐚𝐭𝐢𝐨𝐧? 𝐉𝐮𝐬𝐭 𝐨𝐯𝐞𝐫 𝐭𝐰𝐨 𝐲𝐞𝐚𝐫𝐬 𝐚𝐠𝐨, 𝐭𝐡𝐞 𝐭𝐚𝐱𝐩𝐚𝐲𝐞𝐫 𝐩𝐚𝐢𝐝 £𝟔𝟑𝟎 𝐦𝐢𝐥𝐥𝐢𝐨𝐧 𝐭𝐨 𝐧𝐚𝐭𝐢𝐨𝐧𝐚𝐥𝐢𝐬𝐞 𝐍𝐄𝐒𝐎. 𝐒𝐢𝐧𝐜𝐞 𝐭𝐡𝐞𝐧, 𝐭𝐡𝐞 𝐧𝐮𝐦𝐛𝐞𝐫 𝐨𝐟 𝐬𝐭𝐚𝐟𝐟 𝐰𝐨𝐫𝐤𝐢𝐧𝐠 𝐟𝐨𝐫 𝐢𝐭 𝐡𝐚𝐬 𝐠𝐨𝐧𝐞 𝐮𝐩 𝐟𝐫𝐨𝐦 𝟏,𝟐𝟎𝟎 𝐭𝐨 𝟐,𝟕𝟎𝟎. 𝐓𝐡𝐢𝐬 𝐢𝐬 𝐚𝐧 𝐚𝐛𝐬𝐨𝐥𝐮𝐭𝐞 𝐬𝐜𝐚𝐧𝐝𝐚𝐥, 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐜𝐨𝐬𝐭𝐬 𝐚𝐫𝐞 𝐛𝐨𝐫𝐧𝐞 𝐛𝐲 𝐡𝐚𝐫𝐝-𝐩𝐫𝐞𝐬𝐬𝐞𝐝 𝐞𝐧𝐞𝐫𝐠𝐲 𝐮𝐬𝐞𝐫𝐬. 𝐃𝐨𝐞𝐬 𝐭𝐡𝐢𝐬 𝐧𝐨𝐭 𝐢𝐥𝐥𝐮𝐬𝐭𝐫𝐚𝐭𝐞 𝐭𝐡𝐚𝐭 𝐢𝐟 𝐰𝐞 𝐫𝐞𝐩𝐞𝐚𝐥 𝐭𝐡𝐞 𝐂𝐥𝐢𝐦𝐚𝐭𝐞 𝐂𝐡𝐚𝐧𝐠𝐞 𝐀𝐜𝐭 𝟐𝟎𝟎𝟖, 𝐰𝐞 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐚𝐛𝐥𝐞 𝐭𝐨 𝐠𝐞𝐭 𝐚𝐰𝐚𝐲 𝐟𝐫𝐨𝐦 𝐭𝐡𝐢𝐬 𝐧𝐨𝐧𝐬𝐞𝐧𝐬𝐞?\nShanks' response:\n𝐈 𝐝𝐨 𝐧𝐨𝐭 𝐰𝐚𝐧𝐭 𝐭𝐨 𝐛𝐫𝐢𝐧𝐠 𝐚𝐧𝐲 𝐢𝐧𝐟𝐨𝐫𝐦𝐚𝐭𝐢𝐨𝐧 𝐭𝐨 𝐭𝐡𝐞 𝐇𝐨𝐮𝐬𝐞 𝐭𝐡𝐚𝐭 𝐦𝐢𝐠𝐡𝐭 𝐧𝐨𝐭 𝐛𝐞 𝐜𝐨𝐫𝐫𝐞𝐜𝐭, 𝐛𝐮𝐭 𝐰𝐞 𝐦𝐢𝐠𝐡𝐭 𝐚𝐥𝐥 𝐰𝐚𝐧𝐭 𝐭𝐨 𝐜𝐡𝐞𝐜𝐤 𝐭𝐡𝐞 𝐯𝐨𝐭𝐢𝐧𝐠 𝐫𝐞𝐜𝐨𝐫𝐝 𝐭𝐨 𝐬𝐞𝐞 𝐢𝐟 𝐭𝐡𝐞 𝐡𝐨𝐧. 𝐆𝐞𝐧𝐭𝐥𝐞𝐦𝐚𝐧 𝐯𝐨𝐭𝐞𝐝 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐩𝐫𝐞𝐯𝐢𝐨𝐮𝐬 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭’𝐬 𝐄𝐧𝐞𝐫𝐠𝐲 𝐀𝐜𝐭 𝟐𝟎𝟐𝟑, 𝐰𝐡𝐢𝐜𝐡 𝐜𝐫𝐞𝐚𝐭𝐞𝐝 𝐍𝐄𝐒𝐎.\nSir Christopher Chope \n𝐈 𝐯𝐨𝐭𝐞𝐝 𝐚𝐠𝐚𝐢𝐧𝐬𝐭 𝐭𝐡𝐞 𝟐𝟎𝟎𝟖 𝐀𝐜𝐭!\nShanks:\n𝐓𝐡𝐞 𝐡𝐨𝐧. 𝐆𝐞𝐧𝐭𝐥𝐞𝐦𝐚𝐧 𝐬𝐚𝐲𝐬 𝐭𝐡𝐚𝐭 𝐡𝐞 𝐯𝐨𝐭𝐞𝐝 𝐚𝐠𝐚𝐢𝐧𝐬𝐭 𝐢𝐭, 𝐬𝐨 𝐜𝐫𝐞𝐝𝐢𝐭 𝐭𝐨 𝐡𝐢𝐦 𝐟𝐨𝐫 𝐚𝐭 𝐥𝐞𝐚𝐬𝐭 𝐛𝐞𝐢𝐧𝐠 𝐜𝐨𝐧𝐬𝐢𝐬𝐭𝐞𝐧𝐭. 𝐈𝐭 𝐢𝐬 𝐰𝐨𝐫𝐭𝐡 𝐬𝐚𝐲𝐢𝐧𝐠 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞 𝐩𝐫𝐞𝐯𝐢𝐨𝐮𝐬 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐝𝐞𝐜𝐢𝐝𝐞𝐝 𝐭𝐨 𝐭𝐚𝐤𝐞 𝐍𝐄𝐒𝐎 𝐢𝐧𝐭𝐨 𝐩𝐮𝐛𝐥𝐢𝐜 𝐡𝐚𝐧𝐝𝐬, 𝐚𝐧𝐝 𝐭𝐡𝐞𝐲 𝐰𝐞𝐫𝐞 𝐫𝐢𝐠𝐡𝐭 𝐭𝐨 𝐝𝐨 𝐬𝐨. 𝐈𝐧 𝐝𝐨𝐢𝐧𝐠 𝐬𝐨, 𝐭𝐡𝐞𝐲 𝐜𝐡𝐚𝐧𝐠𝐞𝐝 𝐭𝐡𝐞 𝐫𝐨𝐥𝐞 𝐨𝐟 𝐍𝐄𝐒𝐎. 𝐈𝐭 𝐰𝐚𝐬 𝐧𝐨𝐭 𝐣𝐮𝐬𝐭 𝐭𝐡𝐞 𝐜𝐨𝐧𝐭𝐫𝐨𝐥 𝐫𝐨𝐨𝐦 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐧𝐚𝐭𝐢𝐨𝐧𝐚𝐥 𝐠𝐫𝐢𝐝; 𝐍𝐄𝐒𝐎 𝐛𝐞𝐜𝐚𝐦𝐞 𝐭𝐡𝐞 𝐬𝐲𝐬𝐭𝐞𝐦 𝐚𝐫𝐜𝐡𝐢𝐭𝐞𝐜𝐭, 𝐰𝐡𝐢𝐜𝐡 𝐢𝐬 𝐚 𝐫𝐨𝐥𝐞 𝐭𝐡𝐚𝐭 𝐢𝐭 𝐩𝐥𝐚𝐲𝐬 𝐚𝐭 𝐭𝐡𝐞 𝐦𝐨𝐦𝐞𝐧𝐭. 𝐓𝐡𝐚𝐭 𝐢𝐬 𝐰𝐡𝐲 𝐭𝐡𝐞 𝐧𝐮𝐦𝐛𝐞𝐫 𝐨𝐟 𝐩𝐞𝐨𝐩𝐥𝐞 𝐰𝐡𝐨 𝐰𝐨𝐫𝐤 𝐚𝐭 𝐍𝐄𝐒𝐎 𝐜𝐡𝐚𝐧𝐠𝐞𝐝. 𝐈𝐭 𝐚𝐥𝐬𝐨 𝐭𝐨𝐨𝐤 𝐨𝐧 𝐚 𝐫𝐨𝐥𝐞 𝐢𝐧 𝐭𝐡𝐞 𝐠𝐚𝐬 𝐧𝐞𝐭𝐰𝐨𝐫𝐤 𝐭𝐡𝐚𝐭 𝐢𝐭 𝐝𝐢𝐝 𝐧𝐨𝐭 𝐡𝐚𝐯𝐞 𝐩𝐫𝐞𝐯𝐢𝐨𝐮𝐬𝐥𝐲, 𝐬𝐨 𝐈 𝐝𝐢𝐬𝐚𝐠𝐫𝐞𝐞 𝐰𝐢𝐭𝐡 𝐡𝐢𝐦 𝐨𝐧 𝐭𝐡𝐨𝐬𝐞 𝐩𝐨𝐢𝐧𝐭𝐬.\n𝐎𝐧 𝐭𝐡𝐞 𝐡𝐨𝐧. 𝐆𝐞𝐧𝐭𝐥𝐞𝐦𝐚𝐧’𝐬 𝐰𝐢𝐝𝐞𝐫 𝐪𝐮𝐞𝐬𝐭𝐢𝐨𝐧, 𝐭𝐡𝐞 𝐢𝐬𝐬𝐮𝐞 𝐭𝐡𝐚𝐭 𝐰𝐞 𝐡𝐚𝐯𝐞 𝐭𝐨 𝐝𝐞𝐚𝐥 𝐰𝐢𝐭𝐡 𝐢𝐬 𝐧𝐨𝐭 𝐚𝐛𝐨𝐮𝐭 𝐫𝐞𝐧𝐞𝐰𝐚𝐛𝐥𝐞𝐬 𝐨𝐧 𝐭𝐡𝐞 𝐬𝐲𝐬𝐭𝐞𝐦; 𝐢𝐭 𝐢𝐬 𝐚𝐛𝐨𝐮𝐭 𝐭𝐡𝐞 𝐠𝐫𝐢𝐝, 𝐰𝐡𝐢𝐜𝐡 𝐠𝐞𝐭𝐬 𝐩𝐨𝐰𝐞𝐫 𝐭𝐨 𝐰𝐡𝐞𝐫𝐞 𝐰𝐞 𝐧𝐞𝐞𝐝 𝐢𝐭. 𝐈 𝐤𝐧𝐨𝐰 𝐡𝐞 𝐰𝐢𝐥𝐥 𝐧𝐨𝐭 𝐚𝐠𝐫𝐞𝐞 𝐰𝐢𝐭𝐡 𝐭𝐡𝐚𝐭, 𝐛𝐮𝐭 𝐢𝐟 𝐰𝐞 𝐡𝐚𝐝 𝐚 𝐠𝐫𝐢𝐝 𝐭𝐡𝐚𝐭 𝐟𝐮𝐧𝐜𝐭𝐢𝐨𝐧𝐞𝐝 𝐢𝐧 𝐭𝐡𝐞 𝐰𝐚𝐲 𝐢𝐭 𝐬𝐡𝐨𝐮𝐥𝐝, 𝐰𝐞 𝐰𝐨𝐮𝐥𝐝 𝐡𝐚𝐯𝐞 𝐦𝐮𝐜𝐡 𝐜𝐡𝐞𝐚𝐩𝐞𝐫 𝐛𝐢𝐥𝐥𝐬 𝐚𝐧𝐝 𝐚 𝐦𝐮𝐜𝐡 𝐦𝐨𝐫𝐞 𝐬𝐭𝐫𝐚𝐢𝐠𝐡𝐭𝐟𝐨𝐫𝐰𝐚𝐫𝐝 𝐬𝐲𝐬𝐭𝐞𝐦 𝐭𝐨 𝐦𝐚𝐧𝐚𝐠𝐞.'\n𝐌𝐞𝐥𝐚𝐧𝐢𝐞 𝐎𝐧𝐧, Labour:\n𝐓𝐡𝐞 𝐌𝐢𝐧𝐢𝐬𝐭𝐞𝐫’𝐬 𝐬𝐭𝐚𝐭𝐞𝐦𝐞𝐧𝐭 𝐬𝐚𝐲𝐬 𝐭𝐡𝐚𝐭\n“𝐬𝐮𝐛𝐬𝐞𝐪𝐮𝐞𝐧𝐭 𝐚𝐧𝐚𝐥𝐲𝐬𝐢𝐬 𝐮𝐧𝐝𝐞𝐫𝐭𝐚𝐤𝐞𝐧 𝐬𝐢𝐧𝐜𝐞 𝐭𝐡𝐞 𝐬𝐮𝐦𝐦𝐞𝐫 𝐡𝐚𝐬 𝐢𝐝𝐞𝐧𝐭𝐢𝐟𝐢𝐞𝐝 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞 𝐧𝐨𝐫𝐦𝐚𝐥 𝐛𝐮𝐟𝐟𝐞𝐫 𝐰𝐞 𝐡𝐚𝐯𝐞 𝐭𝐨 𝐩𝐫𝐨𝐭𝐞𝐜𝐭 𝐮𝐬 𝐚𝐠𝐚𝐢𝐧𝐬𝐭 𝐭𝐡𝐞 𝐫𝐢𝐬𝐤 𝐨𝐟 𝐞𝐱𝐭𝐫𝐞𝐦𝐞𝐥𝐲 𝐮𝐧𝐥𝐢𝐤𝐞𝐥𝐲 𝐬𝐲𝐬𝐭𝐞𝐦 𝐟𝐚𝐮𝐥𝐭𝐬 𝐦𝐚𝐲 𝐧𝐨𝐭 𝐡𝐚𝐯𝐞 𝐛𝐞𝐞𝐧 𝐚𝐭 𝐭𝐡𝐞 𝐥𝐞𝐯𝐞𝐥 𝐫𝐞𝐪𝐮𝐢𝐫𝐞𝐝”.\n𝐎𝐧 𝐭𝐡𝐞 𝐛𝐚𝐬𝐢𝐬 𝐨𝐟 𝐭𝐡𝐞 𝐢𝐧𝐟𝐨𝐫𝐦𝐚𝐭𝐢𝐨𝐧 𝐭𝐡𝐚𝐭 𝐍𝐄𝐒𝐎 𝐡𝐚𝐬 𝐩𝐫𝐨𝐯𝐢𝐝𝐞𝐝 𝐧𝐨𝐭 𝐨𝐧𝐥𝐲 𝐭𝐨 𝐡𝐢𝐦 𝐛𝐮𝐭 𝐭𝐨 𝐭𝐡𝐞 𝐄𝐧𝐞𝐫𝐠𝐲 𝐒𝐞𝐜𝐮𝐫𝐢𝐭𝐲 𝐚𝐧𝐝 𝐍𝐞𝐭 𝐙𝐞𝐫𝐨 𝐂𝐨𝐦𝐦𝐢𝐭𝐭𝐞𝐞, 𝐡𝐨𝐰 𝐜𝐨𝐧𝐟𝐢𝐝𝐞𝐧𝐭 𝐢𝐬 𝐡𝐞 𝐢𝐧 𝐭𝐡𝐞 𝐢𝐧𝐟𝐨𝐫𝐦𝐚𝐭𝐢𝐨𝐧 𝐭𝐡𝐚𝐭 𝐡𝐚𝐬 𝐬𝐮𝐛𝐬𝐞𝐪𝐮𝐞𝐧𝐭𝐥𝐲 𝐛𝐞𝐞𝐧 𝐩𝐫𝐨𝐯𝐢𝐝𝐞𝐝 𝐭𝐨 𝐡𝐢𝐦? 𝐃𝐨𝐞𝐬 𝐡𝐞 𝐡𝐚𝐯𝐞 𝐭𝐡𝐞 𝐧𝐞𝐜𝐞𝐬𝐬𝐚𝐫𝐲 𝐜𝐨𝐧𝐟𝐢𝐝𝐞𝐧𝐜𝐞 𝐭𝐡𝐚𝐭 𝐍𝐄𝐒𝐎 𝐰𝐢𝐥𝐥 𝐧𝐨𝐭 𝐩𝐫𝐢𝐨𝐫𝐢𝐭𝐢𝐬𝐞 𝐫𝐞𝐩𝐮𝐭𝐚𝐭𝐢𝐨𝐧 𝐦𝐚𝐧𝐚𝐠𝐞𝐦𝐞𝐧𝐭 𝐚𝐧𝐝 𝐬𝐚𝐯𝐢𝐧𝐠 𝐟𝐚𝐜𝐞, 𝐫𝐚𝐭𝐡𝐞𝐫 𝐭𝐡𝐚𝐧 𝐩𝐫𝐨𝐯𝐢𝐝𝐢𝐧𝐠 𝐡𝐢𝐦 𝐰𝐢𝐭𝐡 𝐭𝐡𝐞 𝐢𝐧𝐟𝐨𝐫𝐦𝐚𝐭𝐢𝐨𝐧 𝐭𝐡𝐚𝐭 𝐡𝐞 𝐧𝐞𝐞𝐝𝐬 𝐭𝐨 𝐞𝐧𝐬𝐮𝐫𝐞 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞 𝐬𝐲𝐬𝐭𝐞𝐦𝐬 𝐭𝐡𝐚𝐭 𝐤𝐞𝐞𝐩 𝐭𝐡𝐞 𝐥𝐢𝐠𝐡𝐭𝐬 𝐨𝐧 𝐢𝐧 𝐭𝐡𝐢𝐬 𝐜𝐨𝐮𝐧𝐭𝐫𝐲 𝐚𝐫𝐞 𝐰𝐨𝐫𝐤𝐢𝐧𝐠 𝐩𝐫𝐨𝐩𝐞𝐫𝐥𝐲?'\nShanks:\n𝐌𝐲 𝐡𝐨𝐧. 𝐅𝐫𝐢𝐞𝐧𝐝 𝐚𝐬𝐤𝐬 𝐚𝐧 𝐢𝐧𝐜𝐫𝐞𝐝𝐢𝐛𝐥𝐲 𝐢𝐦𝐩𝐨𝐫𝐭𝐚𝐧𝐭 𝐪𝐮𝐞𝐬𝐭𝐢𝐨𝐧. 𝐈𝐭 𝐢𝐬 𝐢𝐧 𝐭𝐡𝐞 𝐢𝐧𝐭𝐞𝐫𝐞𝐬𝐭𝐬 𝐨𝐟 𝐚𝐥𝐥 𝐨𝐟 𝐮𝐬, 𝐚𝐬 𝐌𝐞𝐦𝐛𝐞𝐫𝐬 𝐨𝐟 𝐏𝐚𝐫𝐥𝐢𝐚𝐦𝐞𝐧𝐭, 𝐭𝐨 𝐛𝐞 𝐚𝐛𝐬𝐨𝐥𝐮𝐭𝐞𝐥𝐲 𝐚𝐬𝐬𝐮𝐫𝐞𝐝 𝐭𝐡𝐚𝐭 𝐚𝐧𝐲 𝐫𝐞𝐩𝐮𝐭𝐚𝐭𝐢𝐨𝐧𝐚𝐥 𝐪𝐮𝐞𝐬𝐭𝐢𝐨𝐧𝐬 𝐚𝐫𝐞 𝐧𝐨𝐰𝐡𝐞𝐫𝐞 𝐧𝐞𝐚𝐫 𝐭𝐡𝐞 𝐝𝐞𝐜𝐢𝐬𝐢𝐨𝐧 𝐦𝐚𝐤𝐢𝐧𝐠 𝐨𝐧 𝐭𝐡𝐞 𝐢𝐧𝐟𝐨𝐫𝐦𝐚𝐭𝐢𝐨𝐧 𝐭𝐡𝐚𝐭 𝐰𝐞 𝐧𝐞𝐞𝐝 𝐭𝐨 𝐬𝐞𝐞 𝐚𝐬 𝐩𝐚𝐫𝐭 𝐨𝐟 𝐭𝐡𝐞 𝐫𝐞𝐯𝐢𝐞𝐰. 𝐈 𝐜𝐚𝐧 𝐠𝐢𝐯𝐞 𝐡𝐞𝐫 𝐚𝐧 𝐚𝐬𝐬𝐮𝐫𝐚𝐧𝐜𝐞 𝐭𝐡𝐚𝐭 𝐰𝐞 𝐰𝐢𝐥𝐥 𝐚𝐛𝐬𝐨𝐥𝐮𝐭𝐞𝐥𝐲 𝐩𝐮𝐬𝐡 𝐭𝐨 𝐦𝐚𝐤𝐞 𝐬𝐮𝐫𝐞 𝐭𝐡𝐚𝐭 𝐭𝐡𝐚𝐭 𝐢𝐬 𝐭𝐡𝐞 𝐜𝐚𝐬𝐞, 𝐛𝐮𝐭 𝐎𝐟𝐠𝐞𝐦 𝐢𝐬 𝐜𝐨𝐧𝐝𝐮𝐜𝐭𝐢𝐧𝐠 𝐭𝐡𝐞 𝐫𝐞𝐯𝐢𝐞𝐰. 𝐈𝐭 𝐢𝐬 𝐢𝐦𝐩𝐨𝐫𝐭𝐚𝐧𝐭 𝐭𝐡𝐚𝐭, 𝐚𝐬 𝐩𝐚𝐫𝐭 𝐨𝐟 𝐨𝐮𝐫 𝐫𝐞𝐠𝐮𝐥𝐚𝐭𝐨𝐫𝐲 𝐩𝐫𝐨𝐜𝐞𝐬𝐬, 𝐎𝐟𝐠𝐞𝐦 𝐢𝐬 𝐠𝐢𝐯𝐞𝐧 𝐭𝐡𝐞 𝐬𝐩𝐚𝐜𝐞 𝐭𝐨 𝐜𝐨𝐧𝐜𝐥𝐮𝐝𝐞 𝐭𝐡𝐞 𝐭𝐞𝐜𝐡𝐧𝐢𝐜𝐚𝐥 𝐫𝐞𝐯𝐢𝐞𝐰, 𝐬𝐨 𝐭𝐡𝐚𝐭 𝐢𝐭 𝐜𝐚𝐧 𝐦𝐚𝐤𝐞 𝐚 𝐟𝐮𝐥𝐥 𝐚𝐬𝐬𝐞𝐬𝐬𝐦𝐞𝐧𝐭 𝐨𝐟 𝐭𝐡𝐞 𝐞𝐯𝐢𝐝𝐞𝐧𝐜𝐞 𝐭𝐡𝐚𝐭 𝐢𝐭 𝐡𝐚𝐬 𝐛𝐞𝐞𝐧 𝐠𝐢𝐯𝐞𝐧 𝐛𝐲 𝐍𝐄𝐒𝐎, 𝐛𝐮𝐭 𝐚𝐥𝐬𝐨 𝐦𝐚𝐤𝐞 𝐚 𝐣𝐮𝐝𝐠𝐦𝐞𝐧𝐭 𝐨𝐧 𝐭𝐡𝐚𝐭 𝐞𝐯𝐢𝐝𝐞𝐧𝐜𝐞 𝐭𝐨 𝐦𝐚𝐤𝐞 𝐬𝐮𝐫𝐞 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞 𝐝𝐞𝐭𝐚𝐢𝐥𝐬 𝐭𝐡𝐚𝐭 𝐰𝐞 𝐩𝐮𝐭 𝐢𝐧 𝐭𝐡𝐞 𝐩𝐮𝐛𝐥𝐢𝐜 𝐝𝐨𝐦𝐚𝐢𝐧 𝐚𝐫𝐞 𝐚𝐛𝐬𝐨𝐥𝐮𝐭𝐞𝐥𝐲 𝐜𝐨𝐫𝐫𝐞𝐜𝐭. 𝐈 𝐡𝐚𝐯𝐞 𝐞𝐧𝐝𝐞𝐚𝐯𝐨𝐮𝐫𝐞𝐝 𝐭𝐨 𝐛𝐞 𝐜𝐥𝐞𝐚𝐫 𝐰𝐢𝐭𝐡 𝐏𝐚𝐫𝐥𝐢𝐚𝐦𝐞𝐧𝐭 𝐨𝐧 𝐭𝐡𝐚𝐭 𝐭𝐡𝐫𝐨𝐮𝐠𝐡𝐨𝐮𝐭, 𝐚𝐧𝐝 𝐈 𝐰𝐢𝐥𝐥 𝐜𝐨𝐦𝐞 𝐛𝐚𝐜𝐤 𝐭𝐨 𝐭𝐡𝐞 𝐇𝐨𝐮𝐬𝐞 𝐰𝐡𝐞𝐧 𝐭𝐡𝐞 𝐫𝐞𝐯𝐢𝐞𝐰 𝐜𝐨𝐧𝐜𝐥𝐮𝐝𝐞𝐬 𝐭𝐨 𝐦𝐚𝐤𝐞 𝐬𝐮𝐫𝐞 𝐭𝐡𝐚𝐭 𝐢𝐭𝐬 𝐟𝐢𝐧𝐝𝐢𝐧𝐠𝐬 𝐚𝐫𝐞 𝐬𝐡𝐚𝐫𝐞𝐝 𝐰𝐢𝐭𝐡 𝐡𝐨𝐧. 𝐌𝐞𝐦𝐛𝐞𝐫𝐬.'\n𝐂𝐥𝐚𝐢𝐫𝐞 𝐘𝐨𝐮𝐧𝐠, LD:\n𝐋𝐢𝐤𝐞 𝐨𝐭𝐡𝐞𝐫 𝐌𝐞𝐦𝐛𝐞𝐫𝐬 𝐨𝐟 𝐭𝐡𝐞 𝐇𝐨𝐮𝐬𝐞, 𝐈 𝐚𝐜𝐤𝐧𝐨𝐰𝐥𝐞𝐝𝐠𝐞 𝐭𝐡𝐞 𝐯𝐢𝐭𝐚𝐥 𝐰𝐨𝐫𝐤 𝐨𝐟 𝐭𝐡𝐞 𝐨𝐩𝐞𝐫𝐚𝐭𝐢𝐨𝐧𝐚𝐥 𝐬𝐭𝐚𝐟𝐟 𝐰𝐡𝐨 𝐤𝐞𝐞𝐩 𝐨𝐮𝐫 𝐥𝐢𝐠𝐡𝐭𝐬 𝐨𝐧, 𝐰𝐡𝐢𝐜𝐡 𝐢𝐬 𝐰𝐡𝐲 𝐈 𝐰𝐚𝐬 𝐬𝐨 𝐜𝐨𝐧𝐜𝐞𝐫𝐧𝐞𝐝 𝐰𝐡𝐞𝐧 𝐭𝐡𝐨𝐬𝐞 𝐨𝐟 𝐮𝐬 𝐨𝐧 𝐭𝐡𝐞 𝐄𝐧𝐞𝐫𝐠𝐲 𝐒𝐞𝐜𝐮𝐫𝐢𝐭𝐲 𝐚𝐧𝐝 𝐍𝐞𝐭 𝐙𝐞𝐫𝐨 𝐂𝐨𝐦𝐦𝐢𝐭𝐭𝐞𝐞 𝐪𝐮𝐞𝐬𝐭𝐢𝐨𝐧𝐞𝐝 𝐌𝐫 𝐒𝐥𝐲𝐞 𝐚𝐛𝐨𝐮𝐭 𝐭𝐡𝐞 𝐜𝐮𝐥𝐭𝐮𝐫𝐚𝐥 𝐢𝐬𝐬𝐮𝐞𝐬 𝐢𝐧 𝐎𝐜𝐭𝐨𝐛𝐞𝐫. 𝐃𝐨𝐞𝐬 𝐭𝐡𝐞 𝐌𝐢𝐧𝐢𝐬𝐭𝐞𝐫 𝐡𝐚𝐯𝐞 𝐜𝐨𝐧𝐟𝐢𝐝𝐞𝐧𝐜𝐞 𝐢𝐧 𝐭𝐡𝐞 𝐫𝐞𝐦𝐚𝐢𝐧𝐢𝐧𝐠 𝐬𝐞𝐧𝐢𝐨𝐫 𝐦𝐚𝐧𝐚𝐠𝐞𝐦𝐞𝐧𝐭 𝐚𝐭 𝐍𝐄𝐒𝐎, 𝐚𝐧𝐝 𝐰𝐢𝐥𝐥 𝐡𝐞 𝐩𝐮𝐛𝐥𝐢𝐬𝐡 𝐚𝐧 𝐢𝐦𝐩𝐥𝐞𝐦𝐞𝐧𝐭𝐚𝐭𝐢𝐨𝐧 𝐩𝐥𝐚𝐧 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐫𝐞𝐜𝐨𝐦𝐦𝐞𝐧𝐝𝐚𝐭𝐢𝐨𝐧𝐬 𝐢𝐧 𝐭𝐡𝐞 𝐫𝐞𝐩𝐨𝐫𝐭 𝐚𝐧𝐝 𝐚 𝐭𝐢𝐦𝐞𝐭𝐚𝐛𝐥𝐞 𝐰𝐢𝐭𝐡 𝐚 𝐝𝐚𝐭𝐞 𝐟𝐨𝐫 𝐫𝐞𝐯𝐢𝐞𝐰𝐢𝐧𝐠 𝐩𝐫𝐨𝐠𝐫𝐞𝐬𝐬?\nShanks:\n𝐈 𝐬𝐩𝐨𝐤𝐞 𝐭𝐨 𝐭𝐡𝐞 𝐧𝐞𝐰 𝐢𝐧𝐭𝐞𝐫𝐢𝐦 𝐂𝐄𝐎 𝐭𝐡𝐢𝐬 𝐦𝐨𝐫𝐧𝐢𝐧𝐠. 𝐒𝐡𝐞 𝐢𝐬 𝐡𝐢𝐠𝐡𝐥𝐲 𝐫𝐞𝐠𝐚𝐫𝐝𝐞𝐝 𝐚𝐜𝐫𝐨𝐬𝐬 𝐭𝐡𝐞 𝐨𝐫𝐠𝐚𝐧𝐢𝐬𝐚𝐭𝐢𝐨𝐧 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐰𝐢𝐝𝐞𝐫 𝐢𝐧𝐝𝐮𝐬𝐭𝐫𝐲, 𝐚𝐧𝐝 𝐈 𝐡𝐚𝐯𝐞 𝐛𝐞𝐞𝐧 𝐰𝐨𝐫𝐤𝐢𝐧𝐠 𝐜𝐥𝐨𝐬𝐞𝐥𝐲 𝐰𝐢𝐭𝐡 𝐡𝐞𝐫 𝐨𝐧 𝐢𝐬𝐬𝐮𝐞𝐬 𝐬𝐮𝐜𝐡 𝐚𝐬 𝐚 𝐜𝐨𝐧𝐧𝐞𝐜𝐭𝐢𝐨𝐧𝐬 𝐫𝐞𝐟𝐨𝐫𝐦 𝐨𝐯𝐞𝐫 𝐭𝐡𝐞 𝐩𝐚𝐬𝐭 𝐲𝐞𝐚𝐫, 𝐬𝐨 𝐈 𝐡𝐚𝐯𝐞 𝐜𝐨𝐧𝐟𝐢𝐝𝐞𝐧𝐜𝐞 𝐢𝐧 𝐡𝐞𝐫 𝐚𝐛𝐢𝐥𝐢𝐭𝐲 𝐭𝐨 𝐥𝐞𝐚𝐝 𝐭𝐡𝐞 𝐨𝐫𝐠𝐚𝐧𝐢𝐬𝐚𝐭𝐢𝐨𝐧. 𝐀 𝐩𝐫𝐨𝐜𝐞𝐬𝐬 𝐢𝐬 𝐧𝐨𝐰 𝐮𝐧𝐝𝐞𝐫 𝐰𝐚𝐲 𝐭𝐨 𝐫𝐞𝐜𝐫𝐮𝐢𝐭 𝐚 𝐩𝐞𝐫𝐦𝐚𝐧𝐞𝐧𝐭 𝐜𝐡𝐢𝐞𝐟 𝐞𝐱𝐞𝐜𝐮𝐭𝐢𝐯𝐞 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐨𝐫𝐠𝐚𝐧𝐢𝐬𝐚𝐭𝐢𝐨𝐧, 𝐛𝐮𝐭 𝐢𝐧 𝐭𝐡𝐞 𝐢𝐧𝐭𝐞𝐫𝐢𝐦, 𝐢𝐭 𝐢𝐬 𝐜𝐫𝐢𝐭𝐢𝐜𝐚𝐥 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞 𝐟𝐢𝐧𝐝𝐢𝐧𝐠𝐬 𝐟𝐫𝐨𝐦 𝐭𝐡𝐞 𝐄𝐯𝐞𝐫𝐬𝐡𝐞𝐝𝐬 𝐫𝐞𝐩𝐨𝐫𝐭 𝐨𝐧 𝐜𝐮𝐥𝐭𝐮𝐫𝐞 𝐢𝐧 𝐭𝐡𝐞 𝐨𝐫𝐠𝐚𝐧𝐢𝐬𝐚𝐭𝐢𝐨𝐧 𝐚𝐫𝐞 𝐭𝐚𝐤𝐞𝐧 𝐢𝐧𝐭𝐨 𝐚𝐜𝐜𝐨𝐮𝐧𝐭 𝐚𝐧𝐝 𝐚𝐜𝐭𝐞𝐝 𝐨𝐧 𝐢𝐦𝐦𝐞𝐝𝐢𝐚𝐭𝐞𝐥𝐲. 𝐈 𝐝𝐨 𝐧𝐨𝐭 𝐰𝐚𝐧𝐭 𝐭𝐨 𝐬𝐞𝐞 𝐭𝐡𝐚𝐭 𝐩𝐫𝐨𝐜𝐞𝐬𝐬 𝐰𝐚𝐢𝐭 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐎𝐟𝐠𝐞𝐦 𝐫𝐞𝐯𝐢𝐞𝐰; 𝐢𝐭 𝐬𝐡𝐨𝐮𝐥𝐝 𝐛𝐞 𝐮𝐧𝐝𝐞𝐫 𝐰𝐚𝐲 𝐫𝐢𝐠𝐡𝐭 𝐧𝐨𝐰, 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐛𝐨𝐚𝐫𝐝 𝐢𝐬 𝐚𝐩𝐩𝐫𝐢𝐬𝐞𝐝 𝐨𝐟 𝐭𝐡𝐚𝐭. 𝐎𝐧𝐜𝐞 𝐎𝐟𝐠𝐞𝐦 𝐜𝐨𝐧𝐜𝐥𝐮𝐝𝐞𝐬 𝐢𝐭𝐬 𝐭𝐞𝐜𝐡𝐧𝐢𝐜𝐚𝐥 𝐫𝐞𝐯𝐢𝐞𝐰, 𝐢𝐭 𝐰𝐢𝐥𝐥 𝐦𝐚𝐤𝐞 𝐫𝐞𝐜𝐨𝐦𝐦𝐞𝐧𝐝𝐚𝐭𝐢𝐨𝐧𝐬 𝐚𝐧𝐝 𝐚 𝐣𝐮𝐝𝐠𝐦𝐞𝐧𝐭. 𝐈𝐭 𝐰𝐢𝐥𝐥 𝐭𝐡𝐞𝐧 𝐛𝐞 𝐟𝐨𝐫 𝐎𝐟𝐠𝐞𝐦 𝐭𝐨 𝐢𝐦𝐩𝐥𝐞𝐦𝐞𝐧𝐭 𝐭𝐡𝐚𝐭, 𝐚𝐧𝐝 𝐈 𝐚𝐛𝐬𝐨𝐥𝐮𝐭𝐞𝐥𝐲 𝐞𝐱𝐩𝐞𝐜𝐭 𝐭𝐡𝐞 𝐢𝐦𝐩𝐥𝐞𝐦𝐞𝐧𝐭𝐚𝐭𝐢𝐨𝐧 𝐨𝐟 𝐭𝐡𝐞 𝐩𝐥𝐚𝐧 𝐭𝐨 𝐛𝐞 𝐭𝐫𝐚𝐧𝐬𝐩𝐚𝐫𝐞𝐧𝐭.'\nWe went back to our archives and to Kathryn Porter's summary of Slye and O'Neill being 'skewered' as we put it.  Neither impressed.\n𝐋𝐮𝐤𝐞 𝐌𝐲𝐞𝐫, Lab. asked if Shanks would meet him and colleagues to  discuss driving forward grid upgrades across the Tees Valley region, including in some of the more rural and isolated parts of the region where there is industry and manufacturing?\nShanks said that the  landmark X-energy and Centrica project having been added to the advanced nuclear pipeline, was good news.  He said he agreed about the grid and would meet.\n𝐒𝐢𝐫 𝐑𝐨𝐠𝐞𝐫 𝐆𝐚𝐥𝐞, Cons. said:\n𝐎𝐡, 𝐝𝐞𝐚𝐫! 𝐈 𝐡𝐚𝐯𝐞 𝐡𝐞𝐚𝐫𝐝 𝐭𝐡𝐞 𝐌𝐢𝐧𝐢𝐬𝐭𝐞𝐫’𝐬 𝐬𝐭𝐚𝐭𝐞𝐦𝐞𝐧𝐭, 𝐚𝐧𝐝 𝐢𝐭 𝐬𝐞𝐞𝐦𝐬 𝐭𝐨 𝐦𝐞 𝐭𝐨 𝐛𝐞 𝐚 𝐝𝐞𝐬𝐩𝐞𝐫𝐚𝐭𝐞 𝐚𝐭𝐭𝐞𝐦𝐩𝐭 𝐭𝐨 𝐫𝐞𝐚𝐫𝐫𝐚𝐧𝐠𝐞 𝐭𝐡𝐞 𝐝𝐞𝐜𝐤𝐜𝐡𝐚𝐢𝐫𝐬 𝐨𝐧 𝐭𝐡𝐞 𝐓𝐢𝐭𝐚𝐧𝐢𝐜. 𝐓𝐡𝐞 𝐦𝐚𝐧𝐚𝐠𝐞𝐦𝐞𝐧𝐭 𝐨𝐟 𝐍𝐚𝐭𝐢𝐨𝐧𝐚𝐥 𝐆𝐫𝐢𝐝 𝐢𝐬 𝐜𝐡𝐚𝐨𝐭𝐢𝐜, 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐦𝐚𝐧𝐚𝐠𝐞𝐦𝐞𝐧𝐭 𝐨𝐟 𝐍𝐄𝐒𝐎, 𝐞𝐱𝐞𝐦𝐩𝐥𝐢𝐟𝐢𝐞𝐝 𝐛𝐲 𝐭𝐡𝐞 𝐝𝐞𝐩𝐚𝐫𝐭𝐮𝐫𝐞 𝐨𝐟 𝐭𝐡𝐞 𝐂𝐄𝐎, 𝐢𝐬 𝐜𝐡𝐚𝐨𝐭𝐢𝐜. 𝐖𝐞 𝐚𝐫𝐞 𝐛𝐥𝐮𝐧𝐝𝐞𝐫𝐢𝐧𝐠 𝐚𝐡𝐞𝐚𝐝 𝐬𝐞𝐞𝐤𝐢𝐧𝐠 𝐭𝐨 𝐛𝐮𝐢𝐥𝐝 𝐲𝐞𝐬𝐭𝐞𝐫𝐝𝐚𝐲’𝐬 𝐭𝐞𝐜𝐡𝐧𝐨𝐥𝐨𝐠𝐲. 𝐓𝐨 𝐞𝐱𝐞𝐦𝐩𝐥𝐢𝐟𝐲, 𝐈 𝐩𝐨𝐢𝐧𝐭 𝐭𝐨 𝐭𝐡𝐞 𝐛𝐢𝐥𝐥𝐢𝐨𝐧𝐬 𝐨𝐟 𝐩𝐨𝐮𝐧𝐝𝐬 𝐭𝐡𝐚𝐭 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐬𝐩𝐞𝐧𝐭 𝐨𝐧 𝐭𝐡𝐞 𝐓𝐡𝐚𝐧𝐞𝐭 𝐦𝐚𝐫𝐬𝐡𝐞𝐬 𝐢𝐧 𝐚 𝐝𝐞𝐬𝐩𝐞𝐫𝐚𝐭𝐞 𝐚𝐭𝐭𝐞𝐦𝐩𝐭 𝐭𝐨 𝐩𝐚𝐭𝐜𝐡 𝐮𝐩 𝐚 𝐛𝐢𝐭 𝐨𝐟 𝐧𝐞𝐭𝐰𝐨𝐫𝐤. 𝐓𝐡𝐚𝐭 𝐰𝐢𝐥𝐥 𝐧𝐨𝐭 𝐰𝐨𝐫𝐤, 𝐚𝐧𝐝 𝐢𝐭 𝐜𝐨𝐮𝐥𝐝 𝐛𝐞 𝐝𝐨𝐧𝐞 𝐛𝐞𝐭𝐭𝐞𝐫 𝐚𝐧𝐝 𝐦𝐮𝐜𝐡 𝐦𝐨𝐫𝐞 𝐜𝐡𝐞𝐚𝐩𝐥𝐲 𝐨𝐧 𝐭𝐡𝐞 𝐫𝐞𝐜𝐨𝐦𝐦𝐞𝐧𝐝𝐚𝐭𝐢𝐨𝐧 𝐨𝐟 𝐭𝐡𝐞 𝐞𝐱𝐜𝐞𝐥𝐥𝐞𝐧𝐭 𝐞𝐧𝐠𝐢𝐧𝐞𝐞𝐫𝐬 𝐰𝐨𝐫𝐤𝐢𝐧𝐠 𝐟𝐨𝐫 𝐛𝐨𝐭𝐡 𝐜𝐨𝐦𝐩𝐚𝐧𝐢𝐞𝐬. 𝐓𝐡𝐞 𝐌𝐢𝐧𝐢𝐬𝐭𝐞𝐫 𝐡𝐚𝐬 𝐭𝐨 𝐚𝐝𝐝𝐫𝐞𝐬𝐬 𝐭𝐡𝐢𝐬. 𝐈𝐧 𝐭𝐡𝐞 𝐥𝐢𝐠𝐡𝐭 𝐨𝐟 𝐡𝐢𝐬 𝐮𝐧𝐝𝐞𝐫𝐭𝐚𝐤𝐢𝐧𝐠 𝐭𝐨 𝐭𝐡𝐞 𝐇𝐨𝐮𝐬𝐞 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞 𝐥𝐢𝐠𝐡𝐭𝐬 𝐰𝐢𝐥𝐥 𝐬𝐭𝐚𝐲 𝐨𝐧, 𝐰𝐢𝐥𝐥 𝐡𝐞 𝐭𝐚𝐤𝐞 𝐫𝐞𝐬𝐩𝐨𝐧𝐬𝐢𝐛𝐢𝐥𝐢𝐭𝐲 𝐟𝐨𝐫 𝐭𝐡𝐚𝐭, 𝐚𝐧𝐝 𝐢𝐟 𝐭𝐡𝐞𝐲 𝐝𝐨 𝐧𝐨𝐭 𝐬𝐭𝐚𝐲 𝐨𝐧 𝐭𝐡𝐢𝐬 𝐰𝐢𝐧𝐭𝐞𝐫, 𝐰𝐢𝐥𝐥 𝐡𝐞 𝐫𝐞𝐬𝐢𝐠𝐧?\nOnce again, Shanks blamed the Tory government and said that some patches were necessary.\n𝐀𝐥𝐞𝐱 𝐁𝐚𝐥𝐥𝐢𝐧𝐠𝐞𝐫 asked when constraints would come down.\nShanks said that it wasn't he who was investing in the grid, but consumers!!  He didn't actually say when.\n𝐆𝐫𝐚𝐡𝐚𝐦 𝐋𝐞𝐚𝐝𝐛𝐢𝐭𝐭𝐞𝐫, SNP, said that there were only two of the SSEP pathways supporting the 'transition in Scotland' and he wanted to know whether one of those would be chosen. He also wanted to know the date the transmission use of network decision will be taken.\nShanks, of course, couldn't and wouldn't answer the SSEP question.  On TNUoS, the longer-term plan was committed to by the time AR9 opens.\n𝐃𝐚𝐫𝐫𝐞𝐧 𝐏𝐚𝐟𝐟𝐞𝐲 asked what could be done to get NESO into shape so that their priority is unlocking grid connections.\nShanks said:\n𝐌𝐲 𝐡𝐨𝐧. 𝐅𝐫𝐢𝐞𝐧𝐝 𝐢𝐬 𝐫𝐢𝐠𝐡𝐭 𝐭𝐨 𝐬𝐚𝐲 𝐭𝐡𝐚𝐭 𝐰𝐞 𝐧𝐞𝐞𝐝 𝐭𝐨 𝐝𝐨 𝐦𝐨𝐫𝐞 𝐭𝐨 𝐠𝐞𝐭 𝐚𝐥𝐥 𝐭𝐡𝐞 𝐨𝐫𝐠𝐚𝐧𝐢𝐬𝐚𝐭𝐢𝐨𝐧𝐬 𝐭𝐡𝐚𝐭 𝐝𝐞𝐥𝐢𝐯𝐞𝐫 𝐨𝐮𝐫 𝐞𝐧𝐞𝐫𝐠𝐲 𝐢𝐧𝐟𝐫𝐚𝐬𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐞 𝐢𝐧 𝐁𝐫𝐢𝐭𝐚𝐢𝐧 𝐢𝐧𝐭𝐨 𝐬𝐡𝐚𝐩𝐞. 𝐓𝐡𝐞 𝐜𝐮𝐥𝐭𝐮𝐫𝐚𝐥 𝐜𝐡𝐚𝐧𝐠𝐞𝐬 𝐭𝐡𝐚𝐭 𝐈 𝐭𝐡𝐢𝐧𝐤 𝐚𝐫𝐞 𝐧𝐞𝐜𝐞𝐬𝐬𝐚𝐫𝐲 𝐚𝐭 𝐍𝐄𝐒𝐎 𝐚𝐫𝐞 𝐚𝐧 𝐚𝐛𝐬𝐨𝐥𝐮𝐭𝐞 𝐩𝐫𝐢𝐨𝐫𝐢𝐭𝐲 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐨𝐫𝐠𝐚𝐧𝐢𝐬𝐚𝐭𝐢𝐨𝐧. 𝐓𝐡𝐞𝐲 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐭𝐚𝐤𝐞𝐧 𝐟𝐨𝐫𝐰𝐚𝐫𝐝 𝐛𝐲 𝐭𝐡𝐞 𝐢𝐧𝐭𝐞𝐫𝐢𝐦 𝐂𝐄𝐎, 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐛𝐨𝐚𝐫𝐝 𝐡𝐚𝐬 𝐚𝐧 𝐢𝐦𝐩𝐨𝐫𝐭𝐚𝐧𝐭 𝐫𝐞𝐦𝐢𝐭 𝐭𝐡𝐞𝐫𝐞.\n𝐎𝐧 𝐭𝐡𝐞 𝐰𝐢𝐝𝐞𝐫 𝐪𝐮𝐞𝐬𝐭𝐢𝐨𝐧, 𝐈 𝐝𝐨 𝐧𝐨𝐭 𝐭𝐡𝐢𝐧𝐤 𝐭𝐡𝐢𝐬 𝐢𝐬 𝐣𝐮𝐬𝐭 𝐟𝐨𝐫 𝐍𝐄𝐒𝐎. 𝐈𝐭𝐬 𝐣𝐨𝐛 𝐢𝐬 𝐭𝐨 𝐨𝐩𝐞𝐫𝐚𝐭𝐞 𝐭𝐡𝐞 𝐬𝐲𝐬𝐭𝐞𝐦 𝐚𝐧𝐝 𝐭𝐨 𝐛𝐞 𝐭𝐡𝐞 𝐚𝐫𝐜𝐡𝐢𝐭𝐞𝐜𝐭 𝐨𝐟 𝐭𝐡𝐞 𝐟𝐮𝐭𝐮𝐫𝐞 𝐬𝐲𝐬𝐭𝐞𝐦, 𝐛𝐮𝐭 𝐢𝐭 𝐢𝐬 𝐟𝐨𝐫 𝐚𝐥𝐥 𝐭𝐡𝐞 𝐧𝐞𝐭𝐰𝐨𝐫𝐤 𝐜𝐨𝐦𝐩𝐚𝐧𝐢𝐞𝐬, 𝐭𝐡𝐞 𝐝𝐢𝐬𝐭𝐫𝐢𝐛𝐮𝐭𝐢𝐨𝐧 𝐜𝐨𝐦𝐩𝐚𝐧𝐢𝐞𝐬 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐰𝐢𝐝𝐞𝐫 𝐬𝐞𝐜𝐭𝐨𝐫, 𝐚𝐬 𝐰𝐞𝐥𝐥 𝐚𝐬 𝐭𝐡𝐞 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐚𝐧𝐝 𝐎𝐟𝐠𝐞𝐦, 𝐭𝐨 𝐝𝐨 𝐦𝐨𝐫𝐞 𝐭𝐨 𝐞𝐧𝐬𝐮𝐫𝐞 𝐭𝐡𝐞 𝐬𝐲𝐬𝐭𝐞𝐦 𝐰𝐨𝐫𝐤𝐬 𝐜𝐨𝐡𝐞𝐫𝐞𝐧𝐭𝐥𝐲 𝐚𝐧𝐝 𝐭𝐨 𝐛𝐮𝐢𝐥𝐝 𝐠𝐫𝐢𝐝 𝐦𝐮𝐜𝐡 𝐟𝐚𝐬𝐭𝐞𝐫. 𝐓𝐡𝐞 𝐭𝐫𝐮𝐭𝐡 𝐢𝐬 𝐭𝐡𝐚𝐭 𝐰𝐞 𝐡𝐚𝐯𝐞 𝐧𝐨𝐭 𝐝𝐨𝐧𝐞 𝐢𝐭 𝐟𝐨𝐫 𝐚 𝐥𝐨𝐧𝐠 𝐭𝐢𝐦𝐞, 𝐬𝐨 𝐰𝐞 𝐚𝐫𝐞 𝐜𝐚𝐭𝐜𝐡𝐢𝐧𝐠 𝐮𝐩 𝐨𝐧 𝐝𝐞𝐜𝐚𝐝𝐞𝐬 𝐨𝐟 𝐮𝐧𝐝𝐞𝐫-𝐢𝐧𝐯𝐞𝐬𝐭𝐦𝐞𝐧𝐭. 𝐓𝐡𝐚𝐭 𝐝𝐨𝐞𝐬 𝐦𝐞𝐚𝐧 𝐚 𝐡𝐮𝐠𝐞 𝐜𝐨𝐧𝐬𝐭𝐫𝐮𝐜𝐭𝐢𝐨𝐧 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐫𝐢𝐠𝐡𝐭 𝐚𝐜𝐫𝐨𝐬𝐬 𝐭𝐡𝐞 𝐜𝐨𝐮𝐧𝐭𝐫𝐲 𝐚𝐥𝐥 𝐡𝐚𝐩𝐩𝐞𝐧𝐢𝐧𝐠 𝐚𝐭 𝐭𝐡𝐞 𝐬𝐚𝐦𝐞 𝐭𝐢𝐦𝐞 𝐚𝐬 𝐰𝐞 𝐚𝐫𝐞 𝐭𝐫𝐲𝐢𝐧𝐠 𝐭𝐨 𝐛𝐮𝐢𝐥𝐝 𝐭𝐡𝐞 𝐠𝐞𝐧𝐞𝐫𝐚𝐭𝐢𝐨𝐧 𝐢𝐭𝐬𝐞𝐥𝐟. 𝐖𝐞 𝐬𝐡𝐨𝐮𝐥𝐝 𝐧𝐨𝐭 𝐡𝐚𝐯𝐞 𝐛𝐞𝐞𝐧 𝐢𝐧 𝐭𝐡𝐢𝐬 𝐩𝐥𝐚𝐜𝐞, 𝐛𝐮𝐭 𝐰𝐞 𝐚𝐫𝐞 𝐝𝐨𝐢𝐧𝐠 𝐞𝐯𝐞𝐫𝐲𝐭𝐡𝐢𝐧𝐠 𝐰𝐞 𝐜𝐚𝐧 𝐭𝐨 𝐠𝐞𝐭 𝐢𝐭 𝐛𝐮𝐢𝐥𝐭 𝐚𝐬 𝐪𝐮𝐢𝐜𝐤𝐥𝐲 𝐚𝐬 𝐩𝐨𝐬𝐬𝐢𝐛𝐥𝐞 𝐚𝐧𝐝 𝐢𝐧 𝐭𝐡𝐞 𝐦𝐨𝐬𝐭 𝐚𝐟𝐟𝐨𝐫𝐝𝐚𝐛𝐥𝐞 𝐰𝐚𝐲 𝐟𝐨𝐫 𝐜𝐨𝐧𝐬𝐮𝐦𝐞𝐫𝐬.\n𝐃𝐨𝐮𝐠𝐥𝐚𝐬 𝐋𝐮𝐦𝐬𝐝𝐞𝐧, Cons. asked the questions many have been asking:\n𝐂𝐚𝐧 𝐭𝐡𝐞 𝐌𝐢𝐧𝐢𝐬𝐭𝐞𝐫 𝐜𝐨𝐧𝐟𝐢𝐫𝐦 𝐰𝐡𝐞𝐭𝐡𝐞𝐫 𝐌𝐫 𝐒𝐥𝐲𝐞 𝐨𝐟𝐟𝐞𝐫𝐞𝐝 𝐡𝐢𝐬 𝐫𝐞𝐬𝐢𝐠𝐧𝐚𝐭𝐢𝐨𝐧, 𝐨𝐫 𝐰𝐚𝐬 𝐡𝐞 𝐬𝐚𝐜𝐤𝐞𝐝 𝐟𝐫𝐨𝐦 𝐍𝐄𝐒𝐎? 𝐂𝐚𝐧 𝐡𝐞 𝐚𝐥𝐬𝐨 𝐚𝐬𝐬𝐮𝐫𝐞 𝐮𝐬 𝐭𝐡𝐚𝐭 𝐌𝐫 𝐒𝐥𝐲𝐞 𝐰𝐢𝐥𝐥 𝐧𝐨𝐭 𝐛𝐞 𝐫𝐞𝐜𝐞𝐢𝐯𝐢𝐧𝐠 𝐚𝐧𝐲 𝐠𝐨𝐥𝐝𝐞𝐧 𝐠𝐨𝐨𝐝𝐛𝐲𝐞 𝐟𝐨𝐫 𝐥𝐞𝐚𝐯𝐢𝐧𝐠 𝐡𝐢𝐬 𝐩𝐨𝐬𝐭?\nShanks:\n𝐌𝐫 𝐒𝐥𝐲𝐞 𝐝𝐞𝐜𝐢𝐝𝐞𝐝 𝐭𝐨 𝐫𝐞𝐬𝐢𝐠𝐧 𝐟𝐨𝐥𝐥𝐨𝐰𝐢𝐧𝐠 𝐝𝐢𝐬𝐜𝐮𝐬𝐬𝐢𝐨𝐧𝐬 𝐰𝐢𝐭𝐡 𝐭𝐡𝐞 𝐍𝐄𝐒𝐎 𝐛𝐨𝐚𝐫𝐝. 𝐓𝐡𝐞 𝐍𝐄𝐒𝐎 𝐛𝐨𝐚𝐫𝐝’𝐬 𝐯𝐢𝐞𝐰, 𝐰𝐡𝐢𝐜𝐡 𝐢𝐬 𝐬𝐡𝐚𝐫𝐞𝐝 𝐛𝐲 𝐭𝐡𝐞 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭, 𝐢𝐬 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞 𝐨𝐫𝐠𝐚𝐧𝐢𝐬𝐚𝐭𝐢𝐨𝐧 𝐧𝐞𝐞𝐝𝐬 𝐟𝐫𝐞𝐬𝐡 𝐥𝐞𝐚𝐝𝐞𝐫𝐬𝐡𝐢𝐩. 𝐀𝐧𝐲 𝐩𝐚𝐲𝐦𝐞𝐧𝐭 𝐭𝐨 𝐭𝐡𝐞 𝐂𝐄𝐎 𝐢𝐬 𝐚 𝐦𝐚𝐭𝐭𝐞𝐫 𝐟𝐨𝐫 𝐍𝐄𝐒𝐎, 𝐚𝐬 𝐡𝐢𝐬 𝐞𝐦𝐩𝐥𝐨𝐲𝐞𝐫.\n𝐉𝐚𝐲𝐧𝐞 𝐊𝐢𝐫𝐤𝐡𝐚𝐦, Lab/Co-op asked if there were plans for local producers to be offtakers (of surplus electricity).  Shanks said that the government wanted to see local energy.\n𝐃𝐚𝐯𝐢𝐝 𝐂𝐡𝐚𝐝𝐰𝐢𝐜𝐤, LD, queried GreenGen's  Towy Usk pylon line and asked what the government is doing to prevent the company 'running amok'.  (We sympathise, having SSEN in Scotland).\nShanks said it was up to Ofgem.  He added:\n𝐓𝐡𝐞𝐫𝐞 𝐢𝐬 𝐚 𝐰𝐢𝐝𝐞𝐫 𝐪𝐮𝐞𝐬𝐭𝐢𝐨𝐧 𝐚𝐛𝐨𝐮𝐭 𝐡𝐨𝐰 𝐰𝐞 𝐛𝐮𝐢𝐥𝐝 𝐭𝐡𝐞 𝐠𝐫𝐢𝐝 𝐭𝐡𝐚𝐭 𝐖𝐚𝐥𝐞𝐬 𝐧𝐞𝐞𝐝𝐬. 𝐓𝐡𝐞𝐫𝐞 𝐢𝐬 𝐚 𝐫𝐞𝐚𝐥 𝐢𝐬𝐬𝐮𝐞 𝐚𝐫𝐨𝐮𝐧𝐝 𝐞𝐜𝐨𝐧𝐨𝐦𝐢𝐜 𝐨𝐩𝐩𝐨𝐫𝐭𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐚𝐜𝐫𝐨𝐬𝐬 𝐖𝐚𝐥𝐞𝐬 𝐛𝐞𝐢𝐧𝐠 𝐥𝐢𝐦𝐢𝐭𝐞𝐝 𝐛𝐲 𝐭𝐡𝐞 𝐥𝐚𝐜𝐤 𝐨𝐟 𝐠𝐫𝐢𝐝. 𝐈𝐭 𝐢𝐬 𝐚 𝐜𝐨𝐧𝐯𝐞𝐫𝐬𝐚𝐭𝐢𝐨𝐧 𝐈 𝐡𝐚𝐝 𝐰𝐢𝐭𝐡 𝐭𝐡𝐞 𝐖𝐞𝐥𝐬𝐡 𝐄𝐧𝐞𝐫𝐠𝐲 𝐌𝐢𝐧𝐢𝐬𝐭𝐞𝐫, 𝐀𝐝𝐚𝐦 𝐏𝐫𝐢𝐜𝐞, 𝐰𝐡𝐞𝐧 𝐈 𝐦𝐞𝐭 𝐡𝐢𝐦 𝐫𝐞𝐜𝐞𝐧𝐭𝐥𝐲 𝐚𝐭 𝐆𝐰𝐲𝐧𝐝𝐨𝐝, 𝐨𝐮𝐫 𝐧𝐞𝐰 𝐬𝐦𝐚𝐥𝐥 𝐧𝐮𝐜𝐥𝐞𝐚𝐫 𝐫𝐞𝐚𝐜𝐭𝐨𝐫 𝐩𝐨𝐰𝐞𝐫 𝐬𝐭𝐚𝐭𝐢𝐨𝐧 𝐨𝐟 𝐭𝐡𝐞 𝐟𝐮𝐭𝐮𝐫𝐞. 𝐈 𝐚𝐦 𝐡𝐚𝐩𝐩𝐲 𝐭𝐨 𝐜𝐨𝐧𝐭𝐢𝐧𝐮𝐞 𝐡𝐚𝐯𝐢𝐧𝐠 𝐭𝐡𝐚𝐭 𝐜𝐨𝐧𝐯𝐞𝐫𝐬𝐚𝐭𝐢𝐨𝐧 𝐚𝐧𝐝 𝐈 𝐰𝐢𝐥𝐥 𝐟𝐨𝐥𝐥𝐨𝐰 𝐮𝐩 𝐰𝐢𝐭𝐡 𝐭𝐡𝐞 𝐡𝐨𝐧. 𝐆𝐞𝐧𝐭𝐥𝐞𝐦𝐚𝐧 𝐚𝐛𝐨𝐮𝐭 𝐚 𝐦𝐞𝐞𝐭𝐢𝐧𝐠.\nThe question from 𝐏𝐞𝐫𝐫𝐚𝐧 𝐌𝐨𝐨𝐧, Ind, and his statement that Britain's infrastructure was lagging behind international counterparts enabled Shanks to have yet another go at the Tory government for deploying renewables without the infrastructure to go with it.\n𝐑𝐢𝐜𝐡𝐚𝐫𝐝 𝐓𝐢𝐜𝐞, Reform, said:\n𝐈𝐭 𝐢𝐬 𝐫𝐢𝐠𝐡𝐭 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞𝐫𝐞 𝐢𝐬 𝐚 𝐜𝐡𝐚𝐧𝐠𝐞 𝐨𝐟 𝐥𝐞𝐚𝐝𝐞𝐫𝐬𝐡𝐢𝐩 𝐚𝐭 𝐍𝐄𝐒𝐎. 𝐈 𝐡𝐚𝐯𝐞 𝐛𝐞𝐞𝐧 𝐜𝐚𝐥𝐥𝐢𝐧𝐠 𝐟𝐨𝐫 𝐭𝐡𝐚𝐭 𝐟𝐨𝐫 𝐟𝐢𝐯𝐞 𝐦𝐨𝐧𝐭𝐡𝐬 𝐚𝐧𝐝 𝐈 𝐚𝐦 𝐠𝐥𝐚𝐝 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞 𝐍𝐄𝐒𝐎 𝐛𝐨𝐚𝐫𝐝 𝐡𝐚𝐬 𝐟𝐢𝐧𝐚𝐥𝐥𝐲 𝐥𝐢𝐬𝐭𝐞𝐧𝐞𝐝 𝐭𝐨 𝐦𝐞. 𝐓𝐡𝐞 𝐌𝐢𝐧𝐢𝐬𝐭𝐞𝐫 𝐡𝐚𝐬 𝐛𝐞𝐞𝐧 𝐫𝐚𝐭𝐡𝐞𝐫 𝐟𝐨𝐫𝐠𝐞𝐭𝐟𝐮𝐥. 𝐇𝐞 𝐟𝐨𝐫𝐠𝐨𝐭 𝐭𝐨 𝐬𝐚𝐲 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞 𝐫𝐞𝐚𝐬𝐨𝐧 𝐢𝐭 𝐢𝐬 𝐬𝐨 𝐡𝐚𝐫𝐝 𝐭𝐨 𝐛𝐚𝐥𝐚𝐧𝐜𝐞 𝐭𝐡𝐞 𝐠𝐫𝐢𝐝 𝐢𝐬 𝐚𝐥𝐥 𝐭𝐡𝐞 𝐞𝐱𝐭𝐫𝐚 𝐫𝐞𝐧𝐞𝐰𝐚𝐛𝐥𝐞𝐬 𝐛𝐞𝐜𝐚𝐮𝐬𝐞 𝐨𝐟 𝐧𝐞𝐭 𝐳𝐞𝐫𝐨. 𝐇𝐞 𝐟𝐨𝐫𝐠𝐨𝐭 𝐭𝐨 𝐬𝐚𝐲 𝐭𝐡𝐚𝐭 𝐭𝐡𝐢𝐬 𝐢𝐬 𝐧𝐨𝐰 𝐫𝐮𝐧𝐧𝐢𝐧𝐠 𝐚𝐭 𝐚𝐧 𝐚𝐧𝐧𝐮𝐚𝐥𝐢𝐬𝐞𝐝 𝐜𝐨𝐬𝐭 𝐨𝐟 𝐨𝐯𝐞𝐫 £𝟓 𝐛𝐢𝐥𝐥𝐢𝐨𝐧 𝐚 𝐲𝐞𝐚𝐫. 𝐇𝐞 𝐟𝐨𝐫𝐠𝐨𝐭 𝐭𝐨 𝐬𝐚𝐲 𝐭𝐡𝐚𝐭 𝐭𝐡𝐚𝐭 𝐢𝐬 𝐚𝐧 𝐚𝐝𝐝𝐢𝐭𝐢𝐨𝐧𝐚𝐥 𝐛𝐢𝐥𝐥 𝐨𝐟 𝐨𝐯𝐞𝐫 £𝟐𝟎𝟎 𝐩𝐞𝐫 𝐡𝐨𝐮𝐬𝐞𝐡𝐨𝐥𝐝. 𝐇𝐞 𝐟𝐨𝐫𝐠𝐨𝐭 𝐭𝐨 𝐬𝐚𝐲 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞 𝐭𝐚𝐱𝐩𝐚𝐲𝐞𝐫 𝐢𝐬 𝐧𝐨𝐰 𝐡𝐚𝐯𝐢𝐧𝐠 𝐭𝐨 𝐥𝐞𝐧𝐝 £𝟏 𝐛𝐢𝐥𝐥𝐢𝐨𝐧 𝐭𝐨 𝐍𝐚𝐭𝐢𝐨𝐧𝐚𝐥 𝐆𝐫𝐢𝐝 𝐭𝐨 𝐢𝐧𝐯𝐞𝐬𝐭 𝐢𝐧 𝐭𝐡𝐞 𝐠𝐫𝐢𝐝. 𝐇𝐞 𝐟𝐨𝐫𝐠𝐨𝐭 𝐭𝐨 𝐬𝐚𝐲 𝐭𝐡𝐚𝐭 𝐭𝐡𝐚𝐭 𝐢𝐬 𝐚𝐥𝐥 𝐠𝐨𝐢𝐧𝐠 𝐭𝐨 𝐚𝐝𝐝 𝐭𝐨 𝐨𝐮𝐫 𝐛𝐢𝐥𝐥𝐬. 𝐖𝐢𝐥𝐥 𝐡𝐞 𝐜𝐨𝐫𝐫𝐞𝐜𝐭 𝐭𝐡𝐞 𝐫𝐞𝐜𝐨𝐫𝐝?'\nShanks rattled on once again about grid limitations as well as being sarcastic about RT's use of X which is a definite case of pot and kettle.\n𝐒𝐮𝐬𝐚𝐧 𝐌𝐮𝐫𝐫𝐚𝐲 LD, said:  𝐖𝐢𝐥𝐥 𝐡𝐞 𝐭𝐞𝐥𝐥 𝐦𝐞 𝐡𝐨𝐰 𝐦𝐚𝐧𝐲 𝐚𝐜𝐤𝐧𝐨𝐰𝐥𝐞𝐝𝐠𝐞𝐝 𝐞𝐫𝐫𝐨𝐫𝐬 𝐢𝐧 𝐍𝐄𝐒𝐎 𝐜𝐨𝐧𝐧𝐞𝐜𝐭𝐢𝐨𝐧 𝐨𝐟𝐟𝐞𝐫𝐬 𝐚𝐫𝐞 𝐬𝐭𝐢𝐥𝐥 𝐮𝐧𝐜𝐨𝐫𝐫𝐞𝐜𝐭𝐞𝐝? 𝐅𝐨𝐫 𝐡𝐨𝐰 𝐥𝐨𝐧𝐠 𝐡𝐚𝐯𝐞 𝐭𝐡𝐞𝐲 𝐛𝐞𝐞𝐧 𝐨𝐮𝐭𝐬𝐭𝐚𝐧𝐝𝐢𝐧𝐠?\nShanks said he did not have the figures, but would write to her.  On grid connections, they had inherited a queue of 700GW; they'd removed 300GW, but had more to remove.  \n𝐉𝐢𝐦 𝐒𝐡𝐚𝐧𝐧𝐨𝐧, DUP,  said that NI had the highest electricity prices in the UK, and he wanted assurance that Northern Irish families would not be left picking up the tab.\nShanks' response:\n𝐓𝐡𝐞 𝐡𝐨𝐧. 𝐆𝐞𝐧𝐭𝐥𝐞𝐦𝐚𝐧 𝐤𝐧𝐨𝐰𝐬 𝐭𝐡𝐚𝐭 𝐦𝐲 𝐨𝐩𝐞𝐧𝐢𝐧𝐠 𝐫𝐞𝐦𝐚𝐫𝐤 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐭𝐨 𝐬𝐚𝐲 𝐭𝐡𝐚𝐭 𝐈 𝐚𝐦 𝐫𝐞𝐬𝐩𝐨𝐧𝐬𝐢𝐛𝐥𝐞 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐆𝐫𝐞𝐚𝐭 𝐁𝐫𝐢𝐭𝐚𝐢𝐧 𝐠𝐫𝐢𝐝, 𝐛𝐮𝐭 𝐈 𝐰𝐨𝐮𝐥𝐝 𝐣𝐮𝐬𝐭 𝐦𝐚𝐤𝐞 𝐭𝐡𝐞 𝐩𝐨𝐢𝐧𝐭 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞 𝐜𝐨𝐬𝐭 𝐨𝐟 𝐢𝐧𝐯𝐞𝐬𝐭𝐢𝐧𝐠 𝐢𝐧 𝐭𝐡𝐞 𝐠𝐫𝐢𝐝 𝐚𝐧𝐝 𝐢𝐧 𝐦𝐞𝐜𝐡𝐚𝐧𝐢𝐬𝐦𝐬 𝐭𝐨 𝐦𝐚𝐤𝐞 𝐬𝐮𝐫𝐞 𝐰𝐞 𝐡𝐚𝐯𝐞 𝐬𝐮𝐟𝐟𝐢𝐜𝐢𝐞𝐧𝐭 𝐢𝐧𝐞𝐫𝐭𝐢𝐚 𝐢𝐧 𝐭𝐡𝐞 𝐠𝐫𝐢𝐝 𝐚𝐫𝐞 𝐟𝐚𝐫 𝐥𝐞𝐬𝐬 𝐭𝐡𝐚𝐧 𝐭𝐡𝐞 𝐜𝐨𝐬𝐭 𝐨𝐟 𝐰𝐡𝐨𝐥𝐞𝐬𝐚𝐥𝐞 𝐠𝐚𝐬. 𝐘𝐞𝐬, 𝐰𝐞 𝐚𝐫𝐞 𝐢𝐧𝐯𝐞𝐬𝐭𝐢𝐧𝐠—𝐈 𝐦𝐚𝐤𝐞 𝐧𝐨 𝐛𝐨𝐧𝐞𝐬 𝐚𝐛𝐨𝐮𝐭 𝐭𝐡𝐚𝐭; 𝐰𝐞 𝐡𝐚𝐯𝐞 𝐭𝐨 𝐢𝐧𝐯𝐞𝐬𝐭 𝐢𝐧 𝐭𝐡𝐞 𝐬𝐲𝐬𝐭𝐞𝐦, 𝐚𝐬 𝐭𝐡𝐚𝐭 𝐦𝐞𝐚𝐧𝐬 𝐭𝐡𝐚𝐭 𝐰𝐞 𝐜𝐚𝐧 𝐭𝐫𝐚𝐧𝐬𝐦𝐢𝐭 𝐜𝐥𝐞𝐚𝐧, 𝐡𝐨𝐦𝐞-𝐠𝐫𝐨𝐰𝐧 𝐩𝐨𝐰𝐞𝐫, 𝐛𝐨𝐭𝐡 𝐧𝐮𝐜𝐥𝐞𝐚𝐫 𝐚𝐧𝐝 𝐫𝐞𝐧𝐞𝐰𝐚𝐛𝐥𝐞𝐬, 𝐭𝐨 𝐰𝐡𝐞𝐫𝐞 𝐢𝐭 𝐢𝐬 𝐧𝐞𝐞𝐝𝐞𝐝. 𝐓𝐡𝐚𝐭 𝐰𝐢𝐥𝐥 𝐛𝐫𝐢𝐧𝐠 𝐝𝐨𝐰𝐧 𝐜𝐨𝐬𝐭𝐬. 𝐈𝐟 𝐰𝐞 𝐛𝐮𝐢𝐥𝐝 𝐠𝐫𝐢𝐝 𝐞𝐱𝐭𝐞𝐧𝐬𝐢𝐨𝐧𝐬, 𝐭𝐡𝐞𝐫𝐞 𝐢𝐬 𝐚𝐧 𝐮𝐩-𝐟𝐫𝐨𝐧𝐭 𝐢𝐧𝐯𝐞𝐬𝐭𝐦𝐞𝐧𝐭 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞𝐧 𝐫𝐞𝐝𝐮𝐜𝐞𝐬 𝐭𝐡𝐞 𝐰𝐡𝐨𝐥𝐞𝐬𝐚𝐥𝐞 𝐜𝐨𝐬𝐭 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐜𝐨𝐧𝐬𝐭𝐫𝐚𝐢𝐧𝐭 𝐜𝐨𝐬𝐭 𝐭𝐨 𝐜𝐨𝐧𝐬𝐮𝐦𝐞𝐫𝐬, 𝐬𝐨 𝐨𝐯𝐞𝐫𝐚𝐥𝐥 𝐰𝐞 𝐰𝐢𝐥𝐥 𝐛𝐫𝐢𝐧𝐠 𝐝𝐨𝐰𝐧 𝐜𝐨𝐬𝐭𝐬. 𝐈 𝐫𝐞𝐜𝐨𝐠𝐧𝐢𝐬𝐞 𝐭𝐡𝐚𝐭 𝐭𝐡𝐚𝐭 𝐝𝐨𝐞𝐬 𝐧𝐨𝐭 𝐝𝐢𝐫𝐞𝐜𝐭𝐥𝐲 𝐚𝐟𝐟𝐞𝐜𝐭 𝐭𝐡𝐞 𝐡𝐨𝐧. 𝐆𝐞𝐧𝐭𝐥𝐞𝐦𝐚𝐧 𝐚𝐧𝐝 𝐡𝐢𝐬 𝐜𝐨𝐧𝐬𝐭𝐢𝐭𝐮𝐞𝐧𝐭𝐬 𝐢𝐧 𝐍𝐨𝐫𝐭𝐡𝐞𝐫𝐧 𝐈𝐫𝐞𝐥𝐚𝐧𝐝, 𝐛𝐮𝐭 𝐭𝐡𝐚𝐭 𝐢𝐬 𝐰𝐡𝐚𝐭 𝐰𝐞 𝐚𝐫𝐞 𝐭𝐫𝐲𝐢𝐧𝐠 𝐭𝐨 𝐝𝐨 𝐢𝐧 𝐆𝐁.",
+      "contentFingerprint": "17da4b6feccab0d32374f165adeaabbd7dc4dfc1a3852b25a986fb239239d598",
       "photos": [
-        "media/facebook/29346896041630474/photo_1.png"
+        "media/facebook/1596426749181286/photo_1.png"
       ],
-      "mediaCount": 1
+      "mediaCount": 1,
+      "categories": [
+        "OHL (Pylons)"
+      ]
     },
     {
-      "id": "3668358476645288",
-      "date": "2026-11-29",
+      "id": "122141934273244466",
+      "date": "2026-12-04",
+      "title": "Our Power",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Our Power",
+        "label": "Facebook · Our Power",
+        "url": "https://www.facebook.com/ourpower.scot/posts/122141934273244466"
+      },
+      "thin": false,
+      "bodyText": "Plans to build 140 data centres, many of which would be built here in Scotland are predicted to use 153 terawatt hours of electricity every year if developers realise all announced plans.\nThat's equivalent to 51% of the UK’s total electricity usage in 2025.\nWhy are tech bros so interested in putting their data centres here? It's because we have an renewable energy. But, shouldn't that energy be benefitting us? \nThat's why we need to go beyond data centres as a singular issue and get to the root of the problem: a for-profit energy system. Our renewables should be building up our national wealth, not giving tech bros a blank check on energy use. \nWhat do you think? Should our energy be used to power more data centres? Or do we deserve real public ownership and control?",
+      "contentFingerprint": "1a073cd05baf2848649df9c23907184316c02ef0ad63c9bb64e16b1d46c46388",
+      "photos": [
+        "media/facebook/122141934273244466/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "categories": [
+        "Data Centre"
+      ]
+    },
+    {
+      "id": "3675106835970452",
+      "date": "2026-12-04",
       "title": "Help Save Mochrum Fell",
       "provenance": {
         "title": {
@@ -503,30 +235,71 @@
         "type": "facebook_group",
         "name": "Help Save Mochrum Fell",
         "label": "Facebook · Help Save Mochrum Fell",
-        "url": "https://www.facebook.com/groups/1730785547069267/posts/3668358476645288/"
+        "url": "https://www.facebook.com/groups/1730785547069267/posts/3675106835970452/"
       },
       "thin": false,
-      "bodyText": "https://watt-logic.com/.../the-phantom-of-the-neso-soap.../\nWATT-LOGIC.COM The Phantom of the NESO Soap Opera – has NESO lost control of the grid? - Watt-Logic",
-      "contentFingerprint": "69408cc917d32dca6b97145456f4b7ea6d10b3ca53337e7ef80ba946bf235054",
+      "bodyText": "https://watt-logic.com/.../fintan-slye-has-resigned-as.../\nWATT-LOGIC.COM Fintan Slye has resigned as CEO but he didn't make the mess at NESO by himself - Watt-Logic",
+      "contentFingerprint": "a1e5c3b24881a8123425f9579e4886e635c0416236a6606594f4ccb9a4da0f4a",
       "photos": [
-        "media/facebook/3668358476645288/photo_1.png"
+        "media/facebook/3675106835970452/photo_1.png"
       ],
       "mediaCount": 1,
       "links": [
         {
-          "text": "https://watt-logic.com/.../the-phantom-of-the-neso-soap.../",
-          "url": "https://watt-logic.com/2026/11/29/the-phantom-of-the-neso-soap-opera-has-neso-lost-control-of-the-grid/"
+          "text": "https://watt-logic.com/.../fintan-slye-has-resigned-as.../",
+          "url": "https://watt-logic.com/2026/12/04/fintan-slye-has-resigned-as-ceo-but-he-didnt-make-the-mess-at-neso-by-himself/"
         },
         {
-          "text": "WATT-LOGIC.COM The Phantom of the NESO Soap Opera – has NESO lost control of the grid? - Watt-Logic",
-          "url": "https://watt-logic.com/2026/11/29/the-phantom-of-the-neso-soap-opera-has-neso-lost-control-of-the-grid/"
+          "text": "WATT-LOGIC.COM Fintan Slye has resigned as CEO but he didn't make the mess at NESO by himself - Watt-Logic",
+          "url": "https://watt-logic.com/2026/12/04/fintan-slye-has-resigned-as-ceo-but-he-didnt-make-the-mess-at-neso-by-himself/"
         }
       ]
     },
     {
-      "id": "29565296629754003",
-      "date": "2026-11-29",
-      "title": "Sunnica Community Action Group",
+      "id": "1088279814236816",
+      "date": "2026-12-04",
+      "title": "NO to East Havering Data Centre in Upminster (Residents Group)",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "NO to East Havering Data Centre in Upminster (Residents Group)",
+        "label": "Facebook · NO to East Havering Data Centre in Upminster (Residents Group)",
+        "url": "https://www.facebook.com/groups/366637746401030/posts/1088279814236816/"
+      },
+      "thin": false,
+      "bodyText": "THEGUARDIAN.COM Thirst for power: rush to build 140 UK datacentres could blow up net zero goals",
+      "contentFingerprint": "72b627cc2fdaf8c5aea69a9e7239e90ed7783733fc60e17f87be323596d77426",
+      "photos": [
+        "media/facebook/1088279814236816/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "THEGUARDIAN.COM Thirst for power: rush to build 140 UK datacentres could blow up net zero goals",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/04/rush-build-140-uk-datacentres-derail-net-zero-goals"
+        }
+      ],
+      "categories": [
+        "Data Centre"
+      ]
+    },
+    {
+      "id": "1161299816299799",
+      "date": "2026-12-04",
+      "title": "Communities B4 Power Companies",
       "provenance": {
         "title": {
           "method": "neutral"
@@ -540,27 +313,27 @@
       },
       "source": {
         "type": "facebook_group",
-        "name": "Sunnica Community Action Group",
-        "label": "Facebook · Sunnica Community Action Group",
-        "url": "https://www.facebook.com/groups/saynotosunnica/posts/29565296629754003/"
+        "name": "Communities B4 Power Companies",
+        "label": "Facebook · Communities B4 Power Companies",
+        "url": "https://www.facebook.com/groups/221782186918238/posts/1161299816299799/"
       },
       "thin": false,
-      "bodyText": "Sunnica mentioned in this FT article. The potential risks posed by this Sunnica scheme so close to these airbases needs urgent review. MOD doesn't appear to have done a thorough assessment.\nFT.COM US military repelled drones at RAF base",
-      "contentFingerprint": "2350ad5e2db38eafb9121c53f18edfe43672d4047dea7cd02ba055703d09e39a",
+      "bodyText": "The hidden costs of wind and solar….\nIn this episode of Climate Debrief, Angela Wheeler interviews Francis Menton about the challenges and costs of transitioning to a wind- and solar-powered electrical grid. They examine the limitations of intermittent energy, the enormous storage capacity required to maintain a reliable electricity supply, and the hidden costs often excluded from claims that renewable energy is cheap.\nYOUTUBE.COM The Hidden Costs of Wind and Solar with Francis Menton Part 1 | Climate Debrief",
+      "contentFingerprint": "b6a7d556251bc24a86bb48afa2f69efda383b8943b96d7842b39a52fc32713e8",
       "photos": [
-        "media/facebook/29565296629754003/photo_1.png"
+        "media/facebook/1161299816299799/photo_1.png"
       ],
       "mediaCount": 1,
       "links": [
         {
-          "text": "FT.COM US military repelled drones at RAF base",
-          "url": "https://www.ft.com/content/57795d58-2b9e-45cb-81e3-6c63aee434a4?syn-25a6b1a6=1"
+          "text": "YOUTUBE.COM The Hidden Costs of Wind and Solar with Francis Menton Part 1 | Climate Debrief",
+          "url": "https://youtu.be/gZktrdJ7B_8?is=ph5nimhmddJ3YyLG"
         }
       ]
     },
     {
-      "id": "30352749650994041",
-      "date": "2026-11-29",
+      "id": "30409715185297487",
+      "date": "2026-12-04",
       "title": "Scotland Against Spin",
       "provenance": {
         "title": {
@@ -580,105 +353,75 @@
         "type": "facebook_group",
         "name": "Scotland Against Spin",
         "label": "Facebook · Scotland Against Spin",
-        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30352749650994041/"
+        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30409715185297487/"
       },
       "thin": false,
-      "bodyText": "Questions about this article.\n\n1. Can anyone estimate how much of the £4.5 billion in legacy renewables subsidy will go to onshore windfarms in Scotland next year?\nRenewable energy projects built between 2003 and 2014 are expected to claim £4.5bn in subsidies over the next financial year, on top of £4.2bn in wholesale market revenue.\n\n2. How is it okay for Labour chancellor John Healey to tax ROCs out of existence, but not for another party?\nThe new private law contracts could also offer a degree of legal protection against the political risk that any potential future net zero sceptic government could dismantle renewable energy support through the government’s RO scheme, a threat signalled by the rightwing populist Reform UK party.\n\nIs this woman correct or are the ROCs and FiTs more expensive than gas powered electricity?\nTara Singh, the chief executive of RenewableUK, said the renewable energy projects were still helping to keep a lid on bills by “pushing expensive gas off the system”.\nhttps://www.theguardian.com/.../great-britain-renewable...\nTHEGUARDIAN.COM Great Britain’s oldest renewables projects could rake in nearly £9bn next year",
-      "contentFingerprint": "f8e58d566d49e867a6fb31c47cae78b472cd6f0ae17353b59694a6fa5c8411fb",
+      "bodyText": "Ofgem’s go-ahead doesn’t bypass the Scottish Government’s planning system.\nBritain’s energy watchdog has given the green light to 16 “super battery” electricity storage projects across the UK to help support millions of homes when renewable generation is low and deliver possible savings of over £10 billion to consumers.\nThe 16 projects approved by Ofgem are as follows:\n– Loch Kemp Storage, Scotland\n– Coire Glas, Scotland\n– TeesCAES, Teesside, North East England\n– Earba PSH, Scotland\n– Field Netherton, Northern Scotland\n– Field New Deer, Aberdeenshire, Scotland\n– Field Rigifa, Scotland\n– Field Fyrish, Scotland\n– Field Long Stratton, East Anglia\n– East Claydon Storage, Buckinghamshire\n– Ocker Hill BESS, West Midlands\n– Sundon Storage, Bedfordshire\n– Drakelow (Innova), South Derbyshire\n– Frontier Legacy, Wales\n– Springwell, Lincolnshire\n– Thornton BESS 2, East Riding of Yorkshire\nhttps://www.itv.com/news/2026-12-04/uks-first-super-battery-renewable-energy-storage-projects-given-go-ahead",
+      "contentFingerprint": "d93e7a095961951eab7a4b46319447ee5c783669cd2eef8d62e85dfea5659cf4",
       "photos": [
-        "media/facebook/30352749650994041/photo_1.png"
+        "media/facebook/30409715185297487/photo_1.png"
       ],
       "mediaCount": 1,
       "links": [
         {
-          "text": "https://www.theguardian.com/.../great-britain-renewable...",
-          "url": "https://www.theguardian.com/business/2026/nov/16/great-britain-renewable-energy-subsidies-wind-solar?CMP=Share_iOSApp_Other"
+          "text": "https://www.itv.com/news/2026-12-04/uks-first-super-battery-renewable-energy-storage-projects-given-go-ahead",
+          "url": "https://www.itv.com/news/2026-12-04/uks-first-super-battery-renewable-energy-storage-projects-given-go-ahead"
+        }
+      ],
+      "categories": [
+        "BESS"
+      ]
+    },
+    {
+      "id": "1878344513205795",
+      "date": "2026-12-04",
+      "title": "Essex Suffolk Norfolk Pylons",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Essex Suffolk Norfolk Pylons",
+        "label": "Facebook · Essex Suffolk Norfolk Pylons",
+        "url": "https://www.facebook.com/groups/pylonseastanglia/posts/1878344513205795/"
+      },
+      "thin": false,
+      "bodyText": "Have you shared this petition everywhere? We're handing it in after Christmas.\nIt's not just the pylons you need to be concerned about. It's the data centres, rural solar farms and battery parks that will come with the pylons.\nhttps://you.38degrees.org.uk/.../say-no-to-180km-of-essex...\nYOU.38DEGREES.ORG.UK SAY NO TO 180km of Essex Suffolk Norfolk pylons - and build a strategic offshore grid instead",
+      "contentFingerprint": "0070919abecf9432f9a2e918d9343631b367618fb1a002bc647f724765359f8c",
+      "photos": [
+        "media/facebook/1878344513205795/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "https://you.38degrees.org.uk/.../say-no-to-180km-of-essex...",
+          "url": "https://you.38degrees.org.uk/petitions/say-no-to-180km-of-essex-suffolk-norfolk-pylons-and-build-a-strategic-offshore-grid"
         },
         {
-          "text": "THEGUARDIAN.COM Great Britain’s oldest renewables projects could rake in nearly £9bn next year",
-          "url": "https://www.theguardian.com/business/2026/nov/16/great-britain-renewable-energy-subsidies-wind-solar?CMP=Share_iOSApp_Other"
+          "text": "YOU.38DEGREES.ORG.UK SAY NO TO 180km of Essex Suffolk Norfolk pylons - and build a strategic offshore grid instead",
+          "url": "https://you.38degrees.org.uk/petitions/say-no-to-180km-of-essex-suffolk-norfolk-pylons-and-build-a-strategic-offshore-grid"
         }
       ],
-      "categories": [
-        "Onshore Wind"
-      ]
-    },
-    {
-      "id": "1156603366769444",
-      "date": "2026-11-29",
-      "title": "Communities B4 Power Companies",
-      "provenance": {
-        "title": {
-          "method": "neutral"
-        },
-        "bodyText": {
-          "method": "content_before_first_comment"
-        },
-        "photos": {
-          "method": "screenshot"
-        },
-        "categories": {
-          "method": "keyword"
-        }
-      },
-      "source": {
-        "type": "facebook_group",
-        "name": "Communities B4 Power Companies",
-        "label": "Facebook · Communities B4 Power Companies",
-        "url": "https://www.facebook.com/groups/221782186918238/posts/1156603366769444/"
-      },
-      "thin": false,
-      "bodyText": "It really is that easy. And it starts with you.\nIf you don't want all this JUNK covering our land, whether that be data centres or the wind and solar farms they plan to use to power the data centres, then....\nKill your kids' school gifted Chromebooks and get out the pencil and paper. Tell the teachers 'enough is enough'.\nVisit the library with your kids and kill the online reading.\nVisit a bookshop, or even buy from a charity shop for a few quid. Reintroduce a generation to the LOVE of reading!\nTake the kids to a museum. Take yourself to a museum. Read a placard and absorb new information which people spent years compiling to keep future generations informed and educated.\nGet your granny off her iPhone and talk to her. She will have amazing stories about bygone days.\nGo watch a live performance and keep the arts going.\nUse less energy by doing all of these things. That is actually how we save the planet.",
-      "contentFingerprint": "61e7db9e79fd6634d326cc21a9ffcce22a055fc8738d16e6ab411c77d3b635e1",
-      "photos": [
-        "media/facebook/1156603366769444/photo_1.png"
-      ],
-      "mediaCount": 1,
       "categories": [
         "Data Centre",
+        "OHL (Pylons)",
         "Solar"
       ]
     },
     {
-      "id": "1156590376770743",
-      "date": "2026-11-29",
-      "title": "Communities B4 Power Companies",
-      "provenance": {
-        "title": {
-          "method": "neutral"
-        },
-        "bodyText": {
-          "method": "content_before_first_comment"
-        },
-        "photos": {
-          "method": "screenshot"
-        },
-        "categories": {
-          "method": "keyword"
-        }
-      },
-      "source": {
-        "type": "facebook_group",
-        "name": "Communities B4 Power Companies",
-        "label": "Facebook · Communities B4 Power Companies",
-        "url": "https://www.facebook.com/groups/221782186918238/posts/1156590376770743/"
-      },
-      "thin": false,
-      "bodyText": "Welcome to the world that BIG energy, BIG data, BIG tech, and Western governments envisage for you. Musk plans on putting a million satellites into the sky, turning even rural 'dark skies' into an urban skyscape. Wind farms, data centres, solar farms, - all of these desires - and designs - are not to give you 'energy security' or to make the planet cleaner and greener. They are to make the top tier trillions of $$$ and give our ever supporting, loved-up politicians a few jammy benefits (perhaps a new camper van or access to a Caribbean island). All this JUNK is for surveillance and control, not so you can use your laptop to scroll a bit or do your online banking. It is to merge everything you do into one easy to digest bundle for BIG tech and BIG government so to watch your behaviour, control you, and limit your freedoms when you dissent (ask China - it is working great there). Go read 1984. What was going on in Orwell's mind in 1948 was so simplistic compared to what is going on now.\nBut the reason for this obvious post? Because I still cannot believe all of the environmental groups, such as Greenpeace UK, Friends of the Earth, the Green Party, RSPB, Shelter, Nature Scot, etc., didn't see this coming! We mere mortals did! We said it from the start at CB4PC, and we'll say it again, all this JUNK is not to stop greenhouse gases or Co2 or fossil fuel burning (data centres will cancel out everything renewable energy is meant to do, but also consume vast quantity of water whilst polluting rivers and lakes); it will not create energy security (it's a lot easier to hack the internet than it is to send over a missile to knock out a power station), and it is clearly not saving us any money - certainly not wiping off the £300 per year Labour promised RELENTLESSLY in their manifesto. And don't even get me going on where everything is manufactured (China), much of it controlled from (China), and all that Co2 the West is simply exporting (to China). It is just about money, GDP, and power. YUCK!\nWill these NGOs, Quangos, and utterly STOOPID politicians wake up before it is too late? Or will they carry on getting angry about one massive junk problem but continue to believe there is zero connection between it all? Can they all still be so swooned by the lies? Can't they see how they have been cheated?",
-      "contentFingerprint": "f2aa793821ac51149a62b0f4bff9ee1d27a46288b2302af4a4ac8ba5f2d9fb9c",
-      "photos": [
-        "media/facebook/1156590376770743/photo_1.png"
-      ],
-      "mediaCount": 1,
-      "categories": [
-        "Data Centre",
-        "Onshore Wind",
-        "Solar"
-      ]
-    },
-    {
-      "id": "1590911709732790",
-      "date": "2026-11-29",
+      "id": "1596241315866496",
+      "date": "2026-12-04",
       "title": "Wind Energy's Absurd",
       "provenance": {
         "title": {
@@ -698,19 +441,334 @@
         "type": "facebook_group",
         "name": "Wind Energy's Absurd",
         "label": "Facebook · Wind Energy's Absurd",
-        "url": "https://www.facebook.com/WindEnergysAbsurd/posts/1590911709732790"
+        "url": "https://www.facebook.com/WindEnergysAbsurd/posts/1596241315866496"
       },
       "thin": false,
-      "bodyText": "We've finally managed to watch all of the first of the Spittal-Beauly OHL Public Local Inquiry sessions - 𝐋𝐚𝐧𝐝𝐬𝐜𝐚𝐩𝐞 𝐚𝐧𝐝 𝐕𝐢𝐬𝐮𝐚𝐥.\nBecause the first of the Community Sessions is tomorrow (30th), we will not have time to go to the Cultural Heritage sessions, but will come back to those when the community sessions have all been summarised.\nThis is a long summary - it was a long session - and we want to have verbatim some of what was said.\n**\nThe Reporters are 𝐊𝐞𝐢𝐭𝐡 𝐁𝐫𝐚𝐲 𝐚𝐧𝐝 𝐋𝐨𝐫𝐧𝐚 𝐌𝐜𝐂𝐚𝐥𝐥𝐮𝐦; this session had Keith Bray as the lead.\n𝐅𝐨𝐫 𝐒𝐒𝐄𝐍:  𝐌𝐚𝐫𝐜𝐮𝐬 𝐌𝐜𝐤𝐚𝐲, 𝐊𝐂, 𝐰𝐢𝐭𝐡 𝐉𝐚𝐦𝐞𝐬 𝐖𝐞𝐥𝐜𝐡 𝐟𝐫𝐨𝐦 𝐒𝐋𝐑 𝐂𝐨𝐧𝐬𝐮𝐥𝐭𝐢𝐧𝐠 𝐚𝐧𝐝 𝐯𝐚𝐫𝐢𝐨𝐮𝐬 𝐒𝐒𝐄𝐍 𝐩𝐞𝐫𝐬𝐨𝐧𝐧𝐞𝐥.\n𝐉𝐚𝐦𝐞𝐬 𝐅𝐢𝐧𝐝𝐥𝐚𝐲 𝐊𝐂 𝐢𝐧𝐬𝐭𝐫𝐮𝐜𝐭𝐞𝐝 𝐛𝐲 𝐃𝐖𝐅 𝐰𝐢𝐭𝐡 𝐃𝐫 𝐆𝐮𝐲 𝐖𝐢𝐦𝐛𝐞𝐥𝐥 (𝐈𝐫𝐨𝐧𝐬𝐢𝐝𝐞 𝐅𝐚𝐫𝐫𝐚𝐫) 𝐨𝐧 𝐥𝐚𝐧𝐝𝐬𝐜𝐚𝐩𝐞 𝐚𝐧𝐝 𝐩𝐥𝐚𝐧𝐧𝐢𝐧𝐠 𝐞𝐯𝐢𝐝𝐞𝐧𝐜𝐞; 𝐉𝐞𝐧𝐧𝐢𝐟𝐞𝐫 𝐌𝐚𝐢𝐫, 𝐓𝐇𝐂 𝐚𝐧𝐝 𝐑𝐨𝐡𝐚𝐧 𝐒𝐢𝐧𝐡𝐚, 𝐓𝐇𝐂.\n𝐃𝐢𝐚𝐧𝐚 𝐑𝐨𝐲𝐜𝐞 𝐟𝐨𝐫 𝐭𝐡𝐞 𝟕 𝐂𝐂𝐬 𝐠𝐫𝐨𝐮𝐩 𝐚𝐧𝐝 𝐥𝐨𝐜𝐚𝐥 𝐫𝐞𝐬𝐢𝐝𝐞𝐧𝐭𝐬  𝐚𝐧𝐝 𝐉𝐨𝐡𝐧 𝐖𝐡𝐢𝐭𝐟𝐢𝐞𝐥𝐝 (𝟕 𝐂𝐂𝐬 𝐠𝐫𝐨𝐮𝐩).\n𝐂𝐚𝐫𝐨𝐥 𝐀𝐥𝐝𝐫𝐞𝐝 - 𝐓𝐢𝐦𝐞𝐬𝐩𝐚𝐧 𝐇𝐞𝐫𝐢𝐭𝐚𝐠𝐞 𝐆𝐫𝐨𝐮𝐩\n𝐉𝐚𝐜𝐪𝐮𝐢𝐞 𝐀𝐢𝐤𝐞𝐧 - 𝐓𝐢𝐦𝐞𝐬𝐩𝐚𝐧 𝐌𝐮𝐬𝐞𝐮𝐦 & 𝐂𝐨𝐧𝐭𝐞𝐦𝐩𝐨𝐫𝐚𝐫𝐲 𝐀𝐫𝐭 𝐆𝐚𝐥𝐥𝐞𝐫𝐲, 𝐇𝐞𝐥𝐦𝐬𝐝𝐚𝐥𝐞\nSome people who had submitted were unable or didn't propose to attend.  KB said that there was no facility for a hybrid meeting.\n**\nKB said that the first focus would be on routing. SSEN had prepared a document '𝑆𝑢𝑚𝑚𝑎𝑟𝑦 𝑜𝑓 𝐷𝑒𝑠𝑖𝑔𝑛 𝐷𝑒𝑣𝑒𝑙𝑜𝑝𝑚𝑒𝑛𝑡 𝑑𝑒𝑐𝑖𝑠𝑖𝑜𝑛𝑠 𝑟𝑒𝑠𝑢𝑙𝑡𝑖𝑛𝑔 𝑓𝑟𝑜𝑚 𝑠𝑡𝑎𝑡𝑢𝑡𝑜𝑟𝑦 𝑐𝑜𝑛𝑠𝑢𝑙𝑡𝑒𝑒 𝑓𝑒𝑒𝑑𝑏𝑎𝑐𝑘 𝑑𝑢𝑟𝑖𝑛𝑔 𝑡ℎ𝑒 𝑟𝑜𝑢𝑡𝑒 𝑎𝑛𝑑 𝑎𝑙𝑖𝑔𝑛𝑚𝑒𝑛𝑡 𝑠𝑡𝑎𝑔𝑒'.\nMM said that it was usual for the applicant and the Council to try to come to agreement on some points; they had done so overnight and agreement on those issues had been handed over that morning.\nMM said that THC have not objected on the basis of there being a better alternative and there is no evidence to support that there is an alternative.  He noted that Dr W makes reference to potential solutions.\nKB asked, from THC's point of view, how are Ministers to consider the suggestions in their hearing statement.  Can Ministers look at alternative routing?  JF said that routing decisions are a combination of a number of factors, not just L & V and Dr W makes that clear.  Another reason would be impact on scheduled monuments.\nDR said that the current scheme should be refused and SSEN should reapply.  She said that NatureScot were quite clear in 2023 about their routing concerns and that there is nothing in SSEN's document, produced late after the hearing statements had been submitted, which joins the dots.\nJA said that Timespan had suggested alternative routing at the beginning and have maintained that throughout.\nKB asked about Special Landscape Areas (SLAs).\nDR said that she didn't think SSEN ever really understood the SLAs.  SLAs have a link with their communities and pride of place and this SLA has an extraordinary history.  SSEN understood none of that and so they failed to consult the community.\nJA said that they would all have appreciated much more communication about the SLAs and time to asses the impact on them.  SSEN sees it as a particular designation, but communities see it as a living landscape.  There are other designations within them - protecting archaeology, for example.\nKB wanted to clarify that nine viewpoints in the EIAR had been corrected.  That was confirmed.\nHe said that the assessment provided of the Flow Country and Berriedale Coast SLA was produced too late for hearing statements and that would be discussed later.  He asked for the DPEA to receive the nine corrected visualisations.\nJA said that it was a good idea for everyone to see them; she persisted on the basis of what were the errors and what were the reasons for the replacement - for clarity.\nKB said that the key thing is that the Reporters have clarity, but he would ask SSEN if they can quickly explain.\nJW said that in a number of the THC single frame visualisations, it was the scaling applied to the development which was slightly off standard and there had been adjusted.\nKB asked if this was off the back of comment made by other parties;  JW replied that it was.\nKB then said that he wanted clarification on Limits of Deviation (LoDs).\nJW said that the limits were 9 metres for vertical and 100m for horizontal LoDs, with a 45m operational corridor.\nKB persisted in wanting clarification whether in the EIAR, SSEN referred to the 100m (horizontal LoD) or the 45m either side of the line.  He asked if there is a plan through the whole of the proposal which sets out the operational corridor.\nSome discussion took place, with KB trying to ascertain what the facts were, but we are not going to even attempt a summary of the to and fro on this subject.\nThe next item was on the errors and omissions and the corrections made by SSEN.  DR said, when invited to comment, that SSEN should just hold their hands up to a host of errors.  She said that it was just bad work.  On visualisations, new ones had been produced, but late in the day.  \nJA said that there had not been time for the community to have a proper consultation on the new visuals.  CA was in agreement.\nKB said that some of the visualisations appeared to show floating towers and he invited SSEN to comment.  JW said that photomontages begin with a 3D model.  Unlike a turbine which has just one point of contact with the ground, towers have four and it's governed by which leg his the ground first.  CA said that can cause great distortion.\nScreening of woodland was queried; how did the LVIA treat that and does it take it into account.  SSEN's response was no, that it assumed that forestry would be restocked on a regular basis.\nKB wanted clarification and pressed them; he asked JW what was recommended.  JW replied that it is difficult to understand what forestry plans were along the length of the route.\nKB continued to press, on the basis that in the EIA there were some mitigation recommendations but not firm proposals.  JW agreed.\nDr W said that's reasonable with a project of this scale; with some wind farm assessments there are worst case scenarios, but this is a bigger project.\nAfter the lunch break, KB said he had picked up on inconsistencies but they were probably fairly minor and could be dealt with in closing submissions, so that would let the session move on.  (Again, we asked ourselves why only one day had been allocated for such an important topic).\nKB said that one thing which had struck him was the use of 'on balance', used extensively.  He asked if a landscape architect would be balancing matters in the field.\nJW said that the landscape architect would not be balancing from any planning perspective - it's simply weighing up of the different facets feeding into a landscape or visual assessment of a receptor - so that is the facets of value, susceptibility, sensitivity, magnitude, and significance, and so it's weighing those factors to determine whether an effect is significant or not.\nKB said he was just curious at the number of times that 'on balance' was used.  Dr W said he thought that it's a bit of a filler; maybe 'all things considered' would be another version.  KB continued to pursue on the basis of were those references to finely balanced decisions on the significance of effects as Dr W had suggested.  JW said no, it's the balance of factors that feed into the assessment.  CA said that 'on balance' sounds like a softening of the final ratings and that it seems a bit of a subjective decision on how all the factors were actually balanced.\nThe agenda then turned to construction.  JW said that construction leads to a higher magnitude of change than operation.  \nKB said that DR had queried ground reinstatement in her hearing submission.  He asked what was SSEN's view, and asked JW how was it factored into the assessment.\nJW said it isn't, in terms of specific recovery, but from his experience he would say 5-7 years is not unexpected for these types of construction.\nKB said that the EIAR states that reinstatement would occur rapidly following cessation of construction.  He asked on what basis is that assumption made.  JW said that it's an indication of how quickly excavated ground can be made good, and referred to the A9 dualling and how five years on, you can't see the scars of construction, but he doesn't know what informed that quote in the EIA, but he could find that out.\nKB invited DR to comment.  She said that from their local experience, the East coast is getting drier and the re-healing of particularly moorland cover has become much more difficult.  The scars from the upgrading of the 275kV line which came at the back of Gordon Bush (wind farm) are still there and that was done over 15 years ago.  So she would say probably 20 years.  She said that she is a farmer's daughter and so knows how difficult those things are to put back.\nKB asked if that was factored into the assessment.  JW drew his attention to the definitions for construction and operation being in the LVIA, where it stated 10 years.  He offered to read it.  'Where relevant effects are provided for two stages of the proposed development during construction and during operation, it is assumed to be approximately 10 years after completion when landscape habitat reinstatement, restocking of felled forestry and any mitigation planting if proposed has begun to establish and provide screening mitigation.'\nKB invited THC to comment.  Dr W said that effects of construction would take different times to recover according to the types of landscape, but that it could be assessed at intervals, say, first year and 20 years on.\nMM asked if that was discussed in scoping.  KB shot that down by saying that Dr W had expressed his view.\nKB invited JW who said he'd seen assessments cover it both ways so you have start of construction and after ten years.\nJA referred to potential subsidence and especially with freak weather conditions and increased rainfall.  Why was there not a more in depth evaluation of the potential for any discrete events accelerated by climate change?\nKB said that it was a bit broader than they were covering, but JW came in to say that effects of climate change aren't something that would normally be accounted for in a LVIA.\nKB said he was moving on to visuals and the extent to which viewpoints have been used in the SLA assessments; he asked JW if they were beneficial to his final assessments.  JW said yes, they were, and that they had views of the whole OHL, but fieldwork has to be done.  KB asked if the assessment was based on receptors with no deviation from that. KB asked if that is why there are not many references to viewpoints re the SLAs - because it was a receptor-based analysis.  JW replied yes, but he has raised with ERM why they are not given particular attention in the SLA assessments - they focussed it on a special quality-based approach, but he was told they did rely on viewpoints, too, for information, but it's not listed in the LVIA.\nPrompted by MM, JW referred to how crucial fieldwork is and he's been into the SLAs to undertake the assessment, including large parts of the Flow Country.\nDr W said that it was a mild criticism that the SLA assessments made no reference to viewpoints, whereas he thought it might have been useful.\nKB said that an updated cumulative assessment was submitted as part of further written submissions.  There are no significant cumulative issues on landscape and visual.  He said that there have been a lot of representation about cumulative impact with other infrastructure and that it would be useful for JW to explain how cumulative assessment was carried out and whether guidance has been followed in the EAIR and the additional information.\nJW said that with existing infrastructure, wind farms, etc. you are considering baseline conditions so they were taken account of in the LVIA.  They undertook two scenarios - one relating to other parts of the project and took account of substations.\nKB asked if the assessment of the project itself was sensible.  JW said it was; he said the assessment also took into account projects at scoping, in one part.  There are two ways - combined or additional effects and both comply with guidance.  He asked MM if that evidence is what he would prefer Reporters to take into account.  MM said as information and evidence.\nKB asked THC.  Dr W said that in undertaking a cumulative assessment of each section against each other section, when all of the line would be consented or not, has added a layer of complexity and information which doesn't need to be there.  In doing that, nobody would recognise that a cumulative, whereas not assessing the line cumulatively against the existing infrastructure, they've missed out what everybody would understand as a cumulative assessment.\nKB queried this, but Dr W said that NatureScot recommended Baseline 1 - existing and consented schemes and Baseline 2 - proposed schemes.  He went on to elaborate.\nJW said that the development had been assessed against the existing baseline and the baseline included those developments.\nKB went back to LoDs and asked where the vertical LoD came in.  He persisted and wanted them to point out where in the methodology that was.\nMM said that one of the SSEN team would confirm it had been taken into account 'whatever the documentation might say'.\nThe SSEN rep said it was, when they were looking at residential properties.  He said they didn't make an entry in the methodology that they included the vertical LoD but it is there on the wirelines and they had considered it.\nKB said similarly in terms of horizontal LoDs, is that expressed in the methodology that they considered the worst case scenario for residential properties?  JW said it was in the appendix, that 55m was added to the 170m study area to reach a 225m limit.\nKB said yes, but when the assessor was making judgments about reaching the threshold, did they take into account that the tower could move up to 100m?  JW said they assumed it could.  From the entre line, they assumed it could move up to 55m.  So the operational corridor of 45m was assumed to be a parameter, a fixed parameter for the purposes of the assessment. Therefore there was only scope for the line to move 55m before that operational corridor hit the LoD because it couldn't exceed the LoD.  So there was only scope for the line to move 55m as a worst case.\nKB said that he would have preferred to see it in the methodology to say this is what we took into account as a worst-case scenario.  He said he was not clear that it as a worst-case scenario and he was not clear that consent had been ought for an application with an operational corridor.  So perhaps they needed to clarify the role that the operational corridor performs - whether it's set out in the figures or if it's just the LoD that's set out in the figures.  His understanding of the application, as clarified by Mr McKay, is that consent is sought for the LoD.\nMM said that is correct.  The consent relates to the application as described in the early part of the EIAR and that cross refers to certain plans and figures which are in the technical appendices which show the LoD for the towers and access tracks.  He said the point KB is exploring relates to the methodological assumptions what were used for the purpose of the assessment.  He said he had to say that he agreed that it would be better if those assumptions had been made clear in the documentation.  Insofar as that may raise an issue about the significant effects and the reliability of the assessment, then that is clearly an issue, he said, that they would need to revisit at the Conditions hearing session.  He asked if Mr Hamilton (SSEN) who would be taking the lead in relation to that session, should give an overview of SSEN's position in relation to that issue which arises from the methodology.\nKB said it might be useful to explain why the operation corridor will limit movements to 55m, when he didn't think that's expressed anywhere in the EIA, albeit he hadn't read every page of it, but he hadn't been able to focus on the limitation.  He said it states that there is an operational corridor through every part of its journey.\nJW said that if it would help him, the operation corridor is shown on the suite of forestry figures.  KB said that he was completely aware of that, but is talking about residential properties at the moment, so what he was looking for was an explanation of what the operational corridor is throughout the whole length of the line because Mr Welch had said that his understanding is that an operational corridor will be throughout the whole length, and it couldn't move more than 55m from the centre line, so he, KB, just wanted to get to the bottom of what was adopted for the purposes of the assessment.\nMM asked if he could revert to his original suggestion that they hear from Mr Hamilton in relation to the conditions.\nMr Hamilton spoke about draft conditions including change control and embedded mitigation; that an independent Clerk of Works would be appointed and Council approval would be needed.  He pointed to one of the EIAR chapters and said that if there were any changes, they would be brought out during the process.\nKB said yes, they would revisit that in Conditions, but unfortunately that didn't help him today because he would like to understand the basis on which the assessment was made.\nThe discussion carried on further, with KB still trying to get what they had based the assessment on.  Dr W gave his views, and it batted to and fro.  Eventually MM said that he thought it could have been more clearly explained, but it didn't alter the reliability of the assessment.\nJW said it was fair and it must be remembered that the line could move appreciably further away within the LoD.  KB said so for properties that had a greater LoD, where it deviated from the normal, was that taken into account?  He asked were properties visited in the gardens or in the properties and what effort were made to gain access to the properties, because that is not clear in the assessment.\nThe answer, from SSEN, is that they looked at properties from publicly accessible locations - some could be, but others were a challenge.  In some instances they tried to get access but it wasn't available, so they tried to get a decent impression of what the key views were from the property, from key frontages; planning applications were reviewed to establish any new properties and the arrangement of internal and external spaces.\nKB said so they didn't actually go into any of the gardens or curtilage; he asked what guidance pointed towards.\nJW said that where there are difficulties, try to visit the properties.  KB referred to one property, impact on which could be seen only from the rear garden.  He then came back to guidance.  However, JW said it wasn't always possible to gain access, particularly if a project produced tensions and then they had to use best endeavours.\nKB said that he would return to all this in the Conditions hearing, for clarification.\nCA said she had one comment on methodology.  As KB obviously finds it confusing by virtue of his questions, does this compromise the transparency of the community engagement re LoDs?\nKB said that he couldn't really talk about community engagement, but suffice to say there's an awful lot of material for everyone to consider and to go through all the fine detail.  \nKB then referred to 'oblique' view from gardens and wanted clarification as to what that meant.  JW said that it meant not the principal orientation of the property.  KB persisted on the basis that it's a garden and one wouldn't be confined to just the property's orientation.  JW agreed and said that was fair enough but guidance tends to add weight to principal rooms, for example - so was there respite in an alternative direction, for example.\nKB went back to LoDs and asked if it had been taken into account that a tower could move in a linear fashion along the centre line and then become closer or further away from a property.  He said again that was not set out in methodology.\nJW said that LoDs do work linearly, too.  KB said so it could be the case that tower could move closer to a property.\nKB said that micrositing would be left until Conditions but SSEN would need to satisfy him on the 55m question, by the end of Conditions.  He referred to two properties classed as having significant cumulative effects and asked if it would be expected to read across to the RVAA, and also said that he would expect the existing 132 kV line next to one of the properties to be mentioned as part of the baseline amenity; he said that it was not part of the RVAA but the other property was.\nHe moved on to special qualities.  JF said that there were 11 special qualities in three categories.  KB insisted on knowing the special qualities and to what extent they are reviewed in the EIAR.  \nThere was a dispute between JW and Dr W as to whether special qualities as per THC documents had been assessed.  \nKB said that Reporters would need to take it away and look, based on what they'd seen in the field and make of it what they will.\nMM said that one area was worth revisiting - what JW's explanation was about what information was used to carry out the SLA assessment, and the ZTV.  He has that the area of Flow Country covers a massive area.  And there is the smaller Berriedale cost area - two contrasting areas with the grid route running between the to.  He said they are not affected to the degree that the integrity of the SLA is harmed, and proceeded to qualify those statements.\nDr W was invited to comment and did so, putting forward his own perspective on particular areas of special qualities and impacts on the 2nd SLA - Glen Loth.\nKB asked if DR accepted that special qualities are those as in THC's documents.\nShe said yes; she knows the SLA well.  The document needs revision as special qualities are limited.  Previous decisions encapsulate what the SLA is all about.  She said one in the mid-90s laid out the embryonic terms of this present SLA, defined by the then SNH.  \nKB asked DR if she suggested that SSEN had underrepresented or missed receptor group.\nShe said that in one of SSEN's responses they didn't consider certain places as recreation areas because there wasn't a brown tourist sign.  Or no toilets.  Or no car park.  What she said next, we are highlighting it, near enough verbatim.\n𝐓𝐨 𝐮𝐬, 𝐭𝐡𝐚𝐭'𝐬 𝐫𝐢𝐝𝐢𝐜𝐮𝐥𝐨𝐮𝐬.  𝐔𝐩 𝐡𝐞𝐫𝐞, 𝐧𝐨𝐛𝐨𝐝𝐲 𝐝𝐞𝐩𝐞𝐧𝐝𝐬 𝐨𝐧 𝐛𝐫𝐨𝐰𝐧 𝐭𝐨𝐮𝐫𝐢𝐬𝐭 𝐬𝐢𝐠𝐧𝐬.  𝐓𝐡𝐞 𝐨𝐧𝐥𝐲 𝐩𝐞𝐫𝐬𝐨𝐧 𝐭𝐡𝐚𝐭 𝐝𝐨𝐞𝐬 𝐢𝐬 𝐩𝐞𝐫𝐡𝐚𝐩𝐬 𝐚 𝐯𝐢𝐬𝐢𝐭𝐨𝐫 𝐰𝐡𝐨'𝐬 𝐜𝐨𝐦𝐢𝐧𝐠 𝐡𝐞𝐫𝐞 𝐟𝐫𝐨𝐦 𝐟𝐚𝐫 𝐚𝐰𝐚𝐲 𝐚𝐧𝐝 𝐡𝐚𝐬 𝐧𝐞𝐯𝐞𝐫 𝐛𝐞𝐞𝐧 𝐛𝐞𝐟𝐨𝐫𝐞.\n𝐆𝐥𝐞𝐧 𝐋𝐨𝐭𝐡 𝐢𝐬 𝐮𝐬𝐞𝐝 𝐚𝐬 𝐚 𝐤𝐢𝐧𝐝 𝐨𝐟 𝐥𝐮𝐧𝐠 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲.  𝐎𝐥𝐝 𝐫𝐞𝐭𝐢𝐫𝐞𝐝 𝐠𝐚𝐦𝐞𝐤𝐞𝐞𝐩𝐞𝐫𝐬 𝐢𝐧 𝐭𝐡𝐞𝐢𝐫 𝟖𝟎 𝐠𝐨 𝐮𝐩 𝐭𝐡𝐞𝐫𝐞 𝐟𝐨𝐫 𝐚 𝐫𝐮𝐧 𝐨𝐧 𝐚 𝐒𝐮𝐧𝐝𝐚𝐲, 𝐣𝐮𝐬𝐭 𝐭𝐨 𝐟𝐞𝐞𝐥 𝐭𝐡𝐞𝐲'𝐫𝐞 𝐛𝐚𝐜𝐤 𝐨𝐮𝐭; 𝐜𝐥𝐢𝐦𝐛𝐞𝐫𝐬 𝐜𝐥𝐢𝐦𝐛; 𝐰𝐚𝐥𝐤𝐞𝐫𝐬 𝐠𝐨; 𝐜𝐲𝐜𝐥𝐢𝐬𝐭𝐬 - 𝐚𝐥𝐥 𝐬𝐨𝐫𝐭𝐬 𝐨𝐟 𝐫𝐞𝐜𝐫𝐞𝐚𝐭𝐢𝐨𝐧𝐚𝐥 𝐮𝐬𝐞𝐫𝐬 𝐚𝐧𝐝 𝐟𝐫𝐨𝐦 𝐭𝐡𝐞 𝐭𝐨𝐩 𝐨𝐟 𝐆𝐥𝐞𝐧 𝐋𝐨𝐭𝐡, 𝐭𝐡𝐞 𝐨𝐭𝐡𝐞𝐫 𝐭𝐡𝐢𝐧𝐠 𝐭𝐡𝐚𝐭 𝐈'𝐯𝐞 𝐛𝐞𝐞𝐧 𝐭𝐨𝐥𝐝 𝐢𝐬 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞 𝐯𝐢𝐞𝐰𝐩𝐨𝐢𝐧𝐭 𝐢𝐬𝐧'𝐭 𝐦𝐚𝐫𝐤𝐞𝐝 𝐨𝐧 𝐚 𝐦𝐚𝐩, 𝐛𝐮𝐭 𝐭𝐡𝐞 𝐯𝐢𝐞𝐰 𝐢𝐬 𝐭𝐫𝐞𝐦𝐞𝐧𝐝𝐨𝐮𝐬 - 𝐰𝐨𝐧𝐝𝐞𝐫𝐟𝐮𝐥.  𝐀 𝐠𝐥𝐞𝐧 𝐯𝐞𝐫𝐲 𝐦𝐮𝐜𝐡 𝐡𝐢𝐝𝐝𝐞𝐧 𝐚𝐰𝐚𝐲, 𝐨𝐛𝐬𝐜𝐮𝐫𝐞𝐝, 𝐛𝐮𝐭 𝐬𝐭𝐮𝐧𝐧𝐢𝐧𝐠𝐥𝐲 𝐛𝐞𝐚𝐮𝐭𝐢𝐟𝐮𝐥.  \n𝐖𝐚𝐥𝐤𝐞𝐫𝐬, 𝐛𝐢𝐫𝐝 𝐰𝐚𝐭𝐜𝐡𝐞𝐫𝐬 𝐚𝐫𝐞 𝐨𝐟𝐭𝐞𝐧 𝐭𝐡𝐞𝐫𝐞.\n𝐒𝐭𝐫𝐚𝐭𝐡 𝐁𝐫𝐨𝐫𝐚 𝐢𝐬 𝐛𝐮𝐬𝐲 𝐢𝐧 𝐭𝐡𝐞 𝐬𝐮𝐦𝐦𝐞𝐫 - 𝐬𝐰𝐢𝐦𝐦𝐞𝐫𝐬, 𝐜𝐚𝐧𝐨𝐞𝐢𝐬𝐭𝐬; 𝐩𝐚𝐝𝐝𝐥𝐞 𝐛𝐨𝐚𝐫𝐝𝐞𝐫𝐬; 𝐩𝐢𝐜𝐧𝐢𝐜𝐤𝐞𝐫𝐬; 𝐩𝐞𝐨𝐩𝐥𝐞 𝐨𝐮𝐭 𝐟𝐨𝐫 𝐚 𝐫𝐮𝐧; 𝐩𝐡𝐨𝐭𝐨𝐠𝐫𝐚𝐩𝐡𝐞𝐫𝐬; 𝐰𝐚𝐥𝐤𝐞𝐫𝐬.  \n𝐀𝐧𝐝 𝐚𝐥𝐥 𝐭𝐡𝐚𝐭 𝐢𝐬 𝐦𝐢𝐬𝐬𝐞𝐝.  𝐓𝐡𝐞𝐲 𝐨𝐧𝐥𝐲 𝐫𝐞𝐜𝐨𝐠𝐧𝐢𝐬𝐞𝐝 𝐁𝐫𝐨𝐫𝐚 𝐚𝐬 𝐬𝐨𝐦𝐞𝐰𝐡𝐞𝐫𝐞 𝐩𝐞𝐨𝐩𝐥𝐞 𝐦𝐚𝐲 𝐝𝐫𝐢𝐯𝐞 𝐭𝐨.  𝐋𝐨𝐭𝐬 𝐨𝐟 𝐮𝐬 𝐠𝐨 𝐨𝐧 𝐟𝐨𝐨𝐭.  𝐒𝐨𝐦𝐞 𝐔 𝐫𝐨𝐚𝐝𝐬 𝐰𝐞𝐫𝐞 𝐢𝐧𝐜𝐥𝐮𝐝𝐞𝐝, 𝐛𝐮𝐭 𝐭𝐡𝐞 𝐆𝐥𝐞𝐧 𝐋𝐨𝐭𝐡 𝐫𝐨𝐚𝐝, 𝐚𝐧 𝐚𝐝𝐨𝐩𝐭𝐞𝐝 𝐔 𝐫𝐨𝐚𝐝, 𝐰𝐚𝐬 𝐞𝐱𝐜𝐥𝐮𝐝𝐞𝐝.  𝐒𝐨 𝐭𝐡𝐞 𝐢𝐦𝐩𝐥𝐢𝐜𝐚𝐭𝐢𝐨𝐧 𝐰𝐚𝐬 𝐭𝐡𝐚𝐭 𝐢𝐭 𝐰𝐚𝐬𝐧'𝐭 𝐚𝐜𝐜𝐞𝐬𝐬𝐢𝐛𝐥𝐞.\n𝐆𝐥𝐞𝐧 𝐃𝐮𝐧𝐫𝐨𝐛𝐢𝐧 𝐰𝐚𝐬 𝐚𝐥𝐦𝐨𝐬𝐭 𝐜𝐨𝐦𝐩𝐥𝐞𝐭𝐞𝐥𝐲 𝐢𝐠𝐧𝐨𝐫𝐞𝐝.\n𝐈 𝐭𝐡𝐢𝐧𝐤 𝐭𝐡𝐞𝐫𝐞 𝐦𝐚𝐲 𝐛𝐞 𝐚 𝐬𝐭𝐚𝐧𝐝𝐚𝐫𝐝 𝐟𝐨𝐫 𝐫𝐞𝐜𝐞𝐩𝐭𝐨𝐫𝐬, 𝐛𝐮𝐭 𝐈 𝐭𝐡𝐢𝐧𝐤 𝐢𝐟 𝐲𝐨𝐮'𝐫𝐞 𝐠𝐨𝐢𝐧𝐠 𝐭𝐨 𝐭𝐚𝐤𝐞 𝐭𝐡𝐚𝐭 𝐚𝐩𝐩𝐫𝐨𝐚𝐜𝐡, 𝐲𝐨𝐮 𝐧𝐞𝐞𝐝 𝐭𝐨 𝐤𝐧𝐨𝐰 𝐲𝐨𝐮𝐫 𝐚𝐫𝐞𝐚 𝐯𝐞𝐫𝐲 𝐰𝐞𝐥𝐥.  𝐀𝐧𝐝 𝐧𝐨𝐛𝐨𝐝𝐲 𝐜𝐚𝐦𝐞 𝐚𝐧𝐝 𝐚𝐬𝐤𝐞𝐝 𝐮𝐬.  𝐀𝐧𝐝 𝐭𝐡𝐞𝐲 𝐬𝐡𝐨𝐮𝐥𝐝 𝐡𝐚𝐯𝐞.\nKB asked if it is possible that SSEN can respond to the fine grain detail.  Would they accept that's a limitation of the type of assessment that is conducted through a LVIA?\nJW replied that a NSA, or a National Park assessment, or SLA is a fairly critical type of assessment, required to consider the special qualities and to identify how and to what extent those special qualities would be impacted.  If that it's done, then it's straying from the core plank of methodology. He said that whether that's right or wrong is not for him to say; they are obliged to follow that approach otherwise it doesn't satisfy consultees.  He said he has looked through and has some sympathy with DR's opinion.  There is no real mention of Dunrobin Glen in the citation, so it hasn't been addressed through the LVIA because it's not been identified in the citation as a key/core quality. \nKB asked if he accepted that there is a limitation in carrying out such assessment.  DR said that it could have been done a lot better.\nCA said she totally agreed. She is not sure that the receptors were the ones that use the Glen.  She said it's a pristine glen, but it won't be, so that must break the SLA agreement.  And there is also the splitting of the segments at Kintradwell, which is in the middle of the SLA with a continuous pathway from one type of landscape, through the Glen and up, round and down - a pathway used for generations; a flowing landscape.  She said she did not think that had been taken into consideration.  She said maybe that's the way SSEN works, but it's not the way that they see the Glen.\nKB said that the Council have pointed out a weakness in their view that it's a section by section assessment.  He asked JW to give an overview of his assessment.\nJW said that they ran through what the assessment consisted of - what areas had been compromised and which had not.  KB asked the Council.  Dr W said that he didn't see how they could have a development that cuts through two thirds to three quarter of the SLA, though the middle, without it affecting the integrity of the area.\nJF added that while Dr W and JW are in much agreement, there are also disagreements as to the extent of impacts, Dr  W finding more impacts than JW.  He said glens in general are included, and should not be excluded from consideration; he does not think that Glen Dunrobin is excluded because it's not expressly mentioned.\nJW said that there is subjective opinion and he accepts that he and Dr W have reached slightly different conclusions, but the outcome is fairly consistent.\nCA's next comment we are including more or less verbatim, because it highlights the disconnect between a developer such as SSEN and a community.\n𝐅𝐞𝐰 𝐩𝐞𝐨𝐩𝐥𝐞 𝐰𝐨𝐮𝐥𝐝 𝐣𝐮𝐝𝐠𝐞 𝐢𝐦𝐩𝐚𝐜𝐭 𝐟𝐫𝐨𝐦 𝐭𝐡𝐞 𝐀𝟗.  𝐖𝐞 𝐜𝐚𝐥𝐥 𝐆𝐥𝐞𝐧 𝐋𝐨𝐭𝐡 𝐚 𝐠𝐨𝐥𝐝𝐞𝐧 𝐭𝐫𝐢𝐚𝐧𝐠𝐥𝐞.  𝐘𝐨𝐮 𝐠𝐨 𝐮𝐩 𝐭𝐨 𝐇𝐞𝐥𝐦𝐬𝐝𝐚𝐥𝐞, 𝐭𝐚𝐤𝐞 𝐭𝐡𝐞 𝐒𝐭𝐫𝐚𝐭𝐡 𝐫𝐨𝐚𝐝 𝐮𝐩 𝐭𝐨 𝐊𝐢𝐥𝐝𝐨𝐧𝐚𝐧 𝐒𝐭𝐚𝐭𝐢𝐨𝐧, 𝐭𝐡𝐞𝐧 𝐲𝐨𝐮 𝐜𝐫𝐨𝐬𝐬 𝐨𝐯𝐞𝐫 𝐢𝐧𝐭𝐨 𝐆𝐥𝐞𝐧 𝐋𝐨𝐭𝐡 𝐚𝐧𝐝 𝐲𝐨𝐮 𝐠𝐞𝐭 𝐬𝐨𝐦𝐞 𝐨𝐟 𝐭𝐡𝐞 𝐦𝐨𝐬𝐭 𝐢𝐧𝐜𝐫𝐞𝐝𝐢𝐛𝐥𝐞 𝐬𝐜𝐞𝐧𝐢𝐜 𝐯𝐢𝐞𝐰𝐬 𝐨𝐟 𝐭𝐡𝐚𝐭 𝐥𝐚𝐧𝐝𝐬𝐜𝐚𝐩𝐞 𝐭𝐡𝐚𝐭 𝐲𝐨𝐮 𝐜𝐨𝐮𝐥𝐝 𝐞𝐯𝐞𝐫 𝐞𝐱𝐩𝐞𝐫𝐢𝐞𝐧𝐜𝐞 - 𝐆𝐥𝐞𝐧 𝐋𝐨𝐭𝐡.  𝐓𝐡𝐞 𝐫𝐞𝐚𝐬𝐨𝐧 𝐰𝐞 𝐜𝐚𝐥𝐥 𝐢𝐭 𝐭𝐡𝐞 𝐆𝐨𝐥𝐝𝐞𝐧 𝐓𝐫𝐢𝐚𝐧𝐠𝐥𝐞 𝐢𝐬 𝐛𝐞𝐜𝐚𝐮𝐬𝐞 𝐢𝐭'𝐬 𝐬𝐭𝐞𝐞𝐩𝐞𝐝 𝐢𝐧 𝐥𝐚𝐧𝐝𝐬𝐜𝐚𝐩𝐞 𝐚𝐧𝐝 𝐡𝐢𝐬𝐭𝐨𝐫𝐢𝐜 𝐯𝐢𝐬𝐮𝐚𝐥 𝐜𝐡𝐚𝐫𝐚𝐜𝐭𝐞𝐫, 𝐰𝐡𝐢𝐜𝐡 𝐰𝐞 𝐡𝐞 𝐬𝐞𝐭 𝐨𝐮𝐭 𝐢𝐧 𝐨𝐮𝐫 𝐨𝐫𝐢𝐠𝐢𝐧𝐚𝐥 𝐨𝐛𝐣𝐞𝐜𝐭𝐢𝐨𝐧 𝐚𝐧𝐝 𝐢𝐧 𝐚𝐥𝐥 𝐨𝐮𝐫 𝐨𝐭𝐡𝐞𝐫 𝐰𝐫𝐢𝐭𝐭𝐞𝐧 𝐚𝐬𝐬𝐞𝐬𝐬𝐦𝐞𝐧𝐭𝐬...𝐡𝐢𝐬𝐭𝐨𝐫𝐲...𝐩𝐚𝐫𝐭 𝐨𝐟 𝐭𝐡𝐞 𝐝𝐫𝐨𝐯𝐢𝐧𝐠 𝐫𝐨𝐭𝐞𝐬 𝐨𝐟 𝐒𝐜𝐨𝐭𝐥𝐚𝐧𝐝.\n𝐈𝐭'𝐬 𝐚 𝐩𝐥𝐚𝐜𝐞 𝐨𝐟 𝐰𝐞𝐥𝐥𝐛𝐞𝐢𝐧𝐠, 𝐚 𝐩𝐥𝐚𝐜𝐞 𝐨𝐟 𝐭𝐫𝐚𝐧𝐪𝐮𝐢𝐥𝐥𝐢𝐭𝐲...𝐬𝐨𝐦𝐞 𝐩𝐥𝐚𝐜𝐞𝐬 𝐝𝐨𝐧'𝐭 𝐡𝐚𝐯𝐞 𝐭𝐨 𝐞 𝐬𝐢𝐠𝐧𝐩𝐨𝐬𝐭𝐞𝐝 𝐭𝐨 𝐛𝐞 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐞𝐝...\n𝐖𝐞 𝐨𝐟𝐟𝐞𝐫𝐞𝐝 𝐮𝐩 𝐭𝐡𝐢𝐬 𝐢𝐧𝐟𝐨𝐫𝐦𝐚𝐭𝐢𝐨𝐧 𝐚𝐭 𝐭𝐡𝐞 𝐯𝐞𝐫𝐲 𝐬𝐭𝐚𝐫𝐭 𝐨𝐟 𝐭𝐡𝐞 𝐩𝐫𝐨𝐜𝐞𝐬𝐬; 𝐨𝐟𝐟𝐞𝐫𝐞𝐝 𝐭𝐡𝐞𝐬𝐞 𝐢𝐧𝐬𝐢𝐠𝐡𝐭𝐬; 𝐨𝐟𝐟𝐞𝐫𝐞𝐝 𝐭𝐨 𝐭𝐚𝐤𝐞 𝐩𝐞𝐨𝐩𝐥𝐞 𝐮𝐩 𝐭𝐨 𝐞𝐱𝐩𝐞𝐫𝐢𝐞𝐧𝐜𝐞 𝐭𝐡𝐞𝐬𝐞 𝐩𝐥𝐚𝐜𝐞𝐬.  𝐍𝐨𝐧𝐞 𝐨𝐟 𝐨𝐮𝐫 𝐨𝐟𝐟𝐞𝐫𝐬 𝐰𝐞𝐫𝐞 𝐮𝐩𝐡𝐞𝐥𝐝\n𝐈 - 𝐚𝐧𝐝 𝐨𝐮𝐫 𝐨𝐫𝐠𝐚𝐧𝐢𝐬𝐚𝐭𝐢𝐨𝐧 - 𝐛𝐞𝐥𝐢𝐞𝐯𝐞 𝐭𝐡𝐚𝐭 𝐢𝐭 𝐬𝐞𝐯𝐞𝐫𝐞𝐥𝐲 - 𝐚𝐧𝐝 𝐬𝐭𝐢𝐥𝐥 𝐢𝐧 𝐥𝐢𝐠𝐡𝐭 𝐨𝐟 𝐭𝐡𝐞𝐬𝐞 𝐧𝐞𝐰 𝐯𝐢𝐬𝐮𝐚𝐥𝐢𝐬𝐚𝐭𝐢𝐨𝐧𝐬 - 𝐢𝐫𝐫𝐞𝐯𝐞𝐫𝐬𝐢𝐛𝐥𝐲 𝐢𝐦𝐩𝐚𝐜𝐭𝐬 𝐭𝐡𝐞 𝐥𝐨𝐜𝐚𝐭𝐢𝐨𝐧 𝐨𝐟 𝐭𝐡𝐞𝐬𝐞 𝐬𝐭𝐞𝐞𝐩 𝐞𝐧𝐜𝐥𝐨𝐬𝐞𝐝 𝐯𝐚𝐥𝐥𝐞𝐲𝐬.  𝐓𝐡𝐞 𝐫𝐨𝐮𝐧𝐝𝐞𝐝 𝐡𝐢𝐥𝐥𝐬𝐜𝐚𝐩𝐞 𝐨𝐟 𝐆𝐥𝐞𝐧 𝐋𝐨𝐭𝐡 𝐢𝐬 𝐞𝐱𝐭𝐫𝐚 - 𝐢𝐭 𝐢𝐬 𝐦𝐨𝐫𝐞 𝐬𝐞𝐧𝐬𝐢𝐭𝐢𝐯𝐞 𝐭𝐨 𝐜𝐡𝐚𝐧𝐠𝐞 𝐭𝐡𝐚𝐧 𝐦𝐚𝐲𝐛𝐞 𝐚 𝐫𝐮𝐠𝐠𝐞𝐝 𝐥𝐚𝐧𝐝𝐬𝐜𝐚𝐩𝐞.  𝐓𝐡𝐢𝐬 𝐢𝐬 𝐭𝐡𝐞 𝐯𝐞𝐫𝐲 𝐧𝐚𝐭𝐮𝐫𝐞 𝐨𝐟 𝐭𝐡𝐚𝐭 𝐥𝐚𝐧𝐝𝐬𝐜𝐚𝐩𝐞.\n𝐈𝐭 𝐟𝐚𝐢𝐥𝐬 𝐟𝐨𝐫 𝐆𝐥𝐞𝐧 𝐋𝐨𝐭𝐡.'\nKB asked her if there were any comments on JW's assessment.\nJA spoke.  Again, we are including what she said, near verbatim.\n𝐓𝐡𝐞 𝐚𝐬𝐬𝐞𝐬𝐬𝐦𝐞𝐧𝐭 𝐝𝐨𝐞𝐬𝐧'𝐭 𝐠𝐨 𝐟𝐚𝐫 𝐞𝐧𝐨𝐮𝐠𝐡.  𝐈𝐭 𝐝𝐨𝐞𝐬𝐧'𝐭 𝐢𝐧𝐜𝐥𝐮𝐝𝐞 𝐚𝐥𝐥 𝐭𝐡𝐞𝐬𝐞 𝐟𝐚𝐜𝐭𝐨𝐫𝐬 𝐰𝐞'𝐫𝐞 𝐛𝐫𝐢𝐧𝐠𝐢𝐧𝐠 𝐨𝐮𝐭 𝐭𝐨𝐝𝐚𝐲.  𝐓𝐡𝐞𝐫𝐞 𝐰𝐚𝐬 𝐚𝐧 𝐨𝐩𝐩𝐨𝐫𝐭𝐮𝐧𝐢𝐭𝐲 𝐭𝐨 𝐝𝐨 𝐬𝐨 𝐚𝐧𝐝 𝐢𝐧 𝐥𝐢𝐠𝐡𝐭 𝐨𝐟 𝐭𝐡𝐞 𝐧𝐞𝐰 𝐯𝐢𝐬𝐮𝐚𝐥𝐢𝐬𝐚𝐭𝐢𝐨𝐧𝐬 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐚𝐬𝐬𝐞𝐬𝐬𝐦𝐞𝐧𝐭 𝐲𝐨𝐮 𝐡𝐚𝐯𝐞 𝐜𝐨𝐦𝐞 𝐭𝐨, 𝐰𝐞 𝐝𝐢𝐬𝐚𝐠𝐫𝐞𝐞 𝐰𝐢𝐭𝐡 𝐭𝐡𝐚𝐭 𝐭𝐡𝐫𝐞𝐬𝐡𝐨𝐥𝐝.  𝐖𝐞 𝐚𝐫𝐞 𝐠𝐨𝐢𝐧𝐠 𝐭𝐨 𝐧𝐞𝐞𝐝 𝐦𝐨𝐫𝐞 𝐭𝐢𝐦𝐞 𝐭𝐨 𝐚𝐬𝐬𝐞𝐬𝐬 𝐭𝐡𝐢𝐬.\n𝐖𝐞'𝐫𝐞 𝐡𝐞𝐫𝐞 𝐭𝐨𝐝𝐚𝐲 𝐠𝐢𝐯𝐢𝐧𝐠 𝐨𝐮𝐫 𝐲𝐞𝐬 𝐨𝐫 𝐧𝐨, 𝐛𝐮𝐭 𝐈'𝐦 𝐬𝐭𝐫𝐮𝐠𝐠𝐥𝐢𝐧𝐠 𝐭𝐨 𝐧𝐚𝐯𝐢𝐠𝐚𝐭𝐞 𝐭𝐡𝐫𝐨𝐮𝐠𝐡 𝐭𝐡𝐢𝐬 𝐩𝐫𝐨𝐜𝐞𝐬𝐬 𝐚𝐧𝐝 𝐈'𝐯𝐞 𝐬𝐞𝐞𝐧 𝐭𝐡𝐞 𝐧𝐞𝐰 𝐯𝐢𝐬𝐮𝐚𝐥𝐢𝐬𝐚𝐭𝐢𝐨𝐧𝐬.  𝐓𝐡𝐞𝐲 𝐠𝐚𝐯𝐞 𝐦𝐞 𝐧𝐨 𝐜𝐨𝐧𝐟𝐢𝐝𝐞𝐧𝐜𝐞 𝐢𝐧 𝐡𝐨𝐰 𝐭𝐡𝐞 𝐢𝐧𝐭𝐞𝐠𝐫𝐢𝐭𝐲 𝐨𝐟 𝐆𝐥𝐞𝐧 𝐋𝐨𝐭𝐡 𝐰𝐨𝐮𝐥𝐝 𝐢𝐧 𝐚𝐧𝐲 𝐰𝐚𝐲 𝐧𝐨𝐭 𝐛𝐞 𝐜𝐨𝐦𝐩𝐫𝐨𝐦𝐢𝐬𝐞𝐝 𝐛𝐲 𝐭𝐡𝐢𝐬 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭.  𝐒𝐨 𝐈 𝐣𝐮𝐬𝐭 𝐟𝐞𝐞𝐥 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞 𝐭𝐢𝐦𝐞𝐬𝐜𝐚𝐥𝐞 𝐨𝐟 𝐭𝐡𝐞 𝐜𝐨𝐧𝐬𝐮𝐥𝐭𝐚𝐭𝐢𝐨𝐧 - 𝐢𝐭'𝐬 𝐡𝐚𝐫𝐝 𝐭𝐨 𝐚𝐬𝐤 𝐦𝐞 𝐰𝐡𝐚𝐭 𝐈 𝐧𝐞𝐞𝐝 𝐟𝐫𝐨𝐦 𝐭𝐡𝐞 𝐩𝐫𝐨𝐜𝐞𝐬𝐬 𝐛𝐞𝐜𝐚𝐮𝐬𝐞 𝐈'𝐦 𝐬𝐭𝐢𝐥𝐥 𝐧𝐚𝐯𝐢𝐠𝐚𝐭𝐢𝐧𝐠 𝐭𝐡𝐫𝐨𝐮𝐠𝐡 𝐭𝐡𝐚𝐭.\n𝐀𝐧𝐝 𝐚𝐥𝐬𝐨, 𝐈 𝐨𝐛𝐣𝐞𝐜𝐭 𝐭𝐨 𝐭𝐡𝐞 𝐰𝐡𝐨𝐥𝐞 𝐩𝐫𝐨𝐩𝐨𝐬𝐚𝐥 𝐢𝐧 𝐆𝐥𝐞𝐧 𝐋𝐨𝐭𝐡 𝐟𝐨𝐫 𝐭𝐡𝐨𝐬𝐞 𝐫𝐞𝐚𝐬𝐨𝐧𝐬 𝐚𝐧𝐝 𝐈 𝐣𝐮𝐬𝐭 𝐟𝐞𝐞𝐥 𝐧𝐞𝐰 𝐯𝐢𝐬𝐮𝐚𝐥𝐢𝐬𝐚𝐭𝐢𝐨𝐧𝐬 𝐚𝐫𝐞 𝐧𝐨𝐭 𝐠𝐨𝐢𝐧𝐠 𝐭𝐨 𝐜𝐡𝐚𝐧𝐠𝐞 𝐦𝐲 𝐦𝐢𝐧𝐝 𝐢𝐧 𝐚𝐧𝐲 𝐰𝐚𝐲, 𝐬𝐡𝐚𝐩𝐞 𝐨𝐫 𝐟𝐨𝐫𝐦.'\nKB made the point that the new visualisations were corrections, not to change minds.  To which JA said:\n𝐉𝐮𝐬𝐭 𝐭𝐨 𝐬𝐚𝐲 𝐭𝐡𝐞 𝐯𝐢𝐬𝐮𝐚𝐥𝐢𝐬𝐚𝐭𝐢𝐨𝐧𝐬 𝐚𝐜𝐭𝐮𝐚𝐥𝐥𝐲 𝐜𝐨𝐧𝐟𝐢𝐫𝐦𝐞𝐝 𝐚𝐧𝐝 𝐞𝐯𝐞𝐧 𝐠𝐚𝐯𝐞 𝐦𝐞 𝐦𝐨𝐫𝐞 𝐠𝐫𝐨𝐮𝐧𝐝𝐬 𝐭𝐨 𝐨𝐛𝐣𝐞𝐜𝐭 𝐨𝐧 𝐚 𝐋 & 𝐕 𝐚𝐬𝐬𝐞𝐬𝐬𝐦𝐞𝐧𝐭 𝐚𝐧𝐝 𝐈 𝐰𝐚𝐬 𝐫𝐞𝐚𝐥𝐥𝐲 𝐦𝐨𝐫𝐞 𝐥𝐨𝐨𝐤𝐢𝐧𝐠 𝐚𝐭 𝐭𝐡𝐞 𝐜𝐫𝐢𝐭𝐞𝐫𝐢𝐚 𝐠𝐢𝐯𝐞𝐧 𝐢𝐧 𝐭𝐡𝐞 𝐒𝐋𝐀 𝐫𝐚𝐭𝐡𝐞𝐫 𝐭𝐡𝐚𝐧 𝐭𝐡𝐞 𝐭𝐡𝐫𝐞𝐬𝐡𝐨𝐥𝐝𝐬 𝐮𝐬𝐞𝐝 𝐢𝐧 𝐭𝐡𝐢𝐬 𝐚𝐬𝐬𝐞𝐬𝐬𝐦𝐞𝐧𝐭.  𝐓𝐡𝐞 𝐜𝐫𝐢𝐭𝐞𝐫𝐢𝐚 𝐢𝐧 𝐭𝐡𝐞 𝐭𝐨𝐩𝐨𝐠𝐫𝐚𝐩𝐡𝐲; 𝐡𝐢𝐬𝐭𝐨𝐫𝐢𝐜 𝐥𝐚𝐧𝐝𝐬𝐜𝐚𝐩𝐞 𝐚𝐧𝐝 𝐡𝐢𝐬𝐭𝐨𝐫𝐢𝐜 𝐜𝐡𝐚𝐫𝐚𝐜𝐭𝐞𝐫 - 𝐭𝐡𝐨𝐬𝐞 𝐚𝐫𝐞𝐚𝐬 𝐟𝐞𝐥𝐥 𝐟𝐚𝐫 𝐭𝐨𝐨 𝐬𝐡𝐨𝐫𝐭 𝐚𝐧𝐝 𝐭𝐡𝐚𝐭'𝐬 𝐛𝐞𝐞𝐧 𝐬𝐮𝐬𝐭𝐚𝐢𝐧𝐞𝐝 𝐛𝐲 𝐓𝐇𝐂.\nKB asked CA if she had had time to evaluate JW's revised assessment and did she have points to make.\nCA thanked JW and said it was interesting that his new assessment comes to an idea of the Glen being compromised and yet the line has not been routed way from the Glen.  She said she also finds it troubling that, having agreed that it's compromised, nothing happened. \nShe said she's struggling with paperwork for the hearings.  She is 1 person and SSEN had come with 14 people.  She asked 'What chance do I have?'\nKB said that he was conscious that SSEN had presented new evidence, and they need to take stock at the end of the Condition hearing whether the timetable for closing submissions is fit for the level of evidence that has come forward that wasn't available beforehand.  He said that was a hint to SSEN and others that they are considering not only is it realistic, but fair to all parties.  \nHe invited DR to comment on JW's assessment.\nWe are reproducing DR's comments, mostly verbatim.\n𝐓𝐡𝐚𝐧𝐤 𝐲𝐨𝐮, 𝐌𝐫 𝐖𝐞𝐥𝐜𝐡, 𝐟𝐨𝐫 𝐬𝐞𝐞𝐢𝐧𝐠 𝐫𝐞𝐚𝐬𝐨𝐧.  \n𝐈 𝐰𝐨𝐮𝐥𝐝 𝐝𝐫𝐚𝐰 𝐲𝐨𝐮𝐫 𝐚𝐭𝐭𝐞𝐧𝐭𝐢𝐨𝐧 𝐢𝐧 𝐭𝐡𝐞 𝐜𝐢𝐭𝐚𝐭𝐢𝐨𝐧 𝐭𝐨 𝐩𝐨𝐢𝐧𝐭𝐬 𝐥𝐢𝐬𝐭𝐞𝐝 𝐮𝐧𝐝𝐞𝐫 𝐬𝐞𝐧𝐬𝐢𝐭𝐢𝐯𝐢𝐭𝐲 𝐭𝐨 𝐜𝐡𝐚𝐧𝐠𝐞.  𝐈 𝐜𝐚𝐧𝐧𝐨𝐭 𝐬𝐞𝐞 𝐡𝐨𝐰 𝐚𝐧𝐲 𝐥𝐚𝐧𝐝𝐬𝐜𝐚𝐩𝐞 𝐚𝐫𝐜𝐡𝐢𝐭𝐞𝐜𝐭 𝐜𝐨𝐮𝐥𝐝 𝐡𝐚𝐯𝐞 𝐫𝐞𝐚𝐝 𝐭𝐡𝐫𝐨𝐮𝐠𝐡 𝐭𝐡𝐨𝐬𝐞 𝐬𝐞𝐧𝐬𝐢𝐭𝐢𝐯𝐢𝐭𝐢𝐞𝐬 𝐭𝐨 𝐜𝐡𝐚𝐧𝐠𝐞, 𝐰𝐡𝐞𝐫𝐞 𝐟𝐢𝐯𝐞 𝐨𝐟 𝐭𝐡𝐞𝐦 𝐚𝐥𝐦𝐨𝐬𝐭 𝐝𝐞𝐟𝐢𝐧𝐞 𝐭𝐡𝐞 𝐢𝐦𝐩𝐚𝐜𝐭𝐬 𝐨𝐟 𝐭𝐡𝐢𝐬 𝐩𝐫𝐨𝐩𝐨𝐬𝐚𝐥, 𝐚𝐧𝐝 𝐛𝐞𝐥𝐢𝐞𝐯𝐞 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞 𝐢𝐧𝐭𝐞𝐠𝐫𝐢𝐭𝐲 𝐨𝐟 𝐭𝐡𝐞 𝐋𝐀 𝐰𝐨𝐮𝐥𝐝 𝐧𝐨𝐭 𝐡𝐚𝐯𝐞 𝐛𝐞𝐞𝐧 𝐚𝐟𝐟𝐞𝐜𝐭𝐞𝐝.\n𝐒𝐨 𝐈'𝐦 𝐯𝐞𝐫𝐲 𝐠𝐥𝐚𝐝 𝐭𝐡𝐚𝐭 𝐰𝐞 𝐬𝐞𝐞𝐦 𝐭𝐨 𝐡𝐚𝐯𝐞 𝐚 𝐛𝐢𝐭 𝐨𝐟 𝐡𝐚𝐫𝐦𝐨𝐧𝐲 𝐨𝐧 𝐭𝐡𝐢𝐬 𝐢𝐬𝐬𝐮𝐞.  𝐈𝐭'𝐬 𝐧𝐨𝐰 𝐝𝐨𝐰𝐧 𝐭𝐨 𝐲𝐨𝐮 𝐭𝐨 𝐛𝐚𝐥𝐚𝐧𝐜𝐞 𝐭𝐡𝐨𝐬𝐞 𝐡𝐚𝐫𝐦𝐬 𝐚𝐧𝐝 𝐰𝐡𝐞𝐭𝐡𝐞𝐫 𝐭𝐡𝐞𝐲'𝐫𝐞 𝐠𝐫𝐞𝐚𝐭 𝐞𝐧𝐨𝐮𝐠𝐡 𝐭𝐨 𝐛𝐚𝐥𝐚𝐧𝐜𝐞 𝐚𝐠𝐚𝐢𝐧𝐬𝐭 𝐭𝐡𝐢𝐬 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐰𝐡𝐢𝐜𝐡 𝐡𝐚𝐬 𝐬𝐮𝐜𝐡 𝐩𝐫𝐞𝐬𝐮𝐦𝐩𝐭𝐢𝐨𝐧.\n𝐈 𝐭𝐡𝐢𝐧𝐤 𝐭𝐡𝐞 𝐒𝐋𝐀 𝐢𝐬 𝐯𝐞𝐫𝐲 𝐢𝐦𝐩𝐨𝐫𝐭𝐚𝐧𝐭 𝐭𝐨 𝐭𝐡𝐞 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐚𝐧𝐝 𝐭𝐡𝐚𝐭 𝐢𝐬 𝐨𝐧𝐞 𝐨𝐟 𝐭𝐡𝐞 𝐨𝐛𝐣𝐞𝐜𝐭𝐬 𝐨𝐟 𝐭𝐡𝐞 𝐒𝐋𝐀.  𝐈'𝐯𝐞 𝐰𝐚𝐭𝐜𝐡𝐞𝐝 𝐨𝐯𝐞𝐫 𝟑𝟎 𝐲𝐞𝐚𝐫𝐬 𝐰𝐡𝐞𝐧 𝐟𝐢𝐫𝐬𝐭 𝐭𝐡𝐞𝐲 𝐰𝐞𝐫𝐞 𝐚𝐫𝐞𝐚𝐬 𝐨𝐟 𝐠𝐫𝐞𝐚𝐭 𝐥𝐚𝐧𝐝𝐬𝐜𝐚𝐩𝐞 𝐯𝐚𝐥𝐮𝐞.  𝐍𝐨𝐰 𝐭𝐡𝐞𝐫𝐞'𝐬 𝐬𝐭𝐢𝐥𝐥 𝐬𝐩𝐞𝐜𝐢𝐚𝐥 𝐥𝐚𝐧𝐝𝐬𝐜𝐚𝐩𝐞 𝐚𝐫𝐞𝐚𝐬 𝐢𝐧 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝, 𝐛𝐮𝐭 𝐞𝐥𝐬𝐞𝐰𝐡𝐞𝐫𝐞 𝐚𝐧𝐝 𝐩𝐫𝐨𝐛𝐚𝐛𝐥𝐲 𝐢𝐧 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝 𝐭𝐨𝐨 𝐬𝐨𝐨𝐧 𝐭𝐡𝐞𝐲 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐥𝐨𝐜𝐚𝐥 𝐥𝐚𝐧𝐝𝐬𝐜𝐚𝐩𝐞 𝐚𝐫𝐞𝐚𝐬,.  𝐓𝐡𝐞𝐲'𝐫𝐞 𝐠𝐞𝐭𝐭𝐢𝐧𝐠 𝐥𝐞𝐬𝐬 𝐢𝐦𝐩𝐨𝐫𝐭𝐚𝐧𝐭 𝐢𝐧 𝐭𝐞𝐫𝐦𝐬 𝐨𝐟 𝐬𝐞𝐦𝐚𝐧𝐭𝐢𝐜𝐬 𝐜𝐞𝐫𝐭𝐚𝐢𝐧𝐥𝐲.\n𝐀𝐧𝐝 𝐈 𝐝𝐨𝐧'𝐭 𝐭𝐡𝐢𝐧𝐤 𝐭𝐡𝐚𝐭'𝐬 𝐚 𝐠𝐨𝐨𝐝 𝐢𝐝𝐞𝐚 𝐛𝐞𝐜𝐚𝐮𝐬𝐞 𝐈 𝐭𝐡𝐢𝐧𝐤 𝐭𝐡𝐞𝐲 𝐡𝐚𝐯𝐞 𝐦𝐨𝐫𝐞 𝐜𝐨𝐧𝐧𝐞𝐜𝐭𝐢𝐨𝐧 𝐰𝐢𝐭𝐡 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐭𝐡𝐚𝐧 𝐍𝐒𝐀𝐬 𝐨𝐫 𝐍𝐚𝐭𝐢𝐨𝐧𝐚𝐥 𝐏𝐚𝐫𝐤𝐬.  𝐀𝐧𝐝 𝐢𝐭'𝐬 𝐭𝐡𝐚𝐭 𝐲𝐨𝐮 𝐰𝐢𝐥𝐥 𝐛𝐫𝐞𝐚𝐤 𝐚 𝐥𝐢𝐧𝐞 𝐨𝐛𝐯𝐢𝐨𝐮𝐬𝐥𝐲 𝐬𝐭𝐫𝐚𝐢𝐠𝐡𝐭 𝐭𝐡𝐫𝐨𝐮𝐠𝐡 𝐭𝐡𝐢𝐬 𝐒𝐋𝐀; 𝐢𝐭'𝐬 𝐠𝐨𝐢𝐧𝐠 𝐭𝐨 𝐞𝐱𝐭𝐫𝐞𝐦𝐞𝐥𝐲 𝐝𝐚𝐦𝐚𝐠𝐢𝐧𝐠; 𝐰𝐞 𝐰𝐢𝐥𝐥 𝐚𝐥𝐥 𝐯𝐢𝐞𝐰 𝐢𝐭 𝐝𝐢𝐟𝐟𝐞𝐫𝐞𝐧𝐭𝐥𝐲.\n𝐈 𝐭𝐡𝐢𝐧𝐤 𝐨𝐧𝐞 𝐨𝐟 𝐭𝐡𝐞 𝐢𝐬𝐬𝐮𝐞𝐬 𝐭𝐡𝐚𝐭 𝐡𝐚𝐬 𝐚𝐥𝐰𝐚𝐲𝐬 𝐛𝐨𝐭𝐡𝐞𝐫𝐞𝐝 𝐦𝐞 𝐢𝐬 𝐭𝐡𝐞 𝐜𝐨𝐧𝐬𝐢𝐬𝐭𝐞𝐧𝐭 𝐥𝐚𝐧𝐝 𝐜𝐨𝐯𝐞𝐫 𝐰𝐡𝐢𝐜𝐡 𝐢𝐬 𝐨𝐧𝐞 𝐨𝐟 𝐭𝐡𝐞 𝐜𝐡𝐚𝐫𝐚𝐜𝐭𝐞𝐫𝐢𝐬𝐭𝐢𝐜𝐬 - 𝐬𝐩𝐞𝐜𝐢𝐚𝐥 𝐪𝐮𝐚𝐥𝐢𝐭𝐢𝐞𝐬 - 𝐡𝐨𝐰𝐞𝐯𝐞𝐫 𝐲𝐨𝐮 𝐥𝐢𝐤𝐞 𝐭𝐨 𝐝𝐞𝐟𝐢𝐧𝐞 𝐢𝐭.  𝐈𝐭 𝐢𝐬 𝐭𝐡𝐚𝐭 𝐰𝐡𝐢𝐜𝐡 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐝𝐞𝐬𝐭𝐫𝐨𝐲𝐞𝐝 𝐛𝐲 𝐭𝐡𝐞 𝐜𝐨𝐧𝐬𝐭𝐫𝐮𝐜𝐭𝐢𝐨𝐧 𝐨𝐟 𝐭𝐡𝐢𝐬 𝐥𝐢𝐧𝐞.  𝐈𝐭 𝐰𝐢𝐥𝐥 𝐧𝐞𝐯𝐞𝐫 𝐡𝐞𝐚𝐥 𝐚𝐧𝐝 𝐢𝐭 𝐰𝐢𝐥𝐥 𝐡𝐚𝐯𝐞 𝐩𝐚𝐫𝐚𝐥𝐥𝐞𝐥 𝐥𝐢𝐧𝐞𝐬 𝐭𝐡𝐫𝐨𝐮𝐠𝐡 𝐢𝐭 𝐰𝐡𝐢𝐜𝐡 𝐢𝐭 𝐝𝐨𝐞𝐬𝐧'𝐭 𝐡𝐚𝐯𝐞 𝐚𝐭 𝐭𝐡𝐞 𝐦𝐨𝐦𝐞𝐧𝐭.\n𝐀𝐧𝐝 𝐭𝐡𝐚𝐭'𝐬 𝐰𝐡𝐚𝐭 𝐭𝐡𝐨𝐬𝐞 𝐬𝐞𝐧𝐬𝐢𝐭𝐢𝐯𝐢𝐭𝐢𝐞𝐬 𝐭𝐨 𝐜𝐡𝐚𝐧𝐠𝐞 𝐭𝐡𝐚𝐭 𝐚𝐫𝐞 𝐥𝐢𝐬𝐭𝐞𝐝, 𝐝𝐞𝐟𝐢𝐧𝐞𝐝.  𝐓𝐡𝐞𝐫𝐞 𝐫𝐞 𝐬𝐨𝐦𝐞 𝐩𝐞𝐨𝐩𝐥𝐞 𝐰𝐡𝐨 𝐰𝐢𝐥𝐥 𝐬𝐚𝐲 '𝐰𝐞𝐥𝐥, 𝐰𝐞'𝐫𝐞 𝐝𝐨𝐢𝐧𝐠 𝐲𝐨𝐮 𝐚 𝐟𝐚𝐯𝐨𝐮𝐫 𝐛𝐞𝐜𝐚𝐮𝐬𝐞 𝐭𝐡𝐨𝐬𝐞 𝐥𝐢𝐭𝐭𝐥𝐞 𝐬𝐢𝐧𝐠𝐥𝐞 𝐭𝐫𝐚𝐜𝐤 𝐫𝐨𝐝𝐬 𝐭𝐡𝐚𝐭 𝐠𝐨 𝐮𝐩 𝐭𝐡𝐞 𝐠𝐥𝐞𝐧𝐬, 𝐭𝐡𝐞𝐲'𝐥𝐥 𝐠𝐞𝐭 𝐛𝐢𝐠𝐠𝐞𝐫 - 𝐭𝐡𝐞𝐲'𝐥𝐥 𝐛𝐞 𝐝𝐨𝐮𝐛𝐥𝐞 𝐭𝐫𝐚𝐜𝐤 𝐫𝐨𝐚𝐝𝐬'.\n𝐖𝐞 𝐝𝐨𝐧'𝐭 𝐰𝐚𝐧𝐭 𝐝𝐨𝐮𝐛𝐥𝐞 𝐭𝐫𝐚𝐜𝐤 𝐫𝐨𝐚𝐝𝐬 𝐨𝐟 𝐨𝐮𝐭 𝐨𝐟 𝐬𝐜𝐚𝐥𝐞.  𝐈𝐭 𝐰𝐢𝐥𝐥 𝐜𝐡𝐚𝐧𝐠𝐞 𝐭𝐡𝐞 𝐰𝐡𝐨𝐥𝐞 𝐩𝐥𝐚𝐜𝐞.  𝐀𝐧𝐝 𝐈 𝐭𝐡𝐢𝐧𝐤 𝐢𝐭'𝐬 𝐚 𝐩𝐥𝐚𝐧𝐧𝐢𝐧𝐠 𝐦𝐚𝐭𝐭𝐞𝐫 𝐭𝐨 𝐮𝐧𝐝𝐞𝐫𝐬𝐭𝐚𝐧𝐝 𝐜𝐡𝐚𝐧𝐠𝐞 𝐚𝐧𝐝 𝐭𝐨 𝐛𝐞 𝐚𝐛𝐥𝐞 𝐭𝐨 𝐚𝐧𝐭𝐢𝐜𝐢𝐩𝐚𝐭𝐞 𝐢𝐭.  𝐀𝐧𝐝 𝐈 𝐭𝐡𝐢𝐧𝐤 𝐰𝐞 𝐜𝐚𝐧 𝐚𝐧𝐭𝐢𝐜𝐢𝐩𝐚𝐭𝐞 𝐢𝐭 𝐚𝐬 𝐛𝐞𝐢𝐧𝐠 𝐬𝐞𝐯𝐞𝐫𝐞𝐥𝐲 𝐝𝐚𝐦𝐚𝐠𝐢𝐧𝐠 𝐚𝐧𝐝 𝐰𝐞 𝐡𝐨𝐩𝐞 𝐭𝐡𝐚𝐭 𝐲𝐨𝐮 𝐠𝐨 𝐚𝐰𝐚𝐲 𝐟𝐫𝐨𝐦 𝐭𝐡𝐢𝐬 𝐢𝐧𝐪𝐮𝐢𝐫𝐲 𝐮𝐧𝐝𝐞𝐫𝐬𝐭𝐚𝐧𝐝𝐢𝐧𝐠 𝐭𝐡𝐚𝐭.  𝐓𝐡𝐚𝐧𝐤 𝐲𝐨𝐮.\nKB asked if there was anything that the applicant wished to respond to.  He said he thought the groups made their views known that they welcome JW's assessment but that it didn't go far enough in terms of their assessment, and that chimes in a sense, he said, with the council's submission, but was there anything else?\nThey spoke very briefly about Wild Land.  MM provided references.  KB said they have visited extensively, but will visit areas, unaccompanied, probably early in the new year, after process and closing submissions and while they're preparing the report.  He said what parties have said has given food for thought to just a couple of extra places they need to visit.\nHe said that closing submissions are scheduled to complete in January - 15th and 29th - and the Reporters will look at the timetable to see what's reasonable and will likely put this in writing after the Conditions hearing.  \nHe stated that people might be asked for short summaries to go to Minister with the Reporters' report.  \nIt was agreed that with regard to the Statement of Agreement, MM and JF will confer.\nAnd with that - at the end of a long day, KB thanked everyone for attending, and closed that session.",
-      "contentFingerprint": "656ef0823439e6eb11883888cd6b2c1f2c6c8176cacbbbfb58cadf530efb6382",
+      "bodyText": "Yesterday's debate was moved by Lord Mackinlay.  As always, we have cherry-picked comments made:\nLord Mackinlay, Cons\n'My Lords, I make the usual declaration as the director of the Global Warming Policy Foundation. I note that the second speaker on the list is the noble Lord, Lord Petterson, from the Liberal Democrats. I know that the mention of the Global Warming Policy Foundation usually sends him into a bit of a spin. I know that he has not been long in this place, but if he would like to call me a Kremlin stooge, as he did last week, in a PNQ on the energy price cap on 25 November, I invite him to say the same outside the protections of this Chamber.'\n(Our money would be on Lord Mackinlay, who has proved his strength and toughness - this is what Lord Petterson had said previously)\n'My Lords, I declare my interests of a 45-year career in the energy sector in both oil and gas and renewables, and that I am a director of Warwick Energy Ltd. I often share the frustration of my colleagues across the energy industry at the quality of debate in this crucial area of energy. Does the Minister agree that energy policy should be led by facts and evidence rather than the anti-renewables propaganda from the Kremlin that is often delivered through stooges such as the ludicrously named Global Warming Policy Foundation?'\n(We've mentioned before that new members of the House of Commons were disrespectful, although we made allowances for the young age of some of them.  We didn't expect to see the same disrespect shown in the Lords, especially by a man who is no spring chicken.)\nBack to Lord Mackinlay:\n'The second big announcement of the day was the resignation of the CEO of NESO, Fintan Slye—paid £773,000 in 2024-25—after a whistleblower scandal of deficiencies at the heart of the National Energy System Operator. My thanks go to Kathryn Porter, an energy system specialist and now a trustee of the Global Warming Policy Foundation. Sit down, Mr Petterson; I know that gets you excited—my apologies, the noble Lord, Lord Petterson.\nKathryn Porter has uncovered this slowly developing failure at the heart of energy policy in a system working in analogue when we need a digital age. We have had 11 calls for energy so far this year. That is more than we have had in the last five years. On a windy day last year, when an assessment was made that we had plenty of energy, it was found that the grid could not cope and our guarantee of exports had to be rescinded. We then had to plead with the gas power stations and interconnectors to make up the difference, at a cost of £74 million on one fairly benign autumn day. The system simply is not working. On that day in particular, we had to pay £1.70 per kilowatt hour for energy, while all of us in this Chamber probably pay somewhere around 28p to 30p a kilowatt hour. The system is buying 50 pences and selling them for 10p. It is a truly horrific system.'\nLord Petterson, LD who is a director and shareholder of Warwick Energy Ltd.  -  \nThis is his bio on the Warwick Energy website:\nMark has over 40 years experience in the energy sector in a diverse set of roles, originally working as an engineer in the offshore Oil and Gas sector with BP. Since Co-Founding Warwick Energy in 2000 Mark has led on all of the offshore wind projects run by Warwick Energy including the Thanet project which was, when it became operational in 2010, the largest offshore wind farm in the World. The UK also became the largest offshore wind market in the World when Thanet became operational, with Warwick responsible for developing over one third of that capacity from its pioneering first two schemes.\n'The Government should electrify us and show Blücherian levels of bravery and determination that spur us on forwards.'\nLord Lilley, Cons.  Opened with:\n'My Lords, I congratulate my noble friend Lord Mackinlay on securing this debate and his brilliant introduction to it. I cannot fail to comment on the noble Lord, Lord Petterson, who is comparatively new to this House. He may not realise that if you have insulted a Member inadvertently in some other place and you have the opportunity to apologise, you should take it. He went on, at some length, about the importance of having political consensus; he regretted politicisation, zealotry and partisanship, while displaying these magnificently, so that we would know what he was talking about. He obviously knows what he is talking about, because he has made a lot of money out of it.'\n'Since the Climate Change Act, the cost of virtue signalling about climate has fallen on the poor, the old and the cold, and on those who have lost well-paid jobs in manufacturing.'\n'How was it that, in his first year, the new Secretary for Energy, Ed Miliband, could declare that new offshore wind was cheaper than gas—a meme endlessly repeated by his successors? It was promptly disproved by that year’s auction, which set the CfD for wind at £80 per megawatt hour, in 2021 pounds—they use funny money because it keeps the price sounding low. His own department’s estimate for the levelised cost for gas was only £55 per megawatt hour. Was he therefore pretending that £55 is more than £80?'\n'Intermittency means that wind requires almost identical additional capacity in gas as back-up. That back-up capacity must be gas—I ask the Minister to comment on the study by Kathryn Porter of our ageing gas fleet, which is not designed for intermittent use and much of which is already coming to the end of its life.'\n'The UK will be required to set a target for renewable use as a percentage of our final energy consumption in this country, not just the 18% to 20% that is electricity, and that target must be comparable to the EU’s target of 42.5% by 2030—which is just around the corner. Yet currently, renewables represent just 16.5% of our total final energy.\nThis would be the final nail in the coffin of our manufacturing sector if we were to adopt it.'\nLord Petterson \n'I would be very happy to apologise to the noble Lord, Lord Mackinlay, should the Global Warming Policy Foundation publish its funding sources and it turns out that the Kremlin is not involved there, as is widely rumoured.'\nLord Mackinlay:  \n'The noble Lord, Lord Petterson, will be able to get the accounts of the Global Warming Policy Foundation just as anybody else is able to. I give him my absolute assurance that not one penny piece has ever found its way to the Global Warming Policy Foundation from the Kremlin. The noble Lord has not accepted that; he overlayered his accusation, and I am afraid that in the circumstances, that is not an apology.'\nBaroness Moyo, non-affiliated - serves on board of Chevron (oil & gas)\n'It should not go unnoticed that the UK’s electricity prices remain high despite more than 50% of electricity coming from renewables today. '\n.'..the prevailing long-term energy policy should be urgently and seriously reviewed.'\nLord Ashcombe, Cons.\n'Energy is not an optional extra; it heats our homes, powers our businesses and gets people to work, so we should judge energy policy by its consequences, not its intentions. For two decades, Governments of every colour have loaded policy costs on to energy bills: environmental levies, subsidies, network charges—and on it goes.'\n'Policy cannot be about net zero at a hugely enhanced cost to the user, given that the United Kingdom contributes but 0.7% of world emissions—back to the levels of the 1890s, as I believe one of my noble friends mentioned. '\n'Without a grid that is fit for purpose, what is the point of continuing to build out offshore wind capacity? Should they not go hand in hand?'\n'We need a diverse mix of renewables, nuclear and gas, yet the National Energy System Operator has issued 11 electricity margin notices this year—more than in the previous five years—and five since 9 November alone. When the Minister in the other place was reading his Statement this morning, he seemed rather relaxed about this, but I think it is a frightening statistic.' (He's talking about Shanks).\nLord McCobb, LD  talked about the Humber, its industries and the fact that no announcement, which was due in 2025, had been made on hydrogen, the Humber planning on producing low carbon hydrogen.\n'My noble friend Lord Lilley was right. It was no surprise that, as Energy Secretary from 2024 to 2026, Ed Miliband put impractical and damaging ideology before the consumer.'\nLord Polak, Cons.  \n'The National Audit Office found six organisations sharing responsibility for the grid and not one of them holding the plan. When a policy decision adds pounds to a bill, who is answerable? Is it the department that made the policy, the regulator that allowed the cost or the operator that had to borrow to pay for it? At present, the answer is all three and therefore none.'\n'Underneath all this sits a simple physical mistake. The Energy Minister said it himself last month: “The mistake was to invest hugely in renewables without thinking about the grid”. It is like we built the cars before the roads.'\nBaroness Bloomfield, Cons.  \n'The Government have recognised the pressure on households and are now moving 75% of the domestic renewables obligation cost to general taxation, but that in itself raises an important question. If these costs are significant enough to require transferring from electricity bills to the taxpayer, should we not be examining their impact on energy-intensive businesses as well?'\n'Delay creates uncertainty for investors, threatens contracts, disrupts the supply chain and risks losing skilled people and specialist equipment to other international projects. Uncertainty is not an energy strategy. We recognise that Rosebank will not automatically reduce household electricity bills. Its importance is in domestic production, investment, employment, tax revenues and the resilience of our wider energy supply during the transition.'\nLord Frost, non-affiliated:\n'I want to say a word about the Statement this morning in the Commons by the Minister, Mr Shanks, about the events at NESO. There is some irony, obviously, that he is doing this on a day when we are having the Second Reading of the Energy Independence Bill—a sadly misnamed Bill, I suggest. Of course, he has had to admit, more or less, that the Government gave misleading information to Parliament back in July about the situation that prevailed in June. He has been right to correct it—or rather, as he put it, to update the record out of an abundance of caution—and I do not think it is surprising that the CEO of NESO has departed on the same day.'\n'The problem was not the CEO, or at least only in part, but a policy that created greater and greater real-world problems, higher and escalating costs, as we have seen in the last few weeks, and perhaps—who knows?—pressure to conceal the truth rather than admit the failings.'\n'Maybe I could ask the Minister a few questions. Do the Government intend to look more widely at the corporate governance of NESO and whether the people that it has have the skills to dig us out of the situation it is in? How do they plan to prevent the situation of the week of 22 June arising again? What will they do if power does not come through the interconnectors when they expect it? Are the Government going to look at options such as extending the life of the gas power stations or take a firm decision on the Rough storage facility? Above all, do they plan to apologise for rubbishing those, including two shadow Secretaries of State for Energy and outside commentators such as Kathryn Porter, who have been proved right when the Government got it all wrong?'\n'Something truly unprecedented is happening and, if noble Lords do not believe me, it is well worth looking at the historical data on the webpage titled “Historical energy for the UK from 1500” by Roger Fouquet. It is on the LSE website and compiles all sorts of data from the National Infrastructure Commission. Household data goes back the furthest: in 1920, a domestic megawatt of electricity cost about £230. By 1950, this was down to £98; by 2000, it was down to £58, all in constant prices. In 1920, people thought it was expensive—they did not know that NESO would be paying nearly £2,000 for a megawatt of electricity, as it is doing today—but we saw a consistent fall for the whole century.Then, in around 2000, the renewables madness set in.'\n'Happily, I think the net-zero spell is beginning to lift, if more rapidly on these Benches than on the sadly empty-looking ones opposite. Our eyes are clearing. The baseless fabric of the net-zero renewables vision, its cloud-capped wind farm towers, its gorgeous palaces used to host increasingly pointless COP conferences—all the solemn temples of the net-zero cult—are dissolving into thin air, and the whole insubstantial pageant is starting to fade and melt away. For the future of this country, the sooner it happens, the better.'\nLord Elliot, Cons \n'Gary Smith, general secretary of the GMB, put it simply in an interview with the Morning Star, saying that “energy prices are costing jobs”. \nThat is correct. Without cheap energy, businesses cannot create the jobs that Britain needs.'\nLord Fuller, Cons.  \n'The policy costs of CBAM, the green gas levy, BICS, the ETS, the EII and the CfD are all drag anchors on our economy holding back our growth.'\n'..today we have the loss of NESO’s chief and the premature departure of the GB Energy chair, who boasted that he was creating two jobs a week when 1,000 a month were being lost in Aberdeen. There has to be a change. We can no longer afford to sacrifice our heavy industries and jobs on the altar of a sixth-form debating society’s virtue signalling, while our competitors in the rest of the world dig and drill and leave us behind.'\nEarl Russell, LD.\nSpoke about gas prices being the driver.  But also said:\n'However, if we had done more building ahead, we would have fewer constraint costs. We are where we are, but there is the job of managing this. As noble Lords have said the Chief Executive of NESO handed in his resignation today.   I imagine we will have a Statement in the House on that at some point. It is a sign that the Government, Ofgem and NESO need stronger oversight, a single consistent view of whether projects are on track, and regular reporting on delivery and the costs of delivery of these nationally vital projects. I hope the Government will push this forward because it is important to all of us, and it is something we all agree on.'\nLord Moynihan, Con\n'The reality with NESO is that the resignation today was because of mounting pressure over power supply warnings, grid strain concerns, an investigation into a workplace culture that was not appropriate, a lack of respect for the front-line engineers, and the installation of spyware on NESO computers after a whistleblower inquiry had taken place. Not unreasonably, whistleblowers themselves were concerned about the importance of making claims about suppressing records. If this problem were to be put down simply to the resignation of the CEO today, why is it that his deputy has been immediately put in his place?'\n'The reality is that last week saw an unprecedented four consecutive days of EMNs, including separate notices covering the morning and evening peaks on Friday the 27th. This brings us to 11 days with EMNs this year—more than the previous five years combined. Wind power that the grid could not actually deliver was still allowed to sell in the day-ahead market. That made Britain look better supplied than it was, pushed prices down, and led to large scheduled exports. Many gas plants did not switch on as a result. These are all policy implications that have been put in place by the Government, who should hold responsibility for this. Last Thursday, NESO curtailed that wind energy, creating a real shortfall. It then had to buy back the exports and call on gas plants at high prices. Britain is increasingly reliant on good will from Europe, at a time when European gas storage levels are relatively low and unevenly distributed.'\n'Ministers stand up and say, “It’s clean, it’s homegrown”. It is neither clean nor homegrown. It is absurd to continue this discussion, not least because over 50% of our offshore wind farms are imported. We should be counting, throughout the whole of the supply chain, the impact of CO2 emissions from the production of solar panels and wind farms.'\n'Maybe somebody should tell Ed Miliband, the Prime Minister and the Secretary of State for Energy that the climate does not care where the oil comes from. Maybe somebody should tell the Foreign Secretary that approving his 1.7 billion-barrel Sea Lion field does not fit easily with describing Rosebank, which is nearly a quarter of the size, as “economic vandalism”—despite the fact, incidentally, that Rosebank contains enough gas to keep Aberdeen going all year round. Maybe the Minister can tell the Foreign Secretary that a barrel from the South Atlantic releases the same carbon when burned as a barrel from the North Atlantic off Shetland.'\nBaroness Curran, The Parliamentary Under-Secretary of State, Department for Energy Security and Net Zero\nShe acknowledged what had been said about NESO; spoke the party line that Great Britain continues to benefit from a secure and reliable energy system with world-leading standards.  She acknowledged what had been said about Rosebank, but wouldn't be drawn on it.  She spoke about climate change and its impacts and costs; what the government is doing to bring bills down; how great China's renewable percentages are; how the government is helping businesses.\nShe finished with this:\n'If investing in the renewables industry is good enough for China, and it gets great success out of it, it is good enough for the UK. We should be at the table and fighting for our corner too. We can tackle energy security and the climate with an ambitious, progressive energy policy.'\n(We nearly fell off our chairs at this point, at the naivety and lack of awareness of the woman.  But we needn't have worried, because Lord Mackinlay was there, quick as a flash, in his summary).\n'I disabuse the Minister on the point she made about China. It is quite true that China is undergoing a huge transition to renewables, at a far greater level than anyone else. At the same time, its use of fossil fuels outpaces its increase in renewables at an even faster rate. Let me say very gently that the increase in coal-powered electricity on an annual basis is more than double the entire output of electricity in the UK every year.'\nAlso, he said:\n'My noble friend Lady Bloomfield’s interest in nuclear is well known. To me, it is the best bridge to the future, but I am afraid that, if that requires a pause until we get it right, so be it. Do not forget that Britain’s output is only 1% of global CO2, so I think a 10-year pause to get it right might be worth while.'\nAnd:\n'Finally, what should we say about the Lib Dems? I am pleased to say that the noble Earl, Lord Russell, and I will be at odds on this issue for some quite extensive time to come. I have to tell the noble Earl that there is not an international price of gas. The last six months have shown that. Piped gas is at an entirely different rate than an LNG ship floating around the world looking for the highest global price. It is a completely different ball game, and that is reflected in the different price of gas that was highlighted in the American market, at about one-ninth of the price that it is here, because local gas is a completely different ball game from international gas.'",
+      "contentFingerprint": "9e0d2fc721f3c4a90d051240c393a015b78fcd34d0909a7c6132d09e3ded5a91",
       "photos": [
-        "media/facebook/1590911709732790/photo_1.png"
+        "media/facebook/1596241315866496/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "categories": [
+        "Onshore Wind",
+        "Solar"
+      ]
+    },
+    {
+      "id": "30409206245348381",
+      "date": "2026-12-04",
+      "title": "Scotland Against Spin",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Scotland Against Spin",
+        "label": "Facebook · Scotland Against Spin",
+        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30409206245348381/"
+      },
+      "thin": false,
+      "bodyText": "Aviva has confirmed it will not replace the 77-metre wind turbine at its Pitheavlis offices in Perth, Scotland, after its blades came down in September 2025. Instead, the company says it is looking into alternative energy options for the site.  \nHere's the original report in case you missed it at the time. https://www.bbc.co.uk/news/articles/c179q5p7q0ko...\nTHECOURIER.CO.UK No plans to replace Aviva's 77-metre Perth wind turbine after blades fell to ground",
+      "contentFingerprint": "a708a1d01f4b1691fba04ab82f94067d2dfc83b938902b3c26a65e9ef85314f1",
+      "photos": [
+        "media/facebook/30409206245348381/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "https://www.bbc.co.uk/news/articles/c179q5p7q0ko...",
+          "url": "https://www.bbc.co.uk/news/articles/c179q5p7q0ko?googsrc=ai-uk"
+        },
+        {
+          "text": "THECOURIER.CO.UK No plans to replace Aviva's 77-metre Perth wind turbine after blades fell to ground",
+          "url": "https://www.thecourier.co.uk/fp/news/5631982/no-plans-replace-aviva-perth-wind-turbine/"
+        }
+      ],
+      "categories": [
+        "Onshore Wind"
+      ]
+    },
+    {
+      "id": "30409082628694076",
+      "date": "2026-12-04",
+      "title": "Scotland Against Spin",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Scotland Against Spin",
+        "label": "Facebook · Scotland Against Spin",
+        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30409082628694076/"
+      },
+      "thin": false,
+      "bodyText": "Councillors have snubbed a proposal for a 12-turbine Highland windfarm on the grounds it would breach national planning guidelines.\nThe local authority’s south area planning committee unanimously objected to the proposed Lynemore project near Moy south of Inverness despite the applicant Galileo Empower’s offer of reducing its initial number of turbines.\nThe proposed towers would be up to 660ft tall.\nInverness councillor Ken Gowans told colleagues the project did not comply with Scotland’s national planning framework. https://news.stv.tv/highlands-islands/councillors-snub-plans-for-highland-turbine-windfarm?googsrc=ai-uk\nNEWS.STV.TV Councillors snub plans for turbine windfarm",
+      "contentFingerprint": "5558a21b566d0ca7207ff3cd79b53f4fe2938142c600fd39e71b73abe2295404",
+      "photos": [
+        "media/facebook/30409082628694076/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "NEWS.STV.TV Councillors snub plans for turbine windfarm",
+          "url": "https://news.stv.tv/highlands-islands/councillors-snub-plans-for-highland-turbine-windfarm?googsrc=ai-uk"
+        },
+        {
+          "text": "https://news.stv.tv/highlands-islands/councillors-snub-plans-for-highland-turbine-windfarm?googsrc=ai-uk",
+          "url": "https://news.stv.tv/highlands-islands/councillors-snub-plans-for-highland-turbine-windfarm?googsrc=ai-uk"
+        }
+      ],
+      "categories": [
+        "Onshore Wind"
+      ]
+    },
+    {
+      "id": "1626612405413368",
+      "date": "2026-12-04",
+      "title": "Say No To Cato Data Centre",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Say No To Cato Data Centre",
+        "label": "Facebook · Say No To Cato Data Centre",
+        "url": "https://www.facebook.com/groups/1472242997516977/posts/1626612405413368/"
+      },
+      "thin": false,
+      "bodyText": "Hi we've just set up our petition on Change.org for Say NO to West Calder Hyperscale Data Centre and would appreciate any signatures and shares please \n https://c.org/hqRppnpyz9\nCHANGE.ORG Sign the Petition",
+      "contentFingerprint": "f4b9889472f5fbb3c90c466f36cf803ea733cc387606720c38ba0893e5e82ab3",
+      "photos": [
+        "media/facebook/1626612405413368/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "Change.org",
+          "url": "http://change.org/"
+        },
+        {
+          "text": "https://c.org/hqRppnpyz9",
+          "url": "https://c.org/hqRppnpyz9"
+        },
+        {
+          "text": "CHANGE.ORG Sign the Petition",
+          "url": "https://c.org/dyJGSjg2DP"
+        }
+      ],
+      "categories": [
+        "Data Centre"
+      ]
+    },
+    {
+      "id": "30409000672035605",
+      "date": "2026-12-04",
+      "title": "Scotland Against Spin",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Scotland Against Spin",
+        "label": "Facebook · Scotland Against Spin",
+        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30409000672035605/"
+      },
+      "thin": false,
+      "bodyText": "Scottish Renewables has announced the winners of the Scottish Green Energy Awards 2026, with wind energy pioneer Fred. Olsen and the repowering of Scotland’s first commercial-scale wind farm among those recognised.",
+      "contentFingerprint": "8f09f7fd00a0bdd2a0eb2f4c3b9a6c44fc59a3261eca20d9ee983c38bb4bb042",
+      "photos": [
+        "media/facebook/30409000672035605/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "categories": [
+        "Onshore Wind"
+      ]
+    },
+    {
+      "id": "2072258213474251",
+      "date": "2026-12-03",
+      "title": "Better Cable Route (Strathpeffer & Contin)",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Better Cable Route (Strathpeffer & Contin)",
+        "label": "Facebook · Better Cable Route (Strathpeffer & Contin)",
+        "url": "https://www.facebook.com/groups/1166472997386115/posts/2072258213474251/"
+      },
+      "thin": false,
+      "bodyText": "The ‘Sleeping Lady’ at sunset. Hopefully this silhouette will stay the same for many more decades. Thank you to all that spoke over the last few days at the Public Enquiry and represented our views and heartfelt pleas.",
+      "contentFingerprint": "6f2c9bfb983175af383c64e2b849ad9b94a3737d1b79c3bbd89363addca9dfc5",
+      "photos": [
+        "media/facebook/2072258213474251/photo_1.png"
+      ],
+      "mediaCount": 1
+    },
+    {
+      "id": "1595776392579655",
+      "date": "2026-12-03",
+      "title": "Wind Energy's Absurd",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Wind Energy's Absurd",
+        "label": "Facebook · Wind Energy's Absurd",
+        "url": "https://www.facebook.com/WindEnergysAbsurd/posts/1595776392579655"
+      },
+      "thin": false,
+      "bodyText": "𝐋𝐲𝐧𝐝𝐬𝐞𝐲 𝐖𝐚𝐫𝐝'𝐬 𝐩𝐫𝐞𝐬𝐞𝐧𝐭𝐚𝐭𝐢𝐨𝐧 𝐭𝐨 𝐭𝐡𝐞 𝐒𝐭𝐫𝐚𝐭𝐡𝐩𝐞𝐟𝐟𝐞𝐫 𝐡𝐞𝐚𝐫𝐢𝐧𝐠.\nBefore I start I would like to sincerely thank the Reporters for allowing me to speak at such short notice. The sudden withdrawal of a speaker due to conflict of interest could have left our communities under-represented. \nI am a co-founder of communities B4 Power Companies, a job that I did not seek out. I was eventually persuaded by community members after SSEN dropped their bombshell development plans in Spring 2023. We now have almost 8000 members.\nBefore that no-one was really aware of the scale of what was proposed.\nMy first Spittal to Beauly consultation was horrific. I arrived to see people leaving visibly shaken, many in tears, at what they had seen. The smiling SSEN staff seemed oblivious to the impact their glossy brochures and map boards were having on the local people.\nI saw elderly folk on their knees taking pictures, on their phones, of the bottom of the maps because that is where their homes were shown. They struggled to their feet to enlarge the pictures to see how they were impacted. At later consultations I heard people say their 1990s constructed homes were not even on the maps. I saw others searching unsuccessfully for the end point of Fanellan substation on the massive boards. A substation site that seemed to suddenly grow from 60 acres to 868.\nI eventually located it but so faint was the word it was almost impossible to see. I had to request SSEN write it clearly in bold black ink.\n𝐓𝐡𝐞 𝐢𝐧𝐟𝐨𝐫𝐦𝐚𝐭𝐢𝐨𝐧 𝐩𝐫𝐞𝐬𝐞𝐧𝐭𝐞𝐝 𝐰𝐚𝐬 𝐨𝐮𝐭𝐝𝐚𝐭𝐞𝐝, 𝐮𝐧𝐜𝐥𝐞𝐚𝐫, 𝐥𝐚𝐜𝐤𝐢𝐧𝐠 𝐢𝐧 𝐝𝐞𝐭𝐚𝐢𝐥, 𝐬𝐭𝐚𝐟𝐟 𝐝𝐢𝐝𝐧’𝐭 𝐡𝐚𝐯𝐞 𝐚𝐧𝐬𝐰𝐞𝐫𝐬 𝐚𝐧𝐝 𝐭𝐡𝐢𝐬 𝐡𝐚𝐝 𝐥𝐞𝐝 𝐭𝐨 𝐚 𝐫𝐞𝐚𝐥 𝐟𝐞𝐚𝐫 𝐚𝐧𝐝 𝐝𝐢𝐬𝐭𝐫𝐮𝐬𝐭 𝐢𝐧 𝐥𝐨𝐜𝐚𝐥 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬.\nA fear of being dismissed and ignored. Sadly, this has continued. SSEN presented a fait accompli. Years of work, confirmed to me personally by two former SSE workers. Communities hadn’t been asked their opinion or asked to help shape any development. It was dumped on them like a ticking time bomb about to go off and destroy what they held dear.\nWhen I am asked why I object to this and other Big Energy proposals there are many reasons.\nThe gargantuan profits going into the coffers of the global investors and multinationals who own the developments, not the communities.\nThe absence of evidence of need.\nThe lack of alternative solutions if need is established. An offshore grid and brownfield sites with main road access should have been the first considerations before miles of outdated pylon lines and substations in small crofting communities were even looked at.\nThe encouragement such lines will give to yet more onshore wind turbines when what we have now is multiple times what is actually needed in Scotland, and more can never give us energy security.\n𝐌𝐨𝐫𝐞 𝐭𝐮𝐫𝐛𝐢𝐧𝐞𝐬 𝐭𝐨 𝐬𝐚𝐭𝐢𝐬𝐟𝐲 𝐒𝐜𝐨𝐭𝐭𝐢𝐬𝐡 𝐠𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐨𝐧𝐬𝐡𝐨𝐫𝐞 𝐰𝐢𝐧𝐝 𝐭𝐚𝐫𝐠𝐞𝐭𝐬 𝐚𝐬 𝐜𝐨𝐧𝐟𝐢𝐫𝐦𝐞𝐝 𝐭𝐨 𝐮𝐬 𝐛𝐲 𝐬𝐞𝐧𝐢𝐨𝐫 𝐨𝐟𝐟𝐢𝐜𝐢𝐚𝐥𝐬 𝐟𝐫𝐨𝐦 𝐎𝐟𝐠𝐞𝐦 𝐚𝐧𝐝 𝐒𝐒𝐄𝐍.\nThe shocking level of environmental destruction simply not worth what will be lost to the Highland people.\nThe scant regard for the targeted communities with what can only be called peanuts chucked in their direction.\n𝐓𝐡𝐞 𝐥𝐚𝐜𝐤 𝐨𝐟 𝐞𝐦𝐩𝐚𝐭𝐡𝐲 𝐟𝐫𝐨𝐦 𝐒𝐒𝐄𝐍 𝐟𝐨𝐫 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬’ 𝐝𝐞𝐞𝐩 𝐥𝐨𝐬𝐬 𝐚𝐧𝐝 𝐩𝐡𝐲𝐬𝐢𝐜𝐚𝐥𝐥𝐲 𝐚𝐧𝐝 𝐦𝐞𝐧𝐭𝐚𝐥𝐥𝐲 𝐟𝐞𝐥𝐭 𝐠𝐫𝐢𝐞𝐟.\nThe insistence that property values will not be affected when real life experiences show otherwise, with people desperate to leave a proposed industrialised landscape told to take their homes off the market because no one is viewing.\nThe potential collapse of the social order in Highland communities where the older people, whose lifetime intention was to sell their property, their only asset, and move closer to amenities as they aged, has been shattered. When they leave for villages, their larger homes become free for families to move into. If they cannot sell because the value has dropped so significantly, they remain trapped in properties they cannot afford to heat or maintain and are probably not suitable for advancing years.\nThe families have no homes available so move away.\nThe scoping out of topics that affect human health has been astonishing. Health, among other important subjects, have been left out of planning applications and so no Environmental Impact Assessments submitted.  𝐖𝐞 𝐬𝐡𝐨𝐮𝐥𝐝 𝐚𝐥𝐥 𝐛𝐞 𝐚𝐬𝐤𝐢𝐧𝐠 𝐭𝐡𝐞 𝐒𝐜𝐨𝐭𝐭𝐢𝐬𝐡 𝐠𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 (𝐚𝐧𝐝 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝 𝐂𝐨𝐮𝐧𝐜𝐢𝐥 𝐰𝐡𝐞𝐫𝐞 𝐚𝐩𝐩𝐫𝐨𝐩𝐫𝐢𝐚𝐭𝐞) 𝐰𝐡𝐚𝐭 𝐭𝐡𝐞𝐲 𝐰𝐞𝐫𝐞 𝐭𝐡𝐢𝐧𝐤𝐢𝐧𝐠 𝐨𝐟 𝐭𝐨 𝐚𝐠𝐫𝐞𝐞 𝐭𝐨 𝐭𝐡𝐢𝐬 𝐛𝐲 𝐩𝐨𝐭𝐞𝐧𝐭𝐢𝐚𝐥𝐥𝐲 𝐢𝐧𝐝𝐞𝐦𝐧𝐢𝐟𝐲𝐢𝐧𝐠 𝐭𝐡𝐞 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐞𝐫 𝐟𝐫𝐨𝐦 𝐟𝐮𝐭𝐮𝐫𝐞 𝐥𝐚𝐰𝐬𝐮𝐢𝐭𝐬 𝐢𝐟 𝐭𝐡𝐢𝐧𝐠𝐬 𝐠𝐨 𝐰𝐫𝐨𝐧𝐠.\nThe real concern that once the analogue landlines are finally phased out, we will all be relying on masts and mobiles for calls and broadband. Imagine SSEN’s pylon lines interfering with signals that are already unreliable, yet radio (and TV) interference is scoped out. Try calling emergency services if that happens.\nOther speakers have raised scoped-out topics in more detail so I will not make further comment.\nHow many rural properties are on private water supplies? Many in the Highlands. Scottish Water told us we would never get a connection to our property, so we have a borehole like many others. 85m down to a fracture in the rock. It has given us ample clean water for almost 20 years. We have no way of knowing where that water originates from or from how far away. We view SSEN’s ‘permitted development’ test sites from our boundary and can’t help but wonder if they will interrupt our supply or pollute it, and how on earth would we get SSEN to accept responsibility and pay for an alternative comparable source of clean water.\nOf particular concern is the excavation of peat and the knowledge that Scottish peatlands can act as repositories for various pollutants, including heavy metals as well as radioactive materials such as caesium-137 (Cs-137) from the fallout of the Chernobyl disaster.\nThe disturbance of peat raises concerns about the potential mobilisation of these pollutants into the atmosphere, particularly where excavated peat is allowed to dry out, and into watercourses. When left undisturbed, these pollutants remain sequestered within the peat and pose less risk of mobilisation.\nAs a group, we commissioned research into the presence and behaviour of Cs-137 in Scottish peat last year. While that report requires further refinement, it was endorsed by Dr Ian Fairlie, a well-known independent consultant on radioactivity in the environment and former advisor to the UK and EU parliaments.\nThe report has also attracted interest in Northern Ireland and Wales.\nThe author referred his findings to SEPA. In our view, their response did not satisfactorily address the specific concerns raised regarding the presence and potential mobilisation of Cs-137 in peatland environments.\nTo our knowledge, no specific subsurface testing for Cs-137 has been undertaken along the route of these overhead lines, despite sections passing through areas of deep peat and fallout zones. \n𝐍𝐨𝐭𝐡𝐢𝐧𝐠 𝐡𝐚𝐬 𝐛𝐞𝐞𝐧 𝐝𝐨𝐧𝐞 𝐭𝐨 𝐚𝐥𝐥𝐚𝐲 𝐭𝐡𝐞 𝐟𝐞𝐚𝐫𝐬 𝐨𝐟 𝐭𝐡𝐨𝐬𝐞 𝐚𝐥𝐨𝐧𝐠 𝐭𝐡𝐞 𝐫𝐨𝐮𝐭𝐞 𝐥𝐢𝐯𝐢𝐧𝐠 𝐨𝐧 𝐨𝐫 𝐧𝐞𝐚𝐫 𝐩𝐞𝐚𝐭𝐥𝐚𝐧𝐝 𝐫𝐞𝐠𝐚𝐫𝐝𝐢𝐧𝐠 𝐩𝐨𝐬𝐬𝐢𝐛𝐥𝐞 𝐞𝐱𝐩𝐨𝐬𝐮𝐫𝐞 𝐭𝐨 𝐥𝐨𝐰-𝐝𝐨𝐬𝐞 𝐫𝐚𝐝𝐢𝐚𝐭𝐢𝐨𝐧.\nNew-build homes are being swallowed up as HMOs for SSEN imported workers not for desperate Highland families. SSEN say they are leaving a legacy of more homes. When? If they get approval for these developments (and many more to follow according to their staff that we don’t even know about yet) how many years will that be when the homes are needed now! 𝐈𝐬 𝐭𝐡𝐢𝐬 𝐫𝐞𝐚𝐥𝐥𝐲 𝐢𝐧 𝐭𝐡𝐞 𝐬𝐩𝐢𝐫𝐢𝐭 𝐨𝐟 𝐍𝐏𝐅𝟒 𝐩𝐨𝐥𝐢𝐜𝐢𝐞𝐬 𝐟𝐨𝐫 𝐡𝐨𝐮𝐬𝐢𝐧𝐠 𝐚𝐧𝐝 𝐫𝐮𝐫𝐚𝐥 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬?\nSSEN and their subcontractors are applying for 'workers’ camps' outside small Highland villages with more inhabitants than the villages themselves.\nOwners of holiday accommodation are being approached to house workers for years.\nAsk anyone here. What is the economic beating heart of the Highlands, and they will tell you tourism. Our mountains, lochs, flora and fauna, the heritage, the culture. It attracts not only tourists from around the world, but it also attracts people who want to make a life here. The tourists spend their money in our gift shops, cafes, restaurants and bars. They visit our craft businesses and whisky distilleries. They keep those businesses afloat.\nAs do those who move into the area. They buy or rent homes, join the community activities, work and pay their taxes, send their kids to local schools and colleges, and spend in the same shops, cafes, and restaurants. And they work in those establishments.\nWhen hotels and self-catering are no longer available because the spaces are being rented to temporary construction workers, tourists can't come. With our roads becoming gridlocked with multiple HGV movements every day through villages and narrow country lanes they won’t want to come! Coach operators have already said they will avoid bringing tourists to affected villages like Beauly.\nPeople can’t move to the area. Nor can young people wanting to get their first home find accommodation to rent or buy. Rents will rocket and those that can’t buy can’t afford to rent either. Just like the lost tourists, they won’t be using local businesses, or put their children into the local schools so pupil numbers will fall.\nThe shipped in workers (not local jobs) tend to not bring their families to help contribute to village life. They are here to make as much money as they can and leave when the job is done without putting down any roots and supporting local businesses.\nThere is so much that can potentially go wrong with this development. It will change the Highlands and communities forever. \nAm I against all development? Of course not. I, and our group, fully support localised energy, in the sole control of local people. If that happened, then SSEN and its nightmare concrete and steel roadshow would only exist in the dreams of its shareholders.\nI would like to thank all those who refused to stay silent and helped give a voice to our communities.\nFinally I would urge the Reporters to do the right thing and recommend this application for refusal. The perceived benefits are massively outweighed by the adverse impacts that would be forced on communities, wild-life and the environment for generations. It is not wanted. It is not needed. \n𝐈𝐭 𝐢𝐬 𝐧𝐨𝐭 𝐚 𝐝𝐨𝐧𝐞 𝐝𝐞𝐚𝐥 𝐧𝐨 𝐦𝐚𝐭𝐭𝐞𝐫 𝐡𝐨𝐰 𝐦𝐚𝐧𝐲 𝐭𝐢𝐦𝐞𝐬 𝐰𝐞 𝐡𝐚𝐯𝐞 𝐛𝐞𝐞𝐧 𝐭𝐨𝐥𝐝 𝐭𝐡𝐚𝐭 𝐢𝐭 𝐢𝐬.\nThank you.",
+      "contentFingerprint": "cbc68ccc0ac1e171fc579935ce29441d418324029da78d5e32ba1a857002e4a6",
+      "photos": [
+        "media/facebook/1595776392579655/photo_1.png"
       ],
       "mediaCount": 1,
       "categories": [
         "OHL (Pylons)",
         "Onshore Wind",
         "Substation"
+      ]
+    },
+    {
+      "id": "1595711765919451",
+      "date": "2026-12-03",
+      "title": "Wind Energy's Absurd",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Wind Energy's Absurd",
+        "label": "Facebook · Wind Energy's Absurd",
+        "url": "https://www.facebook.com/WindEnergysAbsurd/posts/1595711765919451"
+      },
+      "thin": false,
+      "bodyText": "This is a summary of yesterday's first of two community hearings on the 𝐒𝐩𝐢𝐭𝐭𝐚𝐥 𝐭𝐨 𝐁𝐞𝐚𝐮𝐥𝐲 𝐎𝐇𝐋𝐩𝐮𝐛𝐥𝐢𝐜 𝐥𝐨𝐜𝐚𝐥 𝐢𝐧𝐪𝐮𝐢𝐫𝐲, 𝐡𝐞𝐥𝐝 𝐢𝐧 𝐒𝐭𝐫𝐚𝐭𝐡𝐩𝐞𝐟𝐟𝐞𝐫.\nThe Reporters were 𝐋𝐨𝐫𝐧𝐚 𝐌𝐜𝐂𝐚𝐥𝐥𝐮𝐦 𝐚𝐧𝐝 𝐊𝐞𝐢𝐭𝐡 𝐁𝐫𝐚𝐲.\nThere were people at the SSEN table, but the camera did not pan to them so we don't know who they were.\nThe first speaker was 𝐃𝐚𝐧 𝐁𝐚𝐢𝐥𝐞𝐲 𝐟𝐨𝐫 𝐁𝐞𝐭𝐭𝐞𝐫 𝐂𝐚𝐛𝐥𝐞 𝐑𝐨𝐮𝐭𝐞 (𝐒𝐭𝐫𝐚𝐭𝐡𝐩𝐞𝐟𝐟𝐞𝐫 & 𝐂𝐨𝐧𝐭𝐢𝐧 ) who said that their group had strong local support; they had tried to work with SSEN but there had been no engagement and so they had to object to the OHL. Some paragraphs from Dan's opening:\n𝐖𝐞 𝐛𝐞𝐥𝐢𝐞𝐯𝐞 𝐒𝐩𝐢𝐭𝐭𝐚𝐥-𝐁𝐞𝐚𝐮𝐥𝐲 𝐢𝐬 𝐛𝐞𝐢𝐧𝐠 𝐩𝐮𝐫𝐬𝐮𝐞𝐝 𝐚𝐭 𝐚 𝐫𝐮𝐬𝐡, 𝐰𝐢𝐭𝐡 𝐢𝐧𝐚𝐝𝐞𝐪𝐮𝐚𝐭𝐞 𝐢𝐦𝐩𝐚𝐜𝐭 𝐚𝐬𝐬𝐞𝐬𝐬𝐦𝐞𝐧𝐭. \n𝐀𝐬 𝐚 𝐫𝐞𝐬𝐮𝐥𝐭 𝐢𝐭 𝐰𝐢𝐥𝐥 𝐜𝐚𝐮𝐬𝐞 𝐠𝐫𝐞𝐚𝐭 𝐝𝐚𝐦𝐚𝐠𝐞 𝐭𝐨 𝐨𝐮𝐫 𝐥𝐚𝐧𝐝𝐬𝐜𝐚𝐩𝐞, 𝐥𝐨𝐜𝐚𝐥 𝐞𝐜𝐨𝐧𝐨𝐦𝐲, 𝐡𝐞𝐫𝐢𝐭𝐚𝐠𝐞, 𝐞𝐧𝐯𝐢𝐫𝐨𝐧𝐦𝐞𝐧𝐭 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐥𝐢𝐯𝐞𝐚𝐛𝐢𝐥𝐢𝐭𝐲 𝐨𝐟 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬. \n𝐌𝐮𝐜𝐡 𝐨𝐟 𝐭𝐡𝐢𝐬 𝐦𝐢𝐠𝐡𝐭 𝐡𝐚𝐯𝐞 𝐛𝐞𝐞𝐧 𝐫𝐞𝐝𝐮𝐜𝐞𝐝 𝐰𝐢𝐭𝐡 𝐚 𝐦𝐨𝐫𝐞 𝐜𝐨𝐥𝐥𝐚𝐛𝐨𝐫𝐚𝐭𝐢𝐯𝐞 𝐚𝐩𝐩𝐫𝐨𝐚𝐜𝐡. 𝐎𝐩𝐭𝐢𝐨𝐧𝐞𝐞𝐫𝐢𝐧𝐠 𝐨𝐧 𝐫𝐨𝐮𝐭𝐞𝐬 𝐚𝐧𝐝 𝐦𝐞𝐭𝐡𝐨𝐝𝐬 𝐨𝐟 𝐭𝐫𝐚𝐧𝐬𝐦𝐢𝐬𝐬𝐢𝐨𝐧 𝐰𝐚𝐬 𝐢𝐧𝐚𝐝𝐞𝐪𝐮𝐚𝐭𝐞 𝐟𝐫𝐨𝐦 𝐭𝐡𝐞 𝐨𝐮𝐭𝐬𝐞𝐭. 𝐒𝐒𝐄𝐍’𝐬 𝐰𝐨𝐫𝐤𝐢𝐧𝐠𝐬 𝐡𝐚𝐯𝐞 𝐛𝐞𝐞𝐧 𝐨𝐩𝐚𝐪𝐮𝐞 𝐭𝐡𝐫𝐨𝐮𝐠𝐡𝐨𝐮𝐭. \n𝐓𝐡𝐞 𝐬𝐨-𝐜𝐚𝐥𝐥𝐞𝐝 𝐜𝐨𝐧𝐬𝐮𝐥𝐭𝐚𝐭𝐢𝐨𝐧 𝐞𝐱𝐞𝐫𝐜𝐢𝐬𝐞 𝐡𝐚𝐬 𝐛𝐞𝐞𝐧 𝐚𝐧 𝐨𝐛𝐣𝐞𝐜𝐭 𝐥𝐞𝐬𝐬𝐨𝐧 𝐢𝐧 ‘𝐝𝐞𝐜𝐢𝐝𝐞 𝐚𝐧𝐝 𝐝𝐞𝐟𝐞𝐧𝐝’, 𝐧𝐨𝐭 𝐚𝐧 𝐢𝐭𝐞𝐫𝐚𝐭𝐢𝐯𝐞 𝐩𝐫𝐨𝐜𝐞𝐬𝐬 𝐢𝐧𝐟𝐥𝐮𝐞𝐧𝐜𝐞𝐝 𝐛𝐲 𝐥𝐨𝐜𝐚𝐥 𝐢𝐧𝐩𝐮𝐭. 𝐍𝐨 𝐝𝐞𝐭𝐚𝐢𝐥𝐞𝐝 𝐧𝐞𝐞𝐝𝐬 𝐜𝐚𝐬𝐞 𝐡𝐚𝐬 𝐛𝐞𝐞𝐧 𝐬𝐮𝐛𝐦𝐢𝐭𝐭𝐞𝐝, 𝐚𝐧𝐝 𝐢𝐭 𝐜𝐚𝐧𝐧𝐨𝐭 𝐛𝐞 𝐝𝐞𝐦𝐨𝐧𝐬𝐭𝐫𝐚𝐭𝐞𝐝 𝐭𝐨 𝐛𝐞 𝐢𝐧 𝐭𝐡𝐞 𝐧𝐚𝐭𝐢𝐨𝐧𝐚𝐥 𝐢𝐧𝐭𝐞𝐫𝐞𝐬𝐭, 𝐨𝐫 𝐛𝐞𝐬𝐭 𝐯𝐚𝐥𝐮𝐞.\n'𝐓𝐡𝐞 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐞𝐫 𝐧𝐞𝐞𝐝𝐬 𝐭𝐨 𝐫𝐞𝐚𝐬𝐬𝐞𝐬𝐬 𝐭𝐡𝐞 𝐩𝐥𝐚𝐧 𝐟𝐫𝐨𝐦 𝐟𝐢𝐫𝐬𝐭 𝐩𝐫𝐢𝐧𝐜𝐢𝐩𝐥𝐞𝐬, 𝐚𝐧𝐝 𝐬𝐨 𝐭𝐨𝐨 𝐝𝐨 𝐎𝐟𝐠𝐞𝐦, 𝐍𝐄𝐒𝐎, 𝐭𝐡𝐞 𝐒𝐜𝐨𝐭𝐭𝐢𝐬𝐡 𝐚𝐧𝐝 𝐔𝐊 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭𝐬. 𝐀𝐧𝐝 𝐠𝐨𝐢𝐧𝐠 𝐟𝐨𝐫𝐰𝐚𝐫𝐝, 𝐰𝐢𝐭𝐡 𝐚𝐧 𝐚𝐠𝐫𝐞𝐞𝐝 𝐧𝐚𝐭𝐢𝐨𝐧𝐚𝐥 𝐞𝐧𝐞𝐫𝐠𝐲 𝐬𝐭𝐫𝐚𝐭𝐞𝐠𝐲, 𝐭𝐡𝐞𝐲 𝐧𝐞𝐞𝐝 𝐭𝐨 𝐰𝐨𝐫𝐤 𝐰𝐢𝐭𝐡 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬, 𝐧𝐨𝐭 𝐝𝐢𝐜𝐭𝐚𝐭𝐞 𝐭𝐨 𝐭𝐡𝐞𝐦 𝐢𝐧 𝐚 𝐭𝐨𝐩 𝐝𝐨𝐰𝐧 𝐩𝐫𝐨𝐜𝐞𝐬𝐬.\n𝐋𝐨𝐜𝐚𝐥 𝐝𝐞𝐦𝐨𝐜𝐫𝐚𝐜𝐲 𝐢𝐬 𝐛𝐞𝐢𝐧𝐠 𝐬𝐭𝐞𝐚𝐦𝐫𝐨𝐥𝐥𝐞𝐝. 𝐒𝐒𝐄𝐍, 𝐫𝐞𝐠𝐮𝐥𝐚𝐭𝐨𝐫𝐬 𝐚𝐧𝐝 𝐩𝐨𝐥𝐢𝐭𝐢𝐜𝐢𝐚𝐧𝐬 𝐡𝐚𝐯𝐞 𝐚𝐜𝐡𝐢𝐞𝐯𝐞𝐝 𝐨𝐧𝐞 𝐭𝐡𝐢𝐧𝐠: 𝐚𝐥𝐢𝐞𝐧𝐚𝐭𝐢𝐧𝐠 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐚𝐧𝐝 𝐮𝐧𝐢𝐭𝐢𝐧𝐠 𝐚 𝐝𝐞𝐭𝐞𝐫𝐦𝐢𝐧𝐞𝐝 𝐥𝐨𝐜𝐚𝐥 𝐨𝐩𝐩𝐨𝐬𝐢𝐭𝐢𝐨𝐧.\nHe spoke about Contin Woods and how the line would bisect it - and disfigure it, severely and permanently.\n𝐓𝐡𝐞𝐬𝐞 𝐚𝐫𝐞 𝐭𝐡𝐞 𝐠𝐫𝐞𝐞𝐧 𝐥𝐮𝐧𝐠𝐬 𝐨𝐟 𝐭𝐡𝐞 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐚𝐧𝐝 𝐚 𝐬𝐨𝐮𝐫𝐜𝐞 𝐨𝐟 𝐦𝐞𝐧𝐭𝐚𝐥 𝐚𝐧𝐝 𝐩𝐡𝐲𝐬𝐢𝐜𝐚𝐥 𝐡𝐞𝐚𝐥𝐭𝐡. 𝐓𝐡𝐢𝐬 𝐰𝐨𝐨𝐝𝐞𝐝 𝐚𝐫𝐞𝐚 𝐢𝐬 𝐨𝐮𝐫 𝐦𝐨𝐬𝐭 𝐬𝐢𝐠𝐧𝐢𝐟𝐢𝐜𝐚𝐧𝐭 𝐧𝐚𝐭𝐮𝐫𝐚𝐥 𝐜𝐚𝐩𝐢𝐭𝐚𝐥, 𝐚𝐧𝐝 𝐭𝐡𝐢𝐬 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐩𝐞𝐫𝐦𝐚𝐧𝐞𝐧𝐭𝐥𝐲 𝐝𝐞𝐯𝐚𝐥𝐮𝐞𝐝 𝐢𝐟 𝐭𝐡𝐢𝐬 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐢𝐬 𝐚𝐩𝐩𝐫𝐨𝐯𝐞𝐝\nOn ecology - 𝐓𝐡𝐢𝐬 𝐢𝐬 𝐚𝐧 𝐞𝐜𝐨𝐥𝐨𝐠𝐢𝐜𝐚𝐥𝐥𝐲 𝐯𝐚𝐥𝐮𝐚𝐛𝐥𝐞 𝐦𝐚𝐭𝐮𝐫𝐞 𝐰𝐨𝐨𝐝𝐥𝐚𝐧𝐝 𝐞𝐧𝐯𝐢𝐫𝐨𝐧𝐦𝐞𝐧𝐭 𝐡𝐨𝐦𝐞 𝐭𝐨 𝐫𝐞𝐝 𝐤𝐢𝐭𝐞𝐬, 𝐫𝐞𝐝 𝐬𝐪𝐮𝐢𝐫𝐫𝐞𝐥𝐬, 𝐛𝐚𝐭𝐬, 𝐨𝐰𝐥𝐬, 𝐞𝐯𝐞𝐧 𝐰𝐢𝐥𝐝 𝐜𝐚𝐭𝐬. 𝐓𝐡𝐞 𝐢𝐝𝐞𝐚 𝐭𝐡𝐚𝐭 𝐦𝐚𝐣𝐨𝐫 𝐭𝐫𝐞𝐞 𝐟𝐞𝐥𝐥𝐢𝐧𝐠, 𝐫𝐨𝐚𝐝 𝐛𝐮𝐢𝐥𝐝𝐢𝐧𝐠 𝐚𝐧𝐝 𝐡𝐞𝐚𝐯𝐲 𝐜𝐨𝐧𝐬𝐭𝐫𝐮𝐜𝐭𝐢𝐨𝐧 𝐡𝐞𝐫𝐞 𝐜𝐚𝐧 𝐛𝐞 𝐦𝐢𝐭𝐢𝐠𝐚𝐭𝐞𝐝 𝐛𝐲 𝐩𝐥𝐚𝐧𝐭𝐢𝐧𝐠 𝐬𝐚𝐩𝐥𝐢𝐧𝐠𝐬 𝐞𝐥𝐬𝐞𝐰𝐡𝐞𝐫𝐞 𝐢𝐬 𝐰𝐢𝐬𝐡𝐟𝐮𝐥 𝐭𝐡𝐢𝐧𝐤𝐢𝐧𝐠 𝐚𝐭 𝐛𝐞𝐬𝐭\nHe spoke about the Strathpuffer endurance mountain bike event, and the many mountain bike trails built and maintained on a voluntary basis by local group Highland Trail Riders, in cooperation with Forestry & Land Scotland, HTR facing a critical threat from the OHL.\nHe talked about Loch Kinellan, home to waterfowl and species such as great crested newt and bats, which is also a much-valued recreational resource, which would be degraded by pylons on the skyline, as well as a threat to swans and geese from bird strike.\nHe highlighted the impacts locally, including views to and from Ben Wyvis and on Strathpeffer itself.  \nOn visitor economy:  𝐅𝐞𝐚𝐫𝐬 𝐚𝐫𝐞 𝐩𝐫𝐨𝐟𝐨𝐮𝐧𝐝 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐩𝐞𝐫𝐦𝐚𝐧𝐞𝐧𝐭 𝐢𝐦𝐩𝐚𝐜𝐭 𝐨𝐧 𝐭𝐨𝐮𝐫𝐢𝐬𝐦 𝐛𝐮𝐬𝐢𝐧𝐞𝐬𝐬𝐞𝐬, 𝐚 𝐬𝐢𝐠𝐧𝐢𝐟𝐢𝐜𝐚𝐧𝐭 𝐩𝐚𝐫𝐭 𝐨𝐟 𝐭𝐡𝐞 𝐥𝐨𝐜𝐚𝐥 𝐞𝐜𝐨𝐧𝐨𝐦𝐲. 𝐅𝐞𝐰𝐞𝐫 𝐩𝐞𝐨𝐩𝐥𝐞 𝐰𝐢𝐥𝐥 𝐰𝐚𝐧𝐭 𝐭𝐨 𝐯𝐢𝐬𝐢𝐭 𝐚𝐧 𝐚𝐫𝐞𝐚 𝐦𝐚𝐫𝐫𝐞𝐝 𝐛𝐲 𝐩𝐲𝐥𝐨𝐧𝐬, 𝐧𝐨𝐭 𝐭𝐨 𝐦𝐞𝐧𝐭𝐢𝐨𝐧 𝐭𝐡𝐞 𝐦𝐚𝐧𝐲 𝐧𝐞𝐰 𝐰𝐢𝐧𝐝𝐟𝐚𝐫𝐦𝐬 𝐭𝐡𝐢𝐬 𝐭𝐫𝐚𝐧𝐬𝐦𝐢𝐬𝐬𝐢𝐨𝐧 𝐥𝐢𝐧𝐞 𝐰𝐢𝐥𝐥 𝐟𝐚𝐜𝐢𝐥𝐢𝐭𝐚𝐭𝐞. 𝐓𝐡𝐢𝐬 𝐢𝐦𝐩𝐚𝐜𝐭 𝐡𝐚𝐬 𝐧𝐨𝐭 𝐛𝐞𝐞𝐧 𝐚𝐝𝐞𝐪𝐮𝐚𝐭𝐞𝐥𝐲 𝐚𝐬𝐬𝐞𝐬𝐬𝐞𝐝\nOn property values, Dan said he wanted to talk about impact, but since his submission, he'd learned that is not a material consideration. So he was putting it on record that it really should be.  𝐖𝐡𝐞𝐧 𝐲𝐨𝐮'𝐫𝐞 𝐝𝐞𝐯𝐚𝐥𝐮𝐢𝐧𝐠 𝐩𝐞𝐨𝐩𝐥𝐞'𝐬 𝐡𝐨𝐦𝐞𝐬  𝐭𝐨 𝐞𝐧𝐫𝐢𝐜𝐡 𝐚 𝐦𝐮𝐥𝐭𝐢𝐧𝐚𝐭𝐢𝐨𝐧𝐚𝐥 𝐜𝐨𝐦𝐩𝐚𝐧𝐲, 𝐢𝐭'𝐬 𝐚 𝐬𝐢𝐠𝐧𝐢𝐟𝐢𝐜𝐚𝐧𝐭 𝐥𝐨𝐜𝐚𝐥, 𝐞𝐜𝐨𝐧𝐨𝐦𝐢𝐜 𝐚𝐧𝐝 𝐡𝐮𝐦𝐚𝐧 𝐢𝐦𝐩𝐚𝐜𝐭.\n𝐒𝐨, 𝐠𝐨𝐢𝐧𝐠 𝐨𝐧 𝐭𝐨 𝐡𝐮𝐦𝐚𝐧 𝐢𝐦𝐩𝐚𝐜𝐭, 𝐭𝐡𝐢𝐬 𝐩𝐫𝐨𝐩𝐨𝐬𝐚𝐥 𝐢𝐬 𝐧𝐞𝐠𝐚𝐭𝐢𝐯𝐞𝐥𝐲 𝐢𝐦𝐩𝐚𝐜𝐭𝐢𝐧𝐠 𝐩𝐞𝐨𝐩𝐥𝐞’𝐬 𝐦𝐞𝐧𝐭𝐚𝐥 𝐡𝐞𝐚𝐥𝐭𝐡 𝐢𝐧 𝐚𝐟𝐟𝐞𝐜𝐭𝐞𝐝 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬, 𝐚𝐧𝐝 𝐰𝐢𝐥𝐥 𝐜𝐨𝐧𝐭𝐢𝐧𝐮𝐞 𝐭𝐨 𝐝𝐨 𝐬𝐨 𝐰𝐡𝐞𝐧 𝐛𝐮𝐢𝐥𝐭. \n𝐖𝐞 𝐟𝐞𝐞𝐥 𝐩𝐨𝐰𝐞𝐫𝐥𝐞𝐬𝐬 𝐭𝐨 𝐢𝐧𝐟𝐥𝐮𝐞𝐧𝐜𝐞 𝐢𝐭𝐬 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭. 𝐁𝐲 𝐫𝐨𝐛𝐛𝐢𝐧𝐠 𝐢𝐧𝐝𝐢𝐯𝐢𝐝𝐮𝐚𝐥𝐬 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐨𝐟 𝐚𝐠𝐞𝐧𝐜𝐲, 𝐢𝐦𝐩𝐨𝐬𝐢𝐧𝐠 𝐚𝐧 𝐞𝐧𝐨𝐫𝐦𝐨𝐮𝐬 𝐢𝐦𝐩𝐚𝐜𝐭 𝐨𝐧 𝐭𝐡𝐞𝐦 𝐚𝐠𝐚𝐢𝐧𝐬𝐭 𝐭𝐡𝐞𝐢𝐫 𝐰𝐢𝐥𝐥, 𝐭𝐡𝐢𝐬 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐰𝐢𝐥𝐥 𝐡𝐚𝐯𝐞 𝐚 𝐥𝐨𝐧𝐠 𝐭𝐞𝐫𝐦 𝐝𝐞𝐩𝐫𝐞𝐬𝐬𝐢𝐯𝐞 𝐞𝐟𝐟𝐞𝐜𝐭 𝐨𝐧 𝐜𝐨𝐧𝐟𝐢𝐝𝐞𝐧𝐜𝐞 𝐢𝐧 𝐨𝐮𝐫 𝐚𝐫𝐞𝐚 𝐚𝐧𝐝 𝐨𝐧 𝐨𝐮𝐫 𝐞𝐜𝐨𝐧𝐨𝐦𝐲. \n𝐏𝐲𝐥𝐨𝐧𝐬 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐚 𝐝𝐚𝐢𝐥𝐲 𝐚𝐧𝐝 𝐝𝐨𝐦𝐢𝐧𝐞𝐞𝐫𝐢𝐧𝐠 𝐫𝐞𝐦𝐢𝐧𝐝𝐞𝐫 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝𝐬 𝐚𝐧𝐝 𝐢𝐭𝐬 𝐩𝐞𝐨𝐩𝐥𝐞 𝐝𝐨 𝐧𝐨𝐭 𝐜𝐨𝐮𝐧𝐭, 𝐰𝐞’𝐫𝐞 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐞𝐝 𝐞𝐱𝐩𝐞𝐧𝐝𝐚𝐛𝐥𝐞 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐛𝐞𝐧𝐞𝐟𝐢𝐭 𝐨𝐟 𝐨𝐭𝐡𝐞𝐫𝐬 𝐟𝐚𝐫 𝐚𝐰𝐚𝐲, 𝐭𝐡𝐞 𝐜𝐨𝐧𝐭𝐢𝐧𝐮𝐚𝐧𝐜𝐞 𝐨𝐟 𝐚 𝐡𝐢𝐬𝐭𝐨𝐫𝐢𝐜 𝐢𝐧𝐣𝐮𝐬𝐭𝐢𝐜𝐞 𝐬𝐭𝐫𝐞𝐭𝐜𝐡𝐢𝐧𝐠 𝐛𝐚𝐜𝐤 𝐠𝐞𝐧𝐞𝐫𝐚𝐭𝐢𝐨𝐧𝐬. \n𝐓𝐡𝐢𝐬 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐢𝐬 𝐭𝐡𝐞 𝐞𝐩𝐢𝐭𝐨𝐦𝐞 𝐚𝐧𝐝 𝐞𝐧𝐚𝐛𝐥𝐞𝐫 𝐨𝐟 𝐚 𝐫𝐞𝐬𝐨𝐮𝐫𝐜𝐞-𝐞𝐱𝐭𝐫𝐚𝐜𝐭𝐢𝐯𝐞 𝐞𝐜𝐨𝐧𝐨𝐦𝐢𝐜 𝐦𝐨𝐝𝐞𝐥 𝐢𝐧 𝐰𝐡𝐢𝐜𝐡 𝐜𝐨𝐫𝐩𝐨𝐫𝐚𝐭𝐞 𝐢𝐧𝐭𝐞𝐫𝐞𝐬𝐭𝐬 𝐚𝐫𝐞 𝐟𝐚𝐯𝐨𝐮𝐫𝐞𝐝 𝐚𝐭 𝐭𝐡𝐞 𝐞𝐱𝐩𝐞𝐧𝐬𝐞 𝐨𝐟 𝐥𝐨𝐜𝐚𝐥 𝐝𝐞𝐦𝐨𝐜𝐫𝐚𝐜𝐲, 𝐞𝐜𝐨𝐧𝐨𝐦𝐲 𝐚𝐧𝐝 𝐞𝐧𝐯𝐢𝐫𝐨𝐧𝐦𝐞𝐧𝐭; 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐥𝐢𝐯𝐞𝐚𝐛𝐢𝐥𝐢𝐭𝐲 𝐨𝐟 𝐨𝐮𝐫 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬. \n𝐋𝐢𝐯𝐞𝐚𝐛𝐥𝐞 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬: \n𝐖𝐞 𝐧𝐞𝐞𝐝 𝐩𝐞𝐨𝐩𝐥𝐞 𝐭𝐨 𝐫𝐚𝐢𝐬𝐞 𝐟𝐚𝐦𝐢𝐥𝐢𝐞𝐬 𝐚𝐧𝐝 𝐬𝐭𝐚𝐫𝐭 𝐛𝐮𝐬𝐢𝐧𝐞𝐬𝐬𝐞𝐬 𝐡𝐞𝐫𝐞, 𝐢𝐧𝐯𝐞𝐬𝐭 𝐢𝐧 𝐨𝐮𝐫 𝐟𝐮𝐭𝐮𝐫𝐞. 𝐘𝐨𝐮𝐧𝐠 𝐩𝐞𝐨𝐩𝐥𝐞 𝐬𝐡𝐨𝐮𝐥𝐝 𝐰𝐚𝐧𝐭 𝐭𝐨 𝐬𝐭𝐚𝐲 𝐢𝐧 𝐭𝐡𝐞 𝐚𝐫𝐞𝐚, 𝐚𝐧𝐝 𝐟𝐨𝐫 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞𝐲 𝐧𝐞𝐞𝐝 𝐭𝐨 𝐬𝐞𝐞 𝐭𝐡𝐚𝐭 𝐩𝐞𝐨𝐩𝐥𝐞 𝐚𝐧𝐝 𝐩𝐥𝐚𝐜𝐞𝐬 𝐚𝐫𝐞 𝐯𝐚𝐥𝐮𝐞𝐝 𝐡𝐞𝐫𝐞, 𝐨𝐧 𝐭𝐡𝐞𝐢𝐫 𝐭𝐞𝐫𝐦𝐬 𝐧𝐨𝐭 𝐚𝐬 𝐫𝐞𝐬𝐨𝐮𝐫𝐜𝐞𝐬 𝐟𝐨𝐫 𝐨𝐭𝐡𝐞𝐫𝐬 𝐭𝐨 𝐞𝐱𝐩𝐥𝐨𝐢𝐭. \n𝐃𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭 𝐡𝐞𝐫𝐞 𝐬𝐡𝐨𝐮𝐥𝐝 𝐭𝐚𝐤𝐞 𝐩𝐥𝐚𝐜𝐞 𝐨𝐧 𝐚 𝐡𝐮𝐦𝐚𝐧 𝐬𝐜𝐚𝐥𝐞, 𝐮𝐧𝐝𝐞𝐫 𝐭𝐡𝐞 𝐢𝐧𝐟𝐥𝐮𝐞𝐧𝐜𝐞 𝐨𝐟 𝐩𝐞𝐨𝐩𝐥𝐞 𝐥𝐢𝐯𝐢𝐧𝐠 𝐡𝐞𝐫𝐞. 𝐂𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐬𝐡𝐨𝐮𝐥𝐝 𝐨𝐰𝐧 𝐚𝐧𝐝 – 𝐜𝐫𝐮𝐜𝐢𝐚𝐥𝐥𝐲 – 𝐡𝐚𝐯𝐞 𝐭𝐡𝐞 𝐝𝐞𝐜𝐢𝐝𝐢𝐧𝐠 𝐯𝐨𝐢𝐜𝐞 𝐢𝐧 𝐩𝐥𝐚𝐧𝐧𝐢𝐧𝐠 𝐞𝐧𝐞𝐫𝐠𝐲. 𝐓𝐡𝐢𝐬 𝐢𝐬 𝐡𝐨𝐰 𝐰𝐞 𝐛𝐮𝐢𝐥𝐝 𝐫𝐞𝐬𝐢𝐥𝐢𝐞𝐧𝐭 𝐚𝐧𝐝 𝐭𝐡𝐫𝐢𝐯𝐢𝐧𝐠 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬. \n𝐓𝐡𝐞 𝐀𝐚𝐫𝐡𝐮𝐬 𝐂𝐨𝐧𝐯𝐞𝐧𝐭𝐢𝐨𝐧, 𝐟𝐨𝐫 𝐰𝐡𝐢𝐜𝐡 𝐭𝐡𝐞 𝐒𝐜𝐨𝐭𝐭𝐢𝐬𝐡 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐡𝐨𝐥𝐝𝐬 𝐝𝐞𝐯𝐨𝐥𝐯𝐞𝐝 𝐫𝐞𝐬𝐩𝐨𝐧𝐬𝐢𝐛𝐢𝐥𝐢𝐭𝐲, 𝐞𝐬𝐭𝐚𝐛𝐥𝐢𝐬𝐡𝐞𝐬 𝐭𝐡𝐞 𝐫𝐢𝐠𝐡𝐭 𝐭𝐨 𝐩𝐮𝐛𝐥𝐢𝐜 𝐩𝐚𝐫𝐭𝐢𝐜𝐢𝐩𝐚𝐭𝐢𝐨𝐧 𝐢𝐧 𝐝𝐞𝐜𝐢𝐬𝐢𝐨𝐧-𝐦𝐚𝐤𝐢𝐧𝐠. 𝐓𝐡𝐢𝐬 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐝𝐨𝐞𝐬 𝐧𝐨𝐭 𝐠𝐢𝐯𝐞 𝐮𝐬 𝐭𝐡𝐚𝐭. \n𝐀 𝐠𝐢𝐚𝐧𝐭 𝐞𝐧𝐠𝐢𝐧𝐞𝐞𝐫𝐢𝐧𝐠 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐫𝐮𝐢𝐧𝐢𝐧𝐠 𝐩𝐥𝐚𝐜𝐞𝐬 𝐩𝐞𝐨𝐩𝐥𝐞 𝐥𝐨𝐯𝐞, 𝐚𝐧𝐝 𝐞𝐱𝐩𝐨𝐫𝐭𝐢𝐧𝐠 ‘𝐨𝐮𝐫’ 𝐰𝐞𝐚𝐥𝐭𝐡 𝐢𝐬 𝐭𝐡𝐞 𝐨𝐩𝐩𝐨𝐬𝐢𝐭𝐞 𝐨𝐟 𝐚 𝐉𝐮𝐬𝐭 𝐓𝐫𝐚𝐧𝐬𝐢𝐭𝐢𝐨𝐧 𝐭𝐨 𝐰𝐡𝐢𝐜𝐡 𝐨𝐮𝐫 𝐠𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭𝐬 𝐢𝐧 𝐖𝐞𝐬𝐭𝐦𝐢𝐧𝐬𝐭𝐞𝐫 𝐚𝐧𝐝 𝐇𝐨𝐥𝐲𝐫𝐨𝐨𝐝 𝐚𝐫𝐞 𝐜𝐨𝐦𝐦𝐢𝐭𝐭𝐞𝐝.  𝐀𝐬 𝐢𝐭 𝐬𝐭𝐚𝐧𝐝𝐬, 𝐈 𝐝𝐨𝐧'𝐭 𝐬𝐞𝐞 𝐡𝐨𝐰  𝐭𝐡𝐞 𝐩𝐫𝐨𝐩𝐨𝐬𝐚𝐥 𝐨𝐧 𝐭𝐡𝐞 𝐭𝐚𝐛𝐥𝐞 𝐜𝐚𝐧 𝐩𝐨𝐬𝐬𝐢𝐛𝐥𝐲 𝐛𝐞 𝐚𝐩𝐩𝐫𝐨𝐯𝐞𝐝, 𝐬𝐨 𝐈 𝐣𝐮𝐬𝐭 𝐮𝐫𝐠𝐞 𝐭𝐡𝐞 𝐑𝐞𝐩𝐨𝐫𝐭𝐞𝐫𝐬 𝐭𝐨 𝐝𝐨 𝐭𝐡𝐞 𝐫𝐢𝐠𝐡𝐭 𝐭𝐡𝐢𝐧𝐠 𝐛𝐲 𝐭𝐡𝐞 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐚𝐧𝐝, 𝐢𝐧𝐝𝐞𝐞𝐝, 𝐛𝐲 𝐭𝐡𝐞 𝐔𝐊 𝐜𝐨𝐧𝐬𝐮𝐦𝐞𝐫.'\nNext to present was 𝐖𝐢𝐥𝐥𝐢𝐚𝐦 𝐂𝐫𝐚𝐰𝐟𝐨𝐫𝐝 𝐟𝐨𝐫 𝐂𝐁𝟒𝐏𝐂 , who runs a business in Beauly; is the Chair of the Beauly Business Group, and a qualified ecologist.\nFirst, he described Beauly and its shops and businesses, listed buildings and the Scheduled Monument of Beauly Priory, and told how it was believed to have been first named - by Mary, Queen of Scots, when she first visited, and said:  'C'est un beau lieu' - this is a beautiful place.\nBut, he said, Beauly is basically one street which would be set to become a construction through road, SSEN's own figures suggesting an overwhelming number of HGVs passing through Beauly High Street - these did not include workforce transport figures.\n𝐖𝐞 𝐟𝐚𝐜𝐞 𝐛𝐞𝐜𝐨𝐦𝐢𝐧𝐠 𝐚 𝐥𝐨𝐧𝐠 𝐭𝐞𝐫𝐦 𝐜𝐨𝐧𝐬𝐭𝐫𝐮𝐜𝐭𝐢𝐨𝐧 𝐫𝐨𝐚𝐝, 𝐚𝐧𝐝 𝐨𝐮𝐫 𝐡𝐢𝐬𝐭𝐨𝐫𝐢𝐜 𝐇𝐢𝐠𝐡 𝐒𝐭𝐫𝐞𝐞𝐭 𝐰𝐚𝐬 𝐧𝐞𝐯𝐞𝐫 𝐛𝐮𝐢𝐥𝐭 𝐭𝐨 𝐬𝐮𝐬𝐭𝐚𝐢𝐧 𝐭𝐡𝐢𝐬. 𝐄𝐯𝐞𝐧 𝐧𝐨𝐰, 𝐡𝐞𝐚𝐯𝐲 𝐯𝐞𝐡𝐢𝐜𝐥𝐞𝐬 𝐜𝐚𝐮𝐬𝐞 𝐦𝐚𝐧𝐲 𝐨𝐟 𝐨𝐮𝐫 𝐡𝐢𝐬𝐭𝐨𝐫𝐢𝐜 𝐛𝐮𝐢𝐥𝐝𝐢𝐧𝐠𝐬 𝐭𝐨 𝐩𝐡𝐲𝐬𝐢𝐜𝐚𝐥𝐥𝐲 𝐬𝐡𝐚𝐤𝐞. 𝐓𝐡𝐞𝐫𝐞 𝐢𝐬 𝐝𝐞𝐞𝐩, 𝐰𝐞𝐥𝐥-𝐟𝐨𝐮𝐧𝐝𝐞𝐝 𝐚𝐧𝐱𝐢𝐞𝐭𝐲 𝐥𝐨𝐜𝐚𝐥𝐥𝐲 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞 𝐝𝐫𝐚𝐦𝐚𝐭𝐢𝐜 𝐞𝐬𝐜𝐚𝐥𝐚𝐭𝐢𝐨𝐧 𝐢𝐧 𝐛𝐨𝐭𝐡 𝐭𝐡𝐞 𝐯𝐨𝐥𝐮𝐦𝐞 𝐚𝐧𝐝 𝐩𝐡𝐲𝐬𝐢𝐜𝐚𝐥 𝐬𝐢𝐳𝐞 𝐨𝐟 𝐭𝐡𝐞𝐬𝐞 𝐇𝐆𝐕𝐬 𝐰𝐢𝐥𝐥 𝐜𝐚𝐮𝐬𝐞 𝐢𝐫𝐫𝐞𝐯𝐞𝐫𝐬𝐢𝐛𝐥𝐞 𝐬𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐚𝐥 𝐝𝐚𝐦𝐚𝐠𝐞 𝐭𝐨 𝐨𝐮𝐫 𝐝𝐞𝐬𝐢𝐠𝐧𝐚𝐭𝐞𝐝 𝐡𝐞𝐫𝐢𝐭𝐚𝐠𝐞 𝐚𝐬𝐬𝐞𝐭𝐬. 𝐖𝐡𝐨 𝐛𝐞𝐚𝐫𝐬 𝐭𝐡𝐞 𝐜𝐨𝐬𝐭 𝐚𝐧𝐝 𝐥𝐢𝐚𝐛𝐢𝐥𝐢𝐭𝐲 𝐰𝐡𝐞𝐧 𝐚 𝐥𝐢𝐬𝐭𝐞𝐝 𝐛𝐮𝐢𝐥𝐝𝐢𝐧𝐠 𝐜𝐫𝐚𝐜𝐤𝐬 𝐮𝐧𝐝𝐞𝐫 𝐭𝐡𝐞 𝐰𝐞𝐢𝐠𝐡𝐭 𝐨𝐟 𝐭𝐡𝐢𝐬 𝐢𝐧𝐝𝐮𝐬𝐭𝐫𝐢𝐚𝐥 𝐜𝐨𝐧𝐯𝐨𝐲? 𝐒𝐨 𝐟𝐚𝐫 𝐧𝐨𝐭 𝐨𝐧𝐞 𝐬𝐭𝐚𝐭𝐮𝐭𝐨𝐫𝐲 𝐛𝐨𝐝𝐲, 𝐠𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐚𝐠𝐞𝐧𝐜𝐲 𝐨𝐫 𝐒𝐒𝐄𝐍 𝐡𝐚𝐬 𝐩𝐫𝐨𝐯𝐢𝐝𝐞𝐝 𝐚𝐧 𝐚𝐧𝐬𝐰𝐞𝐫 𝐭𝐨 𝐭𝐡𝐚𝐭 𝐪𝐮𝐞𝐬𝐭𝐢𝐨𝐧\nThe Economic Assessment is silent on negative impacts.  However, they know what the impact will be - tourists will go elsewhere - from Beauly or even The Highlands.\nHe spoke about the 'promised jobs' and said the workforce will be brought in from elsewhere.\nOn consultation, this felt like a tick box exercise; comments written down and ignored.  Alternatives were not considered - for example, Spittal to Peterhead using a subsea cable.\nHe concluded: \n𝐅𝐢𝐧𝐚𝐥𝐥𝐲, 𝐰𝐞 𝐦𝐮𝐬𝐭 𝐪𝐮𝐞𝐬𝐭𝐢𝐨𝐧 𝐭𝐡𝐞 𝐮𝐧𝐝𝐞𝐫𝐥𝐲𝐢𝐧𝐠 𝐧𝐞𝐜𝐞𝐬𝐬𝐢𝐭𝐲 𝐨𝐟 𝐭𝐡𝐢𝐬 𝐝𝐞𝐬𝐭𝐫𝐮𝐜𝐭𝐢𝐨𝐧. 𝐒𝐜𝐨𝐭𝐥𝐚𝐧𝐝 𝐚𝐥𝐫𝐞𝐚𝐝𝐲 𝐜𝐨𝐧𝐬𝐢𝐬𝐭𝐞𝐧𝐭𝐥𝐲 𝐩𝐫𝐨𝐝𝐮𝐜𝐞𝐬 𝐦𝐚𝐧𝐲 𝐭𝐢𝐦𝐞𝐬 𝐦𝐨𝐫𝐞 𝐞𝐥𝐞𝐜𝐭𝐫𝐢𝐜𝐢𝐭𝐲 𝐭𝐡𝐚𝐧 𝐢𝐭 𝐧𝐞𝐞𝐝𝐬. 𝐁𝐲 𝐭𝐡𝐞 𝐭𝐢𝐦𝐞 𝐭𝐡𝐞𝐬𝐞 𝐨𝐯𝐞𝐫𝐡𝐞𝐚𝐝 𝐥𝐢𝐧𝐞𝐬 𝐚𝐫𝐞 𝐟𝐢𝐧𝐚𝐥𝐥𝐲 𝐜𝐨𝐧𝐧𝐞𝐜𝐭𝐞𝐝 𝐭𝐨 𝐭𝐡𝐞 𝐠𝐫𝐢𝐝, 𝐭𝐡𝐞 𝐞𝐧𝐞𝐫𝐠𝐲 𝐥𝐚𝐧𝐝𝐬𝐜𝐚𝐩𝐞 𝐰𝐢𝐥𝐥 𝐡𝐚𝐯𝐞 𝐬𝐡𝐢𝐟𝐭𝐞𝐝. 𝐖𝐢𝐭𝐡 𝐧𝐞𝐰 𝐧𝐮𝐜𝐥𝐞𝐚𝐫 𝐚𝐧𝐝 𝐚𝐥𝐭𝐞𝐫𝐧𝐚𝐭𝐢𝐯𝐞 𝐠𝐞𝐧𝐞𝐫𝐚𝐭𝐢𝐨𝐧 𝐬𝐭𝐚𝐭𝐢𝐨𝐧𝐬 𝐩𝐥𝐚𝐧𝐧𝐞𝐝 𝐝𝐨𝐰𝐧 𝐬𝐨𝐮𝐭𝐡, 𝐄𝐧𝐠𝐥𝐚𝐧𝐝 𝐦𝐚𝐲 𝐰𝐞𝐥𝐥 𝐡𝐚𝐯𝐞 𝐧𝐨 𝐫𝐞𝐪𝐮𝐢𝐫𝐞𝐦𝐞𝐧𝐭 𝐟𝐨𝐫 𝐭𝐡𝐢𝐬 𝐞𝐥𝐞𝐜𝐭𝐫𝐢𝐜𝐢𝐭𝐲. \n𝐈𝐟 𝐭𝐡𝐚𝐭 𝐡𝐚𝐩𝐩𝐞𝐧𝐬, 𝐰𝐡𝐚𝐭 𝐚𝐫𝐞 𝐰𝐞 𝐥𝐞𝐟𝐭 𝐰𝐢𝐭𝐡? 𝐎𝐮𝐫 𝐥𝐚𝐧𝐝𝐬𝐜𝐚𝐩𝐞𝐬 𝐫𝐮𝐢𝐧𝐞𝐝, 𝐨𝐮𝐫 𝐡𝐢𝐬𝐭𝐨𝐫𝐢𝐜 𝐛𝐮𝐢𝐥𝐝𝐢𝐧𝐠𝐬 𝐬𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐚𝐥𝐥𝐲 𝐜𝐨𝐦𝐩𝐫𝐨𝐦𝐢𝐬𝐞𝐝, 𝐚𝐧𝐝 𝐨𝐮𝐫 𝐥𝐨𝐜𝐚𝐥 𝐞𝐜𝐨𝐧𝐨𝐦𝐲 𝐝𝐚𝐦𝐚𝐠𝐞𝐝, 𝐚𝐥𝐥 𝐰𝐡𝐢𝐥𝐞 𝐰𝐞 𝐜𝐨𝐧𝐭𝐢𝐧𝐮𝐞 𝐭𝐨 𝐩𝐚𝐲 𝐜𝐨𝐧𝐬𝐭𝐫𝐚𝐢𝐧𝐭 𝐩𝐚𝐲𝐦𝐞𝐧𝐭𝐬 𝐭𝐨 𝐭𝐮𝐫𝐧 𝐭𝐮𝐫𝐛𝐢𝐧𝐞𝐬 𝐨𝐟𝐟. 𝐈 𝐮𝐫𝐠𝐞 𝐭𝐡𝐞 𝐈𝐧𝐪𝐮𝐢𝐫𝐲 𝐭𝐨 𝐫𝐞𝐜𝐨𝐦𝐦𝐞𝐧𝐝 𝐭𝐡𝐞 𝐫𝐞𝐣𝐞𝐜𝐭𝐢𝐨𝐧 𝐨𝐟 𝐭𝐡𝐢𝐬 𝐚𝐩𝐩𝐥𝐢𝐜𝐚𝐭𝐢𝐨𝐧.'\nNext was 𝐒𝐢𝐫𝐉𝐨𝐡𝐧-𝐋𝐢𝐬𝐭𝐞𝐫-𝐊𝐚𝐲𝐞, 𝐟𝐨𝐫 𝐂𝐁𝟒𝐏𝐂. He said that he felt he'd been here before because in the 80s, he had been employed by the Government to assess the Flow Country for its ecological value and they had to fight hard to overcome the threat of commercial forestry  With the help of the RSPB, this is now a thriving natural nature reserve, a World Heritage Site and a centre for ecological-based tourism, and they are very proud of it.\nBut now, he was here to talk about his business, because he came to the Highlands in 1964.  In those days, there were no interpretive facilities for the natural environment and so he started Scotland's first educational field studies centre, in 1976, based at Aigas in Strathglass just outside Beauly. They have thrived and have recently celebrated 50 years.\nAigas Field Centre employs 31 people and attracts 1000 adults on one-week environmental education courses every year.  They have an environmental education for schools run as a charitable foundation, serving 160 Highland schools and up to 5000 Highland school pupils attend curriculum-linked day release programmes at Aigas every year.\n𝐀𝐢𝐠𝐚𝐬 𝐡𝐚𝐬 𝐛𝐞𝐞𝐧 𝐭𝐡𝐞 𝐥𝐚𝐫𝐠𝐞𝐬𝐭 𝐞𝐦𝐩𝐥𝐨𝐲𝐞𝐫 𝐢𝐧 𝐒𝐭𝐫𝐚𝐭𝐡𝐠𝐥𝐚𝐬𝐬 𝐟𝐨𝐫 𝐟𝐢𝐟𝐭𝐲 𝐲𝐞𝐚𝐫𝐬. 𝐈𝐭 𝐢𝐬 𝐞𝐧𝐭𝐢𝐫𝐞𝐥𝐲 𝐝𝐞𝐩𝐞𝐧𝐝𝐞𝐧𝐭 𝐮𝐩𝐨𝐧 𝐭𝐡𝐞 𝐪𝐮𝐚𝐥𝐢𝐭𝐲 𝐚𝐧𝐝 𝐞𝐜𝐨𝐥𝐨𝐠𝐢𝐜𝐚𝐥 𝐢𝐧𝐭𝐞𝐠𝐫𝐢𝐭𝐲 𝐨𝐟 𝐭𝐡𝐞 𝐧𝐚𝐭𝐮𝐫𝐚𝐥 𝐞𝐧𝐯𝐢𝐫𝐨𝐧𝐦𝐞𝐧𝐭 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐬𝐜𝐞𝐧𝐞𝐫𝐲 𝐟𝐨𝐫 𝐢𝐭𝐬 𝐞𝐱𝐢𝐬𝐭𝐞𝐧𝐜𝐞. \n𝐍𝐨𝐰, 𝐰𝐞 𝐚𝐫𝐞 𝐧𝐨𝐭 𝐣𝐮𝐬𝐭 𝐚 𝐬𝐢𝐭𝐞-𝐛𝐚𝐬𝐞𝐝 𝐛𝐮𝐬𝐢𝐧𝐞𝐬𝐬.  𝐖𝐞 𝐚𝐜𝐭𝐮𝐚𝐥𝐥𝐲 𝐨𝐩𝐞𝐫𝐚𝐭𝐞 𝐚𝐥𝐥 𝐨𝐯𝐞𝐫 𝐭𝐡𝐞 𝐍𝐨𝐫𝐭𝐡𝐞𝐫𝐧 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝𝐬, 𝐟𝐫𝐨𝐦 𝐭𝐡𝐞 𝐈𝐬𝐥𝐞 𝐨𝐟 𝐒𝐤𝐲𝐞, 𝐢𝐧𝐝𝐞𝐞𝐝 𝐬𝐨𝐦𝐞𝐭𝐢𝐦𝐞𝐬 𝐟𝐫𝐨𝐦 𝐭𝐡𝐞 𝐨𝐮𝐭𝐞𝐫 𝐢𝐬𝐥𝐞𝐬, 𝐫𝐢𝐠𝐡𝐭 𝐮𝐩 𝐭𝐨 𝐭𝐡𝐞 𝐍𝐨𝐫𝐭𝐡, 𝐢𝐧𝐜𝐥𝐮𝐝𝐢𝐧𝐠 𝐭𝐡𝐞 𝐅𝐥𝐨𝐰 𝐂𝐨𝐮𝐧𝐭𝐫𝐲, 𝐨𝐮𝐭 𝐭𝐨 𝐭𝐡𝐞 𝐁𝐥𝐚𝐜𝐤 𝐈𝐬𝐥𝐞 𝐚𝐧𝐝 𝐭𝐨 𝐄𝐚𝐬𝐭𝐞𝐫 𝐑𝐨𝐬𝐬.\n𝐖𝐞 𝐮𝐬𝐞 𝐭𝐡𝐞 𝐩𝐫𝐞𝐜𝐢𝐨𝐮𝐬 𝐬𝐜𝐞𝐧𝐞𝐫𝐲 𝐨𝐟 𝐭𝐡𝐞 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝𝐬 𝐚𝐧𝐝 𝐢𝐭𝐬 𝐰𝐨𝐨𝐝𝐬, 𝐚𝐧𝐝 𝐢𝐭𝐬 𝐰𝐞𝐭𝐥𝐚𝐧𝐝𝐬, 𝐟𝐨𝐫 𝐭𝐞𝐚𝐜𝐡𝐢𝐧𝐠 𝐞𝐧𝐯𝐢𝐫𝐨𝐧𝐦𝐞𝐧𝐭𝐚𝐥 𝐞𝐝𝐮𝐜𝐚𝐭𝐢𝐨𝐧, 𝐛𝐨𝐭𝐡 𝐭𝐨 𝐚𝐝𝐮𝐥𝐭𝐬 𝐚𝐧𝐝 𝐭𝐨 𝐜𝐡𝐢𝐥𝐝𝐫𝐞𝐧.\n𝐀𝐧𝐝 𝐬𝐨 𝐭𝐡𝐞 𝐬𝐜𝐞𝐧𝐞𝐫𝐲, 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐢𝐧𝐭𝐞𝐠𝐫𝐢𝐭𝐲 𝐨𝐟 𝐭𝐡𝐚𝐭 𝐬𝐜𝐞𝐧𝐞𝐫𝐲 𝐚𝐧𝐝 𝐢𝐭𝐬 𝐞𝐜𝐨𝐥𝐨𝐠𝐢𝐜𝐚𝐥 𝐯𝐚𝐥𝐮𝐞 𝐢𝐬 𝐨𝐟 𝐞𝐧𝐨𝐫𝐦𝐨𝐮𝐬 𝐬𝐢𝐠𝐧𝐢𝐟𝐢𝐜𝐚𝐧𝐜𝐞 𝐭𝐨 𝐮𝐬 𝐚𝐬 𝐚 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝 𝐛𝐮𝐬𝐢𝐧𝐞𝐬𝐬.  𝐖𝐞 𝐬𝐢𝐦𝐩𝐥𝐲 𝐝𝐨𝐧'𝐭 𝐟𝐞𝐞𝐥 𝐭𝐡𝐚𝐭 𝐰𝐞 𝐜𝐚𝐧 𝐬𝐮𝐫𝐯𝐢𝐯𝐞 𝐢𝐟 𝐭𝐡𝐞 𝐥𝐚𝐧𝐝𝐬𝐜𝐚𝐩𝐞 𝐢𝐬 𝐭𝐨 𝐛𝐞 𝐬𝐭𝐫𝐞𝐰𝐧 𝐰𝐢𝐭𝐡 𝐨𝐯𝐞𝐫𝐡𝐞𝐚𝐝 𝐜𝐚𝐛𝐥𝐞𝐬 𝐞𝐟𝐟𝐞𝐜𝐭𝐢𝐯𝐞𝐥𝐲 𝐜𝐫𝐞𝐚𝐭𝐢𝐧𝐠 𝐚 𝐰𝐢𝐫𝐞𝐬𝐜𝐚𝐩𝐞, 𝐧𝐨𝐭 𝐚 𝐥𝐚𝐧𝐝𝐬𝐜𝐚𝐩𝐞.\n𝐈𝐧 𝐦𝐲 𝐭𝐢𝐦𝐞 𝐚𝐬 𝐚 𝐩𝐮𝐛𝐥𝐢𝐜 𝐬𝐞𝐫𝐯𝐚𝐧𝐭, 𝐈'𝐯𝐞 𝐡𝐚𝐝 𝐟𝐚𝐜𝐞-𝐭𝐨-𝐟𝐚𝐜𝐞 𝐦𝐞𝐞𝐭𝐢𝐧𝐠𝐬 𝐰𝐢𝐭𝐡 𝐬𝐢𝐱 𝐄𝐧𝐯𝐢𝐫𝐨𝐧𝐦𝐞𝐧𝐭 𝐌𝐢𝐧𝐢𝐬𝐭𝐞𝐫𝐬, 𝐛𝐨𝐭𝐡 𝐧𝐚𝐭𝐢𝐨𝐧𝐚𝐥𝐥𝐲 𝐚𝐧𝐝 𝐢𝐧 𝐒𝐜𝐨𝐭𝐥𝐚𝐧𝐝, 𝐢𝐧𝐜𝐥𝐮𝐝𝐢𝐧𝐠 𝐌𝐢𝐜𝐡𝐚𝐞𝐥 𝐌𝐞𝐚𝐜𝐡𝐞𝐫, 𝐉𝐨𝐡𝐧 𝐒𝐞𝐥𝐰𝐲𝐧 𝐆𝐮𝐦𝐦𝐞𝐫; 𝐢𝐧 𝐒𝐜𝐨𝐭𝐥𝐚𝐧𝐝 - 𝐒𝐭𝐞𝐰𝐚𝐫𝐭 𝐒𝐭𝐞𝐯𝐞𝐧𝐬𝐨𝐧, 𝐑𝐨𝐬𝐚𝐧𝐧𝐚 𝐂𝐮𝐧𝐧𝐢𝐧𝐠𝐡𝐚𝐦, 𝐚𝐧𝐝 𝐨𝐭𝐡𝐞𝐫𝐬.  𝐀𝐧𝐝 𝐭𝐡𝐨𝐬𝐞 𝐠𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐌𝐢𝐧𝐢𝐬𝐭𝐞𝐫𝐬 𝐡𝐚𝐯𝐞 𝐭𝐨𝐥𝐝 𝐦𝐞, 𝐟𝐚𝐜𝐞-𝐭𝐨-𝐟𝐚𝐜𝐞, 𝐚𝐧𝐝 𝐨𝐯𝐞𝐫 𝐚𝐧𝐝 𝐨𝐯𝐞𝐫 𝐚𝐠𝐚𝐢𝐧, 𝐭𝐡𝐚𝐭 𝐭𝐨𝐮𝐫𝐢𝐬𝐦 𝐢𝐬 𝐭𝐡𝐞 𝐞𝐬𝐬𝐞𝐧𝐭𝐢𝐚𝐥 𝐟𝐮𝐭𝐮𝐫𝐞 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝 𝐞𝐜𝐨𝐧𝐨𝐦𝐲.  𝐖𝐞 𝐡𝐚𝐯𝐞 𝐛𝐞𝐞𝐧 𝐩𝐮𝐬𝐡𝐞𝐝 𝐚𝐧𝐝 𝐩𝐞𝐫𝐬𝐮𝐚𝐝𝐞𝐝 𝐭𝐨 𝐞𝐧𝐜𝐨𝐮𝐫𝐚𝐠𝐞 𝐭𝐨𝐮𝐫𝐢𝐬𝐦 𝐢𝐧 𝐞𝐯𝐞𝐫𝐲 𝐩𝐨𝐬𝐬𝐢𝐛𝐥𝐞 𝐟𝐨𝐫𝐦 𝐫𝐢𝐠𝐡𝐭 𝐚𝐜𝐫𝐨𝐬𝐬 𝐭𝐡𝐞 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝𝐬.  𝐀𝐧𝐝 𝐭𝐡𝐚𝐭 𝐢𝐬 𝐰𝐡𝐚𝐭 𝐩𝐞𝐨𝐩𝐥𝐞 𝐡𝐚𝐯𝐞 𝐝𝐨𝐧𝐞, 𝐰𝐡𝐞𝐭𝐡𝐞𝐫 𝐢𝐭'𝐬 𝐢𝐧 𝐁𝐞𝐚𝐮𝐥𝐲, 𝐚𝐬 𝐲𝐨𝐮'𝐯𝐞 𝐣𝐮𝐬𝐭 𝐡𝐞𝐚𝐫𝐝, 𝐨𝐫 𝐰𝐡𝐞𝐭𝐡𝐞𝐫 𝐢𝐭'𝐬 𝐚 𝐛𝐞𝐝 𝐚𝐧𝐝 𝐛𝐫𝐞𝐚𝐤𝐟𝐚𝐬𝐭 𝐮𝐩 𝐭𝐡𝐞 𝐆𝐥𝐞𝐧, 𝐨𝐫 𝐰𝐡𝐞𝐭𝐡𝐞𝐫 𝐢𝐭'𝐬 𝐚 𝐬𝐢𝐠𝐧𝐢𝐟𝐢𝐜𝐚𝐧𝐭 𝐛𝐮𝐬𝐢𝐧𝐞𝐬𝐬 𝐥𝐢𝐤𝐞 𝐨𝐮𝐫𝐬, 𝐰𝐞 𝐚𝐫𝐞 𝐚𝐛𝐬𝐨𝐥𝐮𝐭𝐞𝐥𝐲 𝐝𝐞𝐩𝐞𝐧𝐝𝐞𝐧𝐭 𝐨𝐧 𝐯𝐢𝐬𝐢𝐭𝐨𝐫 𝐟𝐨𝐨𝐭𝐟𝐚𝐥𝐥.\n𝐈𝐧 𝐨𝐮𝐫 𝐜𝐚𝐬𝐞, 𝟏𝟎𝟎𝟎 𝐩𝐞𝐨𝐩𝐥𝐞 𝐜𝐨𝐦𝐢𝐧𝐠 𝐭𝐨 𝐬𝐭𝐚𝐲 𝐰𝐢𝐭𝐡 𝐮𝐬 𝐟𝐨𝐫 𝐚 𝐰𝐞𝐞𝐤-𝐥𝐨𝐧𝐠 𝐜𝐨𝐮𝐫𝐬𝐞 𝐞𝐯𝐞𝐫𝐲 𝐲𝐞𝐚𝐫, 𝐰𝐡𝐢𝐜𝐡 𝐡𝐚𝐬 𝐛𝐞𝐞𝐧 𝐠𝐨𝐢𝐧𝐠 𝐟𝐨𝐫 𝟓𝟎 𝐲𝐞𝐚𝐫𝐬, 𝐢𝐬 𝐚 𝐯𝐞𝐫𝐲, 𝐯𝐞𝐫𝐲 𝐬𝐢𝐠𝐧𝐢𝐟𝐢𝐜𝐚𝐧𝐭 𝐛𝐨𝐨𝐬𝐭 𝐭𝐨 𝐭𝐡𝐞 𝐥𝐨𝐜𝐚𝐥 𝐞𝐜𝐨𝐧𝐨𝐦𝐲 𝐚𝐧𝐝 𝐰𝐞 𝐝𝐨𝐧'𝐭 𝐰𝐚𝐧𝐭 𝐭𝐨 𝐬𝐞𝐞 𝐭𝐡𝐚𝐭 𝐝𝐚𝐦𝐚𝐠𝐞𝐝.\n𝐖𝐡𝐚𝐭 𝐰𝐞 𝐰𝐚𝐧𝐭 𝐭𝐨 𝐝𝐨 𝐢𝐬 𝐰𝐡𝐚𝐭 𝐰𝐞'𝐯𝐞 𝐛𝐞𝐞𝐧 𝐚𝐬𝐤𝐞𝐝 𝐭𝐨 𝐝𝐨, 𝐛𝐲 𝐠𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭, 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐥𝐚𝐬𝐭 𝟓𝟎 𝐲𝐞𝐚𝐫𝐬, 𝐰𝐡𝐢𝐜𝐡 𝐢𝐬 𝐭𝐨 𝐞𝐧𝐜𝐨𝐮𝐫𝐚𝐠𝐞 𝐭𝐨𝐮𝐫𝐢𝐬𝐦. ....𝐛𝐢𝐠 𝐢𝐧𝐝𝐮𝐬𝐭𝐫𝐲 𝐡𝐚𝐬 𝐧𝐞𝐯𝐞𝐫 𝐰𝐨𝐫𝐤𝐞𝐝 𝐢𝐧 𝐭𝐡𝐞 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝𝐬 (𝐒𝐢𝐫 𝐉𝐨𝐡𝐧 𝐡𝐢𝐠𝐡𝐥𝐢𝐠𝐡𝐭𝐞𝐝 𝐬𝐨𝐦𝐞 𝐜𝐥𝐨𝐬𝐮𝐫𝐞𝐬 𝐨𝐟 𝐬𝐨𝐦𝐞)...𝐭𝐨𝐮𝐫𝐢𝐬𝐦 𝐢𝐬 𝐭𝐡𝐞 𝐥𝐢𝐟𝐞𝐛𝐥𝐨𝐨𝐝 𝐨𝐟 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬, 𝐚𝐧𝐝 𝐰𝐞 𝐟𝐞𝐞𝐥 𝐯𝐞𝐫𝐲 𝐝𝐞𝐞𝐩𝐥𝐲 𝐚𝐧𝐝 𝐯𝐞𝐫𝐲 𝐬𝐭𝐫𝐨𝐧𝐠𝐥𝐲 𝐭𝐡𝐚𝐭 𝐭𝐨 𝐩𝐮𝐭 𝐚𝐧 𝐮𝐧𝐧𝐞𝐜𝐞𝐬𝐬𝐚𝐫𝐲 𝐨𝐯𝐞𝐫𝐡𝐞𝐚𝐝 𝐩𝐨𝐰𝐞𝐫𝐥𝐢𝐧𝐞 𝐭𝐡𝐫𝐨𝐮𝐠𝐡 𝐭𝐡𝐞 𝐦𝐢𝐝𝐝𝐥𝐞 𝐨𝐟 𝐢𝐭 𝐢𝐬 𝐬𝐢𝐦𝐩𝐥𝐲 𝐰𝐫𝐨𝐧𝐠.\n𝐈 𝐫𝐞𝐬𝐩𝐞𝐜𝐭𝐟𝐮𝐥𝐥𝐲 𝐫𝐞𝐪𝐮𝐞𝐬𝐭 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞 𝐑𝐞𝐩𝐨𝐫𝐭𝐞𝐫𝐬 - 𝐭𝐡𝐚𝐭'𝐬 𝐲𝐨𝐮, 𝐛𝐨𝐭𝐡 𝐨𝐟 𝐲𝐨𝐮 - 𝐩𝐥𝐞𝐚𝐬𝐞 - 𝐚𝐠𝐫𝐞𝐞 𝐭𝐨 𝐚𝐧 𝐚𝐜𝐜𝐨𝐦𝐩𝐚𝐧𝐢𝐞𝐝 𝐬𝐢𝐭𝐞 𝐯𝐢𝐬𝐢𝐭 𝐭𝐨 𝐭𝐡𝐞 𝐅𝐢𝐞𝐥𝐝 𝐂𝐞𝐧𝐭𝐫𝐞 𝐬𝐨 𝐭𝐡𝐚𝐭 𝐲𝐨𝐮 𝐜𝐚𝐧 𝐬𝐞𝐞 𝐟𝐨𝐫 𝐲𝐨𝐮𝐫𝐬𝐞𝐥𝐯𝐞𝐬 𝐭𝐡𝐞 𝐰𝐨𝐫𝐤 𝐭𝐡𝐚𝐭 𝐰𝐞 𝐮𝐧𝐝𝐞𝐫𝐭𝐚𝐤𝐞 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐢𝐦𝐦𝐞𝐝𝐢𝐚𝐭𝐞 𝐞𝐧𝐯𝐢𝐫𝐨𝐧𝐦𝐞𝐧𝐭𝐚𝐥 𝐬𝐞𝐭𝐭𝐢𝐧𝐠 𝐟𝐨𝐫 𝐭𝐡𝐚𝐭 𝐰𝐨𝐫𝐤. \n𝐀𝐧𝐝 𝐈 𝐰𝐨𝐮𝐥𝐝 𝐥𝐢𝐤𝐞 𝐲𝐨𝐮 𝐭𝐨 𝐬𝐩𝐞𝐚𝐤 𝐭𝐨 𝐬𝐨𝐦𝐞 𝐨𝐟 𝐦𝐲 𝟑𝟎 𝐞𝐦𝐩𝐥𝐨𝐲𝐞𝐞𝐬 𝐰𝐡𝐨 𝐚𝐫𝐞 𝐝𝐞𝐝𝐢𝐜𝐚𝐭𝐞𝐝 𝐞𝐧𝐯𝐢𝐫𝐨𝐧𝐦𝐞𝐧𝐭𝐚𝐥𝐢𝐬𝐭𝐬 𝐰𝐡𝐨 𝐡𝐚𝐯𝐞 𝐠𝐢𝐯𝐞𝐧 𝐭𝐡𝐞𝐢𝐫 𝐞𝐧𝐭𝐢𝐫𝐞 𝐢𝐧𝐭𝐞𝐥𝐥𝐞𝐜𝐭𝐮𝐚𝐥 𝐢𝐧𝐭𝐞𝐠𝐫𝐢𝐭𝐲 𝐭𝐨 𝐩𝐫𝐨𝐭𝐞𝐜𝐭𝐢𝐧𝐠 𝐚𝐧𝐝 𝐜𝐨𝐧𝐬𝐞𝐫𝐯𝐢𝐧𝐠 𝐭𝐡𝐞 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝 𝐞𝐧𝐯𝐢𝐫𝐨𝐧𝐦𝐞𝐧𝐭.  𝐈𝐧 𝐚𝐝𝐝𝐢𝐭𝐢𝐨𝐧 𝐭𝐨 𝐨𝐮𝐫 𝟑𝟏 𝐬𝐭𝐚𝐟𝐟 𝐚𝐧𝐝 𝐦𝐚𝐧𝐲 𝐫𝐞𝐠𝐮𝐥𝐚𝐫 𝐩𝐚𝐫𝐭𝐢𝐜𝐢𝐩𝐚𝐧𝐭𝐬, 𝐠𝐮𝐞𝐬𝐭 𝐥𝐞𝐜𝐭𝐮𝐫𝐞𝐫𝐬 𝐚𝐧𝐝 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝 𝐬𝐜𝐡𝐨𝐨𝐥𝐬 𝐰𝐞 𝐬𝐞𝐫𝐯𝐞, 𝐰𝐞 𝐡𝐚𝐯𝐞 𝐫𝐞𝐪𝐮𝐞𝐬𝐭𝐞𝐝 𝐭𝐡𝐚𝐭 𝐰𝐞 𝐨𝐛𝐣𝐞𝐜𝐭 𝐢𝐧 𝐭𝐡𝐞 𝐬𝐭𝐫𝐨𝐧𝐠𝐞𝐬𝐭 𝐩𝐨𝐬𝐬𝐢𝐛𝐥𝐞 𝐭𝐞𝐫𝐦𝐬.\n𝐀𝐧𝐝 𝐈'𝐝 𝐣𝐮𝐬𝐭 𝐥𝐢𝐤𝐞 𝐭𝐨 𝐟𝐢𝐧𝐢𝐬𝐡 𝐛𝐲 𝐬𝐚𝐲𝐢𝐧𝐠 𝐰𝐞'𝐯𝐞 𝐛𝐞𝐞𝐧 𝐡𝐞𝐫𝐞 𝐛𝐞𝐟𝐨𝐫𝐞.  𝐖𝐞 𝐡𝐚𝐝 𝐭𝐡𝐞 𝐁𝐞𝐚𝐮𝐥𝐲-𝐃𝐞𝐧𝐧𝐲 𝐥𝐢𝐧𝐞 𝐩𝐮𝐭 𝐭𝐡𝐫𝐨𝐮𝐠𝐡 𝐨𝐮𝐫 𝐠𝐥𝐞𝐧 𝐚𝐧𝐝 𝐞𝐯𝐞𝐫𝐲 𝐬𝐢𝐧𝐠𝐥𝐞 𝐲𝐞𝐚𝐫 𝐬𝐢𝐧𝐜𝐞 𝐭𝐡𝐚𝐭 𝐨𝐯𝐞𝐫𝐡𝐞𝐚𝐝 𝐥𝐢𝐧𝐞 - 𝐩𝐥𝐞𝐚𝐬𝐞 𝐥𝐢𝐬𝐭𝐞𝐧 𝐭𝐨 𝐦𝐞, 𝐒𝐒𝐄𝐍 - 𝐰𝐞 𝐡𝐚𝐯𝐞 𝐛𝐞𝐞𝐧 𝐚𝐬𝐤𝐞𝐝 𝐭𝐨 𝐠𝐨 𝐚𝐧𝐝 𝐩𝐢𝐜𝐤 𝐮𝐩 𝐝𝐞𝐚𝐝 𝐰𝐡𝐨𝐨𝐩𝐞𝐫 𝐬𝐰𝐚𝐧𝐬 𝐮𝐧𝐝𝐞𝐫𝐧𝐞𝐚𝐭𝐡 𝐭𝐡𝐞 𝐥𝐢𝐧𝐞. 𝐖𝐡𝐨𝐨𝐩𝐞𝐫 𝐬𝐰𝐚𝐧𝐬 𝐚𝐫𝐞 𝐚 𝐭𝐫𝐞𝐚𝐬𝐮𝐫𝐞 𝐨𝐟 𝐭𝐡𝐞 𝐧𝐚𝐭𝐮𝐫𝐚𝐥 𝐞𝐧𝐯𝐢𝐫𝐨𝐧𝐦𝐞𝐧𝐭 𝐢𝐧 𝐭𝐡𝐞 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝𝐬 - 𝐀𝐫𝐜𝐭𝐢𝐜-𝐛𝐫𝐞𝐞𝐝𝐢𝐧𝐠 𝐬𝐩𝐞𝐜𝐢𝐞𝐬 𝐰𝐡𝐢𝐜𝐡 𝐦𝐢𝐠𝐫𝐚𝐭𝐞 𝐡𝐞𝐫𝐞.  𝐘𝐞𝐚𝐫 𝐮𝐩𝐨𝐧 𝐲𝐞𝐚𝐫 𝐮𝐩𝐨𝐧 𝐲𝐞𝐚𝐫, 𝐈 𝐚𝐧𝐝 𝐦𝐲 𝐬𝐭𝐚𝐟𝐟 𝐡𝐚𝐯𝐞 𝐛𝐞𝐞𝐧 𝐚𝐬𝐤𝐞𝐝 𝐭𝐨 𝐠𝐨 𝐚𝐧𝐝 𝐜𝐨𝐥𝐥𝐞𝐜𝐭 𝐜𝐨𝐫𝐩𝐬𝐞𝐬.  𝐓𝐡𝐚𝐭 𝐢𝐬 𝐩𝐫𝐞𝐜𝐢𝐬𝐞𝐥𝐲 𝐰𝐡𝐚𝐭 𝐰𝐢𝐥𝐥 𝐡𝐚𝐩𝐩𝐞𝐧 𝐨𝐧 𝐭𝐡𝐞 𝐒𝐩𝐢𝐭𝐭𝐚𝐥-𝐁𝐞𝐚𝐮𝐥𝐲 𝐥𝐢𝐧𝐞.\nNext  to present was 𝐋𝐲𝐧𝐝𝐬𝐞𝐲 𝐖𝐚𝐫𝐝 𝐟𝐨𝐫 𝐂𝐁𝟒𝐏𝐂, and we are covering all that she said, in a separate post.\nAfter Lyndsey has finished, Sir John Lister-Kaye asked if the Reporters would come and visit Aigas.  Lorna McCallum said that generally they don't make site visits to business premises and their visits list was already published, but she asked if he could leave it with them and they would give a formal response.\nNext to speak was 𝐃𝐫 𝐉𝐨𝐡𝐧 𝐇𝐞𝐚𝐭𝐡𝐜𝐨𝐭𝐞, 𝐟𝐨𝐫 𝐂𝐨𝐧𝐭𝐢𝐧 𝐂𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐂𝐨𝐮𝐧𝐜𝐢𝐥, of which he is Chair and Secretary. He is a scientist who has worked at senior management level in both public and private sectors.\nHe mainly covered traffic and transport and described the roads in and around Contin, Contin itself and the impact of construction traffic, particularly cumulatively.  He described Contin Forest and its recreational uses. \nHe went on to say from where people would be most adversely visually impacted.\nDr Heathcote said that this was one time when alternatives were considered and went into detail.  Some of what he said:\n𝐖𝐡𝐨 𝐦𝐚𝐝𝐞 𝐭𝐡𝐞 𝐝𝐞𝐜𝐢𝐬𝐢𝐨𝐧 𝐢𝐬 𝐮𝐧𝐤𝐧𝐨𝐰𝐧, 𝐨𝐭𝐡𝐞𝐫 𝐭𝐡𝐚𝐧 𝐰𝐞 𝐤𝐧𝐨𝐰 𝐭𝐡𝐚𝐭 𝐧𝐨 𝐫𝐞𝐩𝐫𝐞𝐬𝐞𝐧𝐭𝐚𝐭𝐢𝐯𝐞𝐬 𝐟𝐫𝐨𝐦 𝐭𝐡𝐞 𝐂𝐨𝐧𝐭𝐢𝐧 𝐚𝐫𝐞𝐚 𝐰𝐞𝐫𝐞 𝐢𝐧𝐯𝐨𝐥𝐯𝐞𝐝, 𝐝𝐞𝐬𝐩𝐢𝐭𝐞 𝐚𝐬𝐤𝐢𝐧𝐠 𝐭𝐨 𝐛𝐞 𝐢𝐧𝐯𝐨𝐥𝐯𝐞𝐝. 𝐓𝐡𝐞 𝐟𝐢𝐧𝐚𝐥 𝐜𝐡𝐨𝐢𝐜𝐞 𝐚𝐩𝐩𝐞𝐚𝐫𝐬 𝐭𝐨 𝐛𝐞 𝐥𝐞𝐚𝐬𝐭 𝐜𝐨𝐬𝐭. 𝐖𝐡𝐞𝐭𝐡𝐞𝐫 𝐚 𝐛𝐞𝐭𝐭𝐞𝐫 𝐫𝐨𝐮𝐭𝐞 𝐭𝐡𝐚𝐧 𝐚𝐧𝐲 𝐨𝐟 𝐭𝐡𝐞 𝐨𝐩𝐭𝐢𝐨𝐧𝐬 𝐞𝐯𝐚𝐥𝐮𝐚𝐭𝐞𝐝 𝐢𝐬 𝐩𝐨𝐬𝐬𝐢𝐛𝐥𝐞 𝐢𝐬 𝐚𝐥𝐬𝐨 𝐮𝐧𝐜𝐥𝐞𝐚𝐫. 𝐖𝐞 𝐦𝐞𝐫𝐞𝐥𝐲 𝐡𝐚𝐯𝐞 𝐭𝐨 𝐥𝐢𝐯𝐞 𝐰𝐢𝐭𝐡 𝐭𝐡𝐞 𝐝𝐞𝐜𝐢𝐬𝐢𝐨𝐧 𝐦𝐚𝐝𝐞 𝐨𝐧 𝐨𝐮𝐫 𝐛𝐞𝐡𝐚𝐥𝐟. 𝐓𝐡𝐞 𝐝𝐞𝐜𝐢𝐬𝐢𝐨𝐧 𝐦𝐚𝐲 𝐛𝐞 𝐭𝐡𝐞 ‘𝐥𝐞𝐚𝐬𝐭 𝐰𝐨𝐫𝐬𝐭’ 𝐩𝐨𝐬𝐬𝐢𝐛𝐢𝐥𝐢𝐭𝐲, 𝐛𝐮𝐭 𝐰𝐞 𝐜𝐚𝐧𝐧𝐨𝐭 𝐭𝐞𝐥𝐥 𝐟𝐫𝐨𝐦 𝐰𝐡𝐚𝐭 𝐡𝐚𝐬 𝐛𝐞𝐞𝐧 𝐩𝐫𝐞𝐬𝐞𝐧𝐭𝐞𝐝 𝐭𝐨 𝐮𝐬. 𝐖𝐞 𝐬𝐮𝐬𝐩𝐞𝐜𝐭 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞 ‘𝐛𝐞𝐬𝐭’ 𝐨𝐩𝐭𝐢𝐨𝐧 𝐬𝐡𝐨𝐮𝐥𝐝 𝐧𝐨𝐭 𝐡𝐚𝐯𝐞 𝐜𝐨𝐦𝐞 𝐚𝐧𝐲𝐰𝐡𝐞𝐫𝐞 𝐧𝐞𝐚𝐫 𝐭𝐡𝐢𝐬 𝐚𝐫𝐞𝐚, 𝐰𝐡𝐞𝐫𝐞 𝐫𝐨𝐮𝐭𝐞𝐢𝐧𝐠 𝐢𝐬 𝐜𝐥𝐞𝐚𝐫𝐥𝐲 𝐜𝐡𝐚𝐥𝐥𝐞𝐧𝐠𝐢𝐧𝐠.\nOther extracts:\n𝐍𝐨𝐭 𝐞𝐯𝐞𝐧 𝐭𝐡𝐞 𝐀𝐩𝐩𝐥𝐢𝐜𝐚𝐧𝐭 𝐡𝐚𝐬 𝐦𝐚𝐝𝐞 𝐚 𝐜𝐚𝐬𝐞 𝐭𝐡𝐚𝐭 𝐭𝐡𝐢𝐬 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐢𝐬 𝐠𝐨𝐢𝐧𝐠 𝐭𝐨 𝐛𝐫𝐢𝐧𝐠 𝐚𝐧𝐲𝐭𝐡𝐢𝐧𝐠 𝐩𝐨𝐬𝐢𝐭𝐢𝐯𝐞 𝐭𝐨 𝐭𝐡𝐞 𝐧𝐨𝐫𝐭𝐡 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝𝐬. 𝐌𝐨𝐬𝐭 𝐨𝐟 𝐮𝐬 𝐛𝐞𝐥𝐢𝐞𝐯𝐞 𝐭𝐡𝐚𝐭 𝐢𝐭 𝐰𝐢𝐥𝐥 𝐡𝐚𝐯𝐞 𝐚 𝐧𝐞𝐠𝐚𝐭𝐢𝐯𝐞 𝐢𝐦𝐩𝐚𝐜𝐭 𝐨𝐧 𝐭𝐡𝐢𝐧𝐠𝐬 𝐰𝐞 𝐯𝐚𝐥𝐮𝐞: 𝐭𝐡𝐞 𝐥𝐚𝐧𝐝𝐬𝐜𝐚𝐩𝐞, 𝐟𝐥𝐨𝐫𝐚 𝐚𝐧𝐝 𝐟𝐚𝐮𝐧𝐚, 𝐨𝐮𝐫 𝐭𝐨𝐮𝐫𝐢𝐬𝐭 𝐢𝐧𝐝𝐮𝐬𝐭𝐫𝐲 𝐚𝐧𝐝 𝐨𝐮𝐫 𝐝𝐚𝐢𝐥𝐲 𝐥𝐢𝐯𝐞𝐬.  \n𝐓𝐡𝐞 𝐑𝐞𝐩𝐨𝐫𝐭𝐞𝐫𝐬’ 𝐭𝐚𝐬𝐤 𝐢𝐬 𝐭𝐨 𝐚𝐬𝐬𝐞𝐬𝐬 𝐰𝐡𝐞𝐭𝐡𝐞𝐫 𝐚𝐧𝐲 𝐠𝐨𝐨𝐝 𝐫𝐞𝐬𝐮𝐥𝐭𝐢𝐧𝐠 𝐟𝐫𝐨𝐦 𝐭𝐡𝐞 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐰𝐢𝐥𝐥 𝐨𝐮𝐭𝐰𝐞𝐢𝐠𝐡 𝐭𝐡𝐞 𝐡𝐚𝐫𝐦, 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐢𝐧𝐠 𝐭𝐡𝐞 𝐭𝐨𝐭𝐚𝐥𝐢𝐭𝐲 𝐨𝐟 𝐍𝐏𝐅𝟒. 𝐓𝐡𝐞 𝐡𝐚𝐫𝐦 𝐭𝐨 𝐨𝐮𝐫 𝐫𝐞𝐠𝐢𝐨𝐧 𝐢𝐬 𝐜𝐥𝐞𝐚𝐫, 𝐭𝐡𝐞 𝐠𝐨𝐨𝐝 𝐭𝐨 𝐭𝐡𝐢𝐬 𝐫𝐞𝐠𝐢𝐨𝐧 𝐢𝐬 𝐳𝐞𝐫𝐨, 𝐚𝐧𝐝 𝐢𝐭 𝐢𝐬 𝐮𝐧𝐜𝐥𝐞𝐚𝐫 𝐰𝐡𝐞𝐭𝐡𝐞𝐫 𝐭𝐡𝐞𝐫𝐞 𝐢𝐬 𝐚𝐧𝐲 𝐠𝐨𝐨𝐝 𝐭𝐨 𝐭𝐡𝐞 𝐔𝐊.'\nHe finished with:\n𝐓𝐡𝐢𝐬 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐢𝐬 𝐝𝐫𝐢𝐯𝐞𝐧 𝐛𝐲 𝐠𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐩𝐨𝐥𝐢𝐜𝐲, 𝐰𝐡𝐢𝐜𝐡 𝐦𝐚𝐲 𝐛𝐞 𝐝𝐞𝐞𝐩𝐥𝐲 𝐟𝐥𝐚𝐰𝐞𝐝 (𝐇𝐞𝐥𝐦 𝐞𝐯𝐢𝐝𝐞𝐧𝐜𝐞 𝐭𝐨 𝐄𝐜𝐨𝐧𝐨𝐦𝐲, 𝐓𝐨𝐮𝐫𝐢𝐬𝐦 𝐚𝐧𝐝 𝐄𝐧𝐞𝐫𝐠𝐲 𝐂𝐨𝐦𝐦𝐢𝐭𝐭𝐞𝐞, 𝟏 𝐒𝐞𝐩𝐭𝐞𝐦𝐛𝐞𝐫 𝟐𝟎𝟐𝟔). 𝐀𝐥𝐭𝐡𝐨𝐮𝐠𝐡 𝐠𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐩𝐨𝐥𝐢𝐜𝐲 𝐢𝐬 𝐨𝐮𝐭𝐰𝐢𝐭𝐡 𝐭𝐡𝐞 𝐬𝐜𝐨𝐩𝐞 𝐨𝐟 𝐭𝐡𝐢𝐬 𝐢𝐧𝐪𝐮𝐢𝐫𝐲, 𝐭𝐡𝐞 𝐟𝐥𝐚𝐰𝐞𝐝 𝐧𝐚𝐭𝐮𝐫𝐞 𝐨𝐟 𝐭𝐡𝐞 𝐩𝐨𝐥𝐢𝐜𝐲 𝐝𝐫𝐢𝐯𝐢𝐧𝐠 𝐭𝐡𝐢𝐬 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐜𝐚𝐧𝐧𝐨𝐭 𝐛𝐞 𝐢𝐠𝐧𝐨𝐫𝐞𝐝. 𝐓𝐡𝐢𝐬 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐡𝐚𝐬 𝐚𝐯𝐨𝐢𝐝𝐞𝐝 𝐭𝐡𝐞 𝐧𝐨𝐫𝐦𝐚𝐥 𝐩𝐮𝐛𝐥𝐢𝐜 𝐬𝐞𝐜𝐭𝐨𝐫 𝐩𝐫𝐨𝐜𝐮𝐫𝐞𝐦𝐞𝐧𝐭 𝐩𝐫𝐨𝐜𝐞𝐬𝐬 𝐬𝐩𝐞𝐜𝐢𝐟𝐢𝐞𝐝 𝐢𝐧 𝐭𝐡𝐞 𝐆𝐫𝐞𝐞𝐧 𝐁𝐨𝐨𝐤 𝐚𝐧𝐝 𝐭𝐡𝐞𝐫𝐞𝐟𝐨𝐫𝐞 𝐧𝐨 𝐫𝐨𝐛𝐮𝐬𝐭 𝐜𝐚𝐬𝐞 𝐟𝐨𝐫 𝐢𝐭𝐬 𝐧𝐞𝐞𝐝 𝐡𝐚𝐬 𝐞𝐯𝐞𝐫 𝐛𝐞𝐞𝐧 𝐦𝐚𝐝𝐞. 𝐈𝐭 𝐰𝐨𝐮𝐥𝐝 𝐛𝐞 𝐰𝐫𝐨𝐧𝐠 𝐭𝐨 𝐜𝐨𝐧𝐬𝐞𝐧𝐭 𝐚 𝐬𝐜𝐡𝐞𝐦𝐞 𝐬𝐨𝐥𝐞𝐥𝐲 𝐨𝐧 𝐭𝐡𝐞 𝐛𝐚𝐬𝐢𝐬 𝐨𝐟 𝐚 𝐩𝐥𝐚𝐧𝐧𝐢𝐧𝐠 𝐚𝐬𝐬𝐞𝐬𝐬𝐦𝐞𝐧𝐭 𝐛𝐲 𝐃𝐏𝐄𝐀 𝐑𝐞𝐩𝐨𝐫𝐭𝐞𝐫𝐬, 𝐰𝐡𝐞𝐧 𝐚 𝐟𝐚𝐫 𝐰𝐢𝐝𝐞𝐫 𝐚𝐬𝐬𝐞𝐬𝐬𝐦𝐞𝐧𝐭 𝐨𝐟 𝐬𝐩𝐞𝐧𝐝𝐢𝐧𝐠 £𝐁𝐁 𝐨𝐟 𝐩𝐮𝐛𝐥𝐢𝐜 𝐦𝐨𝐧𝐞𝐲 𝐢𝐬 𝐣𝐮𝐬𝐭𝐢𝐟𝐢𝐞𝐝.'\nThe next presenter was 𝐒𝐭𝐮𝐚𝐫𝐭 𝐌𝐚𝐜𝐩𝐡𝐞𝐫𝐬𝐨𝐧, 𝐨𝐰𝐧𝐞𝐫 𝐨𝐟 𝐂𝐨𝐮𝐥 𝐇𝐨𝐮𝐬𝐞 𝐇𝐨𝐭𝐞𝐥 𝐢𝐧 𝐂𝐨𝐧𝐭𝐢𝐧, 𝐚 𝐥𝐢𝐬𝐭𝐞𝐝 𝐜𝐨𝐮𝐧𝐭𝐫𝐲 𝐡𝐨𝐮𝐬𝐞 𝐡𝐨𝐭𝐞𝐥, 𝐬𝐩𝐞𝐚𝐤𝐢𝐧𝐠 𝐟𝐨𝐫 𝐂𝐨𝐧𝐭𝐢𝐧 𝐂𝐂, 𝐭𝐨𝐨.\nHe has to adhere to strict building restrictions and said he finds it extremely frustrating to now have a potentially detrimental development beyond their control having an impact on future business.\nHe said:\n𝐍𝐚𝐭𝐮𝐫𝐚𝐥𝐥𝐲, 𝐈 𝐡𝐚𝐯𝐞 𝐬𝐞𝐫𝐢𝐨𝐮𝐬 𝐜𝐨𝐧𝐜𝐞𝐫𝐧𝐬 𝐚𝐛𝐨𝐮𝐭 𝐭𝐡𝐞 𝐩𝐫𝐨𝐩𝐨𝐬𝐞𝐝 𝐩𝐲𝐥𝐨𝐧 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭 𝐩𝐫𝐨𝐣𝐞𝐜𝐭, 𝐭𝐡𝐞 𝐬𝐡𝐨𝐫𝐭 𝐚𝐧𝐝 𝐥𝐨𝐧𝐠 𝐭𝐞𝐫𝐦 𝐢𝐦𝐩𝐚𝐜𝐭 𝐭𝐨 𝐭𝐡𝐞 𝐥𝐨𝐜𝐚𝐥 𝐥𝐚𝐧𝐝𝐬𝐜𝐚𝐩𝐞, 𝐯𝐢𝐞𝐰𝐬 𝐚𝐧𝐝 𝐢𝐭𝐬 𝐚𝐩𝐩𝐞𝐚𝐥 𝐭𝐨 𝐟𝐮𝐭𝐮𝐫𝐞 𝐜𝐥𝐢𝐞𝐧𝐭𝐬. 𝐓𝐡𝐞 𝐩𝐨𝐭𝐞𝐧𝐭𝐢𝐚𝐥 𝐧𝐨𝐢𝐬𝐞 𝐚𝐧𝐝 𝐭𝐫𝐚𝐟𝐟𝐢𝐜 𝐝𝐢𝐬𝐫𝐮𝐩𝐭𝐢𝐨𝐧 𝐭𝐡𝐢𝐬 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭 𝐰𝐨𝐮𝐥𝐝 𝐛𝐫𝐢𝐧𝐠 𝐰𝐢𝐭𝐡 𝐢𝐭. 𝐀𝐧𝐝 𝐨𝐟 𝐜𝐨𝐮𝐫𝐬𝐞, 𝐭𝐡𝐞 𝐚𝐝𝐝𝐢𝐭𝐢𝐨𝐧𝐚𝐥 𝐜𝐡𝐚𝐥𝐥𝐞𝐧𝐠𝐞 𝐨𝐟 𝐫𝐞𝐜𝐫𝐮𝐢𝐭𝐦𝐞𝐧𝐭 𝐢𝐧 𝐚𝐧 𝐞𝐯𝐞𝐫 𝐝𝐢𝐦𝐢𝐧𝐢𝐬𝐡𝐢𝐧𝐠 𝐩𝐨𝐨𝐥 𝐨𝐟 𝐚𝐯𝐚𝐢𝐥𝐚𝐛𝐥𝐞 𝐰𝐨𝐫𝐤𝐞𝐫𝐬, 𝐚𝐬 𝐮𝐧𝐝𝐨𝐮𝐛𝐭𝐞𝐝𝐥𝐲 𝐭𝐡𝐞 𝐩𝐫𝐨𝐩𝐨𝐬𝐞𝐝 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐰𝐢𝐥𝐥 𝐬𝐨𝐚𝐤 𝐮𝐩 𝐬𝐨𝐦𝐞 𝐨𝐟 𝐭𝐡𝐞 𝐬𝐜𝐚𝐫𝐜𝐞 𝐥𝐨𝐜𝐚𝐥 𝐥𝐚𝐛𝐨𝐮𝐫 𝐟𝐨𝐫𝐜𝐞. \n𝐈𝐭 𝐬𝐞𝐞𝐦𝐬 𝐟𝐫𝐨𝐦 𝐭𝐡𝐞 𝐝𝐫𝐚𝐰𝐢𝐧𝐠𝐬 𝐨𝐟 𝐭𝐡𝐞 𝐩𝐫𝐨𝐩𝐨𝐬𝐞𝐝 𝐩𝐲𝐥𝐨𝐧 𝐫𝐨𝐮𝐭𝐞 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞 𝐦𝐚𝐢𝐧 𝐯𝐢𝐞𝐰 𝐟𝐫𝐨𝐦 𝐂𝐨𝐮𝐥 𝐇𝐨𝐮𝐬𝐞 𝐰𝐢𝐥𝐥 𝐫𝐞𝐦𝐚𝐢𝐧 𝐮𝐧𝐬𝐩𝐨𝐢𝐥𝐞𝐝 𝐛𝐲 𝐭𝐡𝐞 𝐩𝐲𝐥𝐨𝐧𝐬 𝐚𝐧𝐝 𝐨𝐯𝐞𝐫𝐡𝐞𝐚𝐝 𝐥𝐢𝐧𝐞𝐬 𝐡𝐨𝐰𝐞𝐯𝐞𝐫, 𝐭𝐡𝐢𝐬 𝐜𝐚𝐧𝐧𝐨𝐭 𝐛𝐞 𝐬𝐚𝐢𝐝 𝐚𝐛𝐨𝐮𝐭 𝐭𝐡𝐞 𝐯𝐢𝐞𝐰𝐬 𝐟𝐫𝐨𝐦 𝐭𝐡𝐞 𝐬𝐮𝐫𝐫𝐨𝐮𝐧𝐝 𝐚𝐫𝐞𝐚𝐬 𝐭𝐡𝐚𝐭 𝐚𝐫𝐞 𝐜𝐮𝐫𝐫𝐞𝐧𝐭𝐥𝐲 𝐭𝐡𝐞 𝐝𝐫𝐚𝐰 𝐟𝐨𝐫 𝐨𝐮𝐫 𝐜𝐥𝐢𝐞𝐧𝐭𝐬. 𝐎𝐯𝐞𝐫 𝐭𝐡𝐢𝐫𝐭𝐲 𝐩𝐞𝐫𝐜𝐞𝐧𝐭 𝐨𝐟 𝐨𝐮𝐫 𝐛𝐮𝐬𝐢𝐧𝐞𝐬𝐬 𝐜𝐨𝐦𝐞𝐬 𝐟𝐫𝐨𝐦 𝐢𝐧𝐭𝐞𝐫𝐧𝐚𝐭𝐢𝐨𝐧𝐚𝐥 𝐜𝐥𝐢𝐞𝐧𝐭𝐬 𝐦𝐨𝐬𝐭𝐥𝐲 𝐟𝐫𝐨𝐦 𝐭𝐡𝐞 𝐔𝐒, 𝐬𝐩𝐞𝐜𝐢𝐟𝐢𝐜𝐚𝐥𝐥𝐲 𝐭𝐨 𝐢𝐦𝐦𝐞𝐫𝐬𝐞 𝐭𝐡𝐞𝐦𝐬𝐞𝐥𝐯𝐞𝐬 𝐢𝐧 𝐨𝐮𝐫 𝐮𝐧𝐬𝐩𝐨𝐢𝐥𝐭 𝐥𝐚𝐧𝐝𝐬𝐜𝐚𝐩𝐞 𝐚𝐧𝐝 𝐞𝐧𝐣𝐨𝐲 𝐠𝐥𝐢𝐦𝐩𝐬𝐞𝐬 𝐨𝐟 𝐨𝐮𝐫 𝐧𝐚𝐭𝐢𝐯𝐞 𝐰𝐢𝐥𝐝𝐥𝐢𝐟𝐞. 𝐓𝐡𝐢𝐬 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭 𝐰𝐢𝐥𝐥 𝐬𝐢𝐠𝐧𝐢𝐟𝐢𝐜𝐚𝐧𝐭𝐥𝐲 𝐥𝐞𝐬𝐬𝐞𝐧 𝐭𝐡𝐞 𝐚𝐩𝐩𝐞𝐚𝐥 𝐭𝐨 𝐟𝐮𝐭𝐮𝐫𝐞 𝐠𝐮𝐞𝐬𝐭𝐬 𝐚𝐧𝐝 𝐩𝐮𝐭 𝐢𝐧 𝐣𝐞𝐨𝐩𝐚𝐫𝐝𝐲 𝐭𝐡𝐞 𝐯𝐢𝐚𝐛𝐢𝐥𝐢𝐭𝐲 𝐨𝐟 𝐦𝐲 𝐛𝐮𝐬𝐢𝐧𝐞𝐬𝐬 𝐚𝐬 𝐈 𝐜𝐮𝐫𝐫𝐞𝐧𝐭𝐥𝐲 𝐤𝐧𝐨𝐰 𝐢𝐭. \n𝐖𝐞 𝐜𝐮𝐫𝐫𝐞𝐧𝐭𝐥𝐲 𝐞𝐦𝐩𝐥𝐨𝐲 𝐨𝐯𝐞𝐫 𝐭𝐰𝐞𝐧𝐭𝐲 𝐟𝐢𝐯𝐞 𝐩𝐞𝐨𝐩𝐥𝐞 𝐰𝐡𝐨 𝐥𝐢𝐯𝐞 𝐢𝐧 𝐭𝐡𝐞 𝐥𝐨𝐜𝐚𝐥 𝐚𝐫𝐞𝐚, 𝐢𝐧 𝐭𝐡𝐞 𝐬𝐮𝐦𝐦𝐞𝐫 𝐦𝐨𝐧𝐭𝐡𝐬 𝐭𝐡𝐢𝐬 𝐟𝐢𝐠𝐮𝐫𝐞 𝐭𝐲𝐩𝐢𝐜𝐚𝐥𝐥𝐲 𝐠𝐨𝐞𝐬 𝐨𝐯𝐞𝐫 𝐭𝐡𝐢𝐫𝐭𝐲 𝐟𝐢𝐯𝐞. 𝐎𝐯𝐞𝐫 𝐭𝐡𝐞 𝐩𝐚𝐬𝐭 𝐟𝐢𝐯𝐞 𝐲𝐞𝐚𝐫𝐬 𝐫𝐞𝐜𝐫𝐮𝐢𝐭𝐦𝐞𝐧𝐭 𝐡𝐚𝐬 𝐛𝐞𝐜𝐨𝐦𝐞 𝐢𝐧𝐜𝐫𝐞𝐚𝐬𝐢𝐧𝐠𝐥𝐲 𝐝𝐢𝐟𝐟𝐢𝐜𝐮𝐥𝐭, 𝐨𝐧 𝐬𝐞𝐯𝐞𝐫𝐚𝐥 𝐨𝐜𝐜𝐚𝐬𝐢𝐨𝐧𝐬 𝐰𝐞 𝐡𝐚𝐯𝐞 𝐡𝐚𝐝 𝐭𝐨 𝐥𝐢𝐦𝐢𝐭 𝐭𝐡𝐞 𝐧𝐮𝐦𝐛𝐞𝐫 𝐨𝐟 𝐠𝐮𝐞𝐬𝐭𝐬 𝐰𝐞 𝐭𝐚𝐤𝐞 𝐛𝐨𝐨𝐤𝐢𝐧𝐠𝐬 𝐟𝐨𝐫 𝐚𝐬 𝐰𝐞 𝐡𝐚𝐯𝐞 𝐡𝐚𝐝 𝐭𝐨𝐨 𝐟𝐞𝐰 𝐬𝐭𝐚𝐟𝐟 𝐭𝐨 𝐛𝐞 𝐚𝐛𝐥𝐞 𝐭𝐨 𝐨𝐟𝐟𝐞𝐫 𝐭𝐡𝐞 𝐥𝐞𝐯𝐞𝐥 𝐨𝐟 𝐬𝐞𝐫𝐯𝐢𝐜𝐞 𝐭𝐨 𝐰𝐡𝐢𝐜𝐡 𝐰𝐞 𝐚𝐬𝐩𝐢𝐫𝐞. 𝐀𝐧𝐲 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭 𝐭𝐡𝐚𝐭 𝐠𝐞𝐧𝐞𝐫𝐚𝐭𝐞𝐬 𝐞𝐱𝐭𝐫𝐚 𝐬𝐭𝐚𝐟𝐟𝐢𝐧𝐠 𝐧𝐞𝐞𝐝𝐬 𝐢𝐧 𝐭𝐡𝐞 𝐥𝐨𝐜𝐚𝐥 𝐚𝐫𝐞𝐚 𝐰𝐢𝐥𝐥 𝐜𝐞𝐫𝐭𝐚𝐢𝐧𝐥𝐲 𝐚𝐝𝐝 𝐚𝐝𝐝𝐢𝐭𝐢𝐨𝐧𝐚𝐥 𝐩𝐫𝐞𝐬𝐬𝐮𝐫𝐞 𝐨𝐧 𝐭𝐡𝐞 𝐯𝐢𝐚𝐛𝐢𝐥𝐢𝐭𝐲 𝐨𝐟 𝐨𝐮𝐫 𝐛𝐮𝐬𝐢𝐧𝐞𝐬𝐬. \n𝐈 𝐚𝐬𝐤 𝐲𝐨𝐮 𝐭𝐨 𝐫𝐞𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫 𝐭𝐡𝐞 𝐯𝐢𝐚𝐛𝐢𝐥𝐢𝐭𝐲 𝐨𝐟 𝐭𝐡𝐢𝐬 𝐢𝐧𝐟𝐫𝐚𝐬𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐞 𝐮𝐩𝐝𝐚𝐭𝐞.\n𝐃𝐚𝐯𝐢𝐝 𝐆𝐚𝐫𝐯𝐢𝐞, 𝐟𝐨𝐫 𝐊𝐢𝐥𝐭𝐚𝐫𝐥𝐢𝐭𝐲 𝐂𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐂𝐨𝐮𝐧𝐜𝐢𝐥 was the next presenter.\n'𝐅𝐢𝐫𝐬𝐭𝐥𝐲, 𝐊𝐢𝐥𝐭𝐚𝐫𝐥𝐢𝐭𝐲 𝐂𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐂𝐨𝐮𝐧𝐜𝐢𝐥 𝐢𝐬 𝐜𝐮𝐫𝐫𝐞𝐧𝐭𝐥𝐲 𝐝𝐞𝐚𝐥𝐢𝐧𝐠 𝐰𝐢𝐭𝐡 𝟓 𝐧𝐚𝐭𝐢𝐨𝐧𝐚𝐥 𝐢𝐧𝐟𝐫𝐚𝐬𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐞 𝐩𝐫𝐨𝐣𝐞𝐜𝐭𝐬 𝐭𝐡𝐚𝐭 𝐚𝐥𝐥 𝐜𝐨𝐧𝐯𝐞𝐫𝐠𝐞 𝐢𝐧 𝐨𝐮𝐫 𝐚𝐫𝐞𝐚 𝐚𝐭 𝐅𝐚𝐧𝐞𝐥𝐥𝐚𝐧. 𝐓𝐡𝐞𝐬𝐞 𝐩𝐫𝐨𝐣𝐞𝐜𝐭𝐬 𝐚𝐫𝐞: 𝐭𝐡𝐞 𝐒𝐩𝐢𝐭𝐭𝐚𝐥 – 𝐋𝐨𝐜𝐡 𝐁𝐮𝐢𝐝𝐡𝐞 – 𝐁𝐞𝐚𝐮𝐥𝐲 𝐎𝐇𝐋; 𝐭𝐡𝐞 𝐁𝐞𝐚𝐮𝐥𝐲 – 𝐏𝐞𝐭𝐞𝐫𝐡𝐞𝐚𝐝 𝐎𝐇𝐋; 𝐭𝐡𝐞 𝐁𝐞𝐚𝐮𝐥𝐲 – 𝐃𝐞𝐧𝐧𝐲 𝐎𝐇𝐋 𝐝𝐢𝐯𝐞𝐫𝐬𝐢𝐨𝐧; 𝐭𝐡𝐞 𝐁𝐥𝐚𝐜𝐤 𝐁𝐫𝐢𝐝𝐠𝐞 𝐑𝐞𝐢𝐧𝐟𝐨𝐫𝐜𝐞𝐦𝐞𝐧𝐭/𝐑𝐞𝐩𝐥𝐚𝐜𝐞𝐦𝐞𝐧𝐭 𝐏𝐫𝐨𝐣𝐞𝐜𝐭 𝐚𝐧𝐝, 𝐨𝐟 𝐜𝐨𝐮𝐫𝐬𝐞, 𝐭𝐡𝐞 𝟔𝟎 𝐚𝐜𝐫𝐞 𝐬𝐮𝐛𝐬𝐭𝐚𝐭𝐢𝐨𝐧 𝐬𝐢𝐭𝐞 𝐚𝐭 𝐅𝐚𝐧𝐞𝐥𝐥𝐚𝐧 𝐭𝐡𝐚𝐭 𝐰𝐨𝐮𝐥𝐝 𝐜𝐨𝐧𝐧𝐞𝐜𝐭 𝐚𝐥𝐥 𝐭𝐡𝐞 𝐚𝐛𝐨𝐯𝐞 𝐩𝐫𝐨𝐣𝐞𝐜𝐭𝐬. 𝐓𝐡𝐞𝐬𝐞 𝐡𝐚𝐯𝐞 𝐚𝐥𝐥 𝐛𝐞𝐞𝐧 𝐝𝐞𝐟𝐢𝐧𝐞𝐝 𝐛𝐲 𝐒𝐒𝐄𝐍 𝐚𝐬 𝐬𝐞𝐩𝐚𝐫𝐚𝐭𝐞 𝐩𝐫𝐨𝐣𝐞𝐜𝐭𝐬, 𝐛𝐮𝐭 𝐭𝐡𝐞 𝐫𝐞𝐚𝐥𝐢𝐭𝐲 𝐢𝐬 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞𝐲 𝐚𝐫𝐞 𝐚𝐥𝐥 𝐝𝐞𝐩𝐞𝐧𝐝𝐞𝐧𝐭 𝐨𝐧 𝐞𝐚𝐜𝐡 𝐨𝐭𝐡𝐞𝐫 𝐚𝐧𝐝 𝐚𝐧𝐲 𝐫𝐞𝐚𝐬𝐨𝐧𝐚𝐛𝐥𝐞 𝐩𝐞𝐫𝐬𝐨𝐧 𝐰𝐨𝐮𝐥𝐝 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫 𝐭𝐡𝐞𝐦 𝐚𝐥𝐥 𝐭𝐨 𝐛𝐞 𝐨𝐧𝐞 𝐬𝐢𝐧𝐠𝐥𝐞 𝐩𝐫𝐨𝐣𝐞𝐜𝐭. 𝐓𝐡𝐞 𝐢𝐦𝐩𝐥𝐢𝐜𝐚𝐭𝐢𝐨𝐧 𝐨𝐟 𝐦𝐚𝐤𝐢𝐧𝐠 𝐭𝐡𝐞𝐦 𝟓 𝐬𝐞𝐩𝐚𝐫𝐚𝐭𝐞 𝐩𝐫𝐨𝐣𝐞𝐜𝐭𝐬 𝐢𝐬 𝐭𝐡𝐚𝐭 𝐰𝐞, 𝐚𝐬 𝐚 𝐠𝐫𝐨𝐮𝐩 𝐨𝐟 𝐮𝐧𝐩𝐚𝐢𝐝 𝐯𝐨𝐥𝐮𝐧𝐭𝐞𝐞𝐫𝐬 𝐝𝐨𝐢𝐧𝐠 𝐨𝐮𝐫 𝐛𝐞𝐬𝐭 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲, 𝐡𝐚𝐯𝐞 𝐭𝐨 𝐫𝐞𝐚𝐝 𝐚𝐧𝐝 𝐫𝐞𝐬𝐩𝐨𝐧𝐝 𝐭𝐨 𝟓 𝐭𝐢𝐦𝐞𝐬 𝐭𝐡𝐞 𝐯𝐨𝐥𝐮𝐦𝐞 𝐨𝐟 𝐚𝐩𝐩𝐥𝐢𝐜𝐚𝐭𝐢𝐨𝐧 𝐝𝐨𝐜𝐮𝐦𝐞𝐧𝐭𝐬; 𝐰𝐞 𝐡𝐚𝐯𝐞 𝐭𝐨 𝐩𝐫𝐞𝐩𝐚𝐫𝐞 𝟓 𝐭𝐢𝐦𝐞𝐬 𝐭𝐡𝐞 𝐧𝐮𝐦𝐛𝐞𝐫 𝐨𝐟 𝐨𝐛𝐣𝐞𝐜𝐭𝐢𝐨𝐧𝐬; 𝐚𝐧𝐝 𝐰𝐞 𝐡𝐚𝐯𝐞 𝐭𝐨 𝐩𝐫𝐞𝐩𝐚𝐫𝐞 𝐟𝐨𝐫 𝐚𝐧𝐝 𝐚𝐭𝐭𝐞𝐧𝐝 𝟓 𝐭𝐢𝐦𝐞𝐬 𝐭𝐡𝐞 𝐧𝐮𝐦𝐛𝐞𝐫 𝐨𝐟 𝐡𝐞𝐚𝐫𝐢𝐧𝐠𝐬 𝐬𝐮𝐜𝐡 𝐚𝐬 𝐭𝐡𝐢𝐬 𝐨𝐧𝐞. \n𝐀 𝐜𝐲𝐧𝐢𝐜 𝐦𝐢𝐠𝐡𝐭 𝐭𝐡𝐢𝐧𝐤 𝐭𝐡𝐚𝐭 𝐒𝐒𝐄𝐍 𝐡𝐚𝐬 𝐝𝐨𝐧𝐞 𝐭𝐡𝐢𝐬 𝐝𝐞𝐥𝐢𝐛𝐞𝐫𝐚𝐭𝐞𝐥𝐲 𝐭𝐨 𝐦𝐚𝐤𝐞 𝐢𝐭 𝐚𝐬 𝐡𝐚𝐫𝐝 𝐚𝐬 𝐩𝐨𝐬𝐬𝐢𝐛𝐥𝐞 𝐟𝐨𝐫 𝐮𝐧𝐩𝐚𝐢𝐝 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐯𝐨𝐥𝐮𝐧𝐭𝐞𝐞𝐫𝐬 𝐭𝐨 𝐫𝐞𝐬𝐩𝐨𝐧𝐝 𝐭𝐨 𝐭𝐡𝐞𝐢𝐫 𝐩𝐫𝐨𝐩𝐨𝐬𝐚𝐥𝐬. 𝐂𝐞𝐫𝐭𝐚𝐢𝐧𝐥𝐲, 𝐢𝐭 𝐦𝐚𝐤𝐞𝐬 𝐢𝐭 𝐚𝐥𝐦𝐨𝐬𝐭 𝐢𝐦𝐩𝐨𝐬𝐬𝐢𝐛𝐥𝐞 𝐟𝐨𝐫 𝐚 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐭𝐨 𝐞𝐧𝐠𝐚𝐠𝐞 𝐦𝐞𝐚𝐧𝐢𝐧𝐠𝐟𝐮𝐥𝐥𝐲 𝐢𝐧 𝐭𝐡𝐞 𝐩𝐥𝐚𝐧𝐧𝐢𝐧𝐠 𝐩𝐫𝐨𝐜𝐞𝐬𝐬 𝐚𝐧𝐝 𝐈 𝐰𝐨𝐮𝐥𝐝 𝐮𝐫𝐠𝐞 𝐲𝐨𝐮, 𝐭𝐡𝐞 𝐑𝐞𝐩𝐨𝐫𝐭𝐞𝐫𝐬, 𝐭𝐨 𝐭𝐚𝐤𝐞 𝐢𝐧𝐭𝐨 𝐚𝐜𝐜𝐨𝐮𝐧𝐭 𝐭𝐡𝐢𝐬 “𝐃𝐚𝐯𝐢𝐝 𝐚𝐧𝐝 𝐆𝐨𝐥𝐢𝐚𝐭𝐡” 𝐛𝐚𝐭𝐭𝐥𝐞 𝐭𝐡𝐚𝐭 𝐬𝐞𝐞𝐦𝐬 𝐭𝐨 𝐛𝐞 𝐬𝐨 𝐛𝐢𝐚𝐬𝐞𝐝 𝐢𝐧 𝐟𝐚𝐯𝐨𝐮𝐫 𝐨𝐟 𝐭𝐡𝐞 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐞𝐫.\nOn traffic:\n𝐓𝐡𝐞 𝐦𝐚𝐢𝐧 𝐭𝐡𝐢𝐧𝐠 𝐈 𝐰𝐚𝐧𝐭𝐞𝐝 𝐭𝐨 𝐡𝐢𝐠𝐡𝐥𝐢𝐠𝐡𝐭 𝐚𝐭 𝐭𝐡𝐢𝐬 𝐇𝐞𝐚𝐫𝐢𝐧𝐠 𝐜𝐨𝐧𝐜𝐞𝐫𝐧𝐬 𝐭𝐡𝐞 𝐀𝐝𝐝𝐢𝐭𝐢𝐨𝐧𝐚𝐥 𝐈𝐧𝐟𝐨𝐫𝐦𝐚𝐭𝐢𝐨𝐧 𝐭𝐡𝐚𝐭 𝐒𝐒𝐄𝐍 𝐡𝐚𝐬 𝐛𝐞𝐞𝐧 𝐟𝐨𝐫𝐜𝐞𝐝 𝐭𝐨 𝐩𝐫𝐨𝐯𝐢𝐝𝐞 𝐢𝐧 𝐫𝐞𝐥𝐚𝐭𝐢𝐨𝐧 𝐭𝐨 𝐭𝐡𝐞 𝐅𝐚𝐧𝐞𝐥𝐥𝐚𝐧 𝐒𝐮𝐛𝐬𝐭𝐚𝐭𝐢𝐨𝐧 𝐩𝐫𝐨𝐣𝐞𝐜𝐭, 𝐢𝐧𝐟𝐨𝐫𝐦𝐚𝐭𝐢𝐨𝐧 𝐰𝐡𝐢𝐜𝐡 𝐢𝐬 𝐚𝐥𝐬𝐨 𝐯𝐞𝐫𝐲 𝐫𝐞𝐥𝐞𝐯𝐚𝐧𝐭 𝐟𝐨𝐫 𝐭𝐡𝐢𝐬 𝐩𝐫𝐨𝐣𝐞𝐜𝐭. 𝐀𝐭 𝐥𝐨𝐧𝐠 𝐥𝐚𝐬𝐭 𝐭𝐡𝐞𝐲 𝐡𝐚𝐯𝐞 𝐩𝐫𝐨𝐯𝐢𝐝𝐞𝐝 𝐜𝐮𝐦𝐮𝐥𝐚𝐭𝐢𝐯𝐞 𝐭𝐫𝐚𝐟𝐟𝐢𝐜 𝐢𝐧𝐟𝐨𝐫𝐦𝐚𝐭𝐢𝐨𝐧 𝐰𝐡𝐢𝐜𝐡 𝐢𝐥𝐥𝐮𝐬𝐭𝐫𝐚𝐭𝐞𝐬 𝐭𝐫𝐚𝐟𝐟𝐢𝐜 𝐦𝐨𝐯𝐞𝐦𝐞𝐧𝐭𝐬 𝐟𝐨𝐫 𝐚𝐥𝐥 𝐩𝐫𝐨𝐣𝐞𝐜𝐭𝐬, 𝐢𝐧𝐜𝐥𝐮𝐝𝐢𝐧𝐠 𝐭𝐡𝐢𝐬 𝐒𝐩𝐢𝐭𝐭𝐚𝐥 – 𝐁𝐞𝐚𝐮𝐥𝐲 𝐎𝐇𝐋 𝐩𝐫𝐨𝐣𝐞𝐜𝐭. 𝐀𝐧𝐝 𝐭𝐡𝐞𝐬𝐞 𝐧𝐮𝐦𝐛𝐞𝐫𝐬 𝐚𝐫𝐞 𝐟𝐫𝐢𝐠𝐡𝐭𝐞𝐧𝐢𝐧𝐠 𝐰𝐡𝐞𝐧 𝐲𝐨𝐮 𝐥𝐨𝐨𝐤 𝐚𝐭 𝐭𝐡𝐞 𝐜𝐮𝐦𝐮𝐥𝐚𝐭𝐢𝐯𝐞 𝐢𝐦𝐩𝐚𝐜𝐭. 𝐓𝐨 𝐦𝐚𝐤𝐞 𝐢𝐭 𝐬𝐢𝐦𝐩𝐥𝐞, 𝐈 𝐰𝐚𝐧𝐭 𝐭𝐨 𝐟𝐨𝐜𝐮𝐬 𝐨𝐧 𝐣𝐮𝐬𝐭 𝐭𝐡𝐞 𝐩𝐞𝐚𝐤 𝐭𝐫𝐚𝐟𝐟𝐢𝐜 𝐧𝐮𝐦𝐛𝐞𝐫𝐬 𝐭𝐫𝐚𝐯𝐞𝐥𝐥𝐢𝐧𝐠 𝐭𝐡𝐫𝐨𝐮𝐠𝐡 𝐭𝐡𝐞 𝐯𝐢𝐥𝐥𝐚𝐠𝐞 𝐨𝐟 𝐁𝐞𝐚𝐮𝐥𝐲. 𝐈𝐧 𝐢𝐬𝐨𝐥𝐚𝐭𝐢𝐨𝐧, 𝐭𝐡𝐞 𝐭𝐫𝐚𝐟𝐟𝐢𝐜 𝐧𝐮𝐦𝐛𝐞𝐫𝐬 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐒𝐩𝐢𝐭𝐭𝐚𝐥 – 𝐁𝐞𝐚𝐮𝐥𝐲 𝐎𝐇𝐋 𝐝𝐨𝐧’𝐭 𝐥𝐨𝐨𝐤 𝐬𝐨 𝐛𝐚𝐝 – 𝐒𝐒𝐄𝐍 𝐩𝐫𝐞𝐝𝐢𝐜𝐭 𝟏𝟗𝟎 𝐯𝐞𝐡𝐢𝐜𝐥𝐞𝐬 𝐩𝐞𝐫 𝐝𝐚𝐲 𝐚𝐭 𝐩𝐞𝐚𝐤. 𝐇𝐨𝐰𝐞𝐯𝐞𝐫, 𝐭𝐡𝐞 𝐜𝐮𝐦𝐮𝐥𝐚𝐭𝐢𝐯𝐞 𝐧𝐮𝐦𝐛𝐞𝐫𝐬 𝐰𝐡𝐢𝐜𝐡 𝐢𝐧𝐜𝐥𝐮𝐝𝐞 𝐚𝐥𝐥 𝐭𝐡𝐞 𝐨𝐭𝐡𝐞𝐫 𝐫𝐞𝐥𝐚𝐭𝐞𝐝 𝐩𝐫𝐨𝐣𝐞𝐜𝐭𝐬 𝐚𝐫𝐞 𝐟𝐫𝐢𝐠𝐡𝐭𝐞𝐧𝐢𝐧𝐠. 𝐓𝐡𝐞𝐲 𝐬𝐡𝐨𝐰 𝟏,𝟎𝟔𝟗 𝐯𝐞𝐡𝐢𝐜𝐥𝐞𝐬 𝐩𝐚𝐬𝐬𝐢𝐧𝐠 𝐭𝐡𝐫𝐨𝐮𝐠𝐡 𝐁𝐞𝐚𝐮𝐥𝐲 𝐢𝐧 𝐚 𝐝𝐚𝐲, 𝐢𝐧𝐜𝐥𝐮𝐝𝐢𝐧𝐠 𝟔𝟔𝟖 𝐇𝐆𝐕𝐬. 𝐈𝐧 𝐚𝐧 𝟏𝟏 𝐡𝐨𝐮𝐫 𝐝𝐚𝐲, 𝐭𝐡𝐚𝐭’𝐬 𝟏𝟎𝟎 𝐯𝐞𝐡𝐢𝐜𝐥𝐞𝐬 𝐩𝐞𝐫 𝐡𝐨𝐮𝐫 𝐨𝐫 𝟏 𝐯𝐞𝐡𝐢𝐜𝐥𝐞 𝐞𝐯𝐞𝐫𝐲 𝟑𝟕 𝐬𝐞𝐜𝐨𝐧𝐝𝐬. 𝐀𝐫𝐨𝐮𝐧𝐝 𝐭𝐡𝐞 𝐜𝐨𝐫𝐧𝐞𝐫 𝐚𝐭 𝐁𝐚𝐥𝐛𝐥𝐚𝐢𝐫 𝐢𝐭’𝐬 𝟏 𝐯𝐞𝐡𝐢𝐜𝐥𝐞 𝐞𝐯𝐞𝐫𝐲 𝟐𝟗 𝐬𝐞𝐜𝐨𝐧𝐝𝐬. 𝐑𝐞𝐦𝐞𝐦𝐛𝐞𝐫 𝐭𝐡𝐚𝐭 𝐁𝐞𝐚𝐮𝐥𝐲 𝐢𝐬 𝐚 𝐬𝐦𝐚𝐥𝐥 𝐡𝐢𝐬𝐭𝐨𝐫𝐢𝐜 𝐯𝐢𝐥𝐥𝐚𝐠𝐞 𝐰𝐢𝐭𝐡 𝐚 𝟐𝟎 𝐦𝐩𝐡 𝐬𝐩𝐞𝐞𝐝 𝐥𝐢𝐦𝐢𝐭 𝐚𝐧𝐝 𝐡𝐢𝐬𝐭𝐨𝐫𝐢𝐜 𝐛𝐮𝐢𝐥𝐝𝐢𝐧𝐠𝐬 𝐚𝐥𝐥 𝐚𝐥𝐨𝐧𝐠 𝐭𝐡𝐞 𝐫𝐨𝐚𝐝𝐬𝐢𝐝𝐞. 𝟏 𝐯𝐞𝐡𝐢𝐜𝐥𝐞 𝐞𝐯𝐞𝐫𝐲 𝟑𝟕 𝐬𝐞𝐜𝐨𝐧𝐝𝐬 – 𝐚𝐧𝐝 𝐝𝐨𝐧’𝐭 𝐟𝐨𝐫𝐠𝐞𝐭 𝐭𝐡𝐚𝐭 𝐝𝐨𝐞𝐬𝐧’𝐭 𝐢𝐧𝐜𝐥𝐮𝐝𝐞 𝐰𝐨𝐫𝐤𝐟𝐨𝐫𝐜𝐞 𝐦𝐨𝐯𝐞𝐦𝐞𝐧𝐭𝐬 𝐬𝐢𝐧𝐜𝐞 𝐚𝐩𝐩𝐚𝐫𝐞𝐧𝐭𝐥𝐲 𝐭𝐡𝐞𝐲 𝐚𝐫𝐞 𝐚𝐥𝐥𝐨𝐰𝐞𝐝 𝐭𝐨 𝐛𝐞 𝐞𝐱𝐜𝐥𝐮𝐝𝐞𝐝 𝐟𝐫𝐨𝐦 𝐭𝐡𝐞 𝐭𝐫𝐚𝐟𝐟𝐢𝐜 𝐚𝐧𝐚𝐥𝐲𝐬𝐢𝐬. 𝐇𝐨𝐰 𝐨𝐧 𝐞𝐚𝐫𝐭𝐡 𝐚𝐫𝐞 𝐥𝐨𝐜𝐚𝐥 𝐫𝐞𝐬𝐢𝐝𝐞𝐧𝐭𝐬 𝐚𝐧𝐝 𝐭𝐨𝐮𝐫𝐢𝐬𝐭𝐬 𝐠𝐨𝐢𝐧𝐠 𝐭𝐨 𝐟𝐢𝐧𝐝 𝐚𝐧𝐲 𝐬𝐩𝐚𝐜𝐞 𝐨𝐧 𝐭𝐡𝐞 𝐫𝐨𝐚𝐝𝐬? 𝟏 𝐯𝐞𝐡𝐢𝐜𝐥𝐞 𝐞𝐯𝐞𝐫𝐲 𝟑𝟕 𝐬𝐞𝐜𝐨𝐧𝐝𝐬 𝐢𝐬  𝐯𝐢𝐫𝐭𝐮𝐚𝐥𝐥𝐲 𝐚 𝐜𝐨𝐧𝐯𝐨𝐲, 𝐞𝐬𝐩𝐞𝐜𝐢𝐚𝐥𝐥𝐲 𝐰𝐡𝐞𝐧 𝐭𝐡𝐞𝐲 𝐠𝐞𝐭 𝐛𝐚𝐜𝐤𝐞𝐝 𝐮𝐩 𝐛𝐲 𝐩𝐞𝐝𝐞𝐬𝐭𝐫𝐢𝐚𝐧 𝐭𝐫𝐚𝐟𝐟𝐢𝐜 𝐥𝐢𝐠𝐡𝐭𝐬, 𝐞𝐭𝐜. 𝐓𝐡𝐞𝐬𝐞 𝐧𝐮𝐦𝐛𝐞𝐫𝐬, 𝐡𝐢𝐝𝐝𝐞𝐧 𝐟𝐫𝐨𝐦 𝐞𝐚𝐜𝐡 𝐢𝐧𝐝𝐢𝐯𝐢𝐝𝐮𝐚𝐥 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐚𝐧𝐚𝐥𝐲𝐬𝐢𝐬, 𝐬𝐡𝐨𝐰 𝐭𝐡𝐞 𝐢𝐦𝐩𝐨𝐫𝐭𝐚𝐧𝐜𝐞 𝐨𝐟 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐢𝐧𝐠 𝐭𝐡𝐞 𝐜𝐮𝐦𝐮𝐥𝐚𝐭𝐢𝐯𝐞 𝐞𝐟𝐟𝐞𝐜𝐭 𝐚𝐧𝐝 𝐬𝐡𝐨𝐰 𝐭𝐡𝐞 𝐮𝐧𝐟𝐚𝐢𝐫𝐧𝐞𝐬𝐬 𝐨𝐟 𝐚𝐥𝐥𝐨𝐰𝐢𝐧𝐠 𝐭𝐡𝐞 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐞𝐫 𝐭𝐨 𝐬𝐚𝐥𝐚𝐦𝐢-𝐬𝐥𝐢𝐜𝐞 𝐭𝐡𝐞 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐢𝐧𝐭𝐨 𝐦𝐮𝐥𝐭𝐢𝐩𝐥𝐞 𝐬𝐦𝐚𝐥𝐥𝐞𝐫 𝐩𝐫𝐨𝐣𝐞𝐜𝐭𝐬.'\nHe finished with:\n𝐀𝐬 𝐈’𝐯𝐞 𝐬𝐚𝐢𝐝, 𝐨𝐮𝐫 𝐂𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐂𝐨𝐮𝐧𝐜𝐢𝐥 𝐬𝐢𝐦𝐩𝐥𝐲 𝐝𝐨𝐞𝐬𝐧’𝐭 𝐡𝐚𝐯𝐞 𝐭𝐡𝐞 𝐭𝐢𝐦𝐞 𝐭𝐨 𝐫𝐞𝐬𝐩𝐨𝐧𝐝 𝐩𝐫𝐨𝐩𝐞𝐫𝐥𝐲 𝐭𝐨 𝐭𝐡𝐞 𝐦𝐮𝐥𝐭𝐢𝐭𝐮𝐝𝐞 𝐨𝐟 𝐚𝐩𝐩𝐥𝐢𝐜𝐚𝐭𝐢𝐨𝐧𝐬 𝐚𝐟𝐟𝐞𝐜𝐭𝐢𝐧𝐠 𝐨𝐮𝐫 𝐚𝐫𝐞𝐚 𝐚𝐭 𝐭𝐡𝐞 𝐦𝐨𝐦𝐞𝐧𝐭, 𝐚𝐧𝐝 𝐬𝐨 𝐈 𝐚𝐩𝐨𝐥𝐨𝐠𝐢𝐬𝐞 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐥𝐚𝐜𝐤 𝐨𝐟 𝐝𝐞𝐭𝐚𝐢𝐥 𝐢𝐧 𝐭𝐡𝐢𝐬 𝐒𝐭𝐚𝐭𝐞𝐦𝐞𝐧𝐭. 𝐈 𝐰𝐨𝐮𝐥𝐝 𝐬𝐢𝐦𝐩𝐥𝐲 𝐥𝐢𝐤𝐞 𝐭𝐨 𝐫𝐞𝐢𝐭𝐞𝐫𝐚𝐭𝐞 𝐨𝐮𝐫 𝐬𝐮𝐩𝐩𝐨𝐫𝐭 𝐟𝐨𝐫 𝐓𝐡𝐞 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝 𝐂𝐨𝐮𝐧𝐜𝐢𝐥 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐦𝐚𝐧𝐲 𝐨𝐭𝐡𝐞𝐫 𝐨𝐛𝐣𝐞𝐜𝐭𝐨𝐫𝐬 𝐰𝐡𝐨 𝐚𝐫𝐞 𝐬𝐩𝐞𝐚𝐤𝐢𝐧𝐠 𝐚𝐭 𝐭𝐡𝐢𝐬 𝐂𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐇𝐞𝐚𝐫𝐢𝐧𝐠 𝐨𝐫 𝐡𝐚𝐯𝐞 𝐨𝐛𝐣𝐞𝐜𝐭𝐞𝐝 𝐝𝐮𝐫𝐢𝐧𝐠 𝐭𝐡𝐢𝐬 𝐩𝐫𝐨𝐜𝐞𝐬𝐬. 𝐎𝐮𝐫 𝐬𝐦𝐚𝐥𝐥 𝐂𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐂𝐨𝐮𝐧𝐜𝐢𝐥 𝐨𝐟 𝐮𝐧𝐩𝐚𝐢𝐝 𝐯𝐨𝐥𝐮𝐧𝐭𝐞𝐞𝐫𝐬 𝐬𝐢𝐦𝐩𝐥𝐲 𝐜𝐚𝐧𝐧𝐨𝐭 𝐫𝐞𝐬𝐩𝐨𝐧𝐝 𝐩𝐫𝐨𝐩𝐞𝐫𝐥𝐲 𝐭𝐨 𝟓 𝐝𝐢𝐟𝐟𝐞𝐫𝐞𝐧𝐭 𝐧𝐚𝐭𝐢𝐨𝐧𝐚𝐥 𝐢𝐧𝐟𝐫𝐚𝐬𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐞 𝐩𝐫𝐨𝐩𝐨𝐬𝐚𝐥𝐬 𝐬𝐢𝐦𝐮𝐥𝐭𝐚𝐧𝐞𝐨𝐮𝐬𝐥𝐲. 𝐖𝐞 𝐚𝐫𝐞 𝐚𝐥𝐫𝐞𝐚𝐝𝐲 𝐬𝐩𝐞𝐧𝐝𝐢𝐧𝐠 𝐦𝐨𝐬𝐭 𝐨𝐟 𝐨𝐮𝐫 𝐭𝐢𝐦𝐞 𝐦𝐨𝐧𝐢𝐭𝐨𝐫𝐢𝐧𝐠 𝐒𝐒𝐄𝐍’𝐬 𝐥𝐚𝐜𝐤 𝐨𝐟 𝐜𝐨𝐦𝐩𝐥𝐢𝐚𝐧𝐜𝐞 𝐰𝐢𝐭𝐡 𝐛𝐚𝐬𝐢𝐜 𝐫𝐮𝐥𝐞𝐬 𝐚𝐧𝐝 𝐫𝐞𝐩𝐨𝐫𝐭𝐢𝐧𝐠 𝐫𝐮𝐥𝐞-𝐛𝐫𝐞𝐚𝐜𝐡𝐞𝐬 𝐬𝐮𝐜𝐡 𝐚𝐬 𝐜𝐥𝐨𝐬𝐢𝐧𝐠 𝐫𝐨𝐚𝐝𝐬 𝐰𝐢𝐭𝐡𝐨𝐮𝐭 𝐩𝐞𝐫𝐦𝐢𝐬𝐬𝐢𝐨𝐧 (𝐣𝐮𝐬𝐭 𝐨𝐧𝐞 𝐞𝐱𝐚𝐦𝐩𝐥𝐞 𝐨𝐟 𝐭𝐡𝐞 𝐫𝐮𝐥𝐞𝐬 𝐚𝐧𝐝 𝐜𝐨𝐧𝐝𝐢𝐭𝐢𝐨𝐧𝐬 𝐭𝐡𝐞𝐲 𝐟𝐫𝐞𝐪𝐮𝐞𝐧𝐭𝐥𝐲 𝐛𝐫𝐞𝐚𝐤), 𝐚𝐧𝐝 𝐭𝐡𝐢𝐬 𝐢𝐬 𝐛𝐞𝐟𝐨𝐫𝐞 𝐭𝐡𝐞𝐲 𝐡𝐚𝐯𝐞 𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐧𝐲 𝐟𝐨𝐫𝐦𝐚𝐥 𝐩𝐥𝐚𝐧𝐧𝐢𝐧𝐠 𝐚𝐩𝐩𝐫𝐨𝐯𝐚𝐥. 𝐈𝐟 𝐭𝐡𝐞𝐬𝐞 𝟓 𝐩𝐫𝐨𝐣𝐞𝐜𝐭𝐬 𝐚𝐫𝐞 𝐚𝐥𝐥𝐨𝐰𝐞𝐝 𝐭𝐨 𝐠𝐨 𝐚𝐡𝐞𝐚𝐝 𝐭𝐡𝐞𝐧 𝐈 𝐡𝐚𝐭𝐞 𝐭𝐨 𝐭𝐡𝐢𝐧𝐤 𝐨𝐟 𝐡𝐨𝐰 𝐭𝐡𝐞 𝐂𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐂𝐨𝐮𝐧𝐜𝐢𝐥 𝐜𝐚𝐧 𝐩𝐨𝐬𝐬𝐢𝐛𝐥𝐲 𝐜𝐨𝐧𝐭𝐢𝐧𝐮𝐞 𝐭𝐨 𝐬𝐭𝐚𝐧𝐝 𝐮𝐩 𝐟𝐨𝐫 𝐨𝐮𝐫 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐚𝐧𝐝 𝐡𝐨𝐥𝐝 𝐒𝐒𝐄𝐍 𝐭𝐨 𝐚𝐜𝐜𝐨𝐮𝐧𝐭. 𝐈𝐭’𝐬 𝐬𝐨𝐮𝐥-𝐝𝐞𝐬𝐭𝐫𝐨𝐲𝐢𝐧𝐠. 𝐈𝐧 𝐜𝐨𝐧𝐜𝐥𝐮𝐬𝐢𝐨𝐧, 𝐈 𝐰𝐨𝐮𝐥𝐝 𝐫𝐞𝐬𝐩𝐞𝐜𝐭𝐟𝐮𝐥𝐥𝐲 𝐮𝐫𝐠𝐞 𝐲𝐨𝐮 𝐭𝐨 𝐭𝐡𝐢𝐧𝐤 𝐚𝐛𝐨𝐮𝐭 𝐭𝐡𝐞 𝐡𝐮𝐦𝐚𝐧 𝐞𝐥𝐞𝐦𝐞𝐧𝐭 𝐭𝐨 𝐭𝐡𝐢𝐬 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐚𝐧𝐝 𝐧𝐨𝐭 𝐭𝐨 𝐠𝐢𝐯𝐞 𝐒𝐒𝐄𝐍 𝐚 𝐛𝐥𝐚𝐧𝐤 𝐜𝐡𝐞𝐪𝐮𝐞 𝐣𝐮𝐬𝐭 𝐛𝐞𝐜𝐚𝐮𝐬𝐞 𝐭𝐡𝐢𝐬 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐡𝐚𝐬 𝐛𝐞𝐞𝐧 𝐝𝐞𝐬𝐢𝐠𝐧𝐚𝐭𝐞𝐝 𝐚𝐬 “𝐧𝐚𝐭𝐢𝐨𝐧𝐚𝐥 𝐢𝐧𝐟𝐫𝐚𝐬𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐞”. 𝐄𝐯𝐞𝐧 𝐚 𝐛𝐥𝐚𝐧𝐤 𝐜𝐡𝐞𝐪𝐮𝐞 “𝐰𝐢𝐭𝐡 𝐜𝐨𝐧𝐝𝐢𝐭𝐢𝐨𝐧𝐬” 𝐰𝐨𝐮𝐥𝐝 𝐛𝐞 𝐣𝐮𝐬𝐭 𝐚𝐬 𝐛𝐚𝐝, 𝐚𝐬 𝐒𝐒𝐄𝐍 𝐡𝐚𝐯𝐞 𝐩𝐫𝐨𝐯𝐞𝐧 𝐭𝐢𝐦𝐞 𝐚𝐧𝐝 𝐭𝐢𝐦𝐞 𝐚𝐠𝐚𝐢𝐧 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞𝐲 𝐰𝐨𝐧’𝐭 𝐫𝐞𝐬𝐩𝐞𝐜𝐭 𝐜𝐨𝐧𝐝𝐢𝐭𝐢𝐨𝐧𝐬 𝐚𝐧𝐝 𝐭𝐡𝐞𝐲 𝐰𝐢𝐥𝐥 𝐬𝐢𝐦𝐩𝐥𝐲 𝐝𝐨 𝐰𝐡𝐚𝐭 𝐭𝐡𝐞𝐲 𝐰𝐚𝐧𝐭 𝐮𝐧𝐭𝐢𝐥 𝐬𝐨𝐦𝐞𝐨𝐧𝐞 𝐰𝐢𝐭𝐡 𝐥𝐞𝐠𝐚𝐥 𝐚𝐮𝐭𝐡𝐨𝐫𝐢𝐭𝐲 𝐭𝐞𝐥𝐥𝐬 𝐭𝐡𝐞𝐦 𝐭𝐨 𝐬𝐭𝐨𝐩. 𝐎𝐮𝐫 𝐂𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐂𝐨𝐮𝐧𝐜𝐢𝐥 𝐚𝐧𝐝, 𝐈’𝐦 𝐬𝐮𝐫𝐞, 𝐓𝐡𝐞 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝 𝐂𝐨𝐮𝐧𝐜𝐢𝐥, 𝐬𝐢𝐦𝐩𝐥𝐲 𝐝𝐨𝐧’𝐭 𝐡𝐚𝐯𝐞 𝐭𝐡𝐞 𝐭𝐢𝐦𝐞 𝐨𝐫 𝐫𝐞𝐬𝐨𝐮𝐫𝐜𝐞𝐬 𝐭𝐨 𝐦𝐨𝐧𝐢𝐭𝐨𝐫 𝐚𝐧 𝐢𝐫𝐫𝐞𝐬𝐩𝐨𝐧𝐬𝐢𝐛𝐥𝐞 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐞𝐫 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐧𝐞𝐱𝐭 𝟓 𝐲𝐞𝐚𝐫𝐬. 𝐏𝐥𝐞𝐚𝐬𝐞 … 𝐝𝐨 𝐧𝐨𝐭 𝐚𝐥𝐥𝐨𝐰 𝐭𝐡𝐢𝐬 𝐝𝐞𝐬𝐭𝐫𝐮𝐜𝐭𝐢𝐨𝐧 𝐭𝐨 𝐠𝐨 𝐚𝐡𝐞𝐚𝐝.'\nThe next speaker was 𝐂𝐡𝐫𝐢𝐬𝐭𝐢𝐧𝐞 𝐌𝐚𝐜𝐤𝐢𝐧𝐭𝐨𝐬𝐡, 𝐟𝐨𝐫 𝐌𝐞𝐫𝐫𝐲𝐛𝐚𝐧𝐤, 𝐒𝐜𝐚𝐭𝐰𝐞𝐥𝐥 & 𝐒𝐭𝐫𝐚𝐭𝐡𝐜𝐨𝐧𝐧𝐨𝐧 𝐂𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐂𝐨𝐮𝐧𝐜𝐢𝐥  of whom she is the Secretary.\nShe wanted to speak specifically about the impact on residents.\nSome highlighted extracts from her statement:\n'𝐓𝐡𝐞 𝐫𝐞𝐬𝐢𝐝𝐞𝐧𝐭𝐬 𝐨𝐟 𝐌𝐚𝐫𝐲𝐛𝐚𝐧𝐤 𝐚𝐧𝐝 𝐀𝐮𝐥𝐭𝐠𝐨𝐰𝐫𝐢𝐞 𝐜𝐡𝐨𝐨𝐬𝐞 𝐭𝐨 𝐥𝐢𝐯𝐞 𝐡𝐞𝐫𝐞 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐩𝐞𝐚𝐜𝐞 𝐚𝐧𝐝 𝐪𝐮𝐢𝐞𝐭 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐬𝐨 𝐟𝐚𝐫 𝐮𝐧𝐬𝐩𝐨𝐢𝐥𝐭 𝐞𝐧𝐯𝐢𝐫𝐨𝐧𝐦𝐞𝐧𝐭. 𝐓𝐡𝐞𝐫𝐞 𝐚𝐫𝐞 𝐧𝐨 𝐬𝐡𝐨𝐩𝐬 𝐰𝐡𝐚𝐭𝐬𝐨𝐞𝐯𝐞𝐫. 𝐌𝐚𝐧𝐲 𝐫𝐞𝐬𝐢𝐝𝐞𝐧𝐭𝐬 𝐚𝐧𝐝 𝐯𝐢𝐬𝐢𝐭𝐨𝐫𝐬 𝐠𝐞𝐭 𝐭𝐡𝐞𝐢𝐫 𝐟𝐨𝐨𝐝 𝐚𝐧𝐝 𝐨𝐭𝐡𝐞𝐫 𝐬𝐮𝐩𝐩𝐥𝐢𝐞𝐬 𝐯𝐢𝐚 𝐦𝐚𝐢𝐥 𝐨𝐫𝐝𝐞𝐫. 𝐃𝐞𝐥𝐢𝐯𝐞𝐫𝐢𝐞𝐬 𝐟𝐫𝐨𝐦 𝐨𝐧𝐥𝐢𝐧𝐞 𝐬𝐮𝐩𝐩𝐥𝐢𝐞𝐫𝐬 𝐰𝐨𝐮𝐥𝐝 𝐛𝐞 𝐬𝐞𝐯𝐞𝐫𝐞𝐥𝐲 𝐫𝐞𝐬𝐭𝐫𝐢𝐜𝐭𝐞𝐝 𝐛𝐞𝐜𝐚𝐮𝐬𝐞 𝐝𝐞𝐥𝐢𝐯𝐞𝐫𝐲 𝐝𝐫𝐢𝐯𝐞𝐫𝐬 𝐰𝐨𝐮𝐥𝐝 𝐬𝐭𝐫𝐮𝐠𝐠𝐥𝐞 𝐭𝐨 𝐠𝐞𝐭 𝐚𝐜𝐜𝐞𝐬𝐬 𝐝𝐮𝐫𝐢𝐧𝐠 𝐭𝐡𝐞 𝐬𝐞𝐯𝐞𝐫𝐚𝐥 𝐲𝐞𝐚𝐫𝐬’ 𝐰𝐨𝐫𝐭𝐡 𝐨𝐟 𝐜𝐨𝐧𝐬𝐭𝐫𝐮𝐜𝐭𝐢𝐨𝐧. 𝐇𝐚𝐬 𝐭𝐡𝐞 𝐚𝐩𝐩𝐥𝐢𝐜𝐚𝐧𝐭 𝐠𝐢𝐯𝐞𝐧 𝐚𝐧𝐲 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐚𝐭𝐢𝐨𝐧 𝐭𝐨 𝐭𝐡𝐞 𝐝𝐚𝐦𝐚𝐠𝐞 𝐭𝐨 𝐭𝐡𝐞 𝐞𝐯𝐞𝐫𝐲𝐝𝐚𝐲 𝐰𝐞𝐥𝐥-𝐛𝐞𝐢𝐧𝐠 𝐨𝐟 𝐨𝐮𝐫 𝐫𝐞𝐬𝐢𝐝𝐞𝐧𝐭𝐬, 𝐰𝐡𝐞𝐧 𝐭𝐡𝐞𝐲 𝐚𝐫𝐞 𝐬𝐨 𝐯𝐞𝐫𝐲 𝐡𝐚𝐦𝐩𝐞𝐫𝐞𝐝 𝐢𝐧 𝐭𝐡𝐞 𝐰𝐚𝐲 𝐭𝐡𝐞𝐲 𝐜𝐨𝐧𝐝𝐮𝐜𝐭 𝐭𝐡𝐞𝐢𝐫 𝐥𝐢𝐯𝐞𝐬?\n'𝐇𝐚𝐬 𝐭𝐡𝐞 𝐚𝐩𝐩𝐥𝐢𝐜𝐚𝐧𝐭 𝐠𝐢𝐯𝐞𝐧 𝐚𝐝𝐞𝐪𝐮𝐚𝐭𝐞 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐚𝐭𝐢𝐨𝐧 𝐭𝐨 𝐭𝐡𝐞 𝐝𝐚𝐦𝐚𝐠𝐞 𝐭𝐨 𝐭𝐡𝐞 𝐟𝐞𝐞𝐥𝐢𝐧𝐠 𝐨𝐟 “𝐛𝐞𝐥𝐨𝐧𝐠𝐢𝐧𝐠” 𝐟𝐨𝐫 𝐌𝐚𝐫𝐲𝐛𝐚𝐧𝐤/𝐀𝐮𝐥𝐭𝐠𝐨𝐰𝐫𝐢𝐞 𝐫𝐞𝐬𝐢𝐝𝐞𝐧𝐭𝐬 𝐰𝐡𝐞𝐧 𝐚𝐜𝐜𝐞𝐬𝐬 𝐭𝐨 𝐭𝐡𝐞𝐢𝐫 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐡𝐚𝐥𝐥 𝐢𝐬 𝐦𝐚𝐝𝐞 𝐰𝐞𝐥𝐥-𝐧𝐢𝐠𝐡 𝐢𝐦𝐩𝐨𝐬𝐬𝐢𝐛𝐥𝐞?'\n'𝐂𝐡𝐢𝐥𝐝𝐫𝐞𝐧’𝐬 𝐖𝐞𝐥𝐥-𝐁𝐞𝐢𝐧𝐠 \n𝐒𝐞𝐜𝐨𝐧𝐝𝐚𝐫𝐲 𝐬𝐜𝐡𝐨𝐨𝐥 𝐩𝐮𝐩𝐢𝐥𝐬 𝐟𝐫𝐨𝐦 𝐒𝐭𝐫𝐚𝐭𝐡𝐜𝐨𝐧𝐨𝐧 𝐚𝐧𝐝 𝐌𝐚𝐫𝐲𝐛𝐚𝐧𝐤 𝐭𝐫𝐚𝐯𝐞𝐥 𝐭𝐨 𝐃𝐢𝐧𝐠𝐰𝐚𝐥𝐥 𝐀𝐜𝐚𝐝𝐞𝐦𝐲 𝐟𝐨𝐫 𝐭𝐡𝐞𝐢𝐫 𝐞𝐝𝐮𝐜𝐚𝐭𝐢𝐨𝐧. 𝐓𝐡𝐞 𝐬𝐜𝐡𝐨𝐨𝐥 𝐛𝐮𝐬 𝐫𝐨𝐮𝐭𝐞 𝐫𝐮𝐧𝐬 𝐭𝐡𝐫𝐨𝐮𝐠𝐡 𝐌𝐚𝐫𝐲𝐛𝐚𝐧𝐤 𝐚𝐧𝐝 𝐰𝐨𝐮𝐥𝐝 𝐛𝐞 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐚𝐛𝐥𝐲 𝐢𝐦𝐩𝐚𝐜𝐭𝐞𝐝 𝐛𝐲 𝐚𝐧𝐲 𝐜𝐨𝐧𝐬𝐭𝐫𝐮𝐜𝐭𝐢𝐨𝐧 𝐭𝐫𝐚𝐟𝐟𝐢𝐜. \n𝐌𝐚𝐫𝐲𝐛𝐚𝐧𝐤 𝐩𝐫𝐢𝐦𝐚𝐫𝐲 𝐬𝐜𝐡𝐨𝐨𝐥 𝐢𝐬 𝐬𝐢𝐭𝐮𝐚𝐭𝐞𝐝 𝐫𝐢𝐠𝐡𝐭 𝐛𝐞𝐬𝐢𝐝𝐞 𝐭𝐡𝐞 𝐫𝐨𝐮𝐧𝐝𝐚𝐛𝐨𝐮𝐭 𝐢𝐧 𝐌𝐚𝐫𝐲𝐛𝐚𝐧𝐤. 𝐀𝐜𝐜𝐞𝐬𝐬 𝐭𝐨 𝐭𝐡𝐞 𝐬𝐜𝐡𝐨𝐨𝐥 𝐟𝐨𝐫 𝐛𝐨𝐭𝐡 𝐜𝐡𝐢𝐥𝐝𝐫𝐞𝐧 𝐚𝐧𝐝 𝐭𝐡𝐞𝐢𝐫 𝐩𝐚𝐫𝐞𝐧𝐭𝐬 𝐰𝐨𝐮𝐥𝐝 𝐛𝐞 𝐬𝐞𝐯𝐞𝐫𝐞𝐥𝐲 𝐡𝐢𝐧𝐝𝐞𝐫𝐞𝐝 𝐛𝐲 𝐭𝐡𝐞 𝐞𝐱𝐩𝐞𝐜𝐭𝐞𝐝 𝐜𝐨𝐧𝐬𝐭𝐫𝐮𝐜𝐭𝐢𝐨𝐧 𝐭𝐫𝐚𝐟𝐟𝐢𝐜. 𝐈𝐧 𝐭𝐡𝐞𝐢𝐫 𝐝𝐚𝐲-𝐭𝐨-𝐝𝐚𝐲 𝐥𝐞𝐚𝐫𝐧𝐢𝐧𝐠 𝐭𝐡𝐞 𝐜𝐡𝐢𝐥𝐝𝐫𝐞𝐧 𝐰𝐨𝐮𝐥𝐝 𝐡𝐚𝐯𝐞 𝐭𝐨 𝐜𝐨𝐩𝐞 𝐰𝐢𝐭𝐡 𝐧𝐞𝐯𝐞𝐫-𝐞𝐧𝐝𝐢𝐧𝐠 𝐭𝐫𝐚𝐟𝐟𝐢𝐜 𝐧𝐨𝐢𝐬𝐞 𝐚𝐧𝐝 𝐩𝐨𝐥𝐥𝐮𝐭𝐢𝐨𝐧. 𝐅𝐫𝐨𝐦 𝐭𝐡𝐞 𝐩𝐫𝐢𝐦𝐚𝐫𝐲 𝐬𝐜𝐡𝐨𝐨𝐥 𝐛𝐮𝐢𝐥𝐝𝐢𝐧𝐠𝐬 𝐭𝐡𝐞 𝐜𝐡𝐢𝐥𝐝𝐫𝐞𝐧 𝐰𝐚𝐥𝐤 𝐭𝐰𝐢𝐜𝐞 𝐚 𝐰𝐞𝐞𝐤 𝐚𝐥𝐨𝐧𝐠 𝐭𝐡𝐞 𝐀𝐜𝐡𝐨𝐧𝐚𝐜𝐡𝐢𝐞 𝐑𝐨𝐚𝐝 (𝐂𝟏𝟎𝟒𝟑) 𝐭𝐨 𝐭𝐡𝐞𝐢𝐫 𝐏𝐄 𝐥𝐞𝐬𝐬𝐨𝐧𝐬 𝐚𝐭 𝐅𝐚𝐢𝐫𝐛𝐮𝐫𝐧 𝐌𝐞𝐦𝐨𝐫𝐢𝐚𝐥 𝐇𝐚𝐥𝐥. 𝐓𝐡𝐞 𝐞𝐱𝐩𝐞𝐜𝐭𝐞𝐝 𝐚𝐦𝐨𝐮𝐧𝐭 𝐨𝐟 𝐜𝐨𝐧𝐬𝐭𝐫𝐮𝐜𝐭𝐢𝐨𝐧 𝐭𝐫𝐚𝐟𝐟𝐢𝐜 𝐰𝐨𝐮𝐥𝐝 𝐦𝐚𝐤𝐞 𝐢𝐭 𝐩𝐫𝐚𝐜𝐭𝐢𝐜𝐚𝐥𝐥𝐲 𝐢𝐦𝐩𝐨𝐬𝐬𝐢𝐛𝐥𝐞 𝐟𝐨𝐫 𝐭𝐡𝐞𝐦 𝐭𝐨 𝐝𝐨 𝐬𝐨. 𝐀𝐜𝐫𝐨𝐬𝐬 𝐭𝐡𝐞 𝐫𝐨𝐚𝐝 𝐟𝐫𝐨𝐦 𝐅𝐌𝐇 𝐥𝐢𝐞𝐬 𝐚 𝐩𝐥𝐚𝐲𝐠𝐫𝐨𝐮𝐧𝐝 𝐟𝐨𝐫 𝐲𝐨𝐮𝐧𝐠𝐞𝐫 𝐜𝐡𝐢𝐥𝐝𝐫𝐞𝐧. 𝐓𝐡𝐞𝐲 𝐰𝐨𝐮𝐥𝐝 𝐧𝐨 𝐥𝐨𝐧𝐠𝐞𝐫 𝐡𝐚𝐯𝐞 𝐬𝐚𝐟𝐞 𝐚𝐜𝐜𝐞𝐬𝐬 𝐭𝐨 𝐭𝐡𝐢𝐬 𝐟𝐚𝐜𝐢𝐥𝐢𝐭𝐲. \n𝐇𝐚𝐬 𝐭𝐡𝐞 𝐚𝐩𝐩𝐥𝐢𝐜𝐚𝐧𝐭 𝐠𝐢𝐯𝐞𝐧 𝐚𝐝𝐞𝐪𝐮𝐚𝐭𝐞 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐚𝐭𝐢𝐨𝐧 𝐭𝐨 𝐭𝐡𝐞 𝐝𝐚𝐦𝐚𝐠𝐞 𝐭𝐡𝐞 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐰𝐢𝐥𝐥 𝐝𝐨 𝐭𝐨 𝐭𝐡𝐞 𝐞𝐝𝐮𝐜𝐚𝐭𝐢𝐨𝐧, 𝐡𝐞𝐚𝐥𝐭𝐡 𝐚𝐧𝐝 𝐦𝐞𝐧𝐭𝐚𝐥 𝐰𝐞𝐥𝐥-𝐛𝐞𝐢𝐧𝐠 𝐨𝐟 𝐨𝐮𝐫 𝐜𝐡𝐢𝐥𝐝𝐫𝐞𝐧?'\nShe spoke about elderly folk being impacted, and the impact on the Fairburn Health Care Home which houses forty clients who require care from staff and visiting professionals.\nReferring to traffic and the role Marybank plays in the Western Isles HVDC link, she said:  𝐌𝐚𝐫𝐲𝐛𝐚𝐧𝐤 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐚𝐭 𝐭𝐡𝐞 𝐜𝐞𝐧𝐭𝐫𝐞 𝐨𝐟 𝐨𝐧𝐞 𝐦𝐚𝐬𝐬𝐢𝐯𝐞 𝐛𝐮𝐢𝐥𝐝𝐢𝐧𝐠 𝐬𝐢𝐭𝐞 𝐟𝐨𝐫 𝐲𝐞𝐚𝐫𝐬 𝐭𝐨 𝐜𝐨𝐦𝐞 𝐰𝐢𝐭𝐡 𝐡𝐞𝐚𝐯𝐲 𝐫𝐞𝐩𝐞𝐫𝐜𝐮𝐬𝐬𝐢𝐨𝐧𝐬 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐥𝐢𝐯𝐞𝐬 𝐨𝐟 𝐭𝐡𝐞 𝐩𝐞𝐨𝐩𝐥𝐞 𝐰𝐡𝐨 𝐥𝐢𝐯𝐞 𝐭𝐡𝐞𝐫𝐞.'\nShe ended with this:\n𝐓𝐡𝐢𝐬 𝐰𝐡𝐨𝐥𝐞 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐦𝐚𝐤𝐞𝐬 𝐭𝐡𝐞 𝐩𝐞𝐨𝐩𝐥𝐞 𝐰𝐡𝐨 𝐥𝐢𝐯𝐞 𝐡𝐞𝐫𝐞 𝐟𝐞𝐞𝐥 𝐥𝐢𝐤𝐞 𝐢𝐧𝐡𝐚𝐛𝐢𝐭𝐚𝐧𝐭𝐬 𝐨𝐟 𝐚 𝐬𝐦𝐚𝐥𝐥 𝐜𝐨𝐮𝐧𝐭𝐫𝐲 𝐭𝐡𝐚𝐭 𝐡𝐚𝐩𝐩𝐞𝐧𝐬 𝐭𝐨 𝐡𝐚𝐯𝐞 𝐧𝐚𝐭𝐮𝐫𝐚𝐥 𝐫𝐞𝐬𝐨𝐮𝐫𝐜𝐞𝐬 𝐰𝐡𝐢𝐜𝐡 𝐜𝐚𝐭𝐜𝐡 𝐭𝐡𝐞 𝐠𝐫𝐞𝐞𝐝𝐲 𝐞𝐲𝐞 𝐨𝐟 𝐬𝐨𝐦𝐞𝐨𝐧𝐞 𝐦𝐨𝐫𝐞 𝐩𝐨𝐰𝐞𝐫𝐟𝐮𝐥 𝐰𝐡𝐨 𝐭𝐚𝐤𝐞𝐬 𝐭𝐨 𝐡𝐢𝐦𝐬𝐞𝐥𝐟 𝐭𝐡𝐞 𝐫𝐢𝐠𝐡𝐭 𝐭𝐨 𝐢𝐧𝐯𝐚𝐝𝐞 𝐚𝐧𝐝 𝐡𝐞𝐥𝐩 𝐭𝐡𝐞𝐦𝐬𝐞𝐥𝐯𝐞𝐬 𝐭𝐨 𝐭𝐡𝐞 𝐠𝐨𝐨𝐝𝐬. 𝐓𝐡𝐞𝐲 𝐦𝐚𝐲 𝐧𝐨𝐭 𝐛𝐞 𝐮𝐬𝐢𝐧𝐠 𝐠𝐮𝐧𝐬 𝐚𝐧𝐝 𝐜𝐚𝐧𝐨𝐧𝐬 𝐭𝐨 𝐨𝐯𝐞𝐫𝐰𝐡𝐞𝐥𝐦 𝐭𝐡𝐞 𝐢𝐧𝐝𝐢𝐠𝐞𝐧𝐨𝐮𝐬 𝐩𝐨𝐩𝐮𝐥𝐚𝐭𝐢𝐨𝐧, 𝐛𝐮𝐭 𝐭𝐡𝐞 𝐞𝐟𝐟𝐞𝐜𝐭 𝐰𝐨𝐮𝐥𝐝 𝐛𝐞 𝐝𝐫𝐞𝐚𝐝𝐟𝐮𝐥 𝐞𝐧𝐨𝐮𝐠𝐡. \n𝐋𝐨𝐨𝐤𝐢𝐧𝐠 𝐭𝐨 𝐭𝐡𝐞 𝐟𝐮𝐭𝐮𝐫𝐞, 𝐡𝐨𝐰 𝐜𝐚𝐧 𝐚𝐧𝐲𝐨𝐧𝐞 𝐛𝐞 𝐬𝐮𝐫𝐞 𝐭𝐡𝐚𝐭 𝐭𝐡𝐢𝐬 𝐎𝐇𝐋 𝐢𝐬 𝐧𝐨𝐭 𝐣𝐮𝐬𝐭 𝐚 𝐟𝐢𝐫𝐬𝐭 𝐬𝐭𝐞𝐩 𝐭𝐨 𝐟𝐮𝐫𝐭𝐡𝐞𝐫 𝐝𝐞𝐯𝐚𝐬𝐭𝐚𝐭𝐢𝐨𝐧? 𝐓𝐡𝐞 𝐩𝐫𝐨𝐜𝐞𝐞𝐝𝐢𝐧𝐠𝐬 𝐬𝐨 𝐟𝐚𝐫 𝐟𝐢𝐥𝐥 𝐮𝐬 𝐰𝐢𝐭𝐡 𝐬𝐞𝐯𝐞𝐫𝐞 𝐦𝐢𝐬𝐠𝐢𝐯𝐢𝐧𝐠𝐬 𝐚𝐧𝐝 𝐝𝐞𝐬𝐩𝐞𝐫𝐚𝐭𝐢𝐨𝐧.'\nThe next speaker was 𝐒𝐢𝐦𝐨𝐧 𝐁𝐚𝐭𝐞𝐬, who lives in Jamiestown, He listed local walks and also said:  '𝐅𝐨𝐫 𝐚𝐥𝐥, 𝐭𝐡𝐢𝐬 𝐛𝐞𝐚𝐮𝐭𝐢𝐟𝐮𝐥 𝐫𝐞𝐜𝐫𝐞𝐚𝐭𝐢𝐨𝐧𝐚𝐥 𝐚𝐬𝐬𝐞𝐭 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐝𝐞𝐬𝐭𝐫𝐨𝐲𝐞𝐝 𝐟𝐨𝐫𝐞𝐯𝐞𝐫..'\nAnd \n𝐇𝐚𝐯𝐢𝐧𝐠 𝐬𝐩𝐨𝐤𝐞𝐧 𝐭𝐨 𝐬𝐞𝐯𝐞𝐫𝐚𝐥 𝐫𝐞𝐬𝐢𝐝𝐞𝐧𝐭𝐬, 𝐢𝐭 𝐢𝐬 𝐚𝐠𝐫𝐞𝐞𝐝 𝐭𝐡𝐢𝐬 𝐰𝐡𝐨𝐥𝐞 𝐚𝐥𝐢𝐞𝐧 𝐩𝐥𝐚𝐧𝐧𝐢𝐧𝐠 𝐩𝐫𝐨𝐜𝐞𝐬𝐬 (𝐄𝐧𝐞𝐫𝐠𝐲 𝐂𝐨𝐧𝐬𝐞𝐧𝐭𝐬 𝐔𝐧𝐢𝐭 𝐫𝐚𝐭𝐡𝐞𝐫 𝐭𝐡𝐚𝐧 𝐓𝐇𝐂) 𝐡𝐚𝐬 𝐜𝐚𝐮𝐬𝐞𝐝 𝐩𝐞𝐨𝐩𝐥𝐞 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐚𝐛𝐥𝐞 𝐚𝐧𝐱𝐢𝐞𝐭𝐲 𝐚𝐧𝐝 𝐚 𝐬𝐞𝐧𝐬𝐞 𝐨𝐟 𝐡𝐞𝐥𝐩𝐥𝐞𝐬𝐬𝐧𝐞𝐬𝐬, 𝐰𝐡𝐞𝐧 𝐟𝐚𝐜𝐞𝐝 𝐰𝐢𝐭𝐡 𝐭𝐡𝐞 𝐩𝐫𝐨𝐬𝐩𝐞𝐜𝐭 𝐨𝐟 𝐭𝐡𝐞 𝐚𝐫𝐞𝐚 𝐭𝐡𝐞𝐲 𝐥𝐨𝐯𝐞 𝐚𝐧𝐝 𝐜𝐚𝐥𝐥 𝐡𝐨𝐦𝐞 𝐛𝐞𝐢𝐧𝐠 𝐯𝐚𝐧𝐝𝐚𝐥𝐢𝐬𝐞𝐝. 𝐖𝐞 𝐟𝐞𝐞𝐥 𝐭𝐡𝐞 𝐬𝐚𝐦𝐞. \n𝐓𝐡𝐞𝐬𝐞 𝐟𝐞𝐞𝐥𝐢𝐧𝐠𝐬 𝐚𝐫𝐞 𝐚 𝐝𝐢𝐫𝐞𝐜𝐭 𝐫𝐞𝐬𝐮𝐥𝐭 𝐨𝐟 𝐭𝐡𝐞 𝐟𝐨𝐥𝐥𝐨𝐰𝐢𝐧𝐠:  \n𝐖𝐡𝐲 𝐚𝐫𝐞 𝐩𝐲𝐥𝐨𝐧𝐬 𝐭𝐡𝐞 𝐜𝐡𝐨𝐬𝐞𝐧 𝐭𝐞𝐜𝐡𝐧𝐨𝐥𝐨𝐠𝐲 𝐚𝐧𝐝 𝐰𝐡𝐲 𝐡𝐞𝐫𝐞? 𝐖𝐡𝐲 𝐰𝐚𝐬 𝐭𝐡𝐞 𝐞𝐱𝐢𝐬𝐭𝐢𝐧𝐠 𝐜𝐨𝐫𝐫𝐢𝐝𝐨𝐫 (𝟏𝟑𝟐𝐊𝐕 & 𝟐𝟕𝟓𝐊𝐕) 𝐧𝐨𝐭 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐞𝐝 𝐟𝐨𝐫 𝐮𝐩𝐠𝐫𝐚𝐝𝐞? 𝐄𝐬𝐩𝐞𝐜𝐢𝐚𝐥𝐥𝐲 𝐰𝐡𝐞𝐧 𝐭𝐡𝐞𝐫𝐞’𝐬 𝐧𝐨 𝐪𝐮𝐚𝐧𝐭𝐢𝐟𝐢𝐞𝐝 𝐣𝐮𝐬𝐭𝐢𝐟𝐢𝐜𝐚𝐭𝐢𝐨𝐧 𝐭𝐨 𝐛𝐞 𝐟𝐨𝐮𝐧𝐝 𝐚𝐧𝐝 𝐒𝐜𝐨𝐭𝐥𝐚𝐧𝐝 𝐡𝐚𝐬 𝐚𝐥𝐥 𝐭𝐡𝐞 𝐫𝐞𝐧𝐞𝐰𝐚𝐛𝐥𝐞 𝐞𝐧𝐞𝐫𝐠𝐲 𝐢𝐭 𝐧𝐞𝐞𝐝𝐬.  \n𝐓𝐡𝐞𝐫𝐞 𝐰𝐚𝐬 𝐧𝐨 𝐫𝐞𝐚𝐥 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐜𝐨𝐧𝐬𝐮𝐥𝐭𝐚𝐭𝐢𝐨𝐧. 𝐓𝐡𝐞 𝐜𝐨𝐧𝐬𝐮𝐥𝐭𝐚𝐭𝐢𝐨𝐧 𝐩𝐫𝐨𝐜𝐞𝐬𝐬 𝐟𝐚𝐢𝐥𝐞𝐝 𝐭𝐨 𝐞𝐧𝐠𝐚𝐠𝐞 𝐭𝐡𝐞 𝐥𝐨𝐜𝐚𝐥 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐦𝐞𝐚𝐧𝐢𝐧𝐠𝐟𝐮𝐥𝐥𝐲. 𝐂𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐚𝐭𝐭𝐞𝐦𝐩𝐭𝐬 𝐭𝐨 𝐞𝐧𝐠𝐚𝐠𝐞 𝐰𝐞𝐫𝐞 𝐦𝐞𝐭 𝐰𝐢𝐭𝐡 𝐭𝐡𝐞 𝐢𝐦𝐩𝐫𝐞𝐬𝐬𝐢𝐨𝐧 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐰𝐚𝐬 𝐚𝐥𝐫𝐞𝐚𝐝𝐲 𝐝𝐞𝐜𝐢𝐝𝐞𝐝, 𝐚𝐧𝐝 𝐜𝐨𝐧𝐬𝐭𝐫𝐮𝐜𝐭𝐢𝐨𝐧 𝐚𝐜𝐭𝐢𝐯𝐢𝐭𝐢𝐞𝐬 𝐛𝐞𝐠𝐚𝐧 𝐛𝐞𝐟𝐨𝐫𝐞 𝐭𝐡𝐞 𝐩𝐥𝐚𝐧𝐧𝐢𝐧𝐠 𝐚𝐩𝐩𝐥𝐢𝐜𝐚𝐭𝐢𝐨𝐧 𝐰𝐚𝐬 𝐬𝐮𝐛𝐦𝐢𝐭𝐭𝐞𝐝, 𝐩𝐫𝐞𝐣𝐮𝐝𝐢𝐜𝐢𝐧𝐠 𝐩𝐫𝐨𝐩𝐞𝐫 𝐩𝐮𝐛𝐥𝐢𝐜 𝐢𝐧𝐩𝐮𝐭 𝐚𝐧𝐝 𝐬𝐜𝐫𝐮𝐭𝐢𝐧𝐲. 𝐅𝐮𝐫𝐭𝐡𝐞𝐫𝐦𝐨𝐫𝐞, 𝐚𝐧 𝐚𝐥𝐭𝐞𝐫𝐧𝐚𝐭𝐢𝐯𝐞 𝐫𝐨𝐮𝐭𝐞, 𝐩𝐫𝐨𝐩𝐨𝐬𝐞𝐝 𝐛𝐲 𝐭𝐡𝐞 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐰𝐚𝐬 𝐢𝐧𝐢𝐭𝐢𝐚𝐥𝐥𝐲 (𝐜𝐲𝐧𝐢𝐜𝐚𝐥𝐥𝐲) 𝐚𝐜𝐜𝐞𝐩𝐭𝐞𝐝 𝐛𝐮𝐭 𝐭𝐡𝐞𝐧 𝐝𝐫𝐨𝐩𝐩𝐞𝐝 𝐰𝐢𝐭𝐡𝐨𝐮𝐭 𝐚𝐧𝐲 𝐣𝐮𝐬𝐭𝐢𝐟𝐢𝐜𝐚𝐭𝐢𝐨𝐧. \n𝐓𝐡𝐞 𝐨𝐩𝐭𝐢𝐨𝐧𝐞𝐞𝐫𝐢𝐧𝐠 𝐩𝐫𝐨𝐜𝐞𝐬𝐬 𝐚𝐝𝐨𝐩𝐭𝐞𝐝 𝐛𝐲 𝐒𝐒𝐄𝐍 𝐭𝐨 𝐝𝐞𝐜𝐢𝐝𝐞 𝐭𝐡𝐞 𝐫𝐨𝐮𝐭𝐞 𝐰𝐚𝐬 𝐧𝐨𝐭 𝐟𝐢𝐭-𝐟𝐨𝐫-𝐩𝐮𝐫𝐩𝐨𝐬𝐞, 𝐭𝐚𝐤𝐢𝐧𝐠 𝐧𝐨 𝐚𝐜𝐜𝐨𝐮𝐧𝐭 𝐨𝐟 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐬𝐨𝐜𝐢𝐨-𝐞𝐜𝐨𝐧𝐨𝐦𝐢𝐜 𝐢𝐦𝐩𝐚𝐜𝐭, 𝐜𝐨𝐧𝐭𝐫𝐚𝐫𝐲 𝐭𝐨 𝐍𝐚𝐭𝐢𝐨𝐧𝐚𝐥 𝐏𝐥𝐚𝐧𝐧𝐢𝐧𝐠 𝐅𝐫𝐚𝐦𝐞𝐰𝐨𝐫𝐤 𝟒. 𝐎𝐧𝐥𝐲 𝐦𝐚𝐧𝐝𝐚𝐭𝐨𝐫𝐲 𝐝𝐚𝐭𝐚𝐛𝐚𝐬𝐞𝐬 (𝐞.𝐠. 𝐒𝐒𝐒𝐈) 𝐰𝐞𝐫𝐞 𝐫𝐞𝐟𝐞𝐫𝐞𝐧𝐜𝐞𝐝. 𝐓𝐡𝐞 𝐦𝐲𝐫𝐢𝐚𝐝 𝐨𝐟 𝐚𝐥𝐥 𝐨𝐭𝐡𝐞𝐫 𝐜𝐚𝐭𝐞𝐠𝐨𝐫𝐢𝐞𝐬 𝐝𝐞𝐟𝐢𝐧𝐞𝐝 𝐫𝐞𝐥𝐚𝐭𝐞𝐝 𝐨𝐧𝐥𝐲 𝐭𝐨 𝐒𝐒𝐄𝐍 𝐜𝐨𝐬𝐭𝐬. \n𝐓𝐡𝐚𝐭’𝐬 𝐰𝐡𝐚𝐭 𝐰𝐞’𝐯𝐞 𝐡𝐚𝐝 𝐬𝐨 𝐟𝐚𝐫. 𝐌𝐢𝐬𝐦𝐚𝐧𝐚𝐠𝐞𝐦𝐞𝐧𝐭. 𝐖𝐡𝐚𝐭 𝐰𝐢𝐥𝐥 𝐟𝐨𝐥𝐥𝐨𝐰𝐢𝐧𝐠 𝐢𝐬 𝐀𝐫𝐦𝐚𝐠𝐞𝐝𝐝𝐨𝐧. 𝐓𝐡𝐞 𝐰𝐚𝐧𝐭𝐨𝐧 𝐝𝐞𝐬𝐭𝐫𝐮𝐜𝐭𝐢𝐨𝐧 𝐨𝐟 𝐚 𝐩𝐚𝐫𝐭𝐢𝐜𝐮𝐥𝐚𝐫𝐥𝐲 𝐨𝐮𝐭𝐬𝐭𝐚𝐧𝐝𝐢𝐧𝐠 𝐛𝐞𝐚𝐮𝐭𝐢𝐟𝐮𝐥 𝐩𝐚𝐫𝐭 𝐨𝐟 𝐭𝐡𝐞 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝𝐬 𝐭𝐡𝐚𝐭 𝐟𝐞𝐞𝐝𝐬, 𝐚𝐧𝐝 𝐢𝐬 𝐜𝐡𝐞𝐫𝐢𝐬𝐡𝐞𝐝 𝐛𝐲, 𝐭𝐡𝐞 𝐥𝐨𝐜𝐚𝐥 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲. 𝐖𝐞 𝐡𝐚𝐯𝐞 𝐚 𝐬𝐲𝐦𝐛𝐢𝐨𝐭𝐢𝐜 𝐫𝐞𝐥𝐚𝐭𝐢𝐨𝐧𝐬𝐡𝐢𝐩 𝐰𝐢𝐭𝐡 𝐭𝐡𝐞 𝐚𝐫𝐞𝐚.'\nHe finished with:  '𝐖𝐞 𝐬𝐮𝐠𝐠𝐞𝐬𝐭 𝐭𝐡𝐞 𝐟𝐨𝐥𝐥𝐨𝐰𝐢𝐧𝐠 𝐚𝐜𝐭𝐢𝐨𝐧𝐬: 𝟏. 𝐑𝐞𝐟𝐮𝐬𝐞 𝐭𝐡𝐞 𝐚𝐩𝐩𝐥𝐢𝐜𝐚𝐭𝐢𝐨𝐧 𝐢𝐧 𝐢𝐭𝐬 𝐜𝐮𝐫𝐫𝐞𝐧𝐭 𝐟𝐨𝐫𝐦. 𝟐. 𝐏𝐚𝐮𝐬𝐞 𝐭𝐡𝐢𝐬 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐚𝐧𝐝 𝐚𝐥𝐥 𝐨𝐭𝐡𝐞𝐫 𝐫𝐞𝐥𝐚𝐭𝐞𝐝 𝐢𝐧𝐟𝐫𝐚𝐬𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐞 𝐩𝐫𝐨𝐣𝐞𝐜𝐭𝐬 𝐭𝐡𝐚𝐭 𝐦𝐚𝐤𝐞 𝐮𝐩 𝐭𝐡𝐞 𝐜𝐨𝐦𝐩𝐥𝐞𝐭𝐞 𝐩𝐫𝐨𝐣𝐞𝐜𝐭, 𝐟𝐨𝐫 𝐢𝐧𝐬𝐭𝐚𝐧𝐜𝐞 𝐅𝐚𝐧𝐞𝐥𝐥𝐚𝐧. 𝐖𝐢𝐭𝐡𝐨𝐮𝐭 𝐚𝐥𝐥 𝐭𝐡𝐞 𝐩𝐢𝐞𝐜𝐞𝐬, 𝐧𝐨𝐭𝐡𝐢𝐧𝐠 𝐜𝐚𝐧 𝐛𝐞 𝐚𝐜𝐡𝐢𝐞𝐯𝐞𝐝. \n𝐓𝐡𝐞 𝐩𝐚𝐮𝐬𝐞 𝐬𝐡𝐨𝐮𝐥𝐝 𝐰𝐚𝐢𝐭 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐒𝐭𝐫𝐚𝐭𝐞𝐠𝐢𝐜 𝐒𝐩𝐚𝐭𝐢𝐚𝐥 𝐄𝐧𝐞𝐫𝐠𝐲 𝐏𝐥𝐚𝐧 (𝐒𝐒𝐄𝐏), 𝐜𝐮𝐫𝐫𝐞𝐧𝐭𝐥𝐲 𝐞𝐱𝐩𝐞𝐜𝐭𝐞𝐝 𝐢𝐧 𝟐𝟎𝟐𝟕. 𝐓𝐨 𝐛𝐞 𝐜𝐥𝐞𝐚𝐫, 𝐭𝐡𝐢𝐬 𝐦𝐮𝐬𝐭 𝐚𝐝𝐝 𝐭𝐡𝐞 𝐣𝐮𝐬𝐭𝐢𝐟𝐢𝐜𝐚𝐭𝐢𝐨𝐧 𝐰𝐡𝐢𝐜𝐡 𝐢𝐬 𝐜𝐮𝐫𝐫𝐞𝐧𝐭𝐥𝐲 𝐚𝐛𝐬𝐞𝐧𝐭. 𝐖𝐡𝐚𝐭’𝐬 𝐡𝐚𝐩𝐩𝐞𝐧𝐢𝐧𝐠 𝐧𝐨𝐰 𝐢𝐬 𝐩𝐮𝐭𝐭𝐢𝐧𝐠 𝐭𝐡𝐞 𝐜𝐚𝐫𝐭 𝐛𝐞𝐟𝐨𝐫𝐞 𝐡𝐨𝐫𝐬𝐞 𝐫𝐞𝐬𝐮𝐥𝐭𝐢𝐧𝐠 𝐢𝐧 𝐭𝐡𝐢𝐬 𝐮𝐧𝐣𝐮𝐬𝐭𝐢𝐟𝐢𝐚𝐛𝐥𝐞 𝐦𝐞𝐬𝐬. 𝟑. 𝐖𝐡𝐞𝐧 𝐣𝐮𝐬𝐭𝐢𝐟𝐢𝐜𝐚𝐭𝐢𝐨𝐧 𝐦𝐚𝐭𝐞𝐫𝐢𝐚𝐥𝐢𝐬𝐞𝐬: 𝐚. 𝐄𝐧𝐠𝐚𝐠𝐞 𝐜𝐨𝐥𝐥𝐚𝐛𝐨𝐫𝐚𝐭𝐢𝐯𝐞𝐥𝐲 𝐰𝐢𝐭𝐡 𝐭𝐡𝐞 𝐥𝐨𝐜𝐚𝐥 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬. 𝐛. 𝐄𝐧𝐬𝐮𝐫𝐞 𝐚𝐥𝐥 𝐭𝐞𝐜𝐡𝐧𝐨𝐥𝐨𝐠𝐢𝐜𝐚𝐥 𝐬𝐨𝐥𝐮𝐭𝐢𝐨𝐧𝐬 𝐚𝐫𝐞 𝐩𝐫𝐨𝐩𝐞𝐫𝐥𝐲 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐞𝐝. 𝐜. 𝐀𝐝𝐣𝐮𝐬𝐭 𝐨𝐩𝐭𝐢𝐨𝐧𝐞𝐞𝐫𝐢𝐧𝐠 𝐩𝐫𝐨𝐜𝐞𝐬𝐬 𝐭𝐨 𝐮𝐬𝐞 𝐚𝐧 𝐚𝐩𝐩𝐫𝐨𝐩𝐫𝐢𝐚𝐭𝐞 𝐝𝐢𝐬𝐭𝐫𝐢𝐛𝐮𝐭𝐢𝐨𝐧 𝐨𝐟 𝐰𝐞𝐢𝐠𝐡𝐭𝐞𝐝 𝐜𝐚𝐭𝐞𝐠𝐨𝐫𝐢𝐞𝐬, 𝐰𝐡𝐢𝐜𝐡 𝐦𝐮𝐬𝐭 𝐢𝐧𝐜𝐥𝐮𝐝𝐞 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐬𝐨𝐜𝐢𝐨-𝐞𝐜𝐨𝐧𝐨𝐦𝐢𝐜 𝐢𝐦𝐩𝐚𝐜𝐭. 𝐖𝐞 𝐡𝐚𝐯𝐞 𝐟𝐨𝐜𝐮𝐬𝐬𝐞𝐝 𝐡𝐞𝐫𝐞 𝐨𝐧 𝐭𝐡𝐞 𝐦𝐚𝐬𝐬𝐢𝐯𝐞 𝐟𝐥𝐚𝐰𝐬 𝐢𝐧 𝐭𝐡𝐞 𝐜𝐮𝐫𝐫𝐞𝐧𝐭 𝐩𝐫𝐨𝐜𝐞𝐬𝐬. 𝐇𝐨𝐰𝐞𝐯𝐞𝐫, 𝐰𝐞 𝐜𝐨𝐮𝐥𝐝 𝐚𝐥𝐬𝐨 𝐜𝐡𝐚𝐥𝐥𝐞𝐧𝐠𝐞 𝐭𝐡𝐞 𝐨𝐯𝐞𝐫𝐚𝐫𝐜𝐡𝐢𝐧𝐠 “𝐞𝐥𝐞𝐩𝐡𝐚𝐧𝐭 𝐢𝐧 𝐭𝐡𝐞 𝐫𝐨𝐨𝐦”; 𝐰𝐡𝐚𝐭𝐞𝐯𝐞𝐫 𝐭𝐡𝐞 𝐔𝐊 𝐝𝐨𝐞𝐬 𝐰𝐢𝐥𝐥 𝐡𝐚𝐯𝐞 𝐳𝐞𝐫𝐨 𝐢𝐦𝐩𝐚𝐜𝐭 𝐨𝐟 𝐠𝐥𝐨𝐛𝐚𝐥 𝐰𝐚𝐫𝐦𝐢𝐧𝐠 𝐚𝐧𝐝/𝐨𝐫 𝐜𝐚𝐫𝐛𝐨𝐧 𝐞𝐦𝐢𝐬𝐬𝐢𝐨𝐧𝐬, 𝐚𝐟𝐭𝐞𝐫 𝐚𝐥𝐥 𝐭𝐡𝐞 𝐔𝐊 𝐜𝐨𝐧𝐭𝐫𝐢𝐛𝐮𝐭𝐢𝐨𝐧 𝐢𝐬 𝐥𝐞𝐬𝐬 𝐭𝐡𝐚𝐧 𝟏% 𝐨𝐟 𝐭𝐡𝐞𝐬𝐞 𝐞𝐦𝐢𝐬𝐬𝐢𝐨𝐧𝐬. 𝐈𝐟 𝐂𝐡𝐢𝐧𝐚, 𝐔𝐒𝐀, 𝐑𝐮𝐬𝐬𝐢𝐚, 𝐈𝐧𝐝𝐢𝐚 𝐚𝐫𝐞 𝐧𝐨𝐭 𝐨𝐧 𝐛𝐨𝐚𝐫𝐝, 𝐰𝐡𝐢𝐜𝐡 𝐢𝐬 𝐭𝐡𝐞 𝐜𝐮𝐫𝐫𝐞𝐧𝐭 𝐩𝐨𝐬𝐢𝐭𝐢𝐨𝐧, 𝐭𝐡𝐞𝐫𝐞 𝐢𝐬 𝐧𝐨 𝐩𝐨𝐢𝐧𝐭 𝐢𝐧 𝐭𝐡𝐞 𝐔𝐊 𝐜𝐨𝐦𝐦𝐢𝐭𝐭𝐢𝐧𝐠 𝐬𝐨𝐜𝐢𝐨-𝐞𝐜𝐨𝐧𝐨𝐦𝐢𝐜 𝐬𝐮𝐢𝐜𝐢𝐝𝐞.'\nThe next speaker was  𝐊𝐢𝐭 𝐁𝐨𝐰𝐞𝐧 who was the Chair of a top 20 firm of accountants. He talked about the status of SSEN.\nHe first referred to sole traders who, in fact, worked for someone, for tax purposes it would be dealt with.   𝐈𝐟 𝐢𝐭 𝐥𝐨𝐨𝐤𝐬 𝐥𝐢𝐤𝐞 𝐚 𝐝𝐨𝐧𝐤𝐞𝐲, 𝐛𝐫𝐚𝐲𝐬 𝐥𝐢𝐤𝐞 𝐚 𝐝𝐨𝐧𝐤𝐞𝐲, 𝐡𝐚𝐬 𝐩𝐨𝐢𝐧𝐭𝐲 𝐞𝐚𝐫𝐬 𝐥𝐢𝐤𝐞 𝐚 𝐝𝐨𝐧𝐤𝐞𝐲, 𝐡𝐨𝐨𝐯𝐞𝐬 𝐥𝐢𝐤𝐞 𝐚 𝐝𝐨𝐧𝐤𝐞𝐲 𝐚𝐧𝐝 𝐚 𝐜𝐨𝐚𝐭 𝐥𝐢𝐤𝐞 𝐚 𝐝𝐨𝐧𝐤𝐞𝐲, 𝐢𝐭'𝐬 𝐚 𝐝𝐨𝐧𝐤𝐞𝐲\nHe said that here they have a sandwich made up of Ofgem - in the middle a limited company and monopoly, and on the other side of the sandwich is Ofgem again.  Ofgem specifies the project and supervises/rewards it.  The PLC in the middle avoids all the duties that government would have had to follow had they to follow the Green Book.\nHe said he was annoyed that SSEN would not listen to local experts, of which the area has many.\nAnd SSEN does not have to respond to FOIs.\nHe referred to this in his statement:\nThere is no evidence that SSEN has ever queried Ofgem’s stated aim to deliver electricity to the consumer at the lowest possible cost. I can quite see that remit when dealing with a Utility Company attempting to overcharge customers, but when we are talking about national infrastructure lowest cost is inappropriate; the Green Book looks for best value. Lowest cost has overshadowed all decisions, all lateral thinking, and somehow all creativity.\nHe said there are no figures.  The spend requires justification and he said he is baffled why there is none.  Worse, there are no alternatives explored.  We don't know if the line is on rated capacity or on average of maybe 40%\n'𝐒𝐒𝐄𝐍, 𝐚 𝐏𝐋𝐂, 𝐢𝐧𝐬𝐭𝐫𝐮𝐜𝐭𝐞𝐝 𝐚𝐧𝐝 𝐞𝐯𝐚𝐥𝐮𝐚𝐭𝐞𝐝 𝐛𝐲 𝐎𝐟𝐠𝐞𝐦, 𝐚 𝐩𝐚𝐫𝐭 𝐨𝐟 𝐠𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭, 𝐡𝐚𝐯𝐞 𝐛𝐞𝐞𝐧 𝐚𝐥𝐥𝐨𝐰𝐞𝐝 𝐭𝐨 𝐝𝐫𝐢𝐯𝐞 𝐚 𝐜𝐨𝐚𝐜𝐡 𝐚𝐧𝐝 𝐡𝐨𝐫𝐬𝐞𝐬 𝐭𝐡𝐫𝐨𝐮𝐠𝐡 𝐭𝐡𝐞 𝐆𝐫𝐞𝐞𝐧 𝐁𝐨𝐨𝐤 𝐫𝐞𝐪𝐮𝐢𝐫𝐞𝐦𝐞𝐧𝐭𝐬 𝐭𝐡𝐚𝐭 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐰𝐨𝐮𝐥𝐝 𝐡𝐚𝐯𝐞 𝐡𝐚𝐝 𝐭𝐨 𝐜𝐨𝐦𝐩𝐥𝐲 𝐰𝐢𝐭𝐡 𝐭𝐡𝐞𝐦𝐬𝐞𝐥𝐯𝐞𝐬. 𝐈𝐟 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐢𝐧𝐬𝐭𝐫𝐮𝐜𝐭𝐬 𝐚𝐧𝐝 𝐨𝐯𝐞𝐫𝐬𝐞𝐞𝐬 𝐚 𝐩𝐫𝐨𝐣𝐞𝐜𝐭, 𝐭𝐡𝐚𝐭 𝐬𝐮𝐠𝐠𝐞𝐬𝐭𝐬 𝐨𝐰𝐧𝐞𝐫𝐬𝐡𝐢𝐩. 𝐒𝐨𝐦𝐞 𝐨𝐟 𝐭𝐡𝐞 𝐟𝐚𝐢𝐥𝐮𝐫𝐞𝐬 𝐭𝐡𝐚𝐭 𝐡𝐚𝐯𝐞 𝐚𝐫𝐢𝐬𝐞𝐧 𝐚𝐬 𝐚 𝐫𝐞𝐬𝐮𝐥𝐭 𝐨𝐟 𝐒𝐒𝐄𝐍 𝐧𝐨𝐭 𝐛𝐞𝐢𝐧𝐠 𝐭𝐫𝐞𝐚𝐭𝐞𝐝 𝐚𝐬 𝐠𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐢𝐧𝐜𝐥𝐮𝐝𝐞 𝐟𝐚𝐢𝐥𝐮𝐫𝐞𝐬 𝐭𝐨: 𝐏𝐫𝐞-𝐜𝐨𝐧𝐬𝐮𝐥𝐭 𝐚𝐧𝐝 𝐜𝐨𝐥𝐥𝐚𝐛𝐨𝐫𝐚𝐭𝐞; 𝐣𝐮𝐬𝐭𝐢𝐟𝐲 𝐭𝐡𝐞 𝐧𝐞𝐞𝐝 𝐟𝐨𝐫 𝐚 𝟒𝟎𝟎𝐤𝐕 𝐥𝐢𝐧𝐞, 𝐩𝐫𝐨𝐯𝐢𝐝𝐢𝐧𝐠 𝐭𝐡𝐞 𝐚𝐬𝐬𝐮𝐦𝐩𝐭𝐢𝐨𝐧𝐬 𝐦𝐚𝐝𝐞; 𝐫𝐞𝐜𝐨𝐠𝐧𝐢𝐬𝐞 𝐚𝐧𝐝 𝐜𝐨𝐥𝐥𝐚𝐛𝐨𝐫𝐚𝐭𝐞 𝐰𝐢𝐭𝐡 𝐞𝐱𝐩𝐞𝐫𝐭𝐬 𝐚𝐧𝐝 𝐥𝐞𝐚𝐝𝐞𝐫𝐬 𝐢𝐧 𝐭𝐡𝐞 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐰𝐡𝐞𝐫𝐞 𝐭𝐡𝐞𝐲 𝐚𝐫𝐞 𝐚𝐯𝐚𝐢𝐥𝐚𝐛𝐥𝐞: 𝐰𝐞 𝐡𝐚𝐯𝐞 𝐚𝐦𝐨𝐧𝐠𝐬𝐭 𝐮𝐬 𝐄𝐧𝐠𝐢𝐧𝐞𝐞𝐫𝐬, 𝐏𝐫𝐨𝐣𝐞𝐜𝐭 𝐌𝐚𝐧𝐚𝐠𝐞𝐫𝐬, 𝐀𝐫𝐜𝐡𝐚𝐞𝐨𝐥𝐨𝐠𝐢𝐬𝐭𝐬, 𝐄𝐜𝐨𝐥𝐨𝐠𝐢𝐬𝐭𝐬, 𝐁𝐚𝐫𝐫𝐢𝐬𝐭𝐞𝐫𝐬, 𝐋𝐚𝐰𝐲𝐞𝐫𝐬 𝐚𝐧𝐝 𝐀𝐜𝐜𝐨𝐮𝐧𝐭𝐚𝐧𝐭𝐬. 𝐀𝐬 𝐭𝐡𝐞 𝐄𝐈𝐀 𝐡𝐚𝐬 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐞𝐝 𝐢𝐭 𝐡𝐚𝐬 𝐛𝐞𝐜𝐨𝐦𝐞 𝐜𝐥𝐞𝐚𝐫 𝐭𝐡𝐚𝐭 𝐮𝐧𝐬𝐮𝐫𝐩𝐫𝐢𝐬𝐢𝐧𝐠𝐥𝐲 𝐨𝐮𝐫 𝐫𝐞𝐬𝐢𝐝𝐞𝐧𝐭 𝐞𝐱𝐩𝐞𝐫𝐭𝐬 𝐨𝐟𝐭𝐞𝐧 𝐤𝐧𝐨𝐰 𝐚 𝐠𝐫𝐞𝐚𝐭 𝐝𝐞𝐚𝐥 𝐦𝐨𝐫𝐞 𝐨𝐧 𝐭𝐡𝐞 𝐠𝐫𝐨𝐮𝐧𝐝 𝐭𝐡𝐚𝐧 𝐢𝐦𝐩𝐨𝐫𝐭𝐞𝐝 ‘𝐬𝐩𝐞𝐜𝐢𝐚𝐥𝐢𝐬𝐭𝐬’. 𝐂𝐨𝐧𝐬𝐮𝐥𝐭 𝐩𝐫𝐨𝐩𝐞𝐫𝐥𝐲 (𝐞𝐧𝐬𝐡𝐫𝐢𝐧𝐞𝐝 𝐢𝐧 𝐧𝐮𝐦𝐞𝐫𝐨𝐮𝐬 𝐠𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐝𝐨𝐜𝐮𝐦𝐞𝐧𝐭𝐬) 𝐫𝐞𝐜𝐭𝐢𝐟𝐲𝐢𝐧𝐠 𝐨𝐛𝐯𝐢𝐨𝐮𝐬 𝐟𝐚𝐢𝐥𝐮𝐫𝐞 𝐢𝐧 𝐟𝐥𝐢𝐠𝐡𝐭; 𝐢𝐧𝐟𝐨𝐫𝐦𝐚𝐭𝐢𝐨𝐧 𝐭𝐡𝐫𝐨𝐮𝐠𝐡 𝐅𝐎𝐈 𝐫𝐞𝐪𝐮𝐞𝐬𝐭𝐬.\nMr Bowen was scathing about SSEN's dialogue and their surveys, as he was about their socio-economic assessment which he described as wishful thinking and misleading.\nHe, too, mentioned that the Community Council Convention had asked for a pause.  \nAnd he asked for the proposal to be refused.\n 𝐃𝐫 𝐉𝐨𝐡𝐧 𝐇𝐞𝐚𝐭𝐡𝐜𝐨𝐭𝐞 returned to speak on his own behalf.  He objected on need, traffic, the environment and cumulative impact.  He said the focus was on need; the driver appears to have been Ofgem; the constraints are further south.\nHe agreed with what Kathrin Haltiner had said - that the Scottish Government had consented ahead of infrastructure.\nIf more renewables are built, there will be more constraints.  \nHe said that three years ago, he was all for renewables, but now believes that the approach will not give secure, affordable energy - as Dieter Helm had stated, and the SSEP and RESP are not due until next year.\nHe said that SSEN has not followed NESO's advice, particularly on consultation.\nGas pipelines show that trenching can be done and there are alternatives to OHLs in Europe.\nHe asked whether this proposal fulfills the expectations of NPF4.\nLorna McCallum thanked everyone for preparing and presenting and said that the Reporters recognised the huge amount of work, and appreciated it.  She then closed the session.",
+      "contentFingerprint": "9cd46f72a219670f67142172566fc6b08a074a8941c97f5a4b7de90dae7df400",
+      "photos": [
+        "media/facebook/1595711765919451/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "categories": [
+        "OHL (Pylons)"
+      ]
+    },
+    {
+      "id": "1160918883004559",
+      "date": "2026-12-03",
+      "title": "Communities B4 Power Companies",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Communities B4 Power Companies",
+        "label": "Facebook · Communities B4 Power Companies",
+        "url": "https://www.facebook.com/groups/221782186918238/posts/1160918883004559/"
+      },
+      "thin": false,
+      "bodyText": "Oh look - SSE again\nBBC.CO.UK Floating wind farm with 265 turbines approved off Aberdeenshire coast",
+      "contentFingerprint": "9175a7a1538fa83583b0f0a16ea7fd01b37fbc7d157ae9f047faf291a5081c7c",
+      "photos": [
+        "media/facebook/1160918883004559/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "BBC.CO.UK Floating wind farm with 265 turbines approved off Aberdeenshire coast",
+          "url": "https://www.bbc.co.uk/news/articles/ckr5g7d4n390o"
+        }
+      ],
+      "categories": [
+        "Onshore Wind"
       ]
     }
   ]
