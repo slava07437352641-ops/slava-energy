@@ -1,16 +1,16 @@
 {
-  "generated": "2026-12-04T14:59:05.000Z",
+  "generated": "2026-12-06T18:05:27.000Z",
   "counts": {
-    "records": 5148,
+    "records": 5183,
     "thin": 327,
-    "withMedia": 2608,
-    "withCategories": 1806,
+    "withMedia": 2643,
+    "withCategories": 1826,
     "withTopics": 316,
     "withProject": 210,
     "withCoordinates": 95,
     "withSummary": 57,
-    "withBodyText": 3669,
-    "withPhotos": 2605,
+    "withBodyText": 3704,
+    "withPhotos": 2640,
     "withPreviewImage": 64,
     "councils": 4,
     "matchReviewLogged": 2,
@@ -22,7 +22,7 @@
   },
   "dateRange": {
     "from": "2024-04-12",
-    "to": "2026-12-04"
+    "to": "2026-12-06"
   },
   "records": [
     {
@@ -149128,6 +149128,1318 @@
       ],
       "categories": [
         "Data Centre"
+      ]
+    },
+    {
+      "id": "1596644772492817",
+      "date": "2026-12-04",
+      "title": "Wind Energy's Absurd",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Wind Energy's Absurd",
+        "label": "Facebook · Wind Energy's Absurd",
+        "url": "https://www.facebook.com/WindEnergysAbsurd/posts/1596644772492817"
+      },
+      "thin": false,
+      "bodyText": "Yesterday saw the 2nd reading of the Energy Independence Bill in the Commons, moved by Miatta Fahnbulleh.  \nThis is how she opened it:\n𝐄𝐧𝐞𝐫𝐠𝐲 𝐢𝐬 𝐚𝐧 𝐞𝐯𝐞𝐫𝐲𝐝𝐚𝐲 𝐞𝐬𝐬𝐞𝐧𝐭𝐢𝐚𝐥. 𝐈𝐭 𝐡𝐞𝐚𝐭𝐬 𝐨𝐮𝐫 𝐡𝐨𝐦𝐞𝐬, 𝐩𝐨𝐰𝐞𝐫𝐬 𝐨𝐮𝐫 𝐡𝐨𝐬𝐩𝐢𝐭𝐚𝐥𝐬 𝐚𝐧𝐝 𝐬𝐜𝐡𝐨𝐨𝐥𝐬, 𝐚𝐧𝐝 𝐤𝐞𝐞𝐩𝐬 𝐨𝐮𝐫 𝐛𝐮𝐬𝐢𝐧𝐞𝐬𝐬𝐞𝐬 𝐫𝐮𝐧𝐧𝐢𝐧𝐠. 𝐁𝐮𝐭 𝐭𝐡𝐞𝐫𝐞 𝐢𝐬 𝐬𝐨𝐦𝐞𝐭𝐡𝐢𝐧𝐠 𝐟𝐮𝐧𝐝𝐚𝐦𝐞𝐧𝐭𝐚𝐥𝐥𝐲 𝐰𝐫𝐨𝐧𝐠 𝐰𝐡𝐞𝐧 𝐬𝐨𝐦𝐞𝐭𝐡𝐢𝐧𝐠 𝐞𝐬𝐬𝐞𝐧𝐭𝐢𝐚𝐥 𝐭𝐨 𝐨𝐮𝐫 𝐥𝐢𝐯𝐞𝐬 𝐢𝐬 𝐬𝐨 𝐯𝐮𝐥𝐧𝐞𝐫𝐚𝐛𝐥𝐞 𝐭𝐨 𝐞𝐯𝐞𝐧𝐭𝐬 𝐛𝐞𝐲𝐨𝐧𝐝 𝐨𝐮𝐫 𝐜𝐨𝐧𝐭𝐫𝐨𝐥—𝐰𝐡𝐞𝐧 𝐚 𝐜𝐨𝐧𝐟𝐥𝐢𝐜𝐭 𝐭𝐡𝐨𝐮𝐬𝐚𝐧𝐝𝐬 𝐨𝐟 𝐦𝐢𝐥𝐞𝐬 𝐚𝐰𝐚𝐲 𝐜𝐚𝐧 𝐬𝐞𝐧𝐝 𝐛𝐢𝐥𝐥𝐬 𝐬𝐨𝐚𝐫𝐢𝐧𝐠 𝐚𝐜𝐫𝐨𝐬𝐬 𝐁𝐫𝐢𝐭𝐚𝐢𝐧, 𝐰𝐡𝐞𝐧 𝐟𝐚𝐦𝐢𝐥𝐢𝐞𝐬 𝐰𝐡𝐨 𝐚𝐫𝐞 𝐚𝐥𝐫𝐞𝐚𝐝𝐲 𝐬𝐭𝐫𝐮𝐠𝐠𝐥𝐢𝐧𝐠 𝐚𝐫𝐞 𝐚𝐬𝐤𝐞𝐝 𝐭𝐨 𝐩𝐚𝐲 𝐞𝐯𝐞𝐧 𝐦𝐨𝐫𝐞, 𝐚𝐧𝐝 𝐰𝐡𝐞𝐧 𝐛𝐮𝐬𝐢𝐧𝐞𝐬𝐬𝐞𝐬 𝐭𝐫𝐲𝐢𝐧𝐠 𝐭𝐨 𝐢𝐧𝐯𝐞𝐬𝐭 𝐚𝐧𝐝 𝐠𝐫𝐨𝐰 𝐜𝐚𝐧𝐧𝐨𝐭 𝐛𝐞 𝐜𝐞𝐫𝐭𝐚𝐢𝐧 𝐰𝐡𝐚𝐭 𝐭𝐡𝐞𝐢𝐫 𝐞𝐧𝐞𝐫𝐠𝐲 𝐜𝐨𝐬𝐭𝐬 𝐰𝐢𝐥𝐥 𝐛𝐞. 𝐖𝐞 𝐡𝐚𝐯𝐞 𝐛𝐮𝐢𝐥𝐭 𝐚𝐧 𝐞𝐧𝐞𝐫𝐠𝐲 𝐬𝐲𝐬𝐭𝐞𝐦 𝐭𝐡𝐚𝐭 𝐥𝐞𝐚𝐯𝐞𝐬 𝐭𝐨𝐨 𝐦𝐚𝐧𝐲 𝐩𝐞𝐨𝐩𝐥𝐞 𝐞𝐱𝐩𝐨𝐬𝐞𝐝, 𝐚𝐧𝐝 𝐈 𝐭𝐡𝐢𝐧𝐤 𝐰𝐞 𝐡𝐚𝐯𝐞 𝐭𝐨 𝐚𝐬𝐤 𝐨𝐮𝐫𝐬𝐞𝐥𝐯𝐞𝐬 𝐚 𝐟𝐮𝐧𝐝𝐚𝐦𝐞𝐧𝐭𝐚𝐥 𝐪𝐮𝐞𝐬𝐭𝐢𝐨𝐧: 𝐰𝐡𝐲 𝐬𝐡𝐨𝐮𝐥𝐝 𝐭𝐡𝐞 𝐁𝐫𝐢𝐭𝐢𝐬𝐡 𝐩𝐮𝐛𝐥𝐢𝐜 𝐜𝐚𝐫𝐫𝐲 𝐬𝐨 𝐦𝐮𝐜𝐡 𝐨𝐟 𝐭𝐡𝐞 𝐫𝐢𝐬𝐤 𝐰𝐡𝐞𝐧 𝐭𝐡𝐞𝐲 𝐡𝐚𝐯𝐞 𝐬𝐨 𝐥𝐢𝐭𝐭𝐥𝐞 𝐜𝐨𝐧𝐭𝐫𝐨𝐥? 𝐓𝐡𝐚𝐭 𝐢𝐬 𝐭𝐡𝐞 𝐪𝐮𝐞𝐬𝐭𝐢𝐨𝐧 𝐚𝐭 𝐭𝐡𝐞 𝐯𝐞𝐫𝐲 𝐡𝐞𝐚𝐫𝐭 𝐨𝐟 𝐭𝐡𝐢𝐬 𝐁𝐢𝐥𝐥.\nWe regard that as pretty mind-boggling.\nShe went on to list what this government has done for consumers, and went on:\n 𝐓𝐡𝐞 𝐄𝐧𝐞𝐫𝐠𝐲 𝐈𝐧𝐝𝐞𝐩𝐞𝐧𝐝𝐞𝐧𝐜𝐞 𝐁𝐢𝐥𝐥 𝐢𝐬 𝐚 𝐝𝐨𝐰𝐧𝐩𝐚𝐲𝐦𝐞𝐧𝐭 𝐨𝐧 𝐟𝐢𝐱𝐢𝐧𝐠 𝐚 𝐬𝐲𝐬𝐭𝐞𝐦 𝐭𝐡𝐚𝐭 𝐡𝐚𝐬 𝐧𝐨𝐭 𝐰𝐨𝐫𝐤𝐞𝐝 𝐰𝐞𝐥𝐥 𝐞𝐧𝐨𝐮𝐠𝐡 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐩𝐞𝐨𝐩𝐥𝐞 𝐰𝐡𝐨 𝐝𝐞𝐩𝐞𝐧𝐝 𝐨𝐧 𝐢𝐭. 𝐈𝐭 𝐢𝐬 𝐧𝐨𝐭 𝐭𝐡𝐞 𝐞𝐧𝐝 𝐨𝐟 𝐨𝐮𝐫 𝐚𝐦𝐛𝐢𝐭𝐢𝐨𝐧, 𝐛𝐮𝐭 𝐭𝐡𝐞 𝐟𝐨𝐮𝐧𝐝𝐚𝐭𝐢𝐨𝐧 𝐟𝐨𝐫 𝐥𝐨𝐧𝐠𝐞𝐫-𝐭𝐞𝐫𝐦 𝐫𝐞𝐟𝐨𝐫𝐦𝐬 𝐭𝐨 𝐨𝐮𝐫 𝐞𝐧𝐞𝐫𝐠𝐲 𝐢𝐧𝐬𝐭𝐢𝐭𝐮𝐭𝐢𝐨𝐧𝐬 𝐚𝐧𝐝 𝐦𝐚𝐫𝐤𝐞𝐭𝐬. 𝐓𝐡𝐞 𝐁𝐢𝐥𝐥 𝐡𝐚𝐬 𝐭𝐡𝐫𝐞𝐞 𝐨𝐛𝐣𝐞𝐜𝐭𝐢𝐯𝐞𝐬: 𝐚 𝐟𝐚𝐢𝐫𝐞𝐫 𝐝𝐞𝐚𝐥 𝐟𝐨𝐫 𝐜𝐨𝐧𝐬𝐮𝐦𝐞𝐫𝐬; 𝐰𝐚𝐫𝐦𝐞𝐫 𝐡𝐨𝐦𝐞𝐬 𝐚𝐧𝐝 𝐞𝐦𝐩𝐨𝐰𝐞𝐫𝐞𝐝 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬; 𝐚𝐧𝐝 𝐡𝐨𝐦𝐞-𝐠𝐫𝐨𝐰𝐧 𝐜𝐥𝐞𝐚𝐧 𝐞𝐧𝐞𝐫𝐠𝐲 𝐭𝐡𝐚𝐭 𝐰𝐞 𝐜𝐨𝐧𝐭𝐫𝐨𝐥.\nAnd:\n𝐈 𝐰𝐢𝐥𝐥 𝐬𝐭𝐚𝐫𝐭 𝐰𝐢𝐭𝐡 𝐜𝐨𝐧𝐬𝐮𝐦𝐞𝐫𝐬, 𝐛𝐞𝐜𝐚𝐮𝐬𝐞 𝐭𝐡𝐞𝐫𝐞 𝐢𝐬 𝐚 𝐛𝐚𝐬𝐢𝐜 𝐩𝐫𝐢𝐧𝐜𝐢𝐩𝐥𝐞 𝐡𝐞𝐫𝐞: 𝐢𝐟 𝐞𝐧𝐞𝐫𝐠𝐲 𝐢𝐬 𝐚𝐧 𝐞𝐬𝐬𝐞𝐧𝐭𝐢𝐚𝐥 𝐬𝐞𝐫𝐯𝐢𝐜𝐞, 𝐭𝐡𝐞 𝐩𝐞𝐨𝐩𝐥𝐞 𝐰𝐡𝐨 𝐝𝐞𝐩𝐞𝐧𝐝 𝐨𝐧 𝐢𝐭 𝐬𝐡𝐨𝐮𝐥𝐝 𝐜𝐨𝐦𝐞 𝐟𝐢𝐫𝐬𝐭—𝐧𝐨𝐭 𝐭𝐡𝐞 𝐜𝐨𝐦𝐩𝐚𝐧𝐢𝐞𝐬 𝐬𝐞𝐥𝐥𝐢𝐧𝐠 𝐢𝐭 𝐨𝐫 𝐭𝐡𝐞 𝐛𝐫𝐨𝐤𝐞𝐫𝐬 𝐭𝐚𝐤𝐢𝐧𝐠 𝐜𝐨𝐦𝐦𝐢𝐬𝐬𝐢𝐨𝐧𝐬, 𝐛𝐮𝐭 𝐭𝐡𝐞 𝐩𝐞𝐨𝐩𝐥𝐞 𝐩𝐚𝐲𝐢𝐧𝐠 𝐭𝐡𝐞 𝐛𝐢𝐥𝐥𝐬. 𝐓𝐨𝐨 𝐨𝐟𝐭𝐞𝐧, 𝐭𝐡𝐚𝐭 𝐡𝐚𝐬 𝐧𝐨𝐭 𝐛𝐞𝐞𝐧 𝐩𝐞𝐨𝐩𝐥𝐞’𝐬 𝐞𝐱𝐩𝐞𝐫𝐢𝐞𝐧𝐜𝐞, 𝐰𝐡𝐢𝐜𝐡 𝐢𝐬 𝐰𝐡𝐲 𝐰𝐞 𝐚𝐫𝐞 𝐬𝐭𝐫𝐞𝐧𝐠𝐭𝐡𝐞𝐧𝐢𝐧𝐠 𝐎𝐟𝐠𝐞𝐦, 𝐫𝐞𝐯𝐢𝐬𝐢𝐧𝐠 𝐢𝐭𝐬 𝐨𝐛𝐣𝐞𝐜𝐭𝐢𝐯𝐞𝐬 𝐚𝐧𝐝 𝐠𝐢𝐯𝐢𝐧𝐠 𝐢𝐭 𝐭𝐡𝐞 𝐩𝐨𝐰𝐞𝐫𝐬 𝐭𝐡𝐚𝐭 𝐢𝐭 𝐧𝐞𝐞𝐝𝐬 𝐭𝐨 𝐛𝐞 𝐚 𝐩𝐫𝐨𝐩𝐞𝐫 𝐜𝐨𝐧𝐬𝐮𝐦𝐞𝐫 𝐜𝐡𝐚𝐦𝐩𝐢𝐨𝐧. 𝐓𝐡𝐚𝐭 𝐢𝐧𝐜𝐥𝐮𝐝𝐞𝐬 𝐬𝐭𝐨𝐩𝐩𝐢𝐧𝐠 𝐞𝐧𝐞𝐫𝐠𝐲 𝐛𝐨𝐬𝐬𝐞𝐬 𝐠𝐞𝐭𝐭𝐢𝐧𝐠 𝐚 𝐛𝐨𝐧𝐮𝐬 𝐰𝐡𝐞𝐧 𝐭𝐡𝐞𝐲 𝐟𝐚𝐢𝐥 𝐭𝐡𝐞𝐢𝐫 𝐜𝐮𝐬𝐭𝐨𝐦𝐞𝐫𝐬 𝐚𝐧𝐝 𝐦𝐚𝐤𝐢𝐧𝐠 𝐛𝐨𝐬𝐬𝐞𝐬 𝐦𝐨𝐫𝐞 𝐚𝐜𝐜𝐨𝐮𝐧𝐭𝐚𝐛𝐥𝐞. 𝐅𝐨𝐫 𝐭𝐡𝐞 𝐟𝐢𝐫𝐬𝐭 𝐭𝐢𝐦𝐞, 𝐞𝐧𝐞𝐫𝐠𝐲 𝐛𝐫𝐨𝐤𝐞𝐫𝐬 𝐚𝐧𝐝 𝐩𝐫𝐢𝐜𝐞 𝐜𝐨𝐦𝐩𝐚𝐫𝐢𝐬𝐨𝐧 𝐬𝐞𝐫𝐯𝐢𝐜𝐞𝐬 𝐰𝐢𝐥𝐥 𝐜𝐨𝐦𝐞 𝐮𝐧𝐝𝐞𝐫 𝐎𝐟𝐠𝐞𝐦’𝐬 𝐫𝐞𝐠𝐮𝐥𝐚𝐭𝐢𝐨𝐧. 𝐈𝐭 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐚𝐛𝐥𝐞 𝐭𝐨 𝐬𝐞𝐭 𝐬𝐭𝐚𝐧𝐝𝐚𝐫𝐝𝐬, 𝐞𝐧𝐬𝐮𝐫𝐞 𝐜𝐨𝐧𝐬𝐮𝐦𝐞𝐫 𝐫𝐞𝐝𝐫𝐞𝐬𝐬, 𝐢𝐦𝐩𝐨𝐬𝐞 𝐟𝐢𝐧𝐞𝐬 𝐚𝐧𝐝 𝐛𝐚𝐧 𝐫𝐨𝐠𝐮𝐞 𝐨𝐩𝐞𝐫𝐚𝐭𝐨𝐫𝐬—𝐜𝐡𝐚𝐧𝐠𝐞𝐬 𝐭𝐡𝐚𝐭 𝐜𝐨𝐮𝐥𝐝 𝐬𝐚𝐯𝐞 𝐛𝐮𝐬𝐢𝐧𝐞𝐬𝐬𝐞𝐬 𝐦𝐨𝐫𝐞 𝐭𝐡𝐚𝐧 £𝟏𝟎𝟎 𝐦𝐢𝐥𝐥𝐢𝐨𝐧 𝐚 𝐲𝐞𝐚𝐫 𝐢𝐧 𝐦𝐢𝐬-𝐬𝐞𝐥𝐥𝐢𝐧𝐠 𝐚𝐧𝐝 𝐡𝐢𝐝𝐝𝐞𝐧 𝐜𝐨𝐦𝐦𝐢𝐬𝐬𝐢𝐨𝐧𝐬.\n𝐑𝐢𝐜𝐡𝐚𝐫𝐝 𝐁𝐮𝐫𝐠𝐨𝐧, Lab. intervened to talk about the price cap and asked if she would  give serious consideration to the amendment that he intended to table to bring in a price cap that would really tackle 'this scurrilous issue'.\nHer initial response was:  𝐓𝐡𝐞 𝐩𝐫𝐢𝐜𝐞 𝐜𝐚𝐩 𝐰𝐚𝐬 𝐭𝐡𝐞𝐫𝐞 𝐭𝐨 𝐞𝐧𝐬𝐮𝐫𝐞 𝐚 𝐛𝐚𝐬𝐢𝐜 𝐬𝐚𝐟𝐞𝐭𝐲 𝐧𝐞𝐭 𝐨𝐟 𝐟𝐚𝐢𝐫𝐧𝐞𝐬𝐬 𝐟𝐨𝐫 𝐚𝐥𝐥 𝐜𝐨𝐧𝐬𝐮𝐦𝐞𝐫𝐬, 𝐩𝐚𝐫𝐭𝐢𝐜𝐮𝐥𝐚𝐫𝐥𝐲 𝐬𝐭𝐢𝐜𝐤𝐲 𝐜𝐨𝐧𝐬𝐮𝐦𝐞𝐫𝐬.\nSticky consumers?  Who are they?\nShe went on to say that reform is needed, 'including the wholesale costs, which are often the things that are driving through to consumer bills'. !!\nAnd she talked about the Bill paving the way for the warm homes agency, '𝐝𝐞𝐥𝐢𝐯𝐞𝐫𝐢𝐧𝐠 𝐭𝐡𝐞 𝐛𝐢𝐠𝐠𝐞𝐬𝐭 𝐡𝐨𝐦𝐞𝐬 𝐮𝐩𝐠𝐫𝐚𝐝𝐞 𝐢𝐧 𝐁𝐫𝐢𝐭𝐢𝐬𝐡 𝐡𝐢𝐬𝐭𝐨𝐫𝐲'.  \nThat is a rather sweeping historical claim. Britain has already undergone enormous transformations in housing, from the introduction of indoor sanitation, bathrooms, hot water and electricity to the post-war replacement of millions of substandard homes. The Warm Homes Plan may well represent the largest public investment in domestic energy-efficiency improvements, but that is a rather different proposition from claiming the biggest housing upgrade programme in our history.\nAnd she said: 𝐓𝐡𝐫𝐨𝐮𝐠𝐡 𝐨𝐮𝐫 𝐰𝐚𝐫𝐦 𝐡𝐨𝐦𝐞𝐬 𝐩𝐥𝐚𝐧, 𝐰𝐞 𝐰𝐢𝐥𝐥 𝐡𝐞𝐥𝐩 𝐮𝐩𝐠𝐫𝐚𝐝𝐞 𝐦𝐢𝐥𝐥𝐢𝐨𝐧𝐬 𝐨𝐟 𝐡𝐨𝐦𝐞𝐬, 𝐬𝐭𝐫𝐞𝐞𝐭 𝐛𝐲 𝐬𝐭𝐫𝐞𝐞𝐭, 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐚𝐟𝐭𝐞𝐫 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲, 𝐭𝐨 𝐦𝐚𝐤𝐞 𝐭𝐡𝐞𝐦 𝐰𝐚𝐫𝐦𝐞𝐫 𝐚𝐧𝐝 𝐜𝐡𝐞𝐚𝐩𝐞𝐫 𝐭𝐨 𝐫𝐮𝐧.\nA word here about the Warm Homes target. The five million homes figure is a target for upgrades, not five million complete property renovations. A home receiving solar panels, for example, is counted as an upgraded home without necessarily having had its insulation, heating system or other shortcomings addressed.\n𝐒𝐭𝐞𝐯𝐞 𝐑𝐚𝐜𝐞 Lab, said they were already doing this in Exeter.  She acknowledged this and said she wanted to scale it.\n𝐉𝐢𝐦 𝐒𝐡𝐚𝐧𝐧𝐨𝐧, DUP, spoke of the high percentage of people in NI who are in fuel poverty and asked if she could speak with her counterpart in NI to see if Westminster could help as prices seemed to be spiralling out of control.\nShe said that they engaged with the NI Executive as well as with  the devolved administrations and would continue to do so.  And she went on:\n𝐓𝐡𝐢𝐬 𝐢𝐬 𝐚𝐛𝐨𝐮𝐭 𝐦𝐨𝐫𝐞 𝐭𝐡𝐚𝐧 𝐰𝐚𝐫𝐦𝐞𝐫 𝐡𝐨𝐦𝐞𝐬. 𝐈𝐭 𝐢𝐬 𝐚𝐥𝐬𝐨 𝐚𝐛𝐨𝐮𝐭 𝐰𝐡𝐨 𝐛𝐞𝐧𝐞𝐟𝐢𝐭𝐬 𝐟𝐫𝐨𝐦 𝐭𝐡𝐞 𝐞𝐧𝐞𝐫𝐠𝐲 𝐭𝐫𝐚𝐧𝐬𝐢𝐭𝐢𝐨𝐧. 𝐏𝐥𝐚𝐜𝐞𝐬 𝐬𝐡𝐨𝐮𝐥𝐝 𝐧𝐨𝐭 𝐬𝐢𝐦𝐩𝐥𝐲 𝐡𝐨𝐬𝐭 𝐭𝐡𝐞 𝐭𝐫𝐚𝐧𝐬𝐢𝐭𝐢𝐨𝐧; 𝐭𝐡𝐞𝐲 𝐬𝐡𝐨𝐮𝐥𝐝 𝐡𝐚𝐯𝐞 𝐚 𝐬𝐭𝐚𝐤𝐞 𝐢𝐧 𝐢𝐭. 𝐓𝐡𝐚𝐭 𝐢𝐬 𝐰𝐡𝐲 𝐭𝐡𝐞 𝐁𝐢𝐥𝐥 𝐫𝐞𝐪𝐮𝐢𝐫𝐞𝐬 𝐨𝐩𝐞𝐫𝐚𝐭𝐨𝐫𝐬 𝐨𝐟 𝐧𝐞𝐰 𝐨𝐧𝐬𝐡𝐨𝐫𝐞 𝐰𝐢𝐧𝐝 𝐚𝐧𝐝 𝐠𝐫𝐨𝐮𝐧𝐝-𝐦𝐨𝐮𝐧𝐭𝐞𝐝 𝐬𝐨𝐥𝐚𝐫 𝐩𝐫𝐨𝐣𝐞𝐜𝐭𝐬 𝐭𝐨 𝐜𝐨𝐧𝐭𝐫𝐢𝐛𝐮𝐭𝐞 𝐭𝐨 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐛𝐞𝐧𝐞𝐟𝐢𝐭 𝐟𝐮𝐧𝐝𝐬, 𝐰𝐡𝐲 𝐰𝐞 𝐚𝐫𝐞 𝐫𝐚𝐢𝐬𝐢𝐧𝐠 𝐨𝐮𝐫 𝐚𝐦𝐛𝐢𝐭𝐢𝐨𝐧 𝐨𝐧 𝐬𝐡𝐚𝐫𝐞𝐝 𝐨𝐰𝐧𝐞𝐫𝐬𝐡𝐢𝐩, 𝐚𝐥𝐥𝐨𝐰𝐢𝐧𝐠 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐭𝐡𝐞 𝐨𝐩𝐩𝐨𝐫𝐭𝐮𝐧𝐢𝐭𝐲 𝐭𝐨 𝐛𝐮𝐲 𝐥𝐚𝐫𝐠𝐞𝐫 𝐬𝐭𝐚𝐤𝐞𝐬 𝐢𝐧 𝐦𝐨𝐫𝐞 𝐩𝐫𝐨𝐣𝐞𝐜𝐭𝐬, 𝐚𝐧𝐝 𝐰𝐡𝐲 𝐥𝐚𝐫𝐠𝐞 𝐬𝐮𝐩𝐩𝐥𝐢𝐞𝐫𝐬 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐫𝐞𝐪𝐮𝐢𝐫𝐞𝐝 𝐭𝐨 𝐨𝐟𝐟𝐞𝐫 𝐬𝐞𝐫𝐯𝐢𝐜𝐞𝐬 𝐭𝐡𝐚𝐭 𝐡𝐞𝐥𝐩 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐞𝐧𝐞𝐫𝐠𝐲 𝐠𝐫𝐨𝐮𝐩𝐬 𝐠𝐞𝐭 𝐭𝐡𝐞 𝐩𝐨𝐰𝐞𝐫 𝐭𝐨 𝐭𝐡𝐞 𝐦𝐚𝐫𝐤𝐞𝐭.\n𝐂𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐬𝐡𝐨𝐮𝐥𝐝 𝐧𝐨𝐭 𝐬𝐢𝐦𝐩𝐥𝐲 𝐰𝐚𝐭𝐜𝐡 𝐜𝐡𝐚𝐧𝐠𝐞 𝐡𝐚𝐩𝐩𝐞𝐧 𝐚𝐫𝐨𝐮𝐧𝐝 𝐭𝐡𝐞𝐦; 𝐭𝐡𝐞𝐲 𝐬𝐡𝐨𝐮𝐥𝐝 𝐬𝐡𝐚𝐩𝐞 𝐢𝐭, 𝐭𝐡𝐞𝐲 𝐬𝐡𝐨𝐮𝐥𝐝 𝐨𝐰𝐧 𝐩𝐚𝐫𝐭 𝐨𝐟 𝐢𝐭, 𝐚𝐧𝐝 𝐭𝐡𝐞𝐲 𝐬𝐡𝐨𝐮𝐥𝐝 𝐛𝐞𝐧𝐞𝐟𝐢𝐭 𝐟𝐫𝐨𝐦 𝐢𝐭. 𝐓𝐡𝐚𝐭 𝐢𝐬 𝐰𝐡𝐚𝐭 𝐩𝐮𝐛𝐥𝐢𝐜 𝐜𝐨𝐧𝐭𝐫𝐨𝐥 𝐥𝐨𝐨𝐤𝐬 𝐥𝐢𝐤𝐞 𝐢𝐧 𝐩𝐫𝐚𝐜𝐭𝐢𝐜𝐞.\n𝐂𝐡𝐫𝐢𝐬𝐭𝐢𝐧𝐞 𝐉𝐚𝐫𝐝𝐢𝐧𝐞, LD asked if urban would be included as well as rural.  Miatta Fahnbulleh said that they would be.\n𝐒𝐭𝐞𝐥𝐥𝐚 𝐂𝐫𝐞𝐚𝐬𝐲, Lab/Co-op, said that projects in her area wanted to be able to sell solar generated back, or be able to donate to residents on low incomes.  She wanted to know if the Bill removed barriers to these types of projects.\nFahnbulleh said that they were working closely with Ofgem to be able to take these types of schemes forward.\nShe asked what did energy independence mean?  This is part of her answer:\n𝐓𝐡𝐞 𝐁𝐢𝐥𝐥 𝐦𝐨𝐝𝐞𝐫𝐧𝐢𝐬𝐞𝐬 𝐨𝐮𝐭𝐝𝐚𝐭𝐞𝐝 𝐜𝐨𝐧𝐬𝐞𝐧𝐭𝐬 𝐚𝐧𝐝 𝐥𝐚𝐧𝐝 𝐚𝐜𝐜𝐞𝐬𝐬 𝐩𝐫𝐨𝐜𝐞𝐬𝐬𝐞𝐬 𝐭𝐨 𝐠𝐞𝐭 𝐯𝐢𝐭𝐚𝐥 𝐢𝐧𝐟𝐫𝐚𝐬𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐞 𝐛𝐮𝐢𝐥𝐭 𝐟𝐚𝐬𝐭𝐞𝐫. 𝐀𝐧𝐚𝐥𝐲𝐬𝐢𝐬 𝐟𝐫𝐨𝐦 𝐭𝐡𝐞 𝐍𝐚𝐭𝐢𝐨𝐧𝐚𝐥 𝐄𝐧𝐞𝐫𝐠𝐲 𝐒𝐲𝐬𝐭𝐞𝐦 𝐎𝐩𝐞𝐫𝐚𝐭𝐨𝐫 𝐬𝐮𝐠𝐠𝐞𝐬𝐭𝐬 𝐭𝐡𝐚𝐭 𝐚𝐜𝐜𝐞𝐥𝐞𝐫𝐚𝐭𝐢𝐧𝐠 𝐜𝐫𝐢𝐭𝐢𝐜𝐚𝐥 𝐭𝐫𝐚𝐧𝐬𝐦𝐢𝐬𝐬𝐢𝐨𝐧 𝐩𝐫𝐨𝐣𝐞𝐜𝐭𝐬 𝐜𝐨𝐮𝐥𝐝 𝐫𝐞𝐝𝐮𝐜𝐞 𝐜𝐨𝐧𝐬𝐭𝐫𝐚𝐢𝐧𝐭 𝐜𝐨𝐬𝐭𝐬 𝐢𝐧 𝟐𝟎𝟑𝟎 𝐛𝐲 𝐚𝐫𝐨𝐮𝐧𝐝 £𝟒 𝐛𝐢𝐥𝐥𝐢𝐨𝐧. 𝐈𝐭 𝐠𝐢𝐯𝐞𝐬 𝐮𝐬 𝐩𝐨𝐰𝐞𝐫𝐬 𝐭𝐨 𝐩𝐥𝐚𝐧, 𝐛𝐮𝐢𝐥𝐝 𝐚𝐧𝐝 𝐨𝐩𝐞𝐫𝐚𝐭𝐞 𝐞𝐧𝐞𝐫𝐠𝐲 𝐢𝐧𝐟𝐫𝐚𝐬𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐞 𝐦𝐨𝐫𝐞 𝐬𝐭𝐫𝐚𝐭𝐞𝐠𝐢𝐜𝐚𝐥𝐥𝐲 𝐚𝐜𝐫𝐨𝐬𝐬 𝐁𝐫𝐢𝐭𝐚𝐢𝐧 𝐭𝐨 𝐬𝐮𝐩𝐩𝐨𝐫𝐭 𝐚 𝐦𝐨𝐫𝐞 𝐞𝐟𝐟𝐢𝐜𝐢𝐞𝐧𝐭 𝐞𝐥𝐞𝐜𝐭𝐫𝐢𝐜𝐢𝐭𝐲 𝐬𝐲𝐬𝐭𝐞𝐦, 𝐚𝐧𝐝 𝐬𝐮𝐩𝐩𝐨𝐫𝐭𝐬 𝐡𝐲𝐝𝐫𝐨𝐠𝐞𝐧 𝐚𝐧𝐝 𝐬𝐦𝐚𝐫𝐭𝐞𝐫 𝐭𝐞𝐜𝐡𝐧𝐨𝐥𝐨𝐠𝐢𝐞𝐬 𝐭𝐡𝐚𝐭 𝐦𝐚𝐤𝐞 𝐛𝐞𝐭𝐭𝐞𝐫 𝐮𝐬𝐞 𝐨𝐟 𝐭𝐡𝐞 𝐩𝐨𝐰𝐞𝐫 𝐰𝐞 𝐩𝐫𝐨𝐝𝐮𝐜𝐞. 𝐀 𝐬𝐲𝐬𝐭𝐞𝐦 𝐭𝐡𝐢𝐬 𝐢𝐦𝐩𝐨𝐫𝐭𝐚𝐧𝐭 𝐜𝐚𝐧𝐧𝐨𝐭 𝐨𝐩𝐞𝐫𝐚𝐭𝐞 𝐚𝐬 𝐚 𝐜𝐨𝐥𝐥𝐞𝐜𝐭𝐢𝐨𝐧 𝐨𝐟 𝐝𝐢𝐬𝐜𝐨𝐧𝐧𝐞𝐜𝐭𝐞𝐝 𝐩𝐚𝐫𝐭𝐬; 𝐰𝐞 𝐧𝐞𝐞𝐝 𝐜𝐨-𝐨𝐫𝐝𝐢𝐧𝐚𝐭𝐢𝐨𝐧, 𝐢𝐧𝐯𝐞𝐬𝐭𝐦𝐞𝐧𝐭 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐩𝐮𝐛𝐥𝐢𝐜 𝐢𝐧𝐭𝐞𝐫𝐞𝐬𝐭 𝐚𝐭 𝐭𝐡𝐞 𝐡𝐞𝐚𝐫𝐭 𝐨𝐟 𝐭𝐡𝐞 𝐬𝐲𝐬𝐭𝐞𝐦.\n𝐄𝐧𝐞𝐫𝐠𝐲 𝐢𝐧𝐝𝐞𝐩𝐞𝐧𝐝𝐞𝐧𝐜𝐞 𝐝𝐨𝐞𝐬 𝐧𝐨𝐭 𝐦𝐞𝐚𝐧 𝐢𝐬𝐨𝐥𝐚𝐭𝐢𝐨𝐧 𝐟𝐫𝐨𝐦 𝐭𝐡𝐞 𝐰𝐨𝐫𝐥𝐝; 𝐢𝐭 𝐦𝐞𝐚𝐧𝐬 𝐟𝐫𝐞𝐞𝐝𝐨𝐦 𝐟𝐫𝐨𝐦 𝐛𝐞𝐢𝐧𝐠 𝐚𝐭 𝐭𝐡𝐞 𝐦𝐞𝐫𝐜𝐲 𝐨𝐟 𝐢𝐭.\n𝐑𝐢𝐜𝐡𝐚𝐫𝐝 𝐓𝐢𝐜𝐞, Reform, intervened:\n𝐒𝐮𝐫𝐞𝐥𝐲 𝐭𝐡𝐞 𝐒𝐞𝐜𝐫𝐞𝐭𝐚𝐫𝐲 𝐨𝐟 𝐒𝐭𝐚𝐭𝐞 𝐚𝐠𝐫𝐞𝐞𝐬 𝐰𝐢𝐭𝐡 𝐦𝐞 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞 𝐁𝐢𝐥𝐥 𝐢𝐬 𝐦𝐢𝐬𝐧𝐚𝐦𝐞𝐝, 𝐚𝐧𝐝 𝐭𝐡𝐚𝐭 𝐢𝐭 𝐬𝐡𝐨𝐮𝐥𝐝 𝐚𝐜𝐭𝐮𝐚𝐥𝐥𝐲 𝐛𝐞 𝐜𝐚𝐥𝐥𝐞𝐝 𝐭𝐡𝐞 “𝐄𝐧𝐞𝐫𝐠𝐲 𝐃𝐞𝐩𝐞𝐧𝐝𝐞𝐧𝐜𝐞 𝐁𝐢𝐥𝐥”. 𝐁𝐲 𝐫𝐞𝐟𝐮𝐬𝐢𝐧𝐠 𝐦𝐨𝐫𝐞 𝐨𝐢𝐥 𝐚𝐧𝐝 𝐠𝐚𝐬 𝐞𝐱𝐩𝐥𝐨𝐫𝐚𝐭𝐢𝐨𝐧, 𝐢𝐭 𝐢𝐬 𝐦𝐚𝐤𝐢𝐧𝐠 𝐮𝐬 𝐦𝐨𝐫𝐞 𝐝𝐞𝐩𝐞𝐧𝐝𝐞𝐧𝐭 𝐨𝐧 𝐛𝐫𝐢𝐧𝐠𝐢𝐧𝐠 𝐨𝐢𝐥 𝐚𝐧𝐝 𝐠𝐚𝐬 𝐟𝐫𝐨𝐦 𝐨𝐯𝐞𝐫𝐬𝐞𝐚𝐬, 𝐰𝐡𝐢𝐜𝐡 𝐭𝐡𝐞𝐫𝐞𝐟𝐨𝐫𝐞 𝐦𝐞𝐚𝐧𝐬 𝐭𝐡𝐚𝐭 𝐰𝐞 𝐚𝐫𝐞 𝐞𝐱𝐩𝐨𝐬𝐞𝐝. 𝐃𝐨𝐞𝐬 𝐬𝐡𝐞 𝐚𝐜𝐜𝐞𝐩𝐭 𝐭𝐡𝐚𝐭 𝐬𝐡𝐞 𝐡𝐚𝐬 𝐭𝐡𝐢𝐬 𝐰𝐫𝐨𝐧𝐠, 𝐚𝐧𝐝 𝐭𝐡𝐚𝐭 𝐰𝐞 𝐬𝐡𝐨𝐮𝐥𝐝 𝐛𝐞 𝐮𝐬𝐢𝐧𝐠 𝐦𝐨𝐫𝐞 𝐨𝐢𝐥 𝐚𝐧𝐝 𝐠𝐚𝐬 𝐡𝐞𝐫𝐞 𝐢𝐧 𝐭𝐡𝐞 𝐔𝐧𝐢𝐭𝐞𝐝 𝐊𝐢𝐧𝐠𝐝𝐨𝐦?\nThat really let Fahnbulleh get on a roll about fossil fuel shocks and how control and independence is home-grown energy; that Reform were stuck in the past, and that consumers would pay the price.\nShe said the Bill provides for no new oil or gas exploration licences, or fracking.  \n𝐖𝐞 𝐦𝐚𝐝𝐞 𝐭𝐡𝐢𝐬 𝐜𝐨𝐦𝐦𝐢𝐭𝐦𝐞𝐧𝐭 𝐭𝐨 𝐬𝐡𝐨𝐰 𝐭𝐡𝐚𝐭 𝐰𝐞 𝐚𝐫𝐞 𝐜𝐥𝐞𝐚𝐫 𝐚𝐛𝐨𝐮𝐭 𝐭𝐡𝐞 𝐧𝐞𝐞𝐝 𝐭𝐨 𝐭𝐫𝐚𝐧𝐬𝐢𝐭𝐢𝐨𝐧 𝐚𝐰𝐚𝐲 𝐟𝐫𝐨𝐦 𝐟𝐨𝐬𝐬𝐢𝐥 𝐟𝐮𝐞𝐥𝐬 𝐭𝐨 𝐦𝐞𝐞𝐭 𝐨𝐮𝐫 𝐜𝐥𝐢𝐦𝐚𝐭𝐞 𝐨𝐛𝐥𝐢𝐠𝐚𝐭𝐢𝐨𝐧𝐬, 𝐦𝐢𝐭𝐢𝐠𝐚𝐭𝐞 𝐜𝐥𝐢𝐦𝐚𝐭𝐞 𝐜𝐡𝐚𝐧𝐠𝐞 𝐚𝐧𝐝 𝐩𝐫𝐨𝐭𝐞𝐜𝐭 𝐭𝐡𝐞 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐭𝐡𝐚𝐭 𝐰𝐞 𝐢𝐧 𝐭𝐡𝐢𝐬 𝐇𝐨𝐮𝐬𝐞 𝐚𝐥𝐥 𝐥𝐨𝐯𝐞, 𝐰𝐡𝐨 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐭𝐡𝐞 𝐨𝐧𝐞𝐬 𝐢𝐦𝐩𝐚𝐜𝐭𝐞𝐝 𝐛𝐲 𝐨𝐯𝐞𝐫𝐡𝐞𝐚𝐭𝐢𝐧𝐠, 𝐞𝐱𝐭𝐫𝐞𝐦𝐞 𝐰𝐞𝐚𝐭𝐡𝐞𝐫, 𝐟𝐥𝐨𝐨𝐝𝐬, 𝐝𝐫𝐨𝐮𝐠𝐡𝐭𝐬 𝐚𝐧𝐝 𝐰𝐨𝐫𝐬𝐞.  Gosh - worse??  Hurricanes?  What?\nShe then said that they would continue with transitional licences as oil and gas would remain part of the energy mix for decades.\n𝐃𝐨𝐮𝐠𝐥𝐚𝐬 𝐋𝐮𝐦𝐬𝐝𝐞𝐧 intervened to ask:\n𝐎𝐧𝐞 𝐰𝐚𝐲 𝐨𝐟 𝐛𝐚𝐜𝐤𝐢𝐧𝐠 𝐭𝐡𝐞 𝐬𝐮𝐩𝐩𝐥𝐲 𝐜𝐡𝐚𝐢𝐧𝐬 𝐰𝐨𝐮𝐥𝐝 𝐛𝐞 𝐭𝐨 𝐚𝐩𝐩𝐫𝐨𝐯𝐞 𝐑𝐨𝐬𝐞𝐛𝐚𝐧𝐤. 𝐂𝐚𝐧 𝐭𝐡𝐞 𝐒𝐞𝐜𝐫𝐞𝐭𝐚𝐫𝐲 𝐨𝐟 𝐒𝐭𝐚𝐭𝐞 𝐭𝐞𝐥𝐥 𝐮𝐬 𝐰𝐡𝐚𝐭 𝐢𝐧𝐟𝐨𝐫𝐦𝐚𝐭𝐢𝐨𝐧 𝐬𝐡𝐞 𝐢𝐬 𝐰𝐚𝐢𝐭𝐢𝐧𝐠 𝐨𝐧 𝐛𝐞𝐟𝐨𝐫𝐞 𝐬𝐡𝐞 𝐜𝐚𝐧 𝐟𝐢𝐧𝐚𝐥𝐥𝐲 𝐦𝐚𝐤𝐞 𝐭𝐡𝐚𝐭 𝐝𝐞𝐜𝐢𝐬𝐢𝐨𝐧?\nFahnbulleh said:\n𝐈 𝐰𝐨𝐮𝐥𝐝 𝐬𝐚𝐲 𝐭𝐨 𝐭𝐡𝐞 𝐎𝐩𝐩𝐨𝐬𝐢𝐭𝐢𝐨𝐧 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞𝐫𝐞 𝐢𝐬 𝐚 𝐩𝐫𝐨𝐩𝐞𝐫 𝐩𝐫𝐨𝐜𝐞𝐬𝐬 𝐪𝐮𝐚𝐬𝐢-𝐣𝐮𝐝𝐢𝐜𝐢𝐚𝐥 𝐩𝐫𝐨𝐜𝐞𝐬𝐬 𝐡𝐞𝐫𝐞. 𝐓𝐡𝐞𝐫𝐞 𝐢𝐬 𝐧𝐨 𝐨𝐧𝐞 𝐰𝐡𝐨 𝐰𝐚𝐧𝐭𝐬 𝐭𝐨 𝐜𝐨𝐧𝐬𝐞𝐧𝐭 𝐭𝐡𝐢𝐬 𝐝𝐞𝐜𝐢𝐬𝐢𝐨𝐧 𝐟𝐚𝐬𝐭𝐞𝐫 𝐭𝐡𝐚𝐧 𝐈 𝐝𝐨, 𝐛𝐮𝐭 𝐰𝐞 𝐦𝐮𝐬𝐭 𝐟𝐨𝐥𝐥𝐨𝐰 𝐩𝐫𝐨𝐩𝐞𝐫 𝐩𝐫𝐨𝐜𝐞𝐬𝐬.\nAnd she went on to blame the Tories, and Andrew Bowie in particular, for botching Rosebank so that it ended up in the court, and for job losses.  She even brought Margaret Thatcher into her response.\n𝐉𝐨𝐧𝐚𝐭𝐡𝐚𝐧 𝐁𝐫𝐚𝐬𝐡, Lab, pleased that Hartlepool had secured a place in the Advanced Nuclear Pipeline, and asked her if she agreed that energy independence would not be secured without nuclear.  She did and  said that she was disappointed that the Scottish Government were struggling with the matter.\nLastly, she said:\n𝐔𝐥𝐭𝐢𝐦𝐚𝐭𝐞𝐥𝐲, 𝐭𝐡𝐢𝐬 𝐚𝐛𝐨𝐮𝐭 𝐬𝐨𝐦𝐞𝐭𝐡𝐢𝐧𝐠 𝐪𝐮𝐢𝐭𝐞 𝐬𝐢𝐦𝐩𝐥𝐞. 𝐄𝐧𝐞𝐫𝐠𝐲 𝐢𝐬 𝐚𝐧 𝐞𝐯𝐞𝐫𝐲𝐝𝐚𝐲 𝐞𝐬𝐬𝐞𝐧𝐭𝐢𝐚𝐥. 𝐈𝐭 𝐬𝐡𝐨𝐮𝐥𝐝 𝐛𝐞 𝐚𝐟𝐟𝐨𝐫𝐝𝐚𝐛𝐥𝐞, 𝐜𝐥𝐞𝐚𝐧 𝐚𝐧𝐝 𝐬𝐞𝐜𝐮𝐫𝐞, 𝐚𝐧𝐝 𝐢𝐭 𝐬𝐡𝐨𝐮𝐥𝐝 𝐰𝐨𝐫𝐤 𝐢𝐧 𝐭𝐡𝐞 𝐢𝐧𝐭𝐞𝐫𝐞𝐬𝐭𝐬 𝐨𝐟 𝐭𝐡𝐞 𝐁𝐫𝐢𝐭𝐢𝐬𝐡 𝐩𝐮𝐛𝐥𝐢𝐜. 𝐖𝐞 𝐜𝐚𝐧 𝐥𝐞𝐚𝐯𝐞 𝐁𝐫𝐢𝐭𝐚𝐢𝐧 𝐞𝐱𝐩𝐨𝐬𝐞𝐝 𝐭𝐨 𝐭𝐡𝐞 𝐧𝐞𝐱𝐭 𝐞𝐧𝐞𝐫𝐠𝐲 𝐜𝐫𝐢𝐬𝐢𝐬, 𝐨𝐫 𝐰𝐞 𝐜𝐚𝐧 𝐭𝐚𝐤𝐞 𝐠𝐫𝐞𝐚𝐭𝐞𝐫 𝐜𝐨𝐧𝐭𝐫𝐨𝐥 𝐨𝐟 𝐨𝐮𝐫 𝐟𝐮𝐭𝐮𝐫𝐞. 𝐓𝐡𝐚𝐭 𝐢𝐬 𝐭𝐡𝐞 𝐜𝐡𝐨𝐢𝐜𝐞 𝐛𝐞𝐟𝐨𝐫𝐞 𝐭𝐡𝐢𝐬 𝐇𝐨𝐮𝐬𝐞. 𝐈 𝐜𝐨𝐦𝐦𝐞𝐧𝐝 𝐭𝐡𝐢𝐬 𝐁𝐢𝐥𝐥 𝐭𝐨 𝐭𝐡𝐞 𝐇𝐨𝐮𝐬𝐞.\nAndrew Bowie, for the opposition, suggested an amendment from the word 'that' ('That the Bill be now read a Second time'),  to read:\n𝐭𝐡𝐢𝐬 𝐇𝐨𝐮𝐬𝐞 𝐝𝐞𝐜𝐥𝐢𝐧𝐞𝐬 𝐭𝐨 𝐠𝐢𝐯𝐞 𝐚 𝐒𝐞𝐜𝐨𝐧𝐝 𝐑𝐞𝐚𝐝𝐢𝐧𝐠 𝐭𝐨 𝐭𝐡𝐞 𝐄𝐧𝐞𝐫𝐠𝐲 𝐈𝐧𝐝𝐞𝐩𝐞𝐧𝐝𝐞𝐧𝐜𝐞 𝐁𝐢𝐥𝐥 𝐛𝐞𝐜𝐚𝐮𝐬𝐞 𝐢𝐭 𝐬𝐮𝐫𝐫𝐞𝐧𝐝𝐞𝐫𝐬 𝐭𝐡𝐞 𝐔𝐧𝐢𝐭𝐞𝐝 𝐊𝐢𝐧𝐠𝐝𝐨𝐦’𝐬 𝐞𝐧𝐞𝐫𝐠𝐲 𝐢𝐧𝐝𝐞𝐩𝐞𝐧𝐝𝐞𝐧𝐜𝐞 𝐛𝐲 𝐫𝐞𝐟𝐮𝐬𝐢𝐧𝐠 𝐭𝐨 𝐠𝐫𝐚𝐧𝐭 𝐟𝐮𝐫𝐭𝐡𝐞𝐫 𝐥𝐢𝐜𝐞𝐧𝐜𝐞𝐬 𝐭𝐨 𝐬𝐞𝐚𝐫𝐜𝐡 𝐚𝐧𝐝 𝐝𝐫𝐢𝐥𝐥 𝐟𝐨𝐫 𝐍𝐨𝐫𝐭𝐡 𝐒𝐞𝐚 𝐨𝐢𝐥 𝐚𝐧𝐝 𝐠𝐚𝐬, 𝐰𝐡𝐢𝐜𝐡 𝐰𝐢𝐥𝐥 𝐥𝐞𝐚𝐝 𝐭𝐨 𝐭𝐡𝐨𝐮𝐬𝐚𝐧𝐝𝐬 𝐨𝐟 𝐣𝐨𝐛 𝐥𝐨𝐬𝐬𝐞𝐬 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐔𝐊 𝐛𝐞𝐢𝐧𝐠 𝐦𝐨𝐫𝐞 𝐝𝐞𝐩𝐞𝐧𝐝𝐞𝐧𝐭 𝐨𝐧 𝐢𝐦𝐩𝐨𝐫𝐭𝐞𝐝 𝐞𝐧𝐞𝐫𝐠𝐲; 𝐛𝐞𝐥𝐢𝐞𝐯𝐞𝐬 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐬𝐡𝐨𝐮𝐥𝐝 𝐚𝐩𝐩𝐫𝐨𝐯𝐞 𝐑𝐨𝐬𝐞𝐛𝐚𝐧𝐤 𝐭𝐨 𝐛𝐨𝐥𝐬𝐭𝐞𝐫 𝐞𝐧𝐞𝐫𝐠𝐲 𝐬𝐞𝐜𝐮𝐫𝐢𝐭𝐲; 𝐟𝐮𝐫𝐭𝐡𝐞𝐫 𝐛𝐞𝐥𝐢𝐞𝐯𝐞𝐬 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐬𝐡𝐨𝐮𝐥𝐝 𝐟𝐨𝐜𝐮𝐬 𝐨𝐧 𝐬𝐞𝐜𝐮𝐫𝐢𝐧𝐠 𝐜𝐡𝐞𝐚𝐩 𝐚𝐧𝐝 𝐚𝐛𝐮𝐧𝐝𝐚𝐧𝐭 𝐞𝐧𝐞𝐫𝐠𝐲 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐔𝐊, 𝐫𝐚𝐭𝐡𝐞𝐫 𝐭𝐡𝐚𝐧 𝐮𝐧𝐫𝐞𝐚𝐥𝐢𝐬𝐭𝐢𝐜 𝐭𝐚𝐫𝐠𝐞𝐭𝐬 𝐢𝐧 𝐭𝐡𝐞 𝐩𝐮𝐫𝐬𝐮𝐢𝐭 𝐨𝐟 𝐧𝐞𝐭 𝐳𝐞𝐫𝐨 𝐛𝐲 𝟐𝟎𝟓𝟎, 𝐰𝐡𝐢𝐜𝐡 𝐰𝐨𝐮𝐥𝐝 𝐫𝐞𝐧𝐝𝐞𝐫 𝐩𝐫𝐨𝐯𝐢𝐬𝐢𝐨𝐧𝐬 𝐢𝐧 𝐭𝐡𝐞 𝐁𝐢𝐥𝐥 𝐬𝐮𝐜𝐡 𝐚𝐬 𝐭𝐡𝐞 𝐩𝐨𝐰𝐞𝐫𝐬 𝐭𝐨 𝐬𝐮𝐩𝐩𝐨𝐫𝐭 𝐡𝐨𝐮𝐬𝐞𝐡𝐨𝐥𝐝𝐬 𝐰𝐢𝐭𝐡 𝐞𝐧𝐞𝐫𝐠𝐲 𝐜𝐨𝐬𝐭𝐬 𝐮𝐧𝐧𝐞𝐜𝐞𝐬𝐬𝐚𝐫𝐲; 𝐚𝐧𝐝 𝐜𝐚𝐥𝐥𝐬 𝐨𝐧 𝐭𝐡𝐞 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐭𝐨 𝐬𝐜𝐫𝐚𝐩 𝐭𝐡𝐞 𝐑𝐞𝐧𝐞𝐰𝐚𝐛𝐥𝐞𝐬 𝐎𝐛𝐥𝐢𝐠𝐚𝐭𝐢𝐨𝐧 𝐢𝐧 𝐢𝐭𝐬 𝐞𝐧𝐭𝐢𝐫𝐞𝐭𝐲, 𝐫𝐚𝐭𝐡𝐞𝐫 𝐭𝐡𝐚𝐧 𝐭𝐚𝐤𝐢𝐧𝐠 𝐩𝐨𝐰𝐞𝐫𝐬 𝐭𝐨 𝐬𝐡𝐢𝐟𝐭 𝐭𝐡𝐞 𝐛𝐮𝐫𝐝𝐞𝐧 𝐟𝐨𝐫 𝐩𝐚𝐲𝐢𝐧𝐠 𝐟𝐨𝐫 𝐢𝐭 𝐛𝐞𝐭𝐰𝐞𝐞𝐧 𝐝𝐢𝐟𝐟𝐞𝐫𝐞𝐧𝐭 𝐜𝐮𝐬𝐭𝐨𝐦𝐞𝐫𝐬.\nHe went on:\n𝐓𝐨𝐝𝐚𝐲 𝐰𝐞 𝐟𝐢𝐧𝐚𝐥𝐥𝐲 𝐬𝐞𝐞 𝐭𝐡𝐞 𝐢𝐧𝐭𝐫𝐨𝐝𝐮𝐜𝐭𝐢𝐨𝐧 𝐨𝐟 𝐭𝐡𝐞 𝐬𝐨-𝐜𝐚𝐥𝐥𝐞𝐝 𝐄𝐧𝐞𝐫𝐠𝐲 𝐈𝐧𝐝𝐞𝐩𝐞𝐧𝐝𝐞𝐧𝐜𝐞 𝐁𝐢𝐥𝐥—𝐬𝐨-𝐜𝐚𝐥𝐥𝐞𝐝 𝐛𝐞𝐜𝐚𝐮𝐬𝐞 𝐞𝐧𝐞𝐫𝐠𝐲 𝐢𝐧𝐝𝐞𝐩𝐞𝐧𝐝𝐞𝐧𝐜𝐞 𝐢𝐬 𝐭𝐡𝐞 𝐞𝐱𝐚𝐜𝐭 𝐨𝐩𝐩𝐨𝐬𝐢𝐭𝐞 𝐨𝐟 𝐰𝐡𝐚𝐭 𝐭𝐡𝐢𝐬 𝐁𝐢𝐥𝐥 𝐰𝐢𝐥𝐥 𝐫𝐞𝐬𝐮𝐥𝐭 𝐢𝐧. 𝐓𝐡𝐢𝐬 𝐢𝐬 𝐦𝐨𝐫𝐞 𝐥𝐢𝐤𝐞𝐥𝐲 𝐭𝐡𝐞 𝐞𝐧𝐞𝐫𝐠𝐲 𝐝𝐞𝐩𝐞𝐧𝐝𝐞𝐧𝐜𝐞 𝐁𝐢𝐥𝐥—[𝐈𝐧𝐭𝐞𝐫𝐫𝐮𝐩𝐭𝐢𝐨𝐧.] 𝐈𝐭 𝐰𝐚𝐬 𝐦𝐲 𝐥𝐢𝐧𝐞 𝐛𝐞𝐟𝐨𝐫𝐞 𝐭𝐡𝐞 𝐡𝐨𝐧. 𝐌𝐞𝐦𝐛𝐞𝐫 𝐟𝐨𝐫 𝐁𝐨𝐬𝐭𝐨𝐧 𝐚𝐧𝐝 𝐒𝐤𝐞𝐠𝐧𝐞𝐬𝐬 (𝐑𝐢𝐜𝐡𝐚𝐫𝐝 𝐓𝐢𝐜𝐞) 𝐮𝐬𝐞𝐝 𝐢𝐭—𝐡𝐞 𝐬𝐭𝐞𝐚𝐥𝐬 𝐚𝐥𝐥 𝐦𝐲 𝐛𝐞𝐬𝐭 𝐥𝐢𝐧𝐞𝐬.\n𝐓𝐡𝐢𝐬 𝐁𝐢𝐥𝐥 𝐰𝐢𝐥𝐥 𝐦𝐚𝐤𝐞 𝐮𝐬 𝐦𝐨𝐫𝐞 𝐝𝐞𝐩𝐞𝐧𝐝𝐞𝐧𝐭 𝐨𝐧 𝐢𝐦𝐩𝐨𝐫𝐭𝐬 𝐟𝐨𝐫 𝐨𝐮𝐫 𝐨𝐢𝐥 𝐚𝐧𝐝 𝐠𝐚𝐬, 𝐦𝐨𝐫𝐞 𝐝𝐞𝐩𝐞𝐧𝐝𝐞𝐧𝐭 𝐨𝐧 𝐂𝐡𝐢𝐧𝐚 𝐟𝐨𝐫 𝐭𝐞𝐜𝐡𝐧𝐨𝐥𝐨𝐠𝐲 𝐚𝐧𝐝 𝐦𝐨𝐫𝐞 𝐝𝐞𝐩𝐞𝐧𝐝𝐞𝐧𝐭 𝐨𝐧 𝐭𝐡𝐞 𝐰𝐞𝐚𝐭𝐡𝐞𝐫 𝐟𝐨𝐫 𝐠𝐞𝐧𝐞𝐫𝐚𝐭𝐢𝐨𝐧 𝐨𝐟 𝐭𝐡𝐞 𝐩𝐨𝐰𝐞𝐫 𝐭𝐡𝐚𝐭 𝐭𝐡𝐢𝐬 𝐜𝐨𝐮𝐧𝐭𝐫𝐲 𝐫𝐞𝐥𝐢𝐞𝐬 𝐨𝐧. 𝐈𝐭 𝐢𝐬 𝐪𝐮𝐢𝐭𝐞 𝐚𝐬𝐭𝐨𝐧𝐢𝐬𝐡𝐢𝐧𝐠 𝐭𝐡𝐚𝐭 𝐚𝐟𝐭𝐞𝐫 𝐭𝐡𝐞 𝐞𝐯𝐞𝐧𝐭𝐬 𝐭𝐡𝐚𝐭 𝐡𝐚𝐯𝐞 𝐭𝐚𝐤𝐞𝐧 𝐩𝐥𝐚𝐜𝐞 𝐨𝐯𝐞𝐫 𝐭𝐡𝐞 𝐥𝐚𝐬𝐭 𝐟𝐞𝐰 𝐲𝐞𝐚𝐫𝐬—𝐭𝐡𝐞 𝐰𝐚𝐫 𝐢𝐧 𝐔𝐤𝐫𝐚𝐢𝐧𝐞 𝐚𝐧𝐝 𝐈𝐫𝐚𝐧, 𝐭𝐡𝐞 𝐡𝐮𝐠𝐞 𝐠𝐞𝐨𝐩𝐨𝐥𝐢𝐭𝐢𝐜𝐚𝐥 𝐬𝐡𝐨𝐜𝐤𝐬 𝐭𝐡𝐚𝐭 𝐡𝐚𝐯𝐞 𝐛𝐮𝐟𝐟𝐞𝐭𝐞𝐝 𝐭𝐡𝐢𝐬 𝐜𝐨𝐮𝐧𝐭𝐫𝐲 𝐚𝐧𝐝 𝐫𝐞𝐬𝐮𝐥𝐭𝐞𝐝 𝐢𝐧 𝐬𝐨𝐚𝐫𝐢𝐧𝐠 𝐞𝐧𝐞𝐫𝐠𝐲 𝐛𝐢𝐥𝐥𝐬 𝐟𝐨𝐫 𝐩𝐞𝐨𝐩𝐥𝐞 𝐚𝐧𝐝 𝐛𝐮𝐬𝐢𝐧𝐞𝐬𝐬𝐞𝐬 𝐚𝐥𝐢𝐤𝐞—𝐧𝐨 𝐥𝐞𝐬𝐬𝐨𝐧𝐬 𝐡𝐚𝐯𝐞 𝐛𝐞𝐞𝐧 𝐥𝐞𝐚𝐫𝐧𝐞𝐝.\n𝐓𝐡𝐞 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐜𝐨𝐮𝐥𝐝 𝐡𝐚𝐯𝐞 𝐮𝐬𝐞𝐝 𝐭𝐡𝐢𝐬 𝐁𝐢𝐥𝐥 𝐭𝐨 𝐬𝐞𝐜𝐮𝐫𝐞 𝐁𝐫𝐢𝐭𝐚𝐢𝐧’𝐬 𝐫𝐞𝐬𝐨𝐮𝐫𝐜𝐞𝐬, 𝐦𝐚𝐱𝐢𝐦𝐢𝐬𝐞 𝐫𝐞𝐜𝐨𝐯𝐞𝐫𝐲 𝐨𝐟 𝐨𝐮𝐫 𝐟𝐨𝐬𝐬𝐢𝐥 𝐟𝐮𝐞𝐥𝐬 𝐚𝐧𝐝 𝐩𝐫𝐨𝐭𝐞𝐜𝐭 𝐁𝐫𝐢𝐭𝐢𝐬𝐡 𝐣𝐨𝐛𝐬. 𝐓𝐡𝐞𝐲 𝐜𝐨𝐮𝐥𝐝 𝐡𝐚𝐯𝐞 𝐮𝐬𝐞𝐝 𝐭𝐡𝐢𝐬 𝐢𝐭 𝐭𝐨 𝐬𝐜𝐫𝐚𝐩 𝐭𝐡𝐞 𝐧𝐞𝐭 𝐳𝐞𝐫𝐨 𝐜𝐡𝐚𝐫𝐠𝐞𝐬 𝐚𝐧𝐝 𝐥𝐞𝐯𝐲 𝐨𝐫 𝐭𝐨 𝐜𝐮𝐭 𝐛𝐢𝐥𝐥𝐬 𝐚𝐧𝐝 𝐛𝐨𝐨𝐬𝐭 𝐭𝐡𝐞 𝐞𝐜𝐨𝐧𝐨𝐦𝐲. 𝐓𝐡𝐞𝐲 𝐜𝐨𝐮𝐥𝐝 𝐡𝐚𝐯𝐞 𝐮𝐬𝐞𝐝 𝐢𝐭 𝐭𝐨 𝐬𝐞𝐜𝐮𝐫𝐞 𝐥𝐨𝐧𝐠-𝐭𝐞𝐫𝐦 𝐠𝐚𝐬 𝐬𝐭𝐨𝐫𝐚𝐠𝐞 𝐢𝐧 𝐭𝐡𝐢𝐬 𝐜𝐨𝐮𝐧𝐭𝐫𝐲, 𝐢𝐧 𝐭𝐡𝐞 𝐰𝐞𝐞𝐤 𝐭𝐡𝐚𝐭 𝐂𝐞𝐧𝐭𝐫𝐢𝐜𝐚 𝐚𝐧𝐝 𝐒𝐒𝐄 𝐡𝐚𝐯𝐞 𝐚𝐧𝐧𝐨𝐮𝐧𝐜𝐞𝐝 𝐜𝐥𝐨𝐬𝐮𝐫𝐞𝐬 𝐚𝐧𝐝 𝐫𝐞𝐝𝐮𝐧𝐝𝐚𝐧𝐜𝐢𝐞𝐬. 𝐓𝐡𝐞𝐲 𝐜𝐨𝐮𝐥𝐝 𝐡𝐚𝐯𝐞 𝐮𝐬𝐞𝐝 𝐭𝐡𝐢𝐬 𝐁𝐢𝐥𝐥 𝐭𝐨 𝐢𝐦𝐩𝐥𝐞𝐦𝐞𝐧𝐭 𝐭𝐡𝐞 𝐟𝐢𝐧𝐝𝐢𝐧𝐠𝐬 𝐨𝐟 𝐭𝐡𝐞 𝐅𝐢𝐧𝐠𝐥𝐞𝐭𝐨𝐧 𝐫𝐞𝐯𝐢𝐞𝐰 𝐚 𝐰𝐡𝐨𝐥𝐞 𝐲𝐞𝐚𝐫 𝐨𝐧 𝐚𝐧𝐝 𝐛𝐨𝐨𝐬𝐭 𝐨𝐮𝐫 𝐧𝐮𝐜𝐥𝐞𝐚𝐫 𝐢𝐧𝐝𝐮𝐬𝐭𝐫𝐲. 𝐈𝐧𝐬𝐭𝐞𝐚𝐝, 𝐭𝐡𝐢𝐬 𝐋𝐚𝐛𝐨𝐮𝐫 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐡𝐚𝐯𝐞 𝐜𝐡𝐨𝐬𝐞𝐧 𝐭𝐨 𝐮𝐬𝐞 𝐭𝐡𝐢𝐬 𝐁𝐢𝐥𝐥 𝐭𝐨 𝐝𝐨𝐮𝐛𝐥𝐞 𝐝𝐨𝐰𝐧 𝐨𝐧 𝐩𝐨𝐥𝐢𝐜𝐢𝐞𝐬 𝐭𝐡𝐚𝐭 𝐚𝐫𝐞 𝐦𝐚𝐤𝐢𝐧𝐠 𝐭𝐡𝐢𝐬 𝐜𝐨𝐮𝐧𝐭𝐫𝐲 𝐩𝐨𝐨𝐫𝐞𝐫, 𝐰𝐞𝐚𝐤𝐞𝐫 𝐚𝐧𝐝 𝐦𝐨𝐫𝐞 𝐯𝐮𝐥𝐧𝐞𝐫𝐚𝐛𝐥𝐞.\n𝐆𝐫𝐚𝐡𝐚𝐦 𝐋𝐞𝐚𝐝𝐛𝐢𝐭𝐭𝐞𝐫, SNP piped up to ask about the Tory failure to build out the grid, resulting in thousands upon thousands of jobs lost in Aberdeen.  (We have trouble following his logic).  Andrew Bowie said that he would take no lessons from the SNP when Scotland's own First Minister can't say if he does or does not support drilling in the North Sea. \n𝐉𝐨𝐧𝐚𝐭𝐡𝐚𝐧 𝐁𝐫𝐚𝐬𝐡 said that Andrew Bowie had just said that the government had failed to boost nuclear, on the day that Hartlepool's bid had been added to the Advanced Nuclear Pipeline - how did Andrew Bowie square those two things?\nAndrew Bowie said it was not he, but John Fingleton, in his report out last week, who had criticised the slow progress.\n𝐁𝐚𝐫𝐫𝐲 𝐆𝐚𝐫𝐝𝐢𝐧𝐞𝐫, Lab. wanted to know if Andrew Bowie supported fines being introduced into the Bill for pollution in the North Sea and would he collaborate with the government?  Andrew Bowie said that's something to look at very seriously.  However, he went on:\n𝐓𝐡𝐢𝐬 𝐁𝐢𝐥𝐥 𝐰𝐢𝐥𝐥 𝐝𝐨𝐮𝐛𝐥𝐞 𝐝𝐨𝐰𝐧 𝐨𝐧 𝐩𝐨𝐥𝐢𝐜𝐢𝐞𝐬 𝐭𝐡𝐚𝐭 𝐚𝐫𝐞 𝐦𝐚𝐤𝐢𝐧𝐠 𝐭𝐡𝐢𝐬 𝐜𝐨𝐮𝐧𝐭𝐫𝐲 𝐩𝐨𝐨𝐫𝐞𝐫, 𝐰𝐞𝐚𝐤𝐞𝐫 𝐚𝐧𝐝 𝐦𝐨𝐫𝐞 𝐯𝐮𝐥𝐧𝐞𝐫𝐚𝐛𝐥𝐞. 𝐈𝐭 𝐰𝐢𝐥𝐥 𝐝𝐨𝐮𝐛𝐥𝐞 𝐝𝐨𝐰𝐧 𝐨𝐧 𝐢𝐝𝐞𝐨𝐥𝐨𝐠𝐲, 𝐬𝐥𝐨𝐠𝐚𝐧𝐬 𝐚𝐧𝐝 𝐮𝐧𝐚𝐜𝐡𝐢𝐞𝐯𝐚𝐛𝐥𝐞 𝐭𝐚𝐫𝐠𝐞𝐭𝐬, 𝐰𝐡𝐞𝐧 𝐰𝐡𝐚𝐭 𝐭𝐡𝐢𝐬 𝐜𝐨𝐮𝐧𝐭𝐫𝐲 𝐧𝐞𝐞𝐝𝐬 𝐢𝐬 𝐩𝐫𝐚𝐠𝐦𝐚𝐭𝐢𝐬𝐦, 𝐜𝐨𝐦𝐦𝐨𝐧 𝐬𝐞𝐧𝐬𝐞 𝐚𝐧𝐝 𝐚𝐧 𝐮𝐧𝐝𝐞𝐫𝐬𝐭𝐚𝐧𝐝𝐢𝐧𝐠 𝐨𝐟 𝐭𝐡𝐞 𝐰𝐨𝐫𝐥𝐝 𝐰𝐞 𝐥𝐢𝐯𝐞 𝐢𝐧 𝐧𝐨𝐰—𝐧𝐨𝐭 𝐭𝐡𝐞 𝐰𝐨𝐫𝐥𝐝 𝐭𝐡𝐚𝐭 𝐞𝐱𝐢𝐬𝐭𝐬 𝐬𝐨𝐥𝐞𝐥𝐲 𝐢𝐧 𝐭𝐡𝐞 𝐦𝐢𝐧𝐝𝐬 𝐨𝐟 𝐋𝐚𝐛𝐨𝐮𝐫 𝐅𝐫𝐨𝐧𝐭 𝐁𝐞𝐧𝐜𝐡𝐞𝐫𝐬. 𝐀𝐬 𝐞𝐯𝐞𝐫 𝐰𝐢𝐭𝐡 𝐋𝐚𝐛𝐨𝐮𝐫, 𝐢𝐭 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐭𝐡𝐞 𝐡𝐚𝐫𝐝-𝐰𝐨𝐫𝐤𝐢𝐧𝐠 𝐦𝐞𝐧 𝐚𝐧𝐝 𝐰𝐨𝐦𝐞𝐧 𝐨𝐟 𝐭𝐡𝐢𝐬 𝐜𝐨𝐮𝐧𝐭𝐫𝐲 𝐰𝐡𝐨 𝐰𝐢𝐥𝐥 𝐩𝐚𝐲 𝐭𝐡𝐞 𝐩𝐫𝐢𝐜𝐞 𝐨𝐟 𝐋𝐚𝐛𝐨𝐮𝐫’𝐬 𝐢𝐝𝐞𝐨𝐥𝐨𝐠𝐢𝐜𝐚𝐥 𝐨𝐛𝐬𝐞𝐬𝐬𝐢𝐨𝐧𝐬.\n𝐓𝐡𝐫𝐨𝐮𝐠𝐡𝐨𝐮𝐭 𝐭𝐡𝐢𝐬 𝐁𝐢𝐥𝐥, 𝐢𝐧 𝐞𝐯𝐞𝐫𝐲 𝐜𝐥𝐚𝐮𝐬𝐞 𝐨𝐧 𝐞𝐯𝐞𝐫𝐲 𝐩𝐚𝐠𝐞, 𝐧𝐞𝐭 𝐳𝐞𝐫𝐨 𝐜𝐨𝐦𝐞𝐬 𝐚𝐛𝐨𝐯𝐞 𝐞𝐯𝐞𝐫𝐲𝐭𝐡𝐢𝐧𝐠—𝐚𝐛𝐨𝐯𝐞 𝐨𝐮𝐫 𝐬𝐞𝐜𝐮𝐫𝐢𝐭𝐲, 𝐨𝐮𝐫 𝐣𝐨𝐛𝐬 𝐚𝐧𝐝 𝐨𝐮𝐫 𝐞𝐜𝐨𝐧𝐨𝐦𝐲. 𝐖𝐡𝐞𝐫𝐞 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐛𝐨𝐝𝐢𝐞𝐬 𝐜𝐨𝐮𝐥𝐝 𝐡𝐚𝐯𝐞 𝐛𝐞𝐞𝐧 𝐠𝐢𝐯𝐞𝐧 𝐚 𝐬𝐢𝐧𝐠𝐥𝐞, 𝐜𝐥𝐞𝐚𝐫 𝐨𝐛𝐣𝐞𝐜𝐭𝐢𝐯𝐞—𝐩𝐫𝐨𝐭𝐞𝐜𝐭𝐢𝐧𝐠 𝐜𝐨𝐧𝐬𝐮𝐦𝐞𝐫𝐬, 𝐛𝐚𝐜𝐤𝐢𝐧𝐠 𝐢𝐧𝐝𝐮𝐬𝐭𝐫𝐲 𝐨𝐫 𝐬𝐞𝐜𝐮𝐫𝐢𝐧𝐠 𝐨𝐮𝐫 𝐞𝐧𝐞𝐫𝐠𝐲 𝐬𝐮𝐩𝐩𝐥𝐲—𝐭𝐡𝐞𝐢𝐫 𝐦𝐢𝐬𝐬𝐢𝐨𝐧 𝐬𝐭𝐚𝐭𝐞𝐦𝐞𝐧𝐭𝐬 𝐡𝐚𝐯𝐞 𝐛𝐞𝐞𝐧 𝐝𝐢𝐥𝐮𝐭𝐞𝐝 𝐭𝐨 𝐚𝐜𝐜𝐨𝐦𝐦𝐨𝐝𝐚𝐭𝐞 𝐧𝐞𝐭 𝐳𝐞𝐫𝐨. 𝐍𝐨𝐰𝐡𝐞𝐫𝐞 𝐚𝐫𝐞 𝐭𝐡𝐞 𝐩𝐨𝐥𝐢𝐜𝐢𝐞𝐬 𝐨𝐟 𝐭𝐡𝐢𝐬 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐬𝐨 𝐚𝐭 𝐨𝐝𝐝𝐬 𝐰𝐢𝐭𝐡 𝐭𝐡𝐞 𝐧𝐞𝐞𝐝𝐬 𝐨𝐟 𝐭𝐡𝐢𝐬 𝐜𝐨𝐮𝐧𝐭𝐫𝐲 𝐢𝐧 𝟐𝟎𝟐𝟔, 𝐚𝐧𝐝 𝐧𝐨𝐰𝐡𝐞𝐫𝐞 𝐢𝐭 𝐢𝐬 𝐜𝐥𝐞𝐚𝐫𝐞𝐫 𝐭𝐡𝐚𝐭 𝐢𝐝𝐞𝐨𝐥𝐨𝐠𝐲 𝐢𝐬 𝐭𝐫𝐮𝐦𝐩𝐢𝐧𝐠 𝐫𝐞𝐚𝐥𝐢𝐭𝐲, 𝐭𝐡𝐚𝐧 𝐨𝐧 𝐨𝐢𝐥 𝐚𝐧𝐝 𝐠𝐚𝐬.\nSteve Race came in to talk about Margaret Thatcher having set up the first Climate Change Unit at the Met Office in the 80s.  This allowed Andrew Bowie to say:\n𝐈𝐭 𝐬𝐚𝐲𝐬 𝐬𝐨𝐦𝐞𝐭𝐡𝐢𝐧𝐠 𝐚𝐛𝐨𝐮𝐭 𝐭𝐡𝐞 𝐢𝐧𝐜𝐫𝐞𝐝𝐢𝐛𝐥𝐞 𝐥𝐞𝐠𝐚𝐜𝐲 𝐨𝐟 𝐨𝐮𝐫 𝐠𝐫𝐞𝐚𝐭𝐞𝐬𝐭 𝐏𝐫𝐢𝐦𝐞 𝐌𝐢𝐧𝐢𝐬𝐭𝐞𝐫 𝐭𝐡𝐚𝐭 𝐬𝐡𝐞 𝐡𝐚𝐬 𝐛𝐞𝐞𝐧 𝐦𝐞𝐧𝐭𝐢𝐨𝐧𝐞𝐝 𝐭𝐰𝐢𝐜𝐞 𝐢𝐧 𝐭𝐡𝐞 𝐩𝐚𝐬𝐭 𝐡𝐚𝐥𝐟 𝐡𝐨𝐮𝐫 𝐨𝐟 𝐭𝐡𝐢𝐬 𝐝𝐞𝐛𝐚𝐭𝐞 𝐬𝐨 𝐟𝐚𝐫. 𝐒𝐡𝐞 𝐰𝐚𝐬 𝐭𝐡𝐞 𝐟𝐢𝐫𝐬𝐭 𝐠𝐥𝐨𝐛𝐚𝐥 𝐥𝐞𝐚𝐝𝐞𝐫 𝐭𝐨 𝐫𝐚𝐢𝐬𝐞 𝐭𝐡𝐞 𝐭𝐡𝐫𝐞𝐚𝐭 𝐨𝐟 𝐜𝐥𝐢𝐦𝐚𝐭𝐞 𝐜𝐡𝐚𝐧𝐠𝐞 𝐚𝐬 𝐚 𝐠𝐥𝐨𝐛𝐚𝐥 𝐜𝐡𝐚𝐥𝐥𝐞𝐧𝐠𝐞. 𝐁𝐮𝐭 𝐰𝐞 𝐝𝐨 𝐧𝐨𝐭 𝐜𝐨𝐦𝐛𝐚𝐭 𝐜𝐥𝐢𝐦𝐚𝐭𝐞 𝐜𝐡𝐚𝐧𝐠𝐞 𝐛𝐲 𝐛𝐮𝐢𝐥𝐝𝐢𝐧𝐠 𝐭𝐡𝐞 𝐦𝐨𝐬𝐭 𝐞𝐱𝐩𝐞𝐧𝐬𝐢𝐯𝐞 𝐞𝐧𝐞𝐫𝐠𝐲 𝐬𝐲𝐬𝐭𝐞𝐦 𝐢𝐧 𝐭𝐡𝐞 𝐰𝐨𝐫𝐥𝐝 𝐚𝐧𝐝 𝐝𝐮𝐦𝐩𝐢𝐧𝐠 𝐝𝐞𝐜𝐚𝐝𝐞𝐬 𝐨𝐟 𝐝𝐞𝐛𝐭 𝐨𝐧 𝐭𝐡𝐞 𝐧𝐞𝐱𝐭 𝐠𝐞𝐧𝐞𝐫𝐚𝐭𝐢𝐨𝐧. 𝐖𝐞 𝐝𝐨 𝐧𝐨𝐭 𝐬𝐨𝐥𝐯𝐞 𝐜𝐥𝐢𝐦𝐚𝐭𝐞 𝐜𝐡𝐚𝐧𝐠𝐞 𝐛𝐲 𝐦𝐚𝐤𝐢𝐧𝐠 𝐚 𝐰𝐡𝐨𝐥𝐞 𝐠𝐞𝐧𝐞𝐫𝐚𝐭𝐢𝐨𝐧 𝐨𝐟 𝐰𝐨𝐫𝐤𝐞𝐫𝐬 𝐚𝐧𝐝 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐢𝐧 𝐭𝐡𝐞 𝐧𝐨𝐫𝐭𝐡-𝐞𝐚𝐬𝐭 𝐨𝐟 𝐒𝐜𝐨𝐭𝐥𝐚𝐧𝐝 𝐮𝐧𝐞𝐦𝐩𝐥𝐨𝐲𝐞𝐝 𝐚𝐧𝐝 𝐡𝐚𝐯𝐢𝐧𝐠 𝐭𝐨 𝐠𝐨 𝐞𝐥𝐬𝐞𝐰𝐡𝐞𝐫𝐞 𝐨𝐫 𝐨𝐯𝐞𝐫𝐬𝐞𝐚𝐬 𝐟𝐨𝐫 𝐰𝐨𝐫𝐤.\n𝐎𝐮𝐫 𝐢𝐬𝐥𝐚𝐧𝐝𝐬 𝐚𝐫𝐞 𝐛𝐥𝐞𝐬𝐬𝐞𝐝 𝐰𝐢𝐭𝐡 𝐚𝐛𝐮𝐧𝐝𝐚𝐧𝐭 𝐧𝐚𝐭𝐮𝐫𝐚𝐥 𝐫𝐞𝐬𝐨𝐮𝐫𝐜𝐞𝐬. 𝐖𝐞 𝐡𝐚𝐯𝐞 𝐚 𝐡𝐢𝐠𝐡𝐥𝐲 𝐬𝐤𝐢𝐥𝐥𝐞𝐝 𝐰𝐨𝐫𝐤𝐟𝐨𝐫𝐜𝐞. 𝐖𝐞 𝐡𝐚𝐯𝐞 𝐚𝐭 𝐨𝐮𝐫 𝐝𝐢𝐬𝐩𝐨𝐬𝐚𝐥 𝐚𝐧 𝐨𝐩𝐩𝐨𝐫𝐭𝐮𝐧𝐢𝐭𝐲 𝐭𝐡𝐚𝐭 𝐨𝐭𝐡𝐞𝐫 𝐜𝐨𝐮𝐧𝐭𝐫𝐢𝐞𝐬 𝐜𝐨𝐮𝐥𝐝 𝐨𝐧𝐥𝐲 𝐝𝐫𝐞𝐚𝐦 𝐨𝐟—𝐚𝐧 𝐨𝐩𝐩𝐨𝐫𝐭𝐮𝐧𝐢𝐭𝐲 𝐭𝐨 𝐦𝐚𝐤𝐞 𝐮𝐬 𝐰𝐞𝐚𝐥𝐭𝐡𝐢𝐞𝐫, 𝐦𝐨𝐫𝐞 𝐬𝐞𝐜𝐮𝐫𝐞 𝐚𝐧𝐝 𝐥𝐞𝐬𝐬 𝐫𝐞𝐥𝐢𝐚𝐧𝐭 𝐨𝐧 𝐨𝐯𝐞𝐫𝐬𝐞𝐚𝐬 𝐢𝐦𝐩𝐨𝐫𝐭𝐬 𝐚𝐧𝐝 𝐭𝐨 𝐞𝐧𝐬𝐮𝐫𝐞 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞 𝐥𝐢𝐠𝐡𝐭𝐬 𝐬𝐭𝐚𝐲 𝐨𝐧 𝐢𝐧 𝐭𝐡𝐢𝐬 𝐜𝐨𝐮𝐧𝐭𝐫𝐲. 𝐓𝐡𝐢𝐬 𝐁𝐢𝐥𝐥, 𝐈 𝐚𝐦 𝐬𝐨𝐫𝐫𝐲 𝐭𝐨 𝐬𝐚𝐲, 𝐢𝐧𝐭𝐞𝐧𝐝𝐬 𝐭𝐨 𝐧𝐚𝐫𝐫𝐨𝐰 𝐨𝐮𝐫 𝐜𝐡𝐨𝐢𝐜𝐞𝐬.\n𝐑𝐢𝐜𝐡𝐚𝐫𝐝 𝐓𝐢𝐜𝐞 intervened, to ask:\n𝐓𝐡𝐞 𝐬𝐡𝐚𝐝𝐨𝐰 𝐒𝐞𝐜𝐫𝐞𝐭𝐚𝐫𝐲 𝐨𝐟 𝐒𝐭𝐚𝐭𝐞 𝐫𝐞𝐟𝐞𝐫𝐞𝐧𝐜𝐞𝐬 𝐭𝐡𝐞 𝟖𝟎%-𝐩𝐥𝐮𝐬 𝐡𝐨𝐮𝐬𝐞𝐡𝐨𝐥𝐝𝐬 𝐢𝐧 𝐭𝐡𝐢𝐬 𝐜𝐨𝐮𝐧𝐭𝐫𝐲 𝐭𝐡𝐚𝐭 𝐡𝐚𝐯𝐞 𝐠𝐚𝐬 𝐛𝐨𝐢𝐥𝐞𝐫𝐬. 𝐃𝐨𝐞𝐬 𝐡𝐞 𝐚𝐠𝐫𝐞𝐞 𝐭𝐡𝐚𝐭 𝐭𝐡𝐨𝐬𝐞 𝐛𝐨𝐢𝐥𝐞𝐫𝐬 𝐧𝐞𝐞𝐝 𝐠𝐚𝐬, 𝐬𝐢𝐧𝐜𝐞 𝐭𝐡𝐞𝐲 𝐝𝐨 𝐧𝐨𝐭 𝐰𝐨𝐫𝐤 𝐨𝐧 𝐞𝐥𝐞𝐜𝐭𝐫𝐢𝐜𝐢𝐭𝐲, 𝐚𝐧𝐝 𝐭𝐡𝐞𝐫𝐞𝐟𝐨𝐫𝐞 𝐢𝐭 𝐰𝐨𝐮𝐥𝐝 𝐛𝐞 𝐦𝐮𝐜𝐡 𝐛𝐞𝐭𝐭𝐞𝐫 𝐚𝐧𝐝 𝐰𝐨𝐮𝐥𝐝 𝐫𝐞𝐬𝐮𝐥𝐭 𝐢𝐧 𝐥𝐞𝐬𝐬 𝐂𝐎𝟐 𝐞𝐦𝐢𝐬𝐬𝐢𝐨𝐧𝐬 𝐢𝐟 𝐰𝐞 𝐮𝐬𝐞𝐝 𝐨𝐮𝐫 𝐨𝐰𝐧 𝐠𝐚𝐬 𝐫𝐚𝐭𝐡𝐞𝐫 𝐭𝐡𝐚𝐧 𝐢𝐦𝐩𝐨𝐫𝐭𝐢𝐧𝐠 𝐢𝐭?\nAndrew Bowie agreed and also said:\n𝐓𝐡𝐢𝐬 𝐁𝐢𝐥𝐥 𝐡𝐚𝐧𝐠𝐬 𝐚 “𝐂𝐥𝐨𝐬𝐞𝐝 𝐟𝐨𝐫 𝐛𝐮𝐬𝐢𝐧𝐞𝐬𝐬” 𝐬𝐢𝐠𝐧 𝐨𝐯𝐞𝐫 𝐭𝐡𝐞 𝐔𝐊 𝐜𝐨𝐧𝐭𝐢𝐧𝐞𝐧𝐭𝐚𝐥 𝐬𝐡𝐞𝐥𝐟. 𝐁𝐢𝐥𝐥𝐢𝐨𝐧𝐬 𝐢𝐧 𝐢𝐧𝐯𝐞𝐬𝐭𝐦𝐞𝐧𝐭 𝐬𝐪𝐮𝐚𝐧𝐝𝐞𝐫𝐞𝐝, 𝐛𝐢𝐥𝐥𝐢𝐨𝐧𝐬 𝐨𝐟 𝐫𝐞𝐯𝐞𝐧𝐮𝐞 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐓𝐫𝐞𝐚𝐬𝐮𝐫𝐲 𝐠𝐢𝐯𝐞𝐧 𝐮𝐩, 𝐨𝐮𝐫 𝐬𝐞𝐜𝐮𝐫𝐢𝐭𝐲 𝐮𝐧𝐝𝐞𝐫𝐦𝐢𝐧𝐞𝐝 𝐚𝐧𝐝 𝐣𝐨𝐛𝐬 𝐥𝐨𝐬𝐭—𝐭𝐡𝐚𝐭 𝐢𝐬 𝐭𝐡𝐞 𝐋𝐚𝐛𝐨𝐮𝐫 𝐰𝐚𝐲. 𝐓𝐡𝐞𝐫𝐞 𝐢𝐬 𝐧𝐨 𝐣𝐮𝐬𝐭𝐢𝐟𝐢𝐚𝐛𝐥𝐞 𝐫𝐞𝐚𝐬𝐨𝐧 𝐟𝐨𝐫 𝐩𝐮𝐫𝐬𝐮𝐢𝐧𝐠 𝐭𝐡𝐢𝐬 𝐛𝐚𝐧.\n𝐀𝐬 𝐨𝐧𝐞 𝐨𝐟 𝐄𝐮𝐫𝐨𝐩𝐞’𝐬 𝐥𝐚𝐫𝐠𝐞𝐬𝐭 𝐨𝐢𝐥 𝐚𝐧𝐝 𝐠𝐚𝐬 𝐩𝐫𝐨𝐝𝐮𝐜𝐞𝐫𝐬, 𝐁𝐫𝐢𝐭𝐚𝐢𝐧 𝐢𝐬 𝐤𝐞𝐲 𝐭𝐨 𝐭𝐡𝐞 𝐞𝐧𝐞𝐫𝐠𝐲 𝐬𝐞𝐜𝐮𝐫𝐢𝐭𝐲 𝐨𝐟 𝐄𝐮𝐫𝐨𝐩𝐞. 𝐂𝐮𝐭𝐭𝐢𝐧𝐠 𝐨𝐟𝐟 𝐚𝐜𝐜𝐞𝐬𝐬 𝐭𝐨 𝐭𝐡𝐞𝐬𝐞 𝐫𝐞𝐬𝐨𝐮𝐫𝐜𝐞𝐬 𝐰𝐡𝐢𝐥𝐞 𝐝𝐞𝐦𝐚𝐧𝐝 𝐬𝐭𝐢𝐥𝐥 𝐞𝐱𝐢𝐬𝐭𝐬 𝐝𝐨𝐞𝐬 𝐧𝐨𝐭 𝐦𝐞𝐚𝐧 𝐭𝐡𝐚𝐭 𝐨𝐢𝐥 𝐚𝐧𝐝 𝐠𝐚𝐬 𝐰𝐢𝐥𝐥 𝐧𝐨𝐭 𝐛𝐞 𝐜𝐨𝐧𝐬𝐮𝐦𝐞𝐝. 𝐈𝐭 𝐰𝐢𝐥𝐥 𝐛𝐞, 𝐚𝐧𝐝 𝐢𝐭 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐝𝐢𝐫𝐭𝐢𝐞𝐫 𝐚𝐧𝐝 𝐦𝐨𝐫𝐞 𝐞𝐱𝐩𝐞𝐧𝐬𝐢𝐯𝐞 𝐭𝐡𝐚𝐧 𝐰𝐡𝐚𝐭 𝐰𝐞 𝐩𝐫𝐨𝐝𝐮𝐜𝐞—𝐚𝐧𝐝 𝐢𝐭 𝐰𝐢𝐥𝐥 𝐥𝐞𝐚𝐝 𝐭𝐨 𝐄𝐮𝐫𝐨𝐩𝐞 𝐛𝐞𝐢𝐧𝐠 𝐦𝐨𝐫𝐞 𝐝𝐞𝐩𝐞𝐧𝐝𝐞𝐧𝐭 𝐨𝐧 𝐕𝐥𝐚𝐝𝐢𝐦𝐢𝐫 𝐏𝐮𝐭𝐢𝐧’𝐬 𝐑𝐮𝐬𝐬𝐢𝐚.\n𝐓𝐨𝐫𝐜𝐮𝐢𝐥 𝐂𝐫𝐢𝐜𝐡𝐭𝐨𝐧, Lab. said that he was fighting over 2% - the difference between granting licences and not, and that it was a straw dog argument.  Andrew Bowie said that he was fighting over the signal being sent to investors.\nPerran Moon asked how is it, then, that renewables investment is three times greater than in the overall economy.  Andrew Bowie said it's not an either/or. \nChristine Jardine said that neither she nor Andrew Bowie wanted to see the closure of the North Sea, but it is twenty years since it had been stated that the basin would soon be closing.  And should they look to the future.\nAndrew Bowie said: 𝐓𝐡𝐞 𝐍𝐨𝐫𝐭𝐡 𝐬𝐞𝐚 𝐢𝐬 𝐚𝐧 𝐚𝐠𝐞𝐢𝐧𝐠 𝐚𝐧𝐝 𝐝𝐞𝐜𝐥𝐢𝐧𝐢𝐧𝐠 𝐛𝐚𝐬𝐢𝐧 —𝐢𝐭 𝐢𝐬 𝟏𝟒𝟎 𝐦𝐢𝐥𝐥𝐢𝐨𝐧 𝐲𝐞𝐚𝐫𝐬 𝐨𝐥𝐝, 𝐬𝐨 𝐨𝐟 𝐜𝐨𝐮𝐫𝐬𝐞 𝐢𝐭 𝐢𝐬 𝐚𝐧 𝐚𝐠𝐞𝐢𝐧𝐠 𝐛𝐚𝐬𝐢𝐧. 𝐍𝐨𝐛𝐨𝐝𝐲 𝐢𝐬 𝐝𝐢𝐬𝐩𝐮𝐭𝐢𝐧𝐠 𝐭𝐡𝐚𝐭 𝐟𝐚𝐜𝐭, 𝐛𝐮𝐭 𝐰𝐞 𝐬𝐡𝐨𝐮𝐥𝐝 𝐧𝐨𝐭 𝐛𝐞 𝐚𝐜𝐭𝐢𝐯𝐞𝐥𝐲 𝐚𝐜𝐜𝐞𝐥𝐞𝐫𝐚𝐭𝐢𝐧𝐠 𝐢𝐭𝐬 𝐝𝐞𝐜𝐥𝐢𝐧𝐞 𝐛𝐲 𝐢𝐧𝐭𝐫𝐨𝐝𝐮𝐜𝐢𝐧𝐠 𝐭𝐡𝐢𝐬 𝐛𝐚𝐧 𝐚𝐧𝐝 𝐩𝐫𝐞𝐯𝐞𝐧𝐭𝐢𝐧𝐠 𝐝𝐞𝐜𝐢𝐬𝐢𝐨𝐧𝐬 𝐛𝐞𝐢𝐧𝐠 𝐭𝐚𝐤𝐞𝐧 𝐨𝐧, 𝐟𝐨𝐫 𝐞𝐱𝐚𝐦𝐩𝐥𝐞, 𝐑𝐨𝐬𝐞𝐛𝐚𝐧𝐤. 𝐖𝐞 𝐜𝐨𝐮𝐥𝐝 𝐭𝐡𝐞𝐧 𝐬𝐞𝐞 𝐚 𝐟𝐮𝐭𝐮𝐫𝐞 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐢𝐧𝐝𝐮𝐬𝐭𝐫𝐲 𝐰𝐡𝐢𝐥𝐞 𝐢𝐧𝐯𝐞𝐬𝐭𝐦𝐞𝐧𝐭 𝐢𝐧 𝐧𝐞𝐰 𝐭𝐞𝐜𝐡𝐧𝐨𝐥𝐨𝐠𝐢𝐞𝐬 𝐭𝐚𝐤𝐞𝐬 𝐩𝐥𝐚𝐜𝐞.\nThere were a few more questions about oil and gas, but we have not included everybody or everything in this summary.  We move to the end of Andrew Bowie's statement:\n𝐓𝐡𝐚𝐭 𝐢𝐬 𝐰𝐡𝐲 𝐈 𝐚𝐦 𝐩𝐫𝐨𝐮𝐝 𝐭𝐨 𝐦𝐨𝐯𝐞 𝐭𝐡𝐞 𝐫𝐞𝐚𝐬𝐨𝐧𝐞𝐝 𝐚𝐦𝐞𝐧𝐝𝐦𝐞𝐧𝐭, 𝐚𝐧𝐝 𝐰𝐡𝐲 𝐈 𝐚𝐬𝐤 𝐚𝐥𝐥 𝐭𝐡𝐨𝐬𝐞 𝐚𝐜𝐫𝐨𝐬𝐬 𝐭𝐡𝐢𝐬 𝐇𝐨𝐮𝐬𝐞 𝐰𝐡𝐨 𝐜𝐚𝐫𝐞 𝐚𝐛𝐨𝐮𝐭 𝐭𝐡𝐢𝐬 𝐢𝐬𝐬𝐮𝐞, 𝐰𝐡𝐨 𝐛𝐞𝐥𝐢𝐞𝐯𝐞 𝐭𝐡𝐚𝐭 𝐚 𝐝𝐢𝐟𝐟𝐞𝐫𝐞𝐧𝐭 𝐰𝐚𝐲 𝐢𝐬 𝐩𝐨𝐬𝐬𝐢𝐛𝐥𝐞 𝐚𝐧𝐝 𝐰𝐡𝐨 𝐰𝐚𝐧𝐭 𝐭𝐨 𝐬𝐞𝐜𝐮𝐫𝐞 𝐨𝐮𝐫 𝐢𝐧𝐝𝐮𝐬𝐭𝐫𝐢𝐚𝐥 𝐛𝐚𝐬𝐞, 𝐣𝐨𝐛𝐬, 𝐨𝐮𝐫 𝐞𝐧𝐞𝐫𝐠𝐲 𝐬𝐮𝐩𝐩𝐥𝐲 𝐚𝐧𝐝 𝐟𝐮𝐭𝐮𝐫𝐞 𝐫𝐞𝐯𝐞𝐧𝐮𝐞 𝐭𝐨 𝐣𝐨𝐢𝐧 𝐮𝐬 𝐢𝐧 𝐭𝐡𝐞 𝐋𝐨𝐛𝐛𝐢𝐞𝐬 𝐭𝐨𝐝𝐚𝐲. 𝐈𝐭 𝐢𝐬 𝐰𝐡𝐲 𝐰𝐞 𝐰𝐢𝐥𝐥 𝐟𝐢𝐠𝐡𝐭 𝐭𝐡𝐢𝐬 𝐁𝐢𝐥𝐥 𝐞𝐯𝐞𝐫𝐲 𝐬𝐭𝐞𝐩 𝐨𝐟 𝐭𝐡𝐞 𝐰𝐚𝐲 𝐢𝐧 𝐭𝐡𝐢𝐬 𝐩𝐥𝐚𝐜𝐞, 𝐭𝐡𝐞 𝐨𝐭𝐡𝐞𝐫 𝐩𝐥𝐚𝐜𝐞 𝐚𝐧𝐝 𝐨𝐮𝐭 𝐢𝐧 𝐭𝐡𝐞 𝐜𝐨𝐮𝐧𝐭𝐫𝐲.\nNext was  𝐁𝐢𝐥𝐥 𝐄𝐬𝐭𝐞𝐫𝐬𝐨𝐧, 𝐭𝐡𝐞 𝐂𝐡𝐚𝐢𝐫 𝐨𝐟 𝐄𝐒𝐍𝐙. All we can say here is that in a long statement, he is thoroughly in favour of the Bill.  He mentioned fracking in it and allowed an intervention from Steve Race to include '𝐬𝐭𝐚𝐧𝐝𝐬 𝐢𝐧 𝐬𝐡𝐚𝐫𝐩 𝐜𝐨𝐧𝐭𝐫𝐚𝐬𝐭 𝐰𝐢𝐭𝐡 𝐑𝐞𝐟𝐨𝐫𝐦, 𝐰𝐡𝐢𝐜𝐡, 𝐠𝐢𝐯𝐞𝐧 𝐡𝐚𝐥𝐟 𝐚 𝐜𝐡𝐚𝐧𝐜𝐞, 𝐰𝐨𝐮𝐥𝐝 𝐛𝐞 𝐟𝐫𝐚𝐜𝐤𝐢𝐧𝐠 𝐚𝐥𝐥 𝐨𝐯𝐞𝐫 𝐨𝐮𝐫 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐚𝐜𝐫𝐨𝐬𝐬 𝐭𝐡𝐞 𝐜𝐨𝐮𝐧𝐭𝐫𝐲?\nGraham Leadbitter asked:  𝐒𝐜𝐨𝐭𝐥𝐚𝐧𝐝 𝐩𝐫𝐨𝐝𝐮𝐜𝐞𝐬 𝐦𝐨𝐫𝐞 𝐞𝐧𝐞𝐫𝐠𝐲 𝐭𝐡𝐚𝐧 𝐢𝐭 𝐧𝐞𝐞𝐝𝐬—𝐢𝐭 𝐞𝐱𝐩𝐨𝐫𝐭𝐬 𝐞𝐧𝐞𝐫𝐠𝐲. 𝐖𝐡𝐲 𝐰𝐨𝐮𝐥𝐝 𝐢𝐭 𝐛𝐞 𝐫𝐞𝐚𝐬𝐨𝐧𝐚𝐛𝐥𝐞 𝐟𝐨𝐫 𝐦𝐞, 𝐚𝐬 𝐚𝐧 𝐌𝐏 𝐢𝐧 𝐒𝐜𝐨𝐭𝐥𝐚𝐧𝐝, 𝐭𝐨 𝐚𝐝𝐯𝐨𝐜𝐚𝐭𝐞 𝐟𝐨𝐫 𝐜𝐨𝐧𝐬𝐮𝐦𝐞𝐫𝐬 𝐢𝐧 𝐒𝐜𝐨𝐭𝐥𝐚𝐧𝐝 𝐭𝐨 𝐩𝐚𝐲 𝐚 𝐬𝐮𝐛𝐬𝐢𝐝𝐲 𝐭𝐨 𝐛𝐮𝐢𝐥𝐝 𝐚 𝐧𝐮𝐜𝐥𝐞𝐚𝐫 𝐩𝐨𝐰𝐞𝐫 𝐬𝐭𝐚𝐭𝐢𝐨𝐧 𝐬𝐨𝐦𝐞𝐰𝐡𝐞𝐫𝐞 𝐞𝐥𝐬𝐞 𝐭𝐨 𝐩𝐫𝐨𝐝𝐮𝐜𝐞 𝐞𝐧𝐞𝐫𝐠𝐲 𝐭𝐡𝐚𝐭 𝐰𝐞 𝐝𝐨 𝐧𝐨𝐭 𝐧𝐞𝐞𝐝?\nBill Esterson replied that he had just said that it wasn't helpful to characterise renewable/oil and gas/nuclear jobs because the supply chain served them all.\n𝐃𝐫 𝐒𝐜𝐨𝐭𝐭 𝐀𝐫𝐭𝐡𝐮𝐫, Lab. said:  𝐈 𝐝𝐨 𝐧𝐨𝐭 𝐰𝐚𝐧𝐭 𝐭𝐨 𝐠𝐞𝐭 𝐝𝐫𝐚𝐰𝐧 𝐢𝐧𝐭𝐨 𝐭𝐡𝐞 𝐝𝐞𝐛𝐚𝐭𝐞 𝐚𝐛𝐨𝐮𝐭 𝐧𝐮𝐜𝐥𝐞𝐚𝐫 𝐢𝐧 𝐒𝐜𝐨𝐭𝐥𝐚𝐧𝐝, 𝐛𝐮𝐭 𝐢𝐭 𝐢𝐬 𝐭𝐫𝐮𝐞 𝐭𝐡𝐚𝐭, 𝐨𝐧 𝐛𝐚𝐥𝐚𝐧𝐜𝐞, 𝐒𝐜𝐨𝐭𝐥𝐚𝐧𝐝 𝐢𝐬 𝐚𝐛𝐥𝐞 𝐭𝐨 𝐞𝐱𝐩𝐨𝐫𝐭 𝐢𝐭𝐬 𝐫𝐞𝐧𝐞𝐰𝐚𝐛𝐥𝐞𝐬. 𝐇𝐨𝐰𝐞𝐯𝐞𝐫, 𝐫𝐢𝐠𝐡𝐭 𝐧𝐨𝐰 𝐚𝐭 𝐦𝐲 𝐡𝐨𝐮𝐬𝐞 𝐢𝐧 𝐄𝐝𝐢𝐧𝐛𝐮𝐫𝐠𝐡—𝐰𝐡𝐢𝐜𝐡 𝐢𝐬 𝐢𝐧 𝐒𝐜𝐨𝐭𝐥𝐚𝐧𝐝—𝟑𝟔% 𝐨𝐟 𝐭𝐡𝐞 𝐩𝐨𝐰𝐞𝐫 𝐛𝐞𝐢𝐧𝐠 𝐮𝐬𝐞𝐝 𝐜𝐨𝐦𝐞𝐬 𝐟𝐫𝐨𝐦 𝐧𝐮𝐜𝐥𝐞𝐚𝐫. 𝐖𝐞 𝐫𝐞𝐥𝐲 𝐨𝐧 𝐢𝐭 𝐫𝐢𝐠𝐡𝐭 𝐧𝐨𝐰 𝐚𝐧𝐝 𝐰𝐞 𝐧𝐞𝐞𝐝 𝐚 𝐟𝐮𝐭𝐮𝐫𝐞 𝐞𝐧𝐞𝐫𝐠𝐲 𝐬𝐭𝐫𝐚𝐭𝐞𝐠𝐲 𝐟𝐨𝐫 𝐒𝐜𝐨𝐭𝐥𝐚𝐧𝐝.\nPart of Bill Esterson's response:\n𝐓𝐡𝐞 𝐂𝐡𝐚𝐧𝐜𝐞𝐥𝐥𝐨𝐫 𝐚𝐧𝐧𝐨𝐮𝐧𝐜𝐞𝐝 𝐢𝐧 𝐭𝐡𝐞 𝐁𝐮𝐝𝐠𝐞𝐭 𝐚 𝐫𝐞𝐯𝐢𝐞𝐰 𝐨𝐟 𝐭𝐡𝐞 𝐞𝐧𝐞𝐫𝐠𝐲 𝐬𝐞𝐜𝐭𝐨𝐫’𝐬 𝐫𝐞𝐠𝐮𝐥𝐚𝐭𝐨𝐫𝐲 𝐥𝐚𝐧𝐝𝐬𝐜𝐚𝐩𝐞, 𝐚𝐧𝐝 𝐦𝐲 𝐂𝐨𝐦𝐦𝐢𝐭𝐭𝐞𝐞 𝐥𝐚𝐮𝐧𝐜𝐡𝐞𝐝 𝐚𝐧 𝐢𝐧𝐪𝐮𝐢𝐫𝐲 𝐢𝐧𝐭𝐨 𝐢𝐭 𝐰𝐢𝐭𝐡 𝐚 𝐬𝐞𝐬𝐬𝐢𝐨𝐧 𝐲𝐞𝐬𝐭𝐞𝐫𝐝𝐚𝐲. 𝐓𝐡𝐞 𝐁𝐢𝐥𝐥 𝐫𝐞𝐬𝐡𝐚𝐩𝐞𝐬 𝐭𝐡𝐞 𝐫𝐨𝐥𝐞𝐬 𝐨𝐟 𝐎𝐟𝐠𝐞𝐦, 𝐭𝐡𝐞 𝐖𝐚𝐫𝐦 𝐇𝐨𝐦𝐞𝐬 𝐀𝐠𝐞𝐧𝐜𝐲, 𝐭𝐡𝐞 𝐍𝐨𝐫𝐭𝐡 𝐒𝐞𝐚 𝐓𝐫𝐚𝐧𝐬𝐢𝐭𝐢𝐨𝐧 𝐀𝐮𝐭𝐡𝐨𝐫𝐢𝐭𝐲 𝐚𝐧𝐝 𝐨𝐭𝐡𝐞𝐫𝐬, 𝐚𝐧𝐝 𝐟𝐫𝐨𝐦 𝐨𝐮𝐫 𝐬𝐞𝐬𝐬𝐢𝐨𝐧 𝐲𝐞𝐬𝐭𝐞𝐫𝐝𝐚𝐲 𝐨𝐧 𝐭𝐡𝐞 𝐫𝐞𝐟𝐨𝐫𝐦 𝐨𝐟 𝐭𝐡𝐞 𝐢𝐧𝐬𝐭𝐢𝐭𝐮𝐭𝐢𝐨𝐧𝐬, 𝐢𝐭 𝐰𝐚𝐬 𝐜𝐥𝐞𝐚𝐫 𝐭𝐡𝐚𝐭 𝐭𝐫𝐮𝐬𝐭 𝐢𝐧 𝐭𝐡𝐞 𝐬𝐲𝐬𝐭𝐞𝐦 𝐡𝐚𝐬 𝐭𝐨 𝐛𝐞 𝐫𝐞𝐛𝐮𝐢𝐥𝐭 𝐚𝐧𝐝 𝐭𝐡𝐚𝐭 𝐢𝐭 𝐢𝐬 𝐟𝐚𝐫 𝐟𝐫𝐨𝐦 𝐜𝐥𝐞𝐚𝐫 𝐭𝐨 𝐦𝐚𝐧𝐲 𝐩𝐞𝐨𝐩𝐥𝐞 𝐰𝐡𝐞𝐫𝐞 𝐭𝐡𝐞 𝐫𝐨𝐥𝐞𝐬 𝐚𝐧𝐝 𝐫𝐞𝐬𝐩𝐨𝐧𝐬𝐢𝐛𝐢𝐥𝐢𝐭𝐢𝐞𝐬 𝐨𝐟 𝐎𝐟𝐠𝐞𝐦, 𝐍𝐄𝐒𝐎 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐃𝐞𝐩𝐚𝐫𝐭𝐦𝐞𝐧𝐭 𝐬𝐭𝐚𝐫𝐭 𝐚𝐧𝐝 𝐟𝐢𝐧𝐢𝐬𝐡. 𝐒𝐮𝐜𝐡 𝐚 𝐜𝐥𝐚𝐫𝐢𝐟𝐢𝐜𝐚𝐭𝐢𝐨𝐧 𝐨𝐟 𝐫𝐞𝐬𝐩𝐨𝐧𝐬𝐢𝐛𝐢𝐥𝐢𝐭𝐢𝐞𝐬 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐭𝐡𝐞 𝐟𝐢𝐫𝐬𝐭 𝐬𝐭𝐞𝐩 𝐨𝐟 𝐦𝐚𝐧𝐲 𝐢𝐧 𝐞𝐧𝐬𝐮𝐫𝐢𝐧𝐠 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞 𝐬𝐲𝐬𝐭𝐞𝐦 𝐨𝐩𝐞𝐫𝐚𝐭𝐞𝐬 𝐞𝐟𝐟𝐞𝐜𝐭𝐢𝐯𝐞𝐥𝐲.\n𝐆𝐫𝐞𝐚𝐭 𝐁𝐫𝐢𝐭𝐢𝐬𝐡 𝐆𝐫𝐢𝐝, 𝐚 𝐩𝐮𝐛𝐥𝐢𝐜𝐥𝐲 𝐨𝐰𝐧𝐞𝐝 𝐠𝐫𝐢𝐝 𝐛𝐨𝐝𝐲, 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐬𝐞𝐭 𝐮𝐩\n𝐏𝐢𝐩𝐩𝐚 𝐇𝐞𝐲𝐥𝐢𝐧𝐠𝐬, for the Lib Dems, said that there was much in the Bill to like, but they did have some concerns, mainly electrification - the demand side - not mentioned in the Bill.  She said they would work to strengthen the Bill in both Houses. These are the areas where they want to see changes - 𝐞𝐥𝐞𝐜𝐭𝐫𝐢𝐟𝐲𝐢𝐧𝐠 𝐭𝐡𝐞 𝐞𝐜𝐨𝐧𝐨𝐦𝐲; 𝐟𝐢𝐱𝐢𝐧𝐠 𝐭𝐡𝐞 𝐛𝐫𝐨𝐤𝐞𝐧 𝐞𝐧𝐞𝐫𝐠𝐲 𝐬𝐲𝐬𝐭𝐞𝐦, 𝐰𝐡𝐢𝐜𝐡 𝐢𝐬 𝐩𝐮𝐭𝐭𝐢𝐧𝐠 𝐮𝐩 𝐛𝐢𝐥𝐥𝐬; 𝐠𝐞𝐧𝐮𝐢𝐧𝐞𝐥𝐲 𝐞𝐦𝐩𝐨𝐰𝐞𝐫𝐢𝐧𝐠 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬; 𝐚𝐧𝐝 𝐛𝐞𝐢𝐧𝐠 𝐠𝐞𝐧𝐮𝐢𝐧𝐞𝐥𝐲 𝐜𝐥𝐢𝐦𝐚𝐭𝐞 𝐫𝐞𝐬𝐢𝐥𝐢𝐞𝐧𝐭 𝐚𝐠𝐚𝐢𝐧𝐬𝐭 𝐭𝐡𝐞 𝐚𝐭𝐭𝐚𝐜𝐤𝐬 𝐚𝐧𝐝 𝐞𝐱𝐭𝐫𝐞𝐦𝐞 𝐰𝐞𝐚𝐭𝐡𝐞𝐫 𝐭𝐡𝐚𝐭 𝐜𝐨𝐮𝐥𝐝 𝐭𝐡𝐫𝐞𝐚𝐭𝐞𝐧 𝐨𝐮𝐫 𝐞𝐧𝐞𝐫𝐠𝐲 𝐢𝐧𝐟𝐫𝐚𝐬𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐞. \n𝐉𝐨𝐞 𝐌𝐨𝐫𝐫𝐢𝐬, Lab. made a plea for people who are off the gas grid and paying huge sums for heating oil, using as examples, some people in his constituency.\n𝐆𝐫𝐞𝐠 𝐒𝐦𝐢𝐭𝐡, Cons, said that he, too, had families in his own constituency, but that this Bill was telling them to buy even more expensive heat pumps.  Joe Morris said that he would like the government to explore a permanent social tariff for off-gas grid users, because discounted electricity would not benefit those users as much.\nHe said he hoped cognisance would be taken, when raising the fine for landlords who did not comply with efficiency standards - from £5k to £30k, that, for example, stone properties would have a degree of difficulty - he mentioned farmers specifically.\nAnd that's right.  This element has not been thought through, conceivably by people living in an urban property, with absolutely no comprehension of life in a rural property and, as Mr Morris said, without any idea that one size does not fit all.\nAlicia Kearns spoke about community benefit and discrepancies.  She also spoke about mandatory comm ben not being retrospective.  What she said is also missing from the Bill is mandatory comm ben payments for co-located substations, standalone ones being required to pay out a statutory minimum of £530,000.\nShe spoke about reduction of arable land, and also about blood labour in China and Mongolia (which she has raised many times before).\nGreg Smith raised the subject of the Democratic Republic of the Congo and Chinese-owned mining company using forced labour in the mining of cobalt.\nAlicia Kearns said:\n𝐓𝐡𝐞𝐫𝐞 𝐢𝐬 𝐬𝐨𝐦𝐞𝐭𝐡𝐢𝐧𝐠 𝐝𝐞𝐞𝐩𝐥𝐲 𝐰𝐫𝐨𝐧𝐠 𝐰𝐡𝐞𝐧 𝐰𝐞 𝐩𝐚𝐭 𝐨𝐮𝐫𝐬𝐞𝐥𝐯𝐞𝐬 𝐨𝐧 𝐭𝐡𝐞 𝐛𝐚𝐜𝐤 𝐟𝐨𝐫 𝐩𝐮𝐭𝐭𝐢𝐧𝐠 𝐬𝐨𝐥𝐚𝐫 𝐩𝐚𝐧𝐞𝐥𝐬 𝐨𝐧 𝐨𝐮𝐫 𝐡𝐨𝐮𝐬𝐞𝐬, 𝐩𝐫𝐞𝐭𝐞𝐧𝐝𝐢𝐧𝐠 𝐭𝐡𝐚𝐭 𝐢𝐭 𝐢𝐬 𝐠𝐫𝐞𝐞𝐧 𝐚𝐧𝐝 𝐧𝐨𝐭 𝐭𝐚𝐥𝐤𝐢𝐧𝐠 𝐚𝐛𝐨𝐮𝐭 𝐭𝐡𝐞 𝐫𝐞𝐚𝐥𝐢𝐭𝐲 𝐨𝐟 𝐭𝐡𝐞 𝐥𝐢𝐯𝐞𝐬 𝐭𝐡𝐚𝐭 𝐚𝐫𝐞 𝐛𝐞𝐢𝐧𝐠 𝐥𝐨𝐬𝐭—𝐧𝐨𝐭 𝐣𝐮𝐬𝐭 𝐡𝐚𝐫𝐦𝐞𝐝, 𝐛𝐮𝐭 𝐥𝐨𝐬𝐭—𝐭𝐡𝐫𝐨𝐮𝐠𝐡 𝐭𝐡𝐞 𝐛𝐞𝐡𝐚𝐯𝐢𝐨𝐮𝐫 𝐨𝐟 𝐭𝐡𝐞 𝐂𝐡𝐢𝐧𝐞𝐬𝐞 𝐂𝐨𝐦𝐦𝐮𝐧𝐢𝐬𝐭 𝐩𝐚𝐫𝐭𝐲. 𝐖𝐞 𝐜𝐚𝐧 𝐚𝐜𝐭 𝐨𝐧 𝐭𝐡𝐢𝐬; 𝐨𝐮𝐫 𝐚𝐥𝐥𝐢𝐞𝐬 𝐡𝐚𝐯𝐞. 𝐖𝐞 𝐡𝐚𝐯𝐞 𝐬𝐞𝐞𝐧 𝐞𝐟𝐟𝐨𝐫𝐭𝐬 𝐛𝐲 𝐋𝐨𝐫𝐝 𝐀𝐥𝐭𝐨𝐧 𝐚𝐧𝐝 𝐨𝐭𝐡𝐞𝐫 𝐩𝐞𝐞𝐫𝐬 𝐭𝐨 𝐢𝐦𝐩𝐫𝐨𝐯𝐞 𝐭𝐡𝐞 𝐬𝐢𝐭𝐮𝐚𝐭𝐢𝐨𝐧. 𝐖𝐞 𝐜𝐚𝐧 𝐚𝐜𝐭 𝐨𝐧 𝐭𝐡𝐢𝐬 𝐚𝐬 𝐰𝐞𝐥𝐥.\nGiven the number of posts we've had over the years about the shocking conditions in many countries, we wholeheartedly agree with her. \nShe also raised this subject:\n𝐈 𝐚𝐥𝐬𝐨 𝐰𝐚𝐧𝐭 𝐭𝐨 𝐭𝐨𝐮𝐜𝐡 𝐨𝐧 𝐭𝐡𝐞 𝐬𝐞𝐜𝐮𝐫𝐢𝐭𝐲 𝐨𝐟 𝐨𝐮𝐫 𝐞𝐧𝐞𝐫𝐠𝐲 𝐠𝐫𝐢𝐝. 𝐓𝐡𝐞 𝐖𝐞𝐬𝐭𝐨𝐧 𝐌𝐚𝐫𝐬𝐡 𝐠𝐫𝐢𝐝 𝐮𝐩𝐠𝐫𝐚𝐝𝐞 𝐰𝐢𝐥𝐥 𝐬𝐞𝐞 𝐚 𝐜𝐨𝐧𝐜𝐞𝐧𝐭𝐫𝐚𝐭𝐢𝐨𝐧 𝐨𝐟 𝐩𝐲𝐥𝐨𝐧𝐬 𝐚𝐧𝐝 𝐨𝐭𝐡𝐞𝐫 𝐜𝐫𝐢𝐭𝐢𝐜𝐚𝐥 𝐢𝐧𝐟𝐫𝐚𝐬𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐞 𝐛𝐮𝐢𝐥𝐭 𝐟𝐫𝐨𝐦 𝐋𝐢𝐧𝐜𝐨𝐥𝐧𝐬𝐡𝐢𝐫𝐞 𝐚𝐜𝐫𝐨𝐬𝐬 𝐭𝐨 𝐋𝐞𝐢𝐜𝐞𝐬𝐭𝐞𝐫𝐬𝐡𝐢𝐫𝐞, 𝐛𝐮𝐭 𝐰𝐞 𝐡𝐚𝐯𝐞 𝐥𝐞𝐚𝐫𝐧𝐭 𝐚𝐧𝐝 𝐬𝐞𝐞𝐧 𝐚𝐭 𝐟𝐢𝐫𝐬𝐭 𝐡𝐚𝐧𝐝 𝐡𝐨𝐰 𝐯𝐮𝐥𝐧𝐞𝐫𝐚𝐛𝐥𝐞 𝐩𝐲𝐥𝐨𝐧𝐬 𝐚𝐫𝐞 𝐭𝐡𝐫𝐨𝐮𝐠𝐡 𝐑𝐮𝐬𝐬𝐢𝐚’𝐬 𝐫𝐞𝐧𝐞𝐰𝐞𝐝 𝐢𝐥𝐥𝐞𝐠𝐚𝐥 𝐢𝐧𝐯𝐚𝐬𝐢𝐨𝐧 𝐚𝐧𝐝 𝐜𝐨𝐧𝐭𝐢𝐧𝐮𝐞𝐝 𝐓𝐨𝐠𝐠𝐥𝐞 𝐬𝐡𝐨𝐰𝐢𝐧𝐠 𝐥𝐨𝐜𝐚𝐭𝐢𝐨𝐧 𝐨𝐟𝐂𝐨𝐥𝐮𝐦𝐧 𝟏𝟏𝟕𝟒𝐛𝐨𝐦𝐛𝐚𝐫𝐝𝐦𝐞𝐧𝐭 𝐨𝐟 𝐔𝐤𝐫𝐚𝐢𝐧𝐞. 𝐃𝐫𝐨𝐧𝐞𝐬 𝐜𝐚𝐧 𝐭𝐚𝐤𝐞 𝐝𝐨𝐰𝐧 𝐚 𝐠𝐫𝐢𝐝 𝐬𝐨 𝐞𝐚𝐬𝐢𝐥𝐲. 𝐈𝐭 𝐝𝐨𝐞𝐬 𝐧𝐨𝐭 𝐞𝐯𝐞𝐧 𝐧𝐞𝐞𝐝 𝐭𝐨 𝐛𝐞 𝐚 𝐡𝐨𝐬𝐭𝐢𝐥𝐞 𝐬𝐭𝐚𝐭𝐞; 𝐢𝐭 𝐜𝐚𝐧 𝐛𝐞 𝐚 𝐡𝐨𝐬𝐭𝐢𝐥𝐞 𝐠𝐫𝐨𝐮𝐩 𝐨𝐩𝐞𝐫𝐚𝐭𝐢𝐧𝐠 𝐨𝐧 𝐨𝐮𝐫 𝐥𝐚𝐧𝐝, 𝐚𝐬 𝐰𝐞 𝐡𝐚𝐯𝐞 𝐬𝐞𝐞𝐧, 𝐛𝐚𝐜𝐤𝐞𝐝 𝐛𝐲 𝐡𝐨𝐬𝐭𝐢𝐥𝐞 𝐬𝐭𝐚𝐭𝐞𝐬 𝐛𝐮𝐭 𝐚𝐥𝐬𝐨 𝐨𝐭𝐡𝐞𝐫𝐬.\nPippa Heylings came in to talk about how Ukraine is rebuilding its grid, and Alicia Kearns said:\n𝐖𝐞 𝐡𝐚𝐯𝐞 𝐭𝐨 𝐥𝐞𝐚𝐫𝐧 𝐡𝐨𝐰 𝐞𝐚𝐬𝐢𝐥𝐲 𝐚 𝐝𝐫𝐨𝐧𝐞 𝐜𝐨𝐮𝐥𝐝 𝐭𝐚𝐤𝐞 𝐝𝐨𝐰𝐧 𝐩𝐚𝐫𝐭 𝐨𝐟 𝐨𝐮𝐫 𝐩𝐨𝐰𝐞𝐫 𝐠𝐫𝐢𝐝 𝐚𝐧𝐝 𝐭𝐚𝐫𝐠𝐞𝐭 𝐨𝐮𝐫 𝐬𝐮𝐛𝐬𝐭𝐚𝐭𝐢𝐨𝐧𝐬, 𝐰𝐡𝐢𝐜𝐡 𝐚𝐫𝐞 𝐜𝐨𝐦𝐩𝐥𝐞𝐭𝐞𝐥𝐲 𝐮𝐧𝐝𝐞𝐟𝐞𝐧𝐝𝐞𝐝. 𝐓𝐡𝐞 𝐥𝐞𝐬𝐬𝐨𝐧 𝐟𝐫𝐨𝐦 𝐭𝐡𝐚𝐭 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐟𝐮𝐭𝐮𝐫𝐞 𝐨𝐟 𝐨𝐮𝐫 𝐠𝐫𝐢𝐝 𝐢𝐬 𝐭𝐡𝐚𝐭 𝐰𝐞 𝐡𝐚𝐯𝐞 𝐭𝐨 𝐥𝐨𝐨𝐤 𝐚𝐭 𝐠𝐨𝐢𝐧𝐠 𝐮𝐧𝐝𝐞𝐫𝐠𝐫𝐨𝐮𝐧𝐝, 𝐛𝐮𝐭 𝐭𝐡𝐞𝐫𝐞 𝐢𝐬 𝐧𝐨 𝐜𝐨𝐧𝐯𝐞𝐫𝐬𝐚𝐭𝐢𝐨𝐧 𝐟𝐫𝐨𝐦 𝐭𝐡𝐞 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐚𝐛𝐨𝐮𝐭 𝐭𝐡𝐞 𝐧𝐞𝐞𝐝 𝐭𝐨 𝐝𝐨 𝐭𝐡𝐚𝐭. 𝐖𝐞 𝐚𝐫𝐞 𝐣𝐮𝐬𝐭 𝐭𝐚𝐥𝐤𝐢𝐧𝐠 𝐚𝐛𝐨𝐮𝐭 𝐮𝐩𝐠𝐫𝐚𝐝𝐢𝐧𝐠 𝐨𝐮𝐫 𝐞𝐱𝐢𝐬𝐭𝐢𝐧𝐠 𝐠𝐫𝐢𝐝, 𝐫𝐚𝐭𝐡𝐞𝐫 𝐭𝐡𝐚𝐧 𝐛𝐞𝐢𝐧𝐠 𝐟𝐨𝐫𝐰𝐚𝐫𝐝-𝐭𝐡𝐢𝐧𝐤𝐢𝐧𝐠 𝐚𝐧𝐝 𝐩𝐫𝐨𝐭𝐞𝐜𝐭𝐢𝐧𝐠 𝐨𝐮𝐫𝐬𝐞𝐥𝐯𝐞𝐬.\n𝐀𝐧𝐧 𝐃𝐚𝐯𝐢𝐞𝐬, Plaid Cymru, said:  \n𝐖𝐞 𝐚𝐥𝐥 𝐤𝐧𝐨𝐰 𝐭𝐡𝐚𝐭 𝐜𝐨𝐮𝐧𝐭𝐫𝐢𝐞𝐬 𝐚𝐜𝐫𝐨𝐬𝐬 𝐄𝐮𝐫𝐨𝐩𝐞, 𝐞𝐬𝐩𝐞𝐜𝐢𝐚𝐥𝐥𝐲 𝐢𝐧 𝐰𝐞𝐬𝐭𝐞𝐫𝐧 𝐄𝐮𝐫𝐨𝐩𝐞, 𝐚𝐫𝐞 𝐮𝐧𝐝𝐞𝐫𝐠𝐫𝐨𝐮𝐧𝐝𝐢𝐧𝐠 𝐭𝐡𝐞𝐢𝐫 𝐧𝐞𝐰 𝟐𝟕𝟓 𝐤𝐕 𝐚𝐧𝐝 𝟒𝟎𝟎 𝐤𝐕 𝐜𝐚𝐛𝐥𝐞𝐬. 𝐀𝐥𝐭𝐡𝐨𝐮𝐠𝐡 𝐭𝐡𝐞 𝐜𝐨𝐬𝐭 𝐢𝐬 𝐚𝐥𝐰𝐚𝐲𝐬 𝐜𝐢𝐭𝐞𝐝 𝐚𝐬 𝐛𝐞𝐢𝐧𝐠 𝐟𝐨𝐮𝐫 𝐭𝐨 𝐬𝐞𝐯𝐞𝐧 𝐭𝐢𝐦𝐞𝐬 𝐦𝐨𝐫𝐞 𝐞𝐱𝐩𝐞𝐧𝐬𝐢𝐯𝐞, 𝐚 𝐫𝐞𝐜𝐞𝐧𝐭 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐢𝐧 𝐭𝐡𝐞 𝐍𝐞𝐭𝐡𝐞𝐫𝐥𝐚𝐧𝐝𝐬 𝐰𝐚𝐬 𝐣𝐮𝐬𝐭 𝟏.𝟕 𝐭𝐢𝐦𝐞𝐬 𝐦𝐨𝐫𝐞 𝐞𝐱𝐩𝐞𝐧𝐬𝐢𝐯𝐞. 𝐁𝐞𝐚𝐫𝐢𝐧𝐠 𝐢𝐧 𝐦𝐢𝐧𝐝 𝐜𝐥𝐢𝐦𝐚𝐭𝐞 𝐜𝐡𝐚𝐧𝐠𝐞 𝐚𝐧𝐝 𝐨𝐮𝐫 𝐬𝐞𝐜𝐮𝐫𝐢𝐭𝐲, 𝐢𝐬 𝐢𝐭 𝐧𝐨𝐭 𝐛𝐞𝐭𝐭𝐞𝐫 𝐭𝐡𝐚𝐭 𝐰𝐞 𝐥𝐨𝐨𝐤 𝐭𝐨 𝐭𝐡𝐞 𝐟𝐮𝐭𝐮𝐫𝐞 𝐚𝐧𝐝 𝐮𝐧𝐝𝐞𝐫𝐠𝐫𝐨𝐮𝐧𝐝 𝐭𝐡𝐞𝐬𝐞 𝐜𝐚𝐛𝐥𝐞𝐬?\n𝐓𝐨𝐫𝐜𝐮𝐢𝐥 𝐂𝐫𝐢𝐜𝐡𝐭𝐨𝐧, who has spoken many times about community  ownership, said:\n𝐓𝐡𝐞 𝐢𝐦𝐩𝐥𝐢𝐜𝐚𝐭𝐢𝐨𝐧𝐬 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐩𝐨𝐭𝐞𝐧𝐭𝐢𝐚𝐥 𝐨𝐟 𝐭𝐡𝐢𝐬 𝐚𝐫𝐞 𝐫𝐚𝐝𝐢𝐜𝐚𝐥 𝐚𝐧𝐝 𝐜𝐨𝐦𝐩𝐥𝐞𝐭𝐞𝐥𝐲 𝐬𝐞𝐧𝐬𝐢𝐛𝐥𝐞, 𝐭𝐨𝐨. 𝐈𝐭 𝐦𝐚𝐤𝐞𝐬 𝐬𝐞𝐧𝐬𝐞 𝐭𝐡𝐚𝐭 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐬𝐡𝐨𝐮𝐥𝐝 𝐡𝐚𝐯𝐞 𝐭𝐡𝐞 𝐫𝐢𝐠𝐡𝐭 𝐭𝐨 𝐭𝐚𝐤𝐞 𝐚 𝐬𝐭𝐚𝐤𝐞 𝐢𝐧 𝐬𝐨𝐥𝐚𝐫 𝐨𝐫 𝐰𝐢𝐧𝐝 𝐟𝐚𝐫𝐦𝐬 𝐨𝐫, 𝐢𝐧 𝐭𝐡𝐞 𝐟𝐮𝐭𝐮𝐫𝐞, 𝐨𝐟𝐟𝐬𝐡𝐨𝐫𝐞 𝐠𝐞𝐧𝐞𝐫𝐚𝐭𝐢𝐨𝐧 𝐨𝐧 𝐭𝐡𝐞𝐢𝐫 𝐝𝐨𝐨𝐫𝐬𝐭𝐞𝐩𝐬. 𝐈𝐟 𝐬𝐨𝐦𝐞𝐨𝐧𝐞 𝐥𝐨𝐨𝐤𝐬 𝐨𝐮𝐭 𝐭𝐡𝐞 𝐰𝐢𝐧𝐝𝐨𝐰 𝐚𝐧𝐝 𝐬𝐞𝐞𝐬 𝟏𝟎 𝐭𝐮𝐫𝐛𝐢𝐧𝐞𝐬, 𝐛𝐮𝐭 𝐭𝐡𝐞𝐲 𝐤𝐧𝐨𝐰 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞𝐲 𝐚𝐧𝐝 𝐭𝐡𝐞𝐢𝐫 𝐧𝐞𝐢𝐠𝐡𝐛𝐨𝐮𝐫𝐬 𝐨𝐰𝐧 𝐭𝐰𝐨 𝐨𝐟 𝐭𝐡𝐞𝐦, 𝐟𝐮𝐧𝐝𝐢𝐧𝐠 𝐭𝐡𝐞𝐢𝐫 𝐜𝐡𝐢𝐥𝐝𝐫𝐞𝐧’𝐬 𝐬𝐭𝐮𝐝𝐢𝐞𝐬, 𝐛𝐮𝐢𝐥𝐝𝐢𝐧𝐠 𝐡𝐨𝐦𝐞𝐬 𝐟𝐨𝐫 𝐭𝐡𝐞𝐢𝐫 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐚𝐧𝐝 𝐠𝐢𝐯𝐢𝐧𝐠 𝐭𝐡𝐞𝐢𝐫 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐚𝐜𝐜𝐞𝐬𝐬 𝐭𝐨 𝐜𝐮𝐭𝐭𝐢𝐧𝐠-𝐞𝐝𝐠𝐞 𝐡𝐞𝐚𝐥𝐭𝐡𝐜𝐚𝐫𝐞, 𝐭𝐡𝐞𝐲 𝐚𝐫𝐞 𝐟𝐚𝐫 𝐦𝐨𝐫𝐞 𝐥𝐢𝐤𝐞𝐥𝐲 𝐭𝐨 𝐛𝐞 𝐬𝐮𝐩𝐩𝐨𝐫𝐭𝐢𝐯𝐞 𝐨𝐟 𝐫𝐞𝐧𝐞𝐰𝐚𝐛𝐥𝐞𝐬. 𝐈 𝐚𝐥𝐰𝐚𝐲𝐬 𝐬𝐚𝐲 𝐭𝐡𝐚𝐭 𝐩𝐞𝐨𝐩𝐥𝐞 𝐰𝐢𝐥𝐥 𝐚𝐜𝐜𝐞𝐩𝐭 𝐭𝐡𝐞 𝐩𝐨𝐰𝐞𝐫 𝐥𝐢𝐧𝐞𝐬 𝐢𝐟 𝐭𝐡𝐞𝐲 𝐤𝐧𝐨𝐰 𝐭𝐡𝐞 𝐩𝐫𝐨𝐟𝐢𝐭𝐬 𝐚𝐫𝐞 𝐧𝐨𝐭 𝐟𝐥𝐲𝐢𝐧𝐠 𝐩𝐚𝐬𝐭 𝐭𝐡𝐞𝐦 𝐚𝐭 𝐭𝐡𝐞 𝐬𝐚𝐦𝐞 𝐭𝐢𝐦𝐞..\nMmm.  Some might!\n𝐈𝐚𝐧 𝐒𝐨𝐥𝐥𝐨𝐦, Lab, queried the UK's resilience in electricity and gas, particularly on gas and said that the Bill might come too late for the Rough gas field.\nThere were a lot more comments from members, raising this and that, or arguing over x or y, but nothing worth the re-telling.  This, however, did catch our eyes - from the Green, Carla Denyer, who was talking about taking  gas power plants out of the wholesale electricity market and moving them into a strategic reserve, to break the link permanently.\n𝐎𝐧 𝐝𝐞𝐜𝐨𝐦𝐦𝐢𝐬𝐬𝐢𝐨𝐧𝐢𝐧𝐠, 𝐨𝐢𝐥 𝐚𝐧𝐝 𝐠𝐚𝐬 𝐜𝐨𝐦𝐩𝐚𝐧𝐢𝐞𝐬 𝐦𝐮𝐬𝐭 𝐧𝐨𝐭 𝐛𝐞 𝐚𝐥𝐥𝐨𝐰𝐞𝐝 𝐭𝐨 𝐠𝐞𝐭 𝐚𝐰𝐚𝐲 𝐰𝐢𝐭𝐡 𝐥𝐞𝐚𝐯𝐢𝐧𝐠 𝐨𝐥𝐝 𝐫𝐢𝐠𝐬 𝐭𝐨 𝐫𝐨𝐭 𝐢𝐧 𝐭𝐡𝐞 𝐨𝐜𝐞𝐚𝐧, 𝐞𝐯𝐞𝐧𝐭𝐮𝐚𝐥𝐥𝐲 𝐟𝐨𝐫𝐜𝐢𝐧𝐠 𝐔𝐊 𝐭𝐚𝐱𝐩𝐚𝐲𝐞𝐫𝐬 𝐭𝐨 𝐩𝐚𝐲 𝐭𝐨 𝐜𝐥𝐞𝐚𝐧 𝐮𝐩 𝐭𝐡𝐞 𝐦𝐞𝐬𝐬. 𝐓𝐡𝐞 𝐟𝐢𝐧𝐚𝐧𝐜𝐢𝐚𝐥 𝐩𝐞𝐧𝐚𝐥𝐭𝐢𝐞𝐬 𝐟𝐨𝐫 𝐜𝐥𝐞𝐚𝐧-𝐮𝐩 𝐧𝐞𝐞𝐝 𝐭𝐨 𝐛𝐞 𝐢𝐧𝐜𝐫𝐞𝐚𝐬𝐞𝐝, 𝐚𝐧𝐝 𝐚𝐥𝐥 𝐭𝐚𝐱 𝐛𝐫𝐞𝐚𝐤𝐬 𝐭𝐨 𝐟𝐨𝐬𝐬𝐢𝐥 𝐟𝐮𝐞𝐥 𝐜𝐨𝐦𝐩𝐚𝐧𝐢𝐞𝐬 𝐦𝐮𝐬𝐭 𝐞𝐧𝐝. 𝐓𝐡𝐞𝐫𝐞 𝐢𝐬 𝐚 𝐡𝐮𝐠𝐞 𝐨𝐩𝐩𝐨𝐫𝐭𝐮𝐧𝐢𝐭𝐲 𝐭𝐨 𝐜𝐫𝐞𝐚𝐭𝐞 𝐭𝐞𝐧𝐬 𝐨𝐟 𝐭𝐡𝐨𝐮𝐬𝐚𝐧𝐝𝐬 𝐨𝐟 𝐝𝐞𝐜𝐨𝐦𝐦𝐢𝐬𝐬𝐢𝐨𝐧𝐢𝐧𝐠 𝐣𝐨𝐛𝐬 𝐚𝐧𝐝 𝐭𝐫𝐚𝐢𝐧𝐢𝐧𝐠 𝐨𝐩𝐩𝐨𝐫𝐭𝐮𝐧𝐢𝐭𝐢𝐞𝐬—𝐦𝐚𝐧𝐲 𝐭𝐡𝐨𝐮𝐬𝐚𝐧𝐝𝐬 𝐦𝐨𝐫𝐞 𝐣𝐨𝐛𝐬 𝐭𝐡𝐚𝐧 𝐑𝐨𝐬𝐞𝐛𝐚𝐧𝐤 𝐰𝐨𝐮𝐥𝐝 𝐩𝐫𝐨𝐯𝐢𝐝𝐞.\nWe've listened to Kathryn Porter, who has said:  'Once the basin enters net decommissioning — when the industry is spending more on closing down oil fields than it is generating from new production — instead of receiving billions of pounds in tax receipts, the Treasury will pay out billions of pounds in rebates to close down the fields'.  \nCompanies have to decommission; they don't have the choice of leaving them to rot.\n𝐀𝐥𝐢𝐬𝐨𝐧 𝐇𝐮𝐦𝐞, Lab. said that the Bill contains a loophole regarding fracking, which would mean that fracking would undoubtedly be allowed in her constituency because it uses proppant squeeze - involving the injection of fluid and proppant, such as sand, into the rock formation to improve the flow of hydrocarbons.\nFollowing this, many members spoke, but in the main, they were regurgitating that which had gone before.\nEventually  𝐌𝐢𝐜𝐡𝐚𝐞𝐥 𝐒𝐡𝐚𝐧𝐤𝐬 came in.  He couldn't resist making comment about the similarities of what Andrew Bowie and Richard Tice had said, and he referred to the 'coalitions of the future'.\nHe said, in response to Pippa Heylings saying there was no mention of electrification, the government is committed to it.   He agreed with Douglas Lumsden that EV charging is not fair, many people not having access to a private charger.\nHe returned to the subject of gas driving up bills and said there were too many members who did not accept that.\nMost of the rest was stuff reinforcing the party line.\n𝐀𝐭 𝐭𝐡𝐞 𝐝𝐢𝐯𝐢𝐬𝐢𝐨𝐧, 𝐀𝐧𝐝𝐫𝐞𝐰 𝐁𝐨𝐰𝐢𝐞'𝐬 𝐚𝐦𝐞𝐧𝐝𝐦𝐞𝐧𝐭 𝐰𝐚𝐬 𝐝𝐞𝐟𝐞𝐚𝐭𝐞𝐝 𝐛𝐲 𝟐𝟓𝟔 - 𝟖𝟏.  𝐀𝐧𝐝 𝐭𝐡𝐞 𝐚𝐠𝐫𝐞𝐞𝐦𝐞𝐧𝐭 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞 𝐁𝐢𝐥𝐥 𝐡𝐚𝐝 𝐛𝐞𝐞𝐧 𝐫𝐞𝐚𝐝 𝐚 𝐬𝐞𝐜𝐨𝐧𝐝 𝐭𝐢𝐦𝐞 𝐰𝐚𝐬 𝐜𝐚𝐫𝐫𝐢𝐞𝐝 𝟐𝟓𝟎 -𝟖𝟒.",
+      "contentFingerprint": "be6a53da43a6dd187a64053b5f59e95a540d211d1433d045db7747fd3581f727",
+      "photos": [
+        "media/facebook/1596644772492817/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "categories": [
+        "Solar",
+        "Substation"
+      ]
+    },
+    {
+      "id": "1161857406244040",
+      "date": "2026-12-04",
+      "title": "Communities B4 Power Companies",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Communities B4 Power Companies",
+        "label": "Facebook · Communities B4 Power Companies",
+        "url": "https://www.facebook.com/groups/221782186918238/posts/1161857406244040/"
+      },
+      "thin": false,
+      "bodyText": "List of developments at end.\nWill still need Scottish government approval.\nTHENATIONAL.SCOT Seven Scottish 'super battery projects' approved in major energy scheme – full list",
+      "contentFingerprint": "071db5fe4cf08f1efb5d8b683fc71f3defdddbcb12bd57be190fdea842bb6313",
+      "photos": [
+        "media/facebook/1161857406244040/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "THENATIONAL.SCOT Seven Scottish 'super battery projects' approved in major energy scheme – full list",
+          "url": "https://www.thenational.scot/news/26788214.scotland-get-seven-super-batteries---see-full-list/"
+        }
+      ]
+    },
+    {
+      "id": "1161898122906635",
+      "date": "2026-12-04",
+      "title": "Communities B4 Power Companies",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Communities B4 Power Companies",
+        "label": "Facebook · Communities B4 Power Companies",
+        "url": "https://www.facebook.com/groups/221782186918238/posts/1161898122906635/"
+      },
+      "thin": false,
+      "bodyText": "UK Eyes Wind Power Trading Curbs to Tame Soaring Grid Costs. \nBritain’s energy regulator is considering new rules to prevent Scottish wind farms from selling power into the wholesale market when the grid is expected to be too congested to carry the electricity, in a bid to cut billions of pounds in balancing costs.\nThe proposal would allow the National Energy System Operator to curtail wind generation before the electricity is traded, rather than paying later to reverse exports, Akshay Kaul, Ofgem’s director general for infrastructure said in an interview. Discussions between the regulator and NESO are ongoing, he said.\nNESO is facing mounting scrutiny over its management of the grid. Fintan Slye stepped down as NESO’s chief executive officer on Thursday, as its board concluded the organization needed “fresh leadership,” according to Energy Minister Michael Shanks. His departure came as the government disclosed that the grid may have operated without sufficient safety margins during a heat wave in June.\nThe potential change to the rules follows a series of electricity supply warnings last week, when NESO paid Scottish wind farms to reduce output while also paying gas plants further south to generate more power. The grid operator spent a record £75 million ($97.3 million) balancing the grid on Nov. 26 alone. The cost of managing transmission bottlenecks is forecast to reach £3.9 billion in 2027.\nStrong winds in Scotland helped push British wholesale electricity prices to artificially low levels, encouraging traders to export power to Europe, where prices were higher.\nBut grid bottlenecks meant some of that wind generation had to be curtailed. Once the wind farms had switched off, the supply picture became clear, showing the UK needed to buy back those imports.\nReducing output before the excess power is contracted to other countries could prevent costly exports that NESO subsequently has to reverse, Kaul said.\nOfgem is considering potential changes to industry codes or licenses to allow earlier curtailment. It would be used when NESO can predict that planned grid maintenance can tighten supply, Kaul said. Part of the network was down for work last week, contributing to the bottleneck situation, he said. \nWind farms would still be compensated for reducing output, but the change could cut the additional costs of intervening in interconnector trading.\n“What you won’t have is the distortions on the interconnectors, and then having to buy back the power. You will save on those costs if you can make this happen,” Kaul said.\nHere too: https://www.energyconnects.com/.../uk-eyes-wind-power.../\nBLOOMBERG.COM UK Eyes Wind Power Trading Curbs to Tame Soaring Grid Costs",
+      "contentFingerprint": "2c2e4930ddc1d1383e5f9c0f19fda8be1be83b771bc87efc2dbac1db74ddfa74",
+      "photos": [
+        "media/facebook/1161898122906635/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "https://www.energyconnects.com/.../uk-eyes-wind-power.../",
+          "url": "https://www.energyconnects.com/news/gas-lng/2026/december/uk-eyes-wind-power-trading-curbs-to-tame-soaring-grid-costs/"
+        },
+        {
+          "text": "BLOOMBERG.COM UK Eyes Wind Power Trading Curbs to Tame Soaring Grid Costs",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/uk-eyes-wind-power-trading-curbs-to-tame-soaring-grid-costs?utm_id=97757_v0_s00_e0_tv2"
+        }
+      ],
+      "categories": [
+        "Onshore Wind"
+      ]
+    },
+    {
+      "id": "1454451923513715",
+      "date": "2026-12-04",
+      "title": "Scottish Electricity Generating Stations",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Scottish Electricity Generating Stations",
+        "label": "Facebook · Scottish Electricity Generating Stations",
+        "url": "https://www.facebook.com/groups/443369301288654/posts/1454451923513715/"
+      },
+      "thin": false,
+      "bodyText": "The story of the Tunnel Tigers—emigrant workers, especially from west County Donegal, who became famous for driving tunnels through solid rock on Scotland’s post-war hydro-electric schemes and on major civil engineering projects worldwide.\nScottish Hydro Schemes: Following the 1943 hydro-electric legislation, thousands of workers helped build dams and mountain tunnels across the Scottish Highlands. Many came from Donegal communities like Dungloe, the Rosses, Gweedore, and Falcarragh, trading low-paid seasonal farm work for higher wages underground.\nThe 1955 World Record: On 27 October 1955, on the St Fillans section of the Breadalbane scheme in Perthshire, a crew (typically cited as 45 men working in shifts, with a strong Irish/Donegal contingent alongside other workers) set a rock-tunnelling record by advancing 557 feet (about 170 metres) in seven days.\nMany veterans of these projects went on to work on major underground builds, including the Clyde Tunnel, London Underground extensions, Crossrail, the Channel Tunnel, and New York subways.\nWorking with heavy drills, explosives, poor ventilation, and thick rock dust in cramped conditions caused fatal accidents as well as long-term illnesses and injuries like silicosis, hearing loss, and vibration white finger.\nThe Dungloe Memorial was in August 2019 in the grounds of St Crona’s Church in Dungloe, the monument honours the Tunnel Tigers and lists 77 men from the area who lost their lives working in tunnels overseas— in Donegal, Ireland.",
+      "contentFingerprint": "71ebf22dac5410130dc822f6a0136b587f6aa407f10b5fa76779667021f40424",
+      "photos": [
+        "media/facebook/1454451923513715/photo_1.png"
+      ],
+      "mediaCount": 1
+    },
+    {
+      "id": "3455394357965700",
+      "date": "2026-12-04",
+      "title": "Scotland Against Spin",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Scotland Against Spin",
+        "label": "Facebook · Scotland Against Spin",
+        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/3455394357965700/"
+      },
+      "thin": false,
+      "bodyText": "Wind turbines in the United States have killed an estimated 18 million bats since 1981, and in recent years the toll has risen to about 1.5 million bats a year, mostly migratory species such as hoary, silver-haired, and eastern red bats. Bats reproduce slowly, raising a single pup a year, so losses on this scale cannot be replaced quickly, and slowing turbines on low-wind nights when bats fly can cut the deaths. Clean energy that ignores the animals in its path still leaves a body count behind it. We raised our blades into the migration routes and called the silence below them progress.\n#EarthsLastHope #SaveTheBats #WindEnergy #ProtectWildlife #BatConservation",
+      "contentFingerprint": "5eb825095a5ee643b014a9bd14b114e2e5b9ca906241d76264b48fd47bb9423a",
+      "photos": [
+        "media/facebook/3455394357965700/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "categories": [
+        "Onshore Wind"
+      ]
+    },
+    {
+      "id": "1627562951984980",
+      "date": "2026-12-04",
+      "title": "Say No To Cato Data Centre",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Say No To Cato Data Centre",
+        "label": "Facebook · Say No To Cato Data Centre",
+        "url": "https://www.facebook.com/groups/1472242997516977/posts/1627562951984980/"
+      },
+      "thin": false,
+      "bodyText": "Reading this one gets the impression Stephen Flynn is pro hyperscale data centres.\nSTANDARD.CO.UK AI data centres offer ‘huge economic opportunity’ for Scotland, says Flynn",
+      "contentFingerprint": "c6b5eaa0198b7712c8a547e2abe74586569dbb64887a9b456f1a552c8fb437c7",
+      "photos": [
+        "media/facebook/1627562951984980/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "STANDARD.CO.UK AI data centres offer ‘huge economic opportunity’ for Scotland, says Flynn",
+          "url": "https://www.standard.co.uk/news/tech/scotland-scottish-government-transport-secretary-edinburgh-b1307694.html"
+        }
+      ],
+      "categories": [
+        "Data Centre"
+      ]
+    },
+    {
+      "id": "1454514236840817",
+      "date": "2026-12-04",
+      "title": "Scottish Electricity Generating Stations",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Scottish Electricity Generating Stations",
+        "label": "Facebook · Scottish Electricity Generating Stations",
+        "url": "https://www.facebook.com/groups/443369301288654/posts/1454514236840817/"
+      },
+      "thin": false,
+      "bodyText": "New Skye - Uist subsea power cable has been energised, SSEN has successfully completed the installation.\nThe £85 million project - which extends to a total length of some 37 miles - and also includes upgrades at two key substations - is now delivering additional capacity and further network resilience for people in Uist, Benbecula and Barra.\nCable laying on the seabed took place over the summer. Connection work required to tie the new subsea cable into the wider network was completed and energised over the course of November.\nThe now-replaced cable has been a vital piece of infrastructure which has served the Western Isles since the start of the 1990s.\nThe project has been years in the planning and has seen teams from SSEN Distribution and specialist contract partners Jan de Nul and Freedom replace the existing cable between Ardmore in Skye and Loch Carnan, South Uist.\nUpgrades at the Ardmore and Loch Carnan substations were also undertaken.\nThis project delivering for @communities across the Uists, Barra and Benbecula – providing them with an even-more secure and reliable electricity supply, as well as supporting their decarbonisation ambitions by increasing network capacity.\nDelivering this project, great care to respect marine and land-based environments throughout the planning, engineering and construction stages.\nWith the electrification of heating and transport continuing apace, it’s essential that the grid network is an enabler for this transition. With this project, making sure deliver the power that homes and businesses need not just today and tomorrow, but for many years to come.\nNew homes here are increasingly being built with heat pumps, which increase demand for power. Meanwhile, some households are looking into whether they can install rooftop solar panels or a wind turbine, and these technologies will also need a network connection.\nSSE’s diesel powered generation stations at Battery Point Stornoway, Arnish and Loch Carnan were switched on during September, while SSEN Transmission teams carried out upgrade work on the network.",
+      "contentFingerprint": "509e26eeccf225eb4c5e220e5afa587acf6216bba61f8f553efac9e5bfec800d",
+      "photos": [
+        "media/facebook/1454514236840817/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "categories": [
+        "Onshore Wind",
+        "Solar",
+        "Substation"
+      ]
+    },
+    {
+      "id": "30416096164659389",
+      "date": "2026-12-04",
+      "title": "Scotland Against Spin",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Scotland Against Spin",
+        "label": "Facebook · Scotland Against Spin",
+        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30416096164659389/"
+      },
+      "thin": false,
+      "bodyText": "RES has submitted its application to the Scottish Government’s Energy Consents Unit (ECU) for Kinnelhead wind farm, a proposed 99.2 MW development approximately 7 km west of Beattock in Dumfries and Galloway. If consented, the project would generate enough home-grown, low-cost electricity to power almost 120 000 homes a year, helping to reduce Scotland’s reliance on volatile global energy markets.\nENERGYGLOBAL.COM RES submits plans for Kinnelhead wind farm",
+      "contentFingerprint": "5135bfee5892ea736c9b320a68613871fd2a3f92d99eeaedfca7702862cc6ce8",
+      "photos": [
+        "media/facebook/30416096164659389/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "ENERGYGLOBAL.COM RES submits plans for Kinnelhead wind farm",
+          "url": "https://www.energyglobal.com/wind/04122026/res-submits-plans-for-kinnelhead-wind-farm/?googsrc=ai-uk"
+        }
+      ],
+      "categories": [
+        "Onshore Wind"
+      ]
+    },
+    {
+      "id": "1627625155312093",
+      "date": "2026-12-04",
+      "title": "Say No To Cato Data Centre",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Say No To Cato Data Centre",
+        "label": "Facebook · Say No To Cato Data Centre",
+        "url": "https://www.facebook.com/groups/1472242997516977/posts/1627625155312093/"
+      },
+      "thin": false,
+      "bodyText": "West Calder Petition\nhttps://c.org/bTYC4NtmjB\nCHANGE.ORG Sign the Petition",
+      "contentFingerprint": "3bea23c0b528a01e554919a6cd4410f5da9b4bc562845f940bc03042c561d718",
+      "photos": [
+        "media/facebook/1627625155312093/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "https://c.org/bTYC4NtmjB",
+          "url": "https://c.org/bTYC4NtmjB"
+        },
+        {
+          "text": "CHANGE.ORG Sign the Petition",
+          "url": "https://c.org/bTYC4NtmjB"
+        }
+      ]
+    },
+    {
+      "id": "1162094582886989",
+      "date": "2026-12-04",
+      "title": "Communities B4 Power Companies",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Communities B4 Power Companies",
+        "label": "Facebook · Communities B4 Power Companies",
+        "url": "https://www.facebook.com/groups/221782186918238/posts/1162094582886989/"
+      },
+      "thin": false,
+      "bodyText": "My letter in this week's West Highland Free Press. Politicians at all levels have been well and truly had over by Scottish and Southern Electricity Networks.",
+      "contentFingerprint": "b3dbb1067a47ec052407f277d728211592ea70d34581b2a42d6bf5219809d568",
+      "photos": [
+        "media/facebook/1162094582886989/photo_1.png"
+      ],
+      "mediaCount": 1
+    },
+    {
+      "id": "1454684833490424",
+      "date": "2026-12-04",
+      "title": "Scottish Electricity Generating Stations",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Scottish Electricity Generating Stations",
+        "label": "Facebook · Scottish Electricity Generating Stations",
+        "url": "https://www.facebook.com/groups/443369301288654/posts/1454684833490424/"
+      },
+      "thin": false,
+      "bodyText": "Ofgem backs New Deer battery and three Scottish pumped hydro projects in 7.65 GW storage round. \nField’s proposed New Deer battery in Aberdeenshire has secured a place in Britain’s first long-duration electricity storage support scheme. The 400 MW project is designed to supply its full rated output for 18 hours. Ofgem issued final decisions on 4 December covering 16 projects with a combined discharge capacity of 7.65 GW.\nThree Highland pumped storage schemes account for 3.9 GW of the total. \n• Earba is the largest at 1,800 MW. \n• SSE’s 1,440 MW Coire Glas has the longest discharge time in the round at 32 hours, \n• Loch Kemp at 660 MW scheme is designed for just over 22 hours. \nPumped storage uses electricity to move water to an upper reservoir and releases it back through turbines when the grid needs power.\nOfgem’s decision gives developers access to a minimum revenue level if they meet the scheme’s conditions and milestones. A cap limits the revenue they can retain. That arrangement gives developers and lenders a basis for financing the projects. \nFinal investment decisions and construction are subsequent steps.\nAlongside the three hydro schemes, the round covers 12 batteries and a 50 MW compressed-air project on Teesside. The Teesside proposal would use underground salt caverns to store air for up to 30 hours of generation.\nOfgem’s final decision announcement · Government list of projects, capacities and discharge times.\nPhoto is of Cruachan dam, Argyll, July 2004. File photograph by Richard Webb / Geograph, CC BY-SA 2.0.— in New Deer.",
+      "contentFingerprint": "adf29d596726e63731e549a9aa5f37a7b0b8faf3a074e29e4a27eb746bac0079",
+      "photos": [
+        "media/facebook/1454684833490424/photo_1.png"
+      ],
+      "mediaCount": 1
+    },
+    {
+      "id": "1628009498606992",
+      "date": "2026-12-05",
+      "title": "Say No To Cato Data Centre",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Say No To Cato Data Centre",
+        "label": "Facebook · Say No To Cato Data Centre",
+        "url": "https://www.facebook.com/groups/1472242997516977/posts/1628009498606992/"
+      },
+      "thin": false,
+      "bodyText": "Projection: Scottish National Guidance. Fast Tracking? Please comment.\nI think NPF National direction will include\nDefinition of a green data centre. Basically meaning it will take loads of renewables and like UK covenant qualifying fast tracked data centres will be allowed temporary standalone power.\nWhich ones will be fast tracked? The ones that are nationally critical for infrastructure and green. Linking the green data centres to the renewable energy expansion.\nSo local planning decisions will be removed for these fast tracked proposals.\nAll of the major political parties are not opposed to AI HDCs in principle therefore they wont oppose it as parties.\nWith the exception of the Greens.\nIm not against Oil and Gas, Renewables are now a big part of this problem we face i'd say and in terms of the UK that is uniquely Scottish. The energy crisis is unrecognisable now with HDCs potentially also blotting the scenery.\nThere is a chance of a grass roots revolt in the SNP against HDCs on environmental grounds similar to fracking. As a layman observer id say the Scottish Government requires a complete change of staff if the scrutiny of local planning is removed, if the current planning guidlines are conveniently altered to enable national fast tracking. They tried before undefined to say green data centres were undeniable and tried to entrench this into planning guidance. Id say this has largely failed because the public will not swallow this rhetoric.\nOnce these things are deemed worthy of fast tracking, whole local satellite areas will be industrialised, greenwashing Clusters of BESS, Solar, Hydrogen Fuel Cells etc, Substation upgrades, 400KV transmission lines and gas pipelines for standalone and back up power will swarm over greenbelt and agricultural land.\nYou just have to see the current and emerging planning clusters in all areas right now.\nThese developments are justifying all the hydro schemes, the onshore and offshore wind as well as the new drilling fields and transmission upgrades. Labour and the SNP, Lib Dems, Reform, and the Data Centre supporting Tories wrecking everything, enabling exploitation of the last British Colony, Scotland. Join Europe? No thanks.\nIf building super intelligence AI is the flagship of destruction of the environment, arable land, rural amenity, if AI is more important than Communities wellbeing, care homes, schools hospitals, housebuilding, If AI is more important than the livelihoods of many white collar workers and various types of artists then its definitely not for us. Ive only mentioned a fraction of the negatives of AI. There must be a pros and cons list or ten.\nILI and Apatura are pretty quiet in the public eye at the moment. Integral to the renewable energy ecpansion they're busy in the background preparing for the looming announcement. If they can build next to a care home and hospital in Larbert they can do it with impunity anywhere. So we'll see. Ansolutely toothless is thats what we are?\nInteresting what sites will be fast tracked and what this green data centre defintion will be. The UK government have avoided the green label and openly admit they'll allow fast tracked constrained grid proposals to self power. This is contradictory. How can they approve and fast track a hdc that has no grid connection its nuts. Its made up and the carbon crisis has taken a back seat. I think that was just an earlier racket.\nSo who is pushing this? The Tech billionaires? Trump? The Chinese, Russia?\nVas ist going on hier? Comments Please .",
+      "contentFingerprint": "7847ec9771b746a572a84aa08a39712c797bcb2c9f151e5d67abd75263a6cfaf",
+      "photos": [
+        "media/facebook/1628009498606992/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "categories": [
+        "BESS",
+        "Data Centre",
+        "OHL (Pylons)",
+        "Substation"
+      ]
+    },
+    {
+      "id": "1628058558602086",
+      "date": "2026-12-05",
+      "title": "Say No To Cato Data Centre",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Say No To Cato Data Centre",
+        "label": "Facebook · Say No To Cato Data Centre",
+        "url": "https://www.facebook.com/groups/1472242997516977/posts/1628058558602086/"
+      },
+      "thin": false,
+      "bodyText": "THEGUARDIAN.COM Plans for 140 datacentres in UK could see sector consume half country’s 2025 electricity use",
+      "contentFingerprint": "a58cd13d98290d58542e88397782e0b3e37af16f5f36bbe9ae0772654965ce8b",
+      "photos": [
+        "media/facebook/1628058558602086/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "THEGUARDIAN.COM Plans for 140 datacentres in UK could see sector consume half country’s 2025 electricity use",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/04/rush-build-140-uk-datacentres-derail-net-zero-goals?CMP=share_btn_url"
+        }
+      ],
+      "categories": [
+        "Data Centre"
+      ]
+    },
+    {
+      "id": "30421876130748059",
+      "date": "2026-12-05",
+      "title": "Scotland Against Spin",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Scotland Against Spin",
+        "label": "Facebook · Scotland Against Spin",
+        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30421876130748059/"
+      },
+      "thin": false,
+      "bodyText": "“It means the system is insecure [ . . . ] Britain doesn’t have enough usable capacity to always meet its own demand.”\nFT.COM Britain regularly exceeded electricity trading limits with European neighbours",
+      "contentFingerprint": "162cdcbe582f018dea53bca1140b8fe545d197e5047f69f6c96e460f21651639",
+      "photos": [
+        "media/facebook/30421876130748059/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "FT.COM Britain regularly exceeded electricity trading limits with European neighbours",
+          "url": "https://www.ft.com/content/e71c5c0c-6472-4d09-907d-8f2cf1492a75?syn-25a6b1a6=1"
+        }
+      ]
+    },
+    {
+      "id": "122142034149244466",
+      "date": "2026-12-05",
+      "title": "Our Power",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Our Power",
+        "label": "Facebook · Our Power",
+        "url": "https://www.facebook.com/ourpower.scot/posts/122142034149244466"
+      },
+      "thin": false,
+      "bodyText": "Earlier this week, ScotGov gave the Ossian Wind Farm the Greenlight. It'll be a massive offshore wind farm 50 miles off the coast of Aberdeen. \nWith a name like \"Ossian\" you get the feeling this project would be Scottish owned...well you'd be wrong! \nWho will benefit? Not Scotland. This is a joint venture between SSE, The Marubeni Corporation, and Copenhagen Infrastructure Partners. These corporations will reap all the profits.\nBut, isn't that just how it works? This is how it works until we make ScotGov take public stakes in these kinds of projects. With a 20% equity stake, this project could be paying for or NHS, Schools, and other services.\nWhat do you think? Should ScotGov take public stakes in these projects?",
+      "contentFingerprint": "264f4d995bb035fb77c79cb86a78560014a677bbe8b4fc4976567aecb70a4cbf",
+      "photos": [
+        "media/facebook/122142034149244466/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "categories": [
+        "Onshore Wind"
+      ]
+    },
+    {
+      "id": "30422048764064129",
+      "date": "2026-12-05",
+      "title": "Scotland Against Spin",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Scotland Against Spin",
+        "label": "Facebook · Scotland Against Spin",
+        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30422048764064129/"
+      },
+      "thin": false,
+      "bodyText": "Herald letters\nTHE sudden resignation of Fintan Slye as chief executive of the National Energy System Operator (NESO) is more than a personnel change (“Grid operator chief resigns amid governance concerns”, The Herald, December 4).\nIt follows repeated internal warnings that Britain may struggle to keep the lights on. Engineers have blown the whistle about power capacity shortfalls, failing systems and faulty forecasts. NESO, now in public ownership, appears more focused on keeping ministers happy than exposing the chaotic dash for Net Zero. A culture of cover-up has taken hold.\nThis is the predictable result of a grid system unable to cope with massive swings from intermittent wind and solar. Even with installed wind capacity exceeding 30GW, on calm, dark winter days the shortfall must be filled by imported LNG from distant, war-torn regions. That makes both supply and price volatile.\nThe other morning gas was supplying around 60% of electricity while wind and solar together managed only about 15%. The wholesale price is set by expensive imported gas backup, yet coal can generate at variable costs around 3–5p per kwh. Carbon pricing drove its early closure… unlike Germany and Poland.\nThe outcome is the highest industrial electricity prices among IEA members and household bills that keep rising. As Martin Lewis asked: “Why are bills UP £300 when they were meant to be DOWN £300?”\nThe same short-sightedness applies to oil. Most of the crude we produce is processed in the UK or Europe for transport and vital by-products. With conflicts in the Middle East and Ukraine unresolved, refusing further North Sea licences simply increases reliance on imports, loses jobs and tax revenue, and exports emissions.\nYet ministers such as Andy Burnham remain reluctant to give the go-ahead. One must ask why party ideology is being placed ahead of the national interest by the hard-left rebels. Though with Ed Miliband and the Energy Secretary driving policy from a more extreme position, we shouldn’t be surprised.\nKeeping the lights on and securing affordable energy shouldn’t be secondary to political ideology. The NESO resignation shows the current so-called green transition is not only dangerous but waiting for the perfect storm to plunge Britain into darkness. So much for the Prime Minister’s pragmatism.\nGet drilling now before it’s too late!\nIan Lakin, Aberdeen.",
+      "contentFingerprint": "0973ed43da62bcf2dd1b9aa792420d90bc6375f34d41d17f925c76aacae0df57",
+      "photos": [
+        "media/facebook/30422048764064129/photo_1.png"
+      ],
+      "mediaCount": 1
+    },
+    {
+      "id": "1180096181622395",
+      "date": "2026-12-05",
+      "title": "Angus Pylon Action Group",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Angus Pylon Action Group",
+        "label": "Facebook · Angus Pylon Action Group",
+        "url": "https://www.facebook.com/groups/anguspag/posts/1180096181622395/"
+      },
+      "thin": false,
+      "bodyText": "Ossian Offshore Wind Farm development of 265 turbines  as a floating offshore wind farm development has been granted consent by the Scottish Government.\nOssian Wind Farm representatives attended Inveresk Community Council’s  September  meeting to explain the project to be built about  80 kilometres off the Aberdeenshire coast.  \nOssian was guaranteed 3 landfall  sites in Lincolnshire to bring electricity ashore by subsea cable  to connect to the National Grid.  But the  Ossian staff told the Community Council  that it now INTENDS  one of those cables  to land on the Angus coast as a shorter distance to connect to the Grid.  They said that the National  Energy System Operator (NESO) had instructed the change to connect to the Grid in Scotland. This  means Ossian is now looking for a landfall  connection site on the Angus coast.\nFACTS: On an annual net basis, Scotland generates more electricity than it consumes and is a net exporter to the rest of the UK. \n• Grid integration: Because Scotland's grid is interconnected with the rest of Great Britain, electricity still flows in both directions depending on weather, demand, and transmission limits rather than operating in isolation. \n• Intermittency and backup: Wind and hydro make up a large share of renewable output, meaning generation fluctuates with weather.  While nuclear and gas/fossil generation help balance supply alongside cross-border grid flows, Scotland’s Government is opposed to  any new development of nuclear power and  In June 2025, reached a final policy position that it does not support the development of onshore conventional oil and gas.\nThe Scottish Government’s announcement of its approval of the Ossian Development, states:  “it will help reduce Scotland’s reliance on imported energy “.  Scotland’s onshore and offshore wind  generation capacity  already exceeds Scotland’s electricity needs.  Read here the Government News Release to media:\n[https://www.gov.scot/.../wind-farm-milestone-for.../...](https://www.gov.scot/.../wind-farm-milestone-for.../...)\nGOV.SCOT Wind farm milestone for Scotland’s energy ambitions",
+      "contentFingerprint": "100e7c2bc07db7e98e47fdf801d88fa87624b3b629223308692a577423cfe766",
+      "photos": [
+        "media/facebook/1180096181622395/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "https://www.gov.scot/.../wind-farm-milestone-for.../...",
+          "url": "https://www.gov.scot/news/wind-farm-milestone-for-scotlands-energy-ambitions/"
+        },
+        {
+          "text": "GOV.SCOT Wind farm milestone for Scotland’s energy ambitions",
+          "url": "https://www.gov.scot/news/wind-farm-milestone-for-scotlands-energy-ambitions/"
+        }
+      ],
+      "categories": [
+        "Onshore Wind"
+      ]
+    },
+    {
+      "id": "3676598455821290",
+      "date": "2026-12-05",
+      "title": "Help Save Mochrum Fell",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Help Save Mochrum Fell",
+        "label": "Facebook · Help Save Mochrum Fell",
+        "url": "https://www.facebook.com/groups/1730785547069267/posts/3676598455821290/"
+      },
+      "thin": false,
+      "bodyText": "The Institution of Engineers in Scotland\nHas produced a paper entitled, “UK Energy Strategy needs Urgent Review”.\nhttps://engineers.scot/.../publications/energystrategya2.pdf",
+      "contentFingerprint": "da7335c13da042f30ce280e3db8e523f83380d2de962a4ab34bcc2f3eb005996",
+      "photos": [
+        "media/facebook/3676598455821290/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "https://engineers.scot/.../publications/energystrategya2.pdf",
+          "url": "https://engineers.scot/office/resources/publications/energystrategya2.pdf"
+        }
+      ]
+    },
+    {
+      "id": "3676601632487639",
+      "date": "2026-12-05",
+      "title": "Help Save Mochrum Fell",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Help Save Mochrum Fell",
+        "label": "Facebook · Help Save Mochrum Fell",
+        "url": "https://www.facebook.com/groups/1730785547069267/posts/3676601632487639/"
+      },
+      "thin": false,
+      "bodyText": "A forestry Long Term Management Plan for the Upper Cree has been published\nWhich includes areas between Rowantree and the A714 to the West of the Waters of Minnoch\nYou can see the actual map of proposed species here:\nhttps://forestryandland.gov.scot/.../upper-cree-map-2...\nand there’s far too much Sitka and no deciduous planting around Loch Moan at all.\nYou can comment here:\nUpper Cree Long Term Plan | Forestry and Land Scotland",
+      "contentFingerprint": "db80e5952b90af5b81ff6f6755d1e5656cbd3af56a37cb8d66f31f65c615f318",
+      "photos": [
+        "media/facebook/3676601632487639/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "https://forestryandland.gov.scot/.../upper-cree-map-2...",
+          "url": "https://forestryandland.gov.scot/media/bxxnn2ip/upper-cree-map-2-species.pdf"
+        }
+      ]
+    },
+    {
+      "id": "1503040951722233",
+      "date": "2026-12-05",
+      "title": "LEAVE OUR HILLS ALONE!",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "LEAVE OUR HILLS ALONE!",
+        "label": "Facebook · LEAVE OUR HILLS ALONE!",
+        "url": "https://www.facebook.com/groups/1203358325023832/posts/1503040951722233/"
+      },
+      "thin": false,
+      "bodyText": "Controversial giant mast approved by the council\nFears development could be first stage of future wind farm.\nA meteorological mast almost as tall as Big Ben is to be installed near Moniaive - despite strong objection from villagers.",
+      "contentFingerprint": "cd5c189fd562967e3913a3ca82cc800894c32527d67565be4f7ed365eeb48111",
+      "photos": [
+        "media/facebook/1503040951722233/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "categories": [
+        "Onshore Wind"
+      ]
+    },
+    {
+      "id": "1628284398579502",
+      "date": "2026-12-05",
+      "title": "Say No To Cato Data Centre",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Say No To Cato Data Centre",
+        "label": "Facebook · Say No To Cato Data Centre",
+        "url": "https://www.facebook.com/groups/1472242997516977/posts/1628284398579502/"
+      },
+      "thin": false,
+      "bodyText": "This should have applied to the myriad of developments that have been granted planning permission or are in the process of obtaining permission around Auchtertool. Communities that live near the route of the proposed 400kV super grid and it's associated substations now have to keep a constant watch over both the Fife Council Planning Portal, The Scottish Government Energy Consents Unit Portal and the Scottish Power Energy Network Heat Map to find out what developments are being planned for their area. There appears to be no strategy at local or national level to monitor the cumulative impacts and many of the proposed developments are screened as not needing an environmental impact assessment.",
+      "contentFingerprint": "2068cbf09a7637629abaabcd3a70c7be703e6c8773e893fc4c9ecfda041c2724",
+      "photos": [
+        "media/facebook/1628284398579502/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "categories": [
+        "Substation"
+      ]
+    },
+    {
+      "id": "1455383020087272",
+      "date": "2026-12-05",
+      "title": "Scottish Electricity Generating Stations",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Scottish Electricity Generating Stations",
+        "label": "Facebook · Scottish Electricity Generating Stations",
+        "url": "https://www.facebook.com/groups/443369301288654/posts/1455383020087272/"
+      },
+      "thin": false,
+      "bodyText": "Drax Hydro assets are at Cruachan, Lanark & Galloway hydro schemes are currently undergoing over £100M investment.\n• Cruachan Unit 3&4 refurbishment in progress with the new equipment arriving\n• Glenlee Unit 1&2 refurbishment parts in manufacture\n• Glenlochar barrage refurbishment taking shape\n• Compliance works including cyber security improvements taking place\n• Staff promotion to allow development and fulfilling potential. New staff bringing a range of new experiences and learning",
+      "contentFingerprint": "0cfb094bf9cc4a62607c732b711296228a815a67e7a2e6495fa802bd8d95449c",
+      "photos": [
+        "media/facebook/1455383020087272/photo_1.png"
+      ],
+      "mediaCount": 1
+    },
+    {
+      "id": "1455510306741210",
+      "date": "2026-12-05",
+      "title": "Scottish Electricity Generating Stations",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Scottish Electricity Generating Stations",
+        "label": "Facebook · Scottish Electricity Generating Stations",
+        "url": "https://www.facebook.com/groups/443369301288654/posts/1455510306741210/"
+      },
+      "thin": false,
+      "bodyText": "Inchcape Offshore Windfarm\nWind Turbine Generator Towers, Blades & Necelles being loaded at a the Port of Dundee ready for delivery to the Inchcape Windfarm located of the coast of Montrose. This project will add 1100MW of new wind capacity connected via a grid connection located at Cockenzie.",
+      "contentFingerprint": "7a7c546bc2f5d6dafc572d62e33450f02877ec168a395b6d958305847fa0116c",
+      "photos": [
+        "media/facebook/1455510306741210/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "categories": [
+        "Onshore Wind"
+      ]
+    },
+    {
+      "id": "30427638013505204",
+      "date": "2026-12-05",
+      "title": "Scotland Against Spin",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Scotland Against Spin",
+        "label": "Facebook · Scotland Against Spin",
+        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30427638013505204/"
+      },
+      "thin": false,
+      "bodyText": "Ministers want to force electricity suppliers to offer community groups a stake of up to 20 per cent in projects such as wind and solar farms.\nThe plans are designed to boost net zero by encouraging neighbourhoods to form their own renewable energy companies.\nBut an impact assessment warned the costs of managing the new system could be passed on to consumers, [further driving up bills](https://www.telegraph.co.uk/.../wind-farms-push-up.../) that have already soared under Labour to £2,166 per year.\nThe Tories said the assessment was evidence that “expensive green experiments” were [pushing up the cost of living](https://www.telegraph.co.uk/.../britain-turns-floating.../) for struggling families.   https://www.telegraph.co.uk/.../labour-admits-green.../\nTELEGRAPH.CO.UK Labour admits green energy scheme will push up bills",
+      "contentFingerprint": "70d7f7cc11836b79c159f317e365860ca89c7ffca66010180521e8af609492b1",
+      "photos": [
+        "media/facebook/30427638013505204/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "https://www.telegraph.co.uk/.../wind-farms-push-up.../",
+          "url": "https://www.telegraph.co.uk/business/2026/03/06/wind-farms-push-up-household-energy-bills-by-70/"
+        },
+        {
+          "text": "https://www.telegraph.co.uk/.../britain-turns-floating.../",
+          "url": "https://www.telegraph.co.uk/business/2026/08/21/britain-turns-floating-wind-farms-runs-out-shallow-waters/"
+        },
+        {
+          "text": "https://www.telegraph.co.uk/.../labour-admits-green.../",
+          "url": "https://www.telegraph.co.uk/news/2026/12/05/labour-admits-green-energy-scheme-push-up-bills/"
+        },
+        {
+          "text": "TELEGRAPH.CO.UK Labour admits green energy scheme will push up bills",
+          "url": "https://www.telegraph.co.uk/news/2026/12/05/labour-admits-green-energy-scheme-push-up-bills/"
+        }
+      ],
+      "categories": [
+        "Solar"
+      ]
+    },
+    {
+      "id": "1163178099445304",
+      "date": "2026-12-05",
+      "title": "Communities B4 Power Companies",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Communities B4 Power Companies",
+        "label": "Facebook · Communities B4 Power Companies",
+        "url": "https://www.facebook.com/groups/221782186918238/posts/1163178099445304/"
+      },
+      "thin": false,
+      "bodyText": "Has anyone got the text please.\nTHETIMES.COM Wind farms could be banned from selling power the grid can’t take",
+      "contentFingerprint": "2fd18f6935b1d378b8ef16308cd26652a6b00dd0ccf47566d30c284d1d4220bc",
+      "photos": [
+        "media/facebook/1163178099445304/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "THETIMES.COM Wind farms could be banned from selling power the grid can’t take",
+          "url": "https://www.thetimes.com/business/energy/article/wind-farms-could-be-banned-from-selling-power-the-grid-cant-take-6btgpkh3f"
+        }
+      ],
+      "categories": [
+        "Onshore Wind"
+      ]
+    },
+    {
+      "id": "122142128733244466",
+      "date": "2026-12-06",
+      "title": "Our Power",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Our Power",
+        "label": "Facebook · Our Power",
+        "url": "https://www.facebook.com/ourpower.scot/posts/122142128733244466"
+      },
+      "thin": false,
+      "bodyText": "It's budget season for the Scottish Government. If you're looking for real change, we need to be building in more public ownership and making sure Scotland's wealth stays here!",
+      "contentFingerprint": "63a07eb448425fd9ead8ad382c782b100393bdbd83713ccb0634d11bd601db2f",
+      "photos": [
+        "media/facebook/122142128733244466/photo_1.png"
+      ],
+      "mediaCount": 1
+    },
+    {
+      "id": "1628808001860475",
+      "date": "2026-12-06",
+      "title": "Say No To Cato Data Centre",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Say No To Cato Data Centre",
+        "label": "Facebook · Say No To Cato Data Centre",
+        "url": "https://www.facebook.com/groups/1472242997516977/posts/1628808001860475/"
+      },
+      "thin": false,
+      "bodyText": "https://www.progresfestival.com/.../hyperscale-data...\nPROGRESFESTIVAL.COM Hyperscale Data Centre Opposition In Scotland by Cameron Scott — ProgresFestival Magazine",
+      "contentFingerprint": "435e651ae971a275fa465a0f6f4430d85df9dca244f06dd617bf4a4ef6034bf7",
+      "photos": [
+        "media/facebook/1628808001860475/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "https://www.progresfestival.com/.../hyperscale-data...",
+          "url": "https://www.progresfestival.com/virtual-guests/hyperscale-data-centre-opposition-in-scotland-by-cameron-scott"
+        },
+        {
+          "text": "PROGRESFESTIVAL.COM Hyperscale Data Centre Opposition In Scotland by Cameron Scott — ProgresFestival Magazine",
+          "url": "https://www.progresfestival.com/virtual-guests/hyperscale-data-centre-opposition-in-scotland-by-cameron-scott"
+        }
+      ],
+      "categories": [
+        "Data Centre"
+      ]
+    },
+    {
+      "id": "1504152168515881",
+      "date": "2026-12-06",
+      "title": "Smart Design Protects Nature - No BESS Or AI Data Centre (Devon)",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Smart Design Protects Nature - No BESS Or AI Data Centre (Devon)",
+        "label": "Facebook · Smart Design Protects Nature - No BESS Or AI Data Centre (Devon)",
+        "url": "https://www.facebook.com/groups/1367957378802028/posts/1504152168515881/"
+      },
+      "thin": false,
+      "bodyText": "Yesterday’s protest condensed into 2mins. Please share to raise awareness. And sign the petition https://petition.parliament.uk/petitions/776949— with Devon Data Centre & BESS Action Group.",
+      "contentFingerprint": "9a3f67ba88200c23db5a8e144152ffb578806e3372b5fff0f3830ce43ca3ea4a",
+      "photos": [
+        "media/facebook/1504152168515881/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "https://petition.parliament.uk/petitions/776949",
+          "url": "https://petition.parliament.uk/petitions/776949?utm_id=97758_v0_s00_e0_tv4"
+        },
+        {
+          "text": "https://petition.parliament.uk/petitions/776949—",
+          "url": "https://petition.parliament.uk/petitions/776949—"
+        }
+      ],
+      "categories": [
+        "BESS",
+        "Data Centre"
+      ]
+    },
+    {
+      "id": "30433305762938429",
+      "date": "2026-12-06",
+      "title": "Scotland Against Spin",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Scotland Against Spin",
+        "label": "Facebook · Scotland Against Spin",
+        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30433305762938429/"
+      },
+      "thin": false,
+      "bodyText": "The core economic principles of electricity storage are quite simple. You buy electricity in the market at something close to the minimum daily market price, put it into some kind of storage arrangement (pumped hydro, batteries, compressed air, molten salt), and extract it from storage when the market price is close to its daily maximum. This is basic price arbitrage of a kind that any merchant would recognise.\nCLOUDWISDOM.SUBSTACK.COM The economics of electricity storage 1",
+      "contentFingerprint": "4588c8887666d17e050a955b57ae1b050d8ed8c29971c08509224b56694ea21b",
+      "photos": [
+        "media/facebook/30433305762938429/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "CLOUDWISDOM.SUBSTACK.COM The economics of electricity storage 1",
+          "url": "https://cloudwisdom.substack.com/p/the-economics-of-electricity-storage?publication_id=1028331&post_id=228000799&isFreemail=true&r=6cjna4&triedRedirect=true&utm_id=97757_v0_s00_e0_tv2"
+        }
+      ]
+    },
+    {
+      "id": "30433321056270233",
+      "date": "2026-12-06",
+      "title": "Scotland Against Spin",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Scotland Against Spin",
+        "label": "Facebook · Scotland Against Spin",
+        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30433321056270233/"
+      },
+      "thin": false,
+      "bodyText": "STARK RESIGNATION, NESO 10-YEAR OUTLOOK AND CHEAP ENERGY RHETORIC FROM THE TREASURY SUGGESTS CP2030 IS DEAD, BUT GOVERNMENT INSISTS IT IS STILL COMMITTED.\nhttps://davidturver.substack.com/p/is-clean-power-2030-cp2030-dead-or-simply-resting?utm_source=post-email-title&publication_id=1285567&post_id=223629843&utm_campaign=email-post-title&isFreemail=true&r=6cjna4&triedRedirect=true&utm_medium=email\nDAVIDTURVER.SUBSTACK.COM Is Clean Power 2030 Dead or Simply Resting?",
+      "contentFingerprint": "d9d0891b2d59af8957f428e83b658cebb4e8e1140dd6c6bdfa762c294901fd32",
+      "photos": [
+        "media/facebook/30433321056270233/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "DAVIDTURVER.SUBSTACK.COM Is Clean Power 2030 Dead or Simply Resting?",
+          "url": "https://davidturver.substack.com/p/is-clean-power-2030-cp2030-dead-or-simply-resting?publication_id=1285567&post_id=223629843&isFreemail=true&r=6cjna4&triedRedirect=true&utm_id=97757_v0_s00_e0_tv2"
+        },
+        {
+          "text": "https://davidturver.substack.com/p/is-clean-power-2030-cp2030-dead-or-simply-resting?utm_source=post-email-title&publication_id=1285567&post_id=223629843&utm_campaign=email-post-title&isFreemail=true&r=6cjna4&triedRedirect=true&utm_medium=email",
+          "url": "https://davidturver.substack.com/p/is-clean-power-2030-cp2030-dead-or-simply-resting?utm_source=post-email-title&publication_id=1285567&post_id=223629843&utm_campaign=email-post-title&isFreemail=true&r=6cjna4&triedRedirect=true&utm_medium=email"
+        }
+      ]
+    },
+    {
+      "id": "30434155669520105",
+      "date": "2026-12-06",
+      "title": "Scotland Against Spin",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Scotland Against Spin",
+        "label": "Facebook · Scotland Against Spin",
+        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30434155669520105/"
+      },
+      "thin": false,
+      "bodyText": "Europe is experiencing another energy crisis. A large area of high pressure across the continent has suppressed wind generation while persistent cloud and fog have limited solar output – a classic dunkelflaute (dark doldrums). At the same time, falling temperatures have increased demand for both electricity and gas. Wholesale electricity prices have reached levels not seen since the height of the 2022 energy crisis, and in parts of Germany and Sweden factories have stopped production because the cost of electricity makes it uneconomic to operate. https://watt-logic.com/2026/12/06/european-dunkelflaute-sees-industry-closing-as-the-wind-drops/\nWATT-LOGIC.COM European dunkelflaute sees industry closing as the wind drops - Watt-Logic",
+      "contentFingerprint": "b16bb9e66ef6d29117835a714125a8197cb23803fad83d43d3880c4032525d2f",
+      "photos": [
+        "media/facebook/30434155669520105/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "WATT-LOGIC.COM European dunkelflaute sees industry closing as the wind drops - Watt-Logic",
+          "url": "https://watt-logic.com/2026/12/06/european-dunkelflaute-sees-industry-closing-as-the-wind-drops/"
+        },
+        {
+          "text": "https://watt-logic.com/2026/12/06/european-dunkelflaute-sees-industry-closing-as-the-wind-drops/",
+          "url": "https://watt-logic.com/2026/12/06/european-dunkelflaute-sees-industry-closing-as-the-wind-drops/"
+        }
+      ]
+    },
+    {
+      "id": "1629253641815911",
+      "date": "2026-12-06",
+      "title": "Say No To Cato Data Centre",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Say No To Cato Data Centre",
+        "label": "Facebook · Say No To Cato Data Centre",
+        "url": "https://www.facebook.com/groups/1472242997516977/posts/1629253641815911/"
+      },
+      "thin": false,
+      "bodyText": "https://www.theguardian.com/.../datacentres-rebellion...\nTHEGUARDIAN.COM As datacentres multiply, so does the people’s anger. The rebellion I witnessed is just the start | John Harris",
+      "contentFingerprint": "4811740a5f3f0f46ad71dad4f2d7100fa96bc050bcb56aa795553e2547a99c8f",
+      "photos": [
+        "media/facebook/1629253641815911/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "https://www.theguardian.com/.../datacentres-rebellion...",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence"
+        },
+        {
+          "text": "THEGUARDIAN.COM As datacentres multiply, so does the people’s anger. The rebellion I witnessed is just the start | John Harris",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence"
+        }
+      ],
+      "categories": [
+        "Data Centre"
+      ]
+    },
+    {
+      "id": "1598685235622104",
+      "date": "2026-12-06",
+      "title": "Wind Energy's Absurd",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Wind Energy's Absurd",
+        "label": "Facebook · Wind Energy's Absurd",
+        "url": "https://www.facebook.com/WindEnergysAbsurd/posts/1598685235622104"
+      },
+      "thin": false,
+      "bodyText": "Kathryn Porter has been talking on X about the situation in Germany.  Here she puts her thoughts and evaluation into a Watt-Logic piece, not just on Germany, but other European and Nordic countries, too.\nShe ends with:\n𝐁𝐫𝐢𝐭𝐚𝐢𝐧 𝐬𝐡𝐨𝐮𝐥𝐝 𝐛𝐞 𝐩𝐚𝐫𝐭𝐢𝐜𝐮𝐥𝐚𝐫𝐥𝐲 𝐜𝐨𝐧𝐜𝐞𝐫𝐧𝐞𝐝 𝐚𝐛𝐨𝐮𝐭 𝐭𝐡𝐞 𝐩𝐫𝐨𝐬𝐩𝐞𝐜𝐭 𝐨𝐟 𝐬𝐢𝐦𝐮𝐥𝐭𝐚𝐧𝐞𝐨𝐮𝐬 𝐥𝐨𝐰 𝐰𝐢𝐧𝐝 𝐠𝐞𝐧𝐞𝐫𝐚𝐭𝐢𝐨𝐧, 𝐝𝐞𝐩𝐥𝐞𝐭𝐞𝐝 𝐍𝐨𝐫𝐰𝐞𝐠𝐢𝐚𝐧 𝐡𝐲𝐝𝐫𝐨 𝐫𝐞𝐬𝐞𝐫𝐯𝐞𝐬 𝐚𝐧𝐝 𝐥𝐨𝐰 𝐄𝐮𝐫𝐨𝐩𝐞𝐚𝐧 𝐠𝐚𝐬 𝐢𝐧𝐯𝐞𝐧𝐭𝐨𝐫𝐢𝐞𝐬. 𝐓𝐡𝐞𝐬𝐞 𝐚𝐫𝐞 𝐧𝐨𝐭 𝐢𝐧𝐝𝐞𝐩𝐞𝐧𝐝𝐞𝐧𝐭 𝐫𝐢𝐬𝐤𝐬. 𝐓𝐡𝐞𝐲 𝐜𝐚𝐧 𝐚𝐫𝐢𝐬𝐞 𝐟𝐫𝐨𝐦 𝐭𝐡𝐞 𝐬𝐚𝐦𝐞 𝐛𝐫𝐨𝐚𝐝 𝐬𝐞𝐭 𝐨𝐟 𝐄𝐮𝐫𝐨𝐩𝐞𝐚𝐧 𝐰𝐞𝐚𝐭𝐡𝐞𝐫 𝐜𝐨𝐧𝐝𝐢𝐭𝐢𝐨𝐧𝐬 𝐚𝐧𝐝 𝐜𝐚𝐧 𝐩𝐞𝐫𝐬𝐢𝐬𝐭 𝐟𝐨𝐫 𝐬𝐞𝐯𝐞𝐫𝐚𝐥 𝐝𝐚𝐲𝐬 𝐨𝐫 𝐰𝐞𝐞𝐤𝐬. 𝐀𝐧𝐝 𝐭𝐡𝐞𝐲 𝐜𝐚𝐧 𝐛𝐞 𝐫𝐞𝐩𝐞𝐚𝐭𝐞𝐝 𝐨𝐯𝐞𝐫 𝐚𝐧𝐝 𝐨𝐯𝐞𝐫 𝐭𝐡𝐫𝐨𝐮𝐠𝐡 𝐭𝐡𝐞 𝐰𝐢𝐧𝐭𝐞𝐫.\n.𝐓𝐡𝐞 𝐩𝐚𝐬𝐭 𝐟𝐞𝐰 𝐲𝐞𝐚𝐫𝐬 𝐡𝐚𝐯𝐞 𝐬𝐞𝐞𝐧 𝐫𝐞𝐥𝐚𝐭𝐢𝐯𝐞𝐥𝐲 𝐛𝐞𝐧𝐢𝐠𝐧 𝐰𝐢𝐧𝐭𝐞𝐫𝐬 – 𝐢𝐭 𝐡𝐚𝐬 𝐛𝐞𝐞𝐧 𝐬𝐨𝐦𝐞 𝐭𝐢𝐦𝐞 𝐬𝐢𝐧𝐜𝐞 𝐰𝐞 𝐡𝐚𝐝 𝐩𝐫𝐨𝐥𝐨𝐧𝐠𝐞𝐝 𝐜𝐨𝐥𝐝, 𝐬𝐭𝐢𝐥𝐥 𝐰𝐞𝐚𝐭𝐡𝐞𝐫. 𝐖𝐞𝐫𝐞 𝐰𝐞 𝐭𝐨 𝐞𝐱𝐩𝐞𝐫𝐢𝐞𝐧𝐜𝐞 𝐭𝐡𝐞 𝐭𝐲𝐩𝐞 𝐨𝐟 𝐡𝐢𝐠𝐡 𝐩𝐫𝐞𝐬𝐬𝐮𝐫𝐞 𝐬𝐲𝐬𝐭𝐞𝐦 𝐢𝐧 𝐭𝐡𝐞 𝐰𝐢𝐧𝐭𝐞𝐫 𝐭𝐡𝐚𝐭 𝐰𝐞 𝐬𝐚𝐰 𝐨𝐯𝐞𝐫 𝐭𝐡𝐞 𝐬𝐮𝐦𝐦𝐞𝐫, 𝐭𝐡𝐞 𝐢𝐦𝐩𝐥𝐢𝐜𝐚𝐭𝐢𝐨𝐧𝐬 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐞𝐧𝐞𝐫𝐠𝐲 𝐦𝐚𝐫𝐤𝐞𝐭𝐬 𝐰𝐨𝐮𝐥𝐝 𝐛𝐞 𝐬𝐞𝐯𝐞𝐫𝐞. 𝐄𝐮𝐫𝐨𝐩𝐞 𝐰𝐨𝐮𝐥𝐝 𝐬𝐭𝐫𝐮𝐠𝐠𝐥𝐞 𝐭𝐨 𝐩𝐫𝐞𝐬𝐞𝐫𝐯𝐞 𝐢𝐭𝐬 𝐠𝐚𝐬, 𝐍𝐨𝐫𝐰𝐚𝐲 𝐰𝐨𝐮𝐥𝐝 𝐬𝐭𝐫𝐮𝐠𝐠𝐥𝐞 𝐭𝐨 𝐩𝐫𝐞𝐬𝐞𝐫𝐯𝐞 𝐢𝐭𝐬 𝐰𝐚𝐭𝐞𝐫 𝐚𝐧𝐝 𝐩𝐫𝐢𝐜𝐞𝐬 𝐰𝐨𝐮𝐥𝐝 𝐬𝐨𝐚𝐫. 𝐖𝐡𝐞𝐭𝐡𝐞𝐫 𝐁𝐫𝐢𝐭𝐚𝐢𝐧 𝐰𝐨𝐮𝐥𝐝 𝐛𝐞 𝐚𝐛𝐥𝐞 𝐭𝐨 𝐬𝐞𝐜𝐮𝐫𝐞 𝐭𝐡𝐞 𝐬𝐮𝐩𝐩𝐥𝐢𝐞𝐬 𝐢𝐭 𝐧𝐞𝐞𝐝𝐬, 𝐠𝐢𝐯𝐞𝐧 𝐢𝐭𝐬 𝐡𝐞𝐚𝐯𝐲 𝐫𝐞𝐥𝐢𝐚𝐧𝐜𝐞 𝐨𝐧 𝐢𝐦𝐩𝐨𝐫𝐭𝐬 𝐢𝐧 𝐥𝐨𝐰 𝐰𝐢𝐧𝐝 𝐜𝐨𝐧𝐝𝐢𝐭𝐢𝐨𝐧𝐬, 𝐢𝐬 𝐮𝐧𝐜𝐞𝐫𝐭𝐚𝐢𝐧. 𝐋𝐞𝐭’𝐬 𝐡𝐨𝐩𝐞 𝐰𝐞 𝐝𝐨𝐧’𝐭 𝐡𝐚𝐯𝐞 𝐭𝐨 𝐟𝐢𝐧𝐝 𝐨𝐮𝐭.\nWATT-LOGIC.COM European dunkelflaute sees industry closing as the wind drops - Watt-Logic",
+      "contentFingerprint": "790002bcd09cc9b0e2167091352658ad8e2a4ed4dde3f7501924abc3ca18fce0",
+      "photos": [
+        "media/facebook/1598685235622104/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "WATT-LOGIC.COM European dunkelflaute sees industry closing as the wind drops - Watt-Logic",
+          "url": "https://watt-logic.com/2026/12/06/european-dunkelflaute-sees-industry-closing-as-the-wind-drops/"
+        }
+      ]
+    },
+    {
+      "id": "1163838569379257",
+      "date": "2026-12-06",
+      "title": "Communities B4 Power Companies",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Communities B4 Power Companies",
+        "label": "Facebook · Communities B4 Power Companies",
+        "url": "https://www.facebook.com/groups/221782186918238/posts/1163838569379257/"
+      },
+      "thin": false,
+      "bodyText": "The marauding Viking invader that will leave nothing of any value in its wake.\nSHETLANDTIMES.CO.UK Viking windfarm out of action following second converter station failure in six months",
+      "contentFingerprint": "e49263a7f1742e4e7a73b6d1e2234accf529bcedce5a2b8e2c3526aae9780a4a",
+      "photos": [
+        "media/facebook/1163838569379257/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "SHETLANDTIMES.CO.UK Viking windfarm out of action following second converter station failure in six months",
+          "url": "https://www.shetlandtimes.co.uk/news/viking-windfarm-out-of-action-following-second-converter-sta-451949/"
+        }
+      ],
+      "categories": [
+        "Onshore Wind"
+      ]
+    },
+    {
+      "id": "30439086445693694",
+      "date": "2026-12-06",
+      "title": "Scotland Against Spin",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Scotland Against Spin",
+        "label": "Facebook · Scotland Against Spin",
+        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30439086445693694/"
+      },
+      "thin": false,
+      "bodyText": "Scoping for the proposed Fruid wind farm began on 4th December 2026 when Scottish Borders Council registered a request covering up to 23 turbines.\nThe proposal from Green Power (International) Ltd concerns land to the south-east and west of Fruid Reservoir near Tweedsmuir, with turbines reaching up to 180 metres.\nThe development description also includes associated infrastructure and energy storage, although the published application summary does not specify the proposed generating capacity\nPLANNINGGEEK.CO.UK Fruid wind farm: scoping begins for 23 turbines",
+      "contentFingerprint": "dbfc4fbff6494e3c040a603a92e5c94cad41199a14cd04ac8af3539938b96ce1",
+      "photos": [
+        "media/facebook/30439086445693694/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "PLANNINGGEEK.CO.UK Fruid wind farm: scoping begins for 23 turbines",
+          "url": "https://www.planninggeek.co.uk/2026/fruid-wind-farm/"
+        }
+      ],
+      "categories": [
+        "Onshore Wind"
       ]
     }
   ]
