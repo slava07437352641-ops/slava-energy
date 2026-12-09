@@ -152357,16 +152357,7 @@
       "photos": [
         "media/facebook/1882886556084924/photo_1.png"
       ],
-      "mediaCount": 1,
-      "attachments": [
-        {
-          "name": "LandownerSurveyNG.docx",
-          "href": "media/facebook/1882886556084924/attachments/LandownerSurveyNG.docx",
-          "type": "Word document",
-          "bytes": 14322,
-          "note": "Summary of a landowner survey attached to the Facebook post by the Essex Suffolk Norfolk Pylons group. Respondents are not named; the accounts are the respondents' own and are unverified. Document properties are empty."
-        }
-      ]
+      "mediaCount": 1
     },
     {
       "id": "1166041635825617",
