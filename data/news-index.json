@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T18:40:07.000Z",
+  "generated": "2026-12-09T17:31:51.000Z",
   "sourceFilter": [
     "Scotland Against Spin",
     "Environmentalists Against Wind Turbines",
@@ -44,22 +44,22 @@
   "selection": "strict global recency (most recent records first, across all tracked sources)",
   "counts": {
     "records": 18,
-    "Scotland Against Spin": 5,
-    "Communities B4 Power Companies": 2,
-    "Wind Energy's Absurd": 3,
-    "Say No To Cato Data Centre": 3,
-    "Smart Design Protects Nature - No BESS Or AI Data Centre (Devon)": 2,
+    "Scotland Against Spin": 6,
+    "Say No To Cato Data Centre": 5,
     "Our Power": 1,
-    "Scottish Electricity Generating Stations": 2
+    "Wind Energy's Absurd": 3,
+    "Essex Suffolk Norfolk Pylons": 1,
+    "Grampian Against Data Centres": 1,
+    "Scottish Electricity Generating Stations": 1
   },
   "dateRange": {
-    "from": "2026-12-05",
-    "to": "2026-12-06"
+    "from": "2026-12-09",
+    "to": "2026-12-09"
   },
   "records": [
     {
-      "id": "30439086445693694",
-      "date": "2026-12-06",
+      "id": "30474932638775741",
+      "date": "2026-12-09",
       "title": "Scotland Against Spin",
       "provenance": {
         "title": {
@@ -70,113 +70,31 @@
         },
         "photos": {
           "method": "screenshot"
-        },
-        "categories": {
-          "method": "keyword"
         }
       },
       "source": {
         "type": "facebook_group",
         "name": "Scotland Against Spin",
         "label": "Facebook · Scotland Against Spin",
-        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30439086445693694/"
+        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30474932638775741/"
       },
       "thin": false,
-      "bodyText": "Scoping for the proposed Fruid wind farm began on 4th December 2026 when Scottish Borders Council registered a request covering up to 23 turbines.\nThe proposal from Green Power (International) Ltd concerns land to the south-east and west of Fruid Reservoir near Tweedsmuir, with turbines reaching up to 180 metres.\nThe development description also includes associated infrastructure and energy storage, although the published application summary does not specify the proposed generating capacity\nPLANNINGGEEK.CO.UK Fruid wind farm: scoping begins for 23 turbines",
-      "contentFingerprint": "dbfc4fbff6494e3c040a603a92e5c94cad41199a14cd04ac8af3539938b96ce1",
+      "bodyText": "More nonsense from DESNZ: \n- Trash a beautiful part of Scotland \n- Possibly, maybe, save half a billion a year on ballooning constraint costs\n- upfront cost at least £6 billion, mortgaged for decades\n- Add c. 2 hrs worth of GB grid storage - that then has to be re-filled\n- Add zero firm generating capacity\nNOTALOTOFPEOPLEKNOWTHAT.WORDPRESS.COM Govt to Waste Billions on Pumped Hydro",
+      "contentFingerprint": "1c1e7f0106b8d7fe11a47205256f316da9406fad2b53305b526b587afe489abc",
       "photos": [
-        "media/facebook/30439086445693694/photo_1.png"
+        "media/facebook/30474932638775741/photo_1.png"
       ],
       "mediaCount": 1,
       "links": [
         {
-          "text": "PLANNINGGEEK.CO.UK Fruid wind farm: scoping begins for 23 turbines",
-          "url": "https://www.planninggeek.co.uk/2026/fruid-wind-farm/"
-        }
-      ],
-      "categories": [
-        "Onshore Wind"
-      ]
-    },
-    {
-      "id": "1163838569379257",
-      "date": "2026-12-06",
-      "title": "Communities B4 Power Companies",
-      "provenance": {
-        "title": {
-          "method": "neutral"
-        },
-        "bodyText": {
-          "method": "content_before_first_comment"
-        },
-        "photos": {
-          "method": "screenshot"
-        },
-        "categories": {
-          "method": "keyword"
-        }
-      },
-      "source": {
-        "type": "facebook_group",
-        "name": "Communities B4 Power Companies",
-        "label": "Facebook · Communities B4 Power Companies",
-        "url": "https://www.facebook.com/groups/221782186918238/posts/1163838569379257/"
-      },
-      "thin": false,
-      "bodyText": "The marauding Viking invader that will leave nothing of any value in its wake.\nSHETLANDTIMES.CO.UK Viking windfarm out of action following second converter station failure in six months",
-      "contentFingerprint": "e49263a7f1742e4e7a73b6d1e2234accf529bcedce5a2b8e2c3526aae9780a4a",
-      "photos": [
-        "media/facebook/1163838569379257/photo_1.png"
-      ],
-      "mediaCount": 1,
-      "links": [
-        {
-          "text": "SHETLANDTIMES.CO.UK Viking windfarm out of action following second converter station failure in six months",
-          "url": "https://www.shetlandtimes.co.uk/news/viking-windfarm-out-of-action-following-second-converter-sta-451949/"
-        }
-      ],
-      "categories": [
-        "Onshore Wind"
-      ]
-    },
-    {
-      "id": "1598685235622104",
-      "date": "2026-12-06",
-      "title": "Wind Energy's Absurd",
-      "provenance": {
-        "title": {
-          "method": "neutral"
-        },
-        "bodyText": {
-          "method": "content_before_first_comment"
-        },
-        "photos": {
-          "method": "screenshot"
-        }
-      },
-      "source": {
-        "type": "facebook_group",
-        "name": "Wind Energy's Absurd",
-        "label": "Facebook · Wind Energy's Absurd",
-        "url": "https://www.facebook.com/WindEnergysAbsurd/posts/1598685235622104"
-      },
-      "thin": false,
-      "bodyText": "Kathryn Porter has been talking on X about the situation in Germany.  Here she puts her thoughts and evaluation into a Watt-Logic piece, not just on Germany, but other European and Nordic countries, too.\nShe ends with:\n𝐁𝐫𝐢𝐭𝐚𝐢𝐧 𝐬𝐡𝐨𝐮𝐥𝐝 𝐛𝐞 𝐩𝐚𝐫𝐭𝐢𝐜𝐮𝐥𝐚𝐫𝐥𝐲 𝐜𝐨𝐧𝐜𝐞𝐫𝐧𝐞𝐝 𝐚𝐛𝐨𝐮𝐭 𝐭𝐡𝐞 𝐩𝐫𝐨𝐬𝐩𝐞𝐜𝐭 𝐨𝐟 𝐬𝐢𝐦𝐮𝐥𝐭𝐚𝐧𝐞𝐨𝐮𝐬 𝐥𝐨𝐰 𝐰𝐢𝐧𝐝 𝐠𝐞𝐧𝐞𝐫𝐚𝐭𝐢𝐨𝐧, 𝐝𝐞𝐩𝐥𝐞𝐭𝐞𝐝 𝐍𝐨𝐫𝐰𝐞𝐠𝐢𝐚𝐧 𝐡𝐲𝐝𝐫𝐨 𝐫𝐞𝐬𝐞𝐫𝐯𝐞𝐬 𝐚𝐧𝐝 𝐥𝐨𝐰 𝐄𝐮𝐫𝐨𝐩𝐞𝐚𝐧 𝐠𝐚𝐬 𝐢𝐧𝐯𝐞𝐧𝐭𝐨𝐫𝐢𝐞𝐬. 𝐓𝐡𝐞𝐬𝐞 𝐚𝐫𝐞 𝐧𝐨𝐭 𝐢𝐧𝐝𝐞𝐩𝐞𝐧𝐝𝐞𝐧𝐭 𝐫𝐢𝐬𝐤𝐬. 𝐓𝐡𝐞𝐲 𝐜𝐚𝐧 𝐚𝐫𝐢𝐬𝐞 𝐟𝐫𝐨𝐦 𝐭𝐡𝐞 𝐬𝐚𝐦𝐞 𝐛𝐫𝐨𝐚𝐝 𝐬𝐞𝐭 𝐨𝐟 𝐄𝐮𝐫𝐨𝐩𝐞𝐚𝐧 𝐰𝐞𝐚𝐭𝐡𝐞𝐫 𝐜𝐨𝐧𝐝𝐢𝐭𝐢𝐨𝐧𝐬 𝐚𝐧𝐝 𝐜𝐚𝐧 𝐩𝐞𝐫𝐬𝐢𝐬𝐭 𝐟𝐨𝐫 𝐬𝐞𝐯𝐞𝐫𝐚𝐥 𝐝𝐚𝐲𝐬 𝐨𝐫 𝐰𝐞𝐞𝐤𝐬. 𝐀𝐧𝐝 𝐭𝐡𝐞𝐲 𝐜𝐚𝐧 𝐛𝐞 𝐫𝐞𝐩𝐞𝐚𝐭𝐞𝐝 𝐨𝐯𝐞𝐫 𝐚𝐧𝐝 𝐨𝐯𝐞𝐫 𝐭𝐡𝐫𝐨𝐮𝐠𝐡 𝐭𝐡𝐞 𝐰𝐢𝐧𝐭𝐞𝐫.\n.𝐓𝐡𝐞 𝐩𝐚𝐬𝐭 𝐟𝐞𝐰 𝐲𝐞𝐚𝐫𝐬 𝐡𝐚𝐯𝐞 𝐬𝐞𝐞𝐧 𝐫𝐞𝐥𝐚𝐭𝐢𝐯𝐞𝐥𝐲 𝐛𝐞𝐧𝐢𝐠𝐧 𝐰𝐢𝐧𝐭𝐞𝐫𝐬 – 𝐢𝐭 𝐡𝐚𝐬 𝐛𝐞𝐞𝐧 𝐬𝐨𝐦𝐞 𝐭𝐢𝐦𝐞 𝐬𝐢𝐧𝐜𝐞 𝐰𝐞 𝐡𝐚𝐝 𝐩𝐫𝐨𝐥𝐨𝐧𝐠𝐞𝐝 𝐜𝐨𝐥𝐝, 𝐬𝐭𝐢𝐥𝐥 𝐰𝐞𝐚𝐭𝐡𝐞𝐫. 𝐖𝐞𝐫𝐞 𝐰𝐞 𝐭𝐨 𝐞𝐱𝐩𝐞𝐫𝐢𝐞𝐧𝐜𝐞 𝐭𝐡𝐞 𝐭𝐲𝐩𝐞 𝐨𝐟 𝐡𝐢𝐠𝐡 𝐩𝐫𝐞𝐬𝐬𝐮𝐫𝐞 𝐬𝐲𝐬𝐭𝐞𝐦 𝐢𝐧 𝐭𝐡𝐞 𝐰𝐢𝐧𝐭𝐞𝐫 𝐭𝐡𝐚𝐭 𝐰𝐞 𝐬𝐚𝐰 𝐨𝐯𝐞𝐫 𝐭𝐡𝐞 𝐬𝐮𝐦𝐦𝐞𝐫, 𝐭𝐡𝐞 𝐢𝐦𝐩𝐥𝐢𝐜𝐚𝐭𝐢𝐨𝐧𝐬 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐞𝐧𝐞𝐫𝐠𝐲 𝐦𝐚𝐫𝐤𝐞𝐭𝐬 𝐰𝐨𝐮𝐥𝐝 𝐛𝐞 𝐬𝐞𝐯𝐞𝐫𝐞. 𝐄𝐮𝐫𝐨𝐩𝐞 𝐰𝐨𝐮𝐥𝐝 𝐬𝐭𝐫𝐮𝐠𝐠𝐥𝐞 𝐭𝐨 𝐩𝐫𝐞𝐬𝐞𝐫𝐯𝐞 𝐢𝐭𝐬 𝐠𝐚𝐬, 𝐍𝐨𝐫𝐰𝐚𝐲 𝐰𝐨𝐮𝐥𝐝 𝐬𝐭𝐫𝐮𝐠𝐠𝐥𝐞 𝐭𝐨 𝐩𝐫𝐞𝐬𝐞𝐫𝐯𝐞 𝐢𝐭𝐬 𝐰𝐚𝐭𝐞𝐫 𝐚𝐧𝐝 𝐩𝐫𝐢𝐜𝐞𝐬 𝐰𝐨𝐮𝐥𝐝 𝐬𝐨𝐚𝐫. 𝐖𝐡𝐞𝐭𝐡𝐞𝐫 𝐁𝐫𝐢𝐭𝐚𝐢𝐧 𝐰𝐨𝐮𝐥𝐝 𝐛𝐞 𝐚𝐛𝐥𝐞 𝐭𝐨 𝐬𝐞𝐜𝐮𝐫𝐞 𝐭𝐡𝐞 𝐬𝐮𝐩𝐩𝐥𝐢𝐞𝐬 𝐢𝐭 𝐧𝐞𝐞𝐝𝐬, 𝐠𝐢𝐯𝐞𝐧 𝐢𝐭𝐬 𝐡𝐞𝐚𝐯𝐲 𝐫𝐞𝐥𝐢𝐚𝐧𝐜𝐞 𝐨𝐧 𝐢𝐦𝐩𝐨𝐫𝐭𝐬 𝐢𝐧 𝐥𝐨𝐰 𝐰𝐢𝐧𝐝 𝐜𝐨𝐧𝐝𝐢𝐭𝐢𝐨𝐧𝐬, 𝐢𝐬 𝐮𝐧𝐜𝐞𝐫𝐭𝐚𝐢𝐧. 𝐋𝐞𝐭’𝐬 𝐡𝐨𝐩𝐞 𝐰𝐞 𝐝𝐨𝐧’𝐭 𝐡𝐚𝐯𝐞 𝐭𝐨 𝐟𝐢𝐧𝐝 𝐨𝐮𝐭.\nWATT-LOGIC.COM European dunkelflaute sees industry closing as the wind drops - Watt-Logic",
-      "contentFingerprint": "790002bcd09cc9b0e2167091352658ad8e2a4ed4dde3f7501924abc3ca18fce0",
-      "photos": [
-        "media/facebook/1598685235622104/photo_1.png"
-      ],
-      "mediaCount": 1,
-      "links": [
-        {
-          "text": "WATT-LOGIC.COM European dunkelflaute sees industry closing as the wind drops - Watt-Logic",
-          "url": "https://watt-logic.com/2026/12/06/european-dunkelflaute-sees-industry-closing-as-the-wind-drops/"
+          "text": "NOTALOTOFPEOPLEKNOWTHAT.WORDPRESS.COM Govt to Waste Billions on Pumped Hydro",
+          "url": "https://notalotofpeopleknowthat.wordpress.com/2026/12/09/govt-to-waste-billions-on-pumped-hydro/"
         }
       ]
     },
     {
-      "id": "1629253641815911",
-      "date": "2026-12-06",
+      "id": "1632504858157456",
+      "date": "2026-12-09",
       "title": "Say No To Cato Data Centre",
       "provenance": {
         "title": {
@@ -196,191 +114,22 @@
         "type": "facebook_group",
         "name": "Say No To Cato Data Centre",
         "label": "Facebook · Say No To Cato Data Centre",
-        "url": "https://www.facebook.com/groups/1472242997516977/posts/1629253641815911/"
+        "url": "https://www.facebook.com/groups/1472242997516977/posts/1632504858157456/"
       },
       "thin": false,
-      "bodyText": "https://www.theguardian.com/.../datacentres-rebellion...\nTHEGUARDIAN.COM As datacentres multiply, so does the people’s anger. The rebellion I witnessed is just the start | John Harris",
-      "contentFingerprint": "4811740a5f3f0f46ad71dad4f2d7100fa96bc050bcb56aa795553e2547a99c8f",
+      "bodyText": "Good news. But the fight is far from over. All that has happened is a 6 month hiatus period. But this temporary U-turn by the Scottish government on AI data centre developments is due to a campaign driven by many people - good campaigning still has a real power and influence.",
+      "contentFingerprint": "62c34e333c27264e86d4a1744b6be59008eec541cc90418b3a101e68c80674b3",
       "photos": [
-        "media/facebook/1629253641815911/photo_1.png"
+        "media/facebook/1632504858157456/photo_1.png"
       ],
       "mediaCount": 1,
-      "links": [
-        {
-          "text": "https://www.theguardian.com/.../datacentres-rebellion...",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence"
-        },
-        {
-          "text": "THEGUARDIAN.COM As datacentres multiply, so does the people’s anger. The rebellion I witnessed is just the start | John Harris",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence"
-        }
-      ],
       "categories": [
         "Data Centre"
       ]
     },
     {
-      "id": "30434155669520105",
-      "date": "2026-12-06",
-      "title": "Scotland Against Spin",
-      "provenance": {
-        "title": {
-          "method": "neutral"
-        },
-        "bodyText": {
-          "method": "content_before_first_comment"
-        },
-        "photos": {
-          "method": "screenshot"
-        }
-      },
-      "source": {
-        "type": "facebook_group",
-        "name": "Scotland Against Spin",
-        "label": "Facebook · Scotland Against Spin",
-        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30434155669520105/"
-      },
-      "thin": false,
-      "bodyText": "Europe is experiencing another energy crisis. A large area of high pressure across the continent has suppressed wind generation while persistent cloud and fog have limited solar output – a classic dunkelflaute (dark doldrums). At the same time, falling temperatures have increased demand for both electricity and gas. Wholesale electricity prices have reached levels not seen since the height of the 2022 energy crisis, and in parts of Germany and Sweden factories have stopped production because the cost of electricity makes it uneconomic to operate. https://watt-logic.com/2026/12/06/european-dunkelflaute-sees-industry-closing-as-the-wind-drops/\nWATT-LOGIC.COM European dunkelflaute sees industry closing as the wind drops - Watt-Logic",
-      "contentFingerprint": "b16bb9e66ef6d29117835a714125a8197cb23803fad83d43d3880c4032525d2f",
-      "photos": [
-        "media/facebook/30434155669520105/photo_1.png"
-      ],
-      "mediaCount": 1,
-      "links": [
-        {
-          "text": "WATT-LOGIC.COM European dunkelflaute sees industry closing as the wind drops - Watt-Logic",
-          "url": "https://watt-logic.com/2026/12/06/european-dunkelflaute-sees-industry-closing-as-the-wind-drops/"
-        },
-        {
-          "text": "https://watt-logic.com/2026/12/06/european-dunkelflaute-sees-industry-closing-as-the-wind-drops/",
-          "url": "https://watt-logic.com/2026/12/06/european-dunkelflaute-sees-industry-closing-as-the-wind-drops/"
-        }
-      ]
-    },
-    {
-      "id": "30433321056270233",
-      "date": "2026-12-06",
-      "title": "Scotland Against Spin",
-      "provenance": {
-        "title": {
-          "method": "neutral"
-        },
-        "bodyText": {
-          "method": "content_before_first_comment"
-        },
-        "photos": {
-          "method": "screenshot"
-        }
-      },
-      "source": {
-        "type": "facebook_group",
-        "name": "Scotland Against Spin",
-        "label": "Facebook · Scotland Against Spin",
-        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30433321056270233/"
-      },
-      "thin": false,
-      "bodyText": "STARK RESIGNATION, NESO 10-YEAR OUTLOOK AND CHEAP ENERGY RHETORIC FROM THE TREASURY SUGGESTS CP2030 IS DEAD, BUT GOVERNMENT INSISTS IT IS STILL COMMITTED.\nhttps://davidturver.substack.com/p/is-clean-power-2030-cp2030-dead-or-simply-resting?utm_source=post-email-title&publication_id=1285567&post_id=223629843&utm_campaign=email-post-title&isFreemail=true&r=6cjna4&triedRedirect=true&utm_medium=email\nDAVIDTURVER.SUBSTACK.COM Is Clean Power 2030 Dead or Simply Resting?",
-      "contentFingerprint": "d9d0891b2d59af8957f428e83b658cebb4e8e1140dd6c6bdfa762c294901fd32",
-      "photos": [
-        "media/facebook/30433321056270233/photo_1.png"
-      ],
-      "mediaCount": 1,
-      "links": [
-        {
-          "text": "DAVIDTURVER.SUBSTACK.COM Is Clean Power 2030 Dead or Simply Resting?",
-          "url": "https://davidturver.substack.com/p/is-clean-power-2030-cp2030-dead-or-simply-resting?publication_id=1285567&post_id=223629843&isFreemail=true&r=6cjna4&triedRedirect=true&utm_id=97757_v0_s00_e0_tv2"
-        },
-        {
-          "text": "https://davidturver.substack.com/p/is-clean-power-2030-cp2030-dead-or-simply-resting?utm_source=post-email-title&publication_id=1285567&post_id=223629843&utm_campaign=email-post-title&isFreemail=true&r=6cjna4&triedRedirect=true&utm_medium=email",
-          "url": "https://davidturver.substack.com/p/is-clean-power-2030-cp2030-dead-or-simply-resting?utm_source=post-email-title&publication_id=1285567&post_id=223629843&utm_campaign=email-post-title&isFreemail=true&r=6cjna4&triedRedirect=true&utm_medium=email"
-        }
-      ]
-    },
-    {
-      "id": "30433305762938429",
-      "date": "2026-12-06",
-      "title": "Scotland Against Spin",
-      "provenance": {
-        "title": {
-          "method": "neutral"
-        },
-        "bodyText": {
-          "method": "content_before_first_comment"
-        },
-        "photos": {
-          "method": "screenshot"
-        }
-      },
-      "source": {
-        "type": "facebook_group",
-        "name": "Scotland Against Spin",
-        "label": "Facebook · Scotland Against Spin",
-        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30433305762938429/"
-      },
-      "thin": false,
-      "bodyText": "The core economic principles of electricity storage are quite simple. You buy electricity in the market at something close to the minimum daily market price, put it into some kind of storage arrangement (pumped hydro, batteries, compressed air, molten salt), and extract it from storage when the market price is close to its daily maximum. This is basic price arbitrage of a kind that any merchant would recognise.\nCLOUDWISDOM.SUBSTACK.COM The economics of electricity storage 1",
-      "contentFingerprint": "4588c8887666d17e050a955b57ae1b050d8ed8c29971c08509224b56694ea21b",
-      "photos": [
-        "media/facebook/30433305762938429/photo_1.png"
-      ],
-      "mediaCount": 1,
-      "links": [
-        {
-          "text": "CLOUDWISDOM.SUBSTACK.COM The economics of electricity storage 1",
-          "url": "https://cloudwisdom.substack.com/p/the-economics-of-electricity-storage?publication_id=1028331&post_id=228000799&isFreemail=true&r=6cjna4&triedRedirect=true&utm_id=97757_v0_s00_e0_tv2"
-        }
-      ]
-    },
-    {
-      "id": "1504152168515881",
-      "date": "2026-12-06",
-      "title": "Smart Design Protects Nature - No BESS Or AI Data Centre (Devon)",
-      "provenance": {
-        "title": {
-          "method": "neutral"
-        },
-        "bodyText": {
-          "method": "content_before_first_comment"
-        },
-        "photos": {
-          "method": "screenshot"
-        },
-        "categories": {
-          "method": "keyword"
-        }
-      },
-      "source": {
-        "type": "facebook_group",
-        "name": "Smart Design Protects Nature - No BESS Or AI Data Centre (Devon)",
-        "label": "Facebook · Smart Design Protects Nature - No BESS Or AI Data Centre (Devon)",
-        "url": "https://www.facebook.com/groups/1367957378802028/posts/1504152168515881/"
-      },
-      "thin": false,
-      "bodyText": "Yesterday’s protest condensed into 2mins. Please share to raise awareness. And sign the petition https://petition.parliament.uk/petitions/776949— with Devon Data Centre & BESS Action Group.",
-      "contentFingerprint": "9a3f67ba88200c23db5a8e144152ffb578806e3372b5fff0f3830ce43ca3ea4a",
-      "photos": [
-        "media/facebook/1504152168515881/photo_1.png"
-      ],
-      "mediaCount": 1,
-      "links": [
-        {
-          "text": "https://petition.parliament.uk/petitions/776949",
-          "url": "https://petition.parliament.uk/petitions/776949?utm_id=97758_v0_s00_e0_tv4"
-        },
-        {
-          "text": "https://petition.parliament.uk/petitions/776949—",
-          "url": "https://petition.parliament.uk/petitions/776949—"
-        }
-      ],
-      "categories": [
-        "BESS",
-        "Data Centre"
-      ]
-    },
-    {
-      "id": "1628808001860475",
-      "date": "2026-12-06",
+      "id": "1632445821496693",
+      "date": "2026-12-09",
       "title": "Say No To Cato Data Centre",
       "provenance": {
         "title": {
@@ -400,32 +149,22 @@
         "type": "facebook_group",
         "name": "Say No To Cato Data Centre",
         "label": "Facebook · Say No To Cato Data Centre",
-        "url": "https://www.facebook.com/groups/1472242997516977/posts/1628808001860475/"
+        "url": "https://www.facebook.com/groups/1472242997516977/posts/1632445821496693/"
       },
       "thin": false,
-      "bodyText": "https://www.progresfestival.com/.../hyperscale-data...\nPROGRESFESTIVAL.COM Hyperscale Data Centre Opposition In Scotland by Cameron Scott — ProgresFestival Magazine",
-      "contentFingerprint": "435e651ae971a275fa465a0f6f4430d85df9dca244f06dd617bf4a4ef6034bf7",
+      "bodyText": "Having lived in the area for 78 years I have enjoyed fishing the wee burns which flow into Raith Lake in Kirkcaldy and into the sea at Linkton . They are not big streams but they are Alive with wildlife all the way from Auchtertool to the sea. \nThis Data centre will have a devastating effect on a very large part of Fife which I must object to !\nPlease do not build this monstrosity we do not want it!!",
+      "contentFingerprint": "862a6d1a27cb0e3e030b3b697eda89d4b2db8944db0bee71ff86e1826bbff61c",
       "photos": [
-        "media/facebook/1628808001860475/photo_1.png"
+        "media/facebook/1632445821496693/photo_1.png"
       ],
       "mediaCount": 1,
-      "links": [
-        {
-          "text": "https://www.progresfestival.com/.../hyperscale-data...",
-          "url": "https://www.progresfestival.com/virtual-guests/hyperscale-data-centre-opposition-in-scotland-by-cameron-scott"
-        },
-        {
-          "text": "PROGRESFESTIVAL.COM Hyperscale Data Centre Opposition In Scotland by Cameron Scott — ProgresFestival Magazine",
-          "url": "https://www.progresfestival.com/virtual-guests/hyperscale-data-centre-opposition-in-scotland-by-cameron-scott"
-        }
-      ],
       "categories": [
         "Data Centre"
       ]
     },
     {
-      "id": "122142128733244466",
-      "date": "2026-12-06",
+      "id": "122142543087244466",
+      "date": "2026-12-09",
       "title": "Our Power",
       "provenance": {
         "title": {
@@ -442,276 +181,19 @@
         "type": "facebook_group",
         "name": "Our Power",
         "label": "Facebook · Our Power",
-        "url": "https://www.facebook.com/ourpower.scot/posts/122142128733244466"
+        "url": "https://www.facebook.com/ourpower.scot/posts/122142543087244466"
       },
       "thin": false,
-      "bodyText": "It's budget season for the Scottish Government. If you're looking for real change, we need to be building in more public ownership and making sure Scotland's wealth stays here!",
-      "contentFingerprint": "63a07eb448425fd9ead8ad382c782b100393bdbd83713ccb0634d11bd601db2f",
+      "bodyText": "The Grangemouth closure was a disaster for workers and communities in Scotland's central belt. But, what went wrong? So much. \nA lack of planning & joined up thinking between UK and Scottish Governments being chief among them. \nDig into the lessons to be learned for the Scotland's industrial future with Future Economy Scotland's new report on the lessons learned from the Grangemouth closure and how both UK and Scottish Governments can stop it from happening again",
+      "contentFingerprint": "e721bfe48e793af1fa21cd02849bcbe189698b220d48d17b659f131304ff49e8",
       "photos": [
-        "media/facebook/122142128733244466/photo_1.png"
+        "media/facebook/122142543087244466/photo_1.png"
       ],
       "mediaCount": 1
     },
     {
-      "id": "1163178099445304",
-      "date": "2026-12-05",
-      "title": "Communities B4 Power Companies",
-      "provenance": {
-        "title": {
-          "method": "neutral"
-        },
-        "bodyText": {
-          "method": "content_before_first_comment"
-        },
-        "photos": {
-          "method": "screenshot"
-        },
-        "categories": {
-          "method": "keyword"
-        }
-      },
-      "source": {
-        "type": "facebook_group",
-        "name": "Communities B4 Power Companies",
-        "label": "Facebook · Communities B4 Power Companies",
-        "url": "https://www.facebook.com/groups/221782186918238/posts/1163178099445304/"
-      },
-      "thin": false,
-      "bodyText": "Has anyone got the text please.\nTHETIMES.COM Wind farms could be banned from selling power the grid can’t take",
-      "contentFingerprint": "2fd18f6935b1d378b8ef16308cd26652a6b00dd0ccf47566d30c284d1d4220bc",
-      "photos": [
-        "media/facebook/1163178099445304/photo_1.png"
-      ],
-      "mediaCount": 1,
-      "links": [
-        {
-          "text": "THETIMES.COM Wind farms could be banned from selling power the grid can’t take",
-          "url": "https://www.thetimes.com/business/energy/article/wind-farms-could-be-banned-from-selling-power-the-grid-cant-take-6btgpkh3f"
-        }
-      ],
-      "categories": [
-        "Onshore Wind"
-      ]
-    },
-    {
-      "id": "30427638013505204",
-      "date": "2026-12-05",
-      "title": "Scotland Against Spin",
-      "provenance": {
-        "title": {
-          "method": "neutral"
-        },
-        "bodyText": {
-          "method": "content_before_first_comment"
-        },
-        "photos": {
-          "method": "screenshot"
-        },
-        "categories": {
-          "method": "keyword"
-        }
-      },
-      "source": {
-        "type": "facebook_group",
-        "name": "Scotland Against Spin",
-        "label": "Facebook · Scotland Against Spin",
-        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30427638013505204/"
-      },
-      "thin": false,
-      "bodyText": "Ministers want to force electricity suppliers to offer community groups a stake of up to 20 per cent in projects such as wind and solar farms.\nThe plans are designed to boost net zero by encouraging neighbourhoods to form their own renewable energy companies.\nBut an impact assessment warned the costs of managing the new system could be passed on to consumers, [further driving up bills](https://www.telegraph.co.uk/.../wind-farms-push-up.../) that have already soared under Labour to £2,166 per year.\nThe Tories said the assessment was evidence that “expensive green experiments” were [pushing up the cost of living](https://www.telegraph.co.uk/.../britain-turns-floating.../) for struggling families.   https://www.telegraph.co.uk/.../labour-admits-green.../\nTELEGRAPH.CO.UK Labour admits green energy scheme will push up bills",
-      "contentFingerprint": "70d7f7cc11836b79c159f317e365860ca89c7ffca66010180521e8af609492b1",
-      "photos": [
-        "media/facebook/30427638013505204/photo_1.png"
-      ],
-      "mediaCount": 1,
-      "links": [
-        {
-          "text": "https://www.telegraph.co.uk/.../wind-farms-push-up.../",
-          "url": "https://www.telegraph.co.uk/business/2026/03/06/wind-farms-push-up-household-energy-bills-by-70/"
-        },
-        {
-          "text": "https://www.telegraph.co.uk/.../britain-turns-floating.../",
-          "url": "https://www.telegraph.co.uk/business/2026/08/21/britain-turns-floating-wind-farms-runs-out-shallow-waters/"
-        },
-        {
-          "text": "https://www.telegraph.co.uk/.../labour-admits-green.../",
-          "url": "https://www.telegraph.co.uk/news/2026/12/05/labour-admits-green-energy-scheme-push-up-bills/"
-        },
-        {
-          "text": "TELEGRAPH.CO.UK Labour admits green energy scheme will push up bills",
-          "url": "https://www.telegraph.co.uk/news/2026/12/05/labour-admits-green-energy-scheme-push-up-bills/"
-        }
-      ],
-      "categories": [
-        "Solar"
-      ]
-    },
-    {
-      "id": "1597918372365457",
-      "date": "2026-12-05",
-      "title": "Wind Energy's Absurd",
-      "provenance": {
-        "title": {
-          "method": "neutral"
-        },
-        "bodyText": {
-          "method": "content_before_first_comment"
-        },
-        "photos": {
-          "method": "screenshot"
-        },
-        "categories": {
-          "method": "keyword"
-        }
-      },
-      "source": {
-        "type": "facebook_group",
-        "name": "Wind Energy's Absurd",
-        "label": "Facebook · Wind Energy's Absurd",
-        "url": "https://www.facebook.com/WindEnergysAbsurd/posts/1597918372365457"
-      },
-      "thin": false,
-      "bodyText": "We have chosen to put up separately the presentation to the 2nd Strathpeffer OHL PLI session by 𝐇𝐞𝐧𝐫𝐲 𝐌𝐜𝐆𝐡𝐢𝐞 𝐟𝐨𝐫 𝐂𝐮𝐫𝐚𝐭𝐢𝐧𝐠 𝐓𝐨𝐦𝐨𝐫𝐫𝐨𝐰.\nFor two reasons.  \n1.  Just look at those images, from his online submission. \n2.  Because Mr McGhie has covered some very important legislative issues.\nHe works for himself as a heritage consultant and lives  at Aultgowrie, a very small place on the back road between  Muir of Ord and Marybank, on the edge of the Fairburn Estate. His statement is in two parts. The first reflects the views of himself and his neighbours at Aultgowrie, from four of the five households and a local smallholder. The second part includes some reflections on the application from his professional expertise in sustainable development and heritage.  This was what he said:\n𝐀𝐮𝐥𝐭𝐠𝐨𝐰𝐫𝐢𝐞 𝐢𝐬 𝐚 𝐬𝐦𝐚𝐥𝐥 𝐡𝐚𝐦𝐥𝐞𝐭, 𝐥𝐢𝐭𝐭𝐥𝐞 𝐜𝐡𝐚𝐧𝐠𝐞𝐝 𝐬𝐢𝐧𝐜𝐞 𝐭𝐡𝐞 𝟏𝟖𝟒𝟎𝐬 𝐚𝐭 𝐥𝐞𝐚𝐬𝐭.. 𝐖𝐞 𝐥𝐢𝐯𝐞 𝐢𝐧 𝐚 𝐩𝐥𝐚𝐜𝐞 𝐫𝐢𝐜𝐡 𝐢𝐧 𝐜𝐮𝐥𝐭𝐮𝐫𝐚𝐥 𝐚𝐧𝐝 𝐧𝐚𝐭𝐮𝐫𝐚𝐥 𝐡𝐞𝐫𝐢𝐭𝐚𝐠𝐞. 𝐌𝐨𝐬𝐭 𝐨𝐟 𝐭𝐡𝐞 𝐡𝐨𝐮𝐬𝐞𝐬 𝐚𝐫𝐞 𝐨𝐧 𝐭𝐡𝐞 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝 𝐇𝐢𝐬𝐭𝐨𝐫𝐢𝐜 𝐄𝐧𝐯𝐢𝐫𝐨𝐧𝐦𝐞𝐧𝐭 𝐑𝐞𝐜𝐨𝐫𝐝, 𝐢𝐧𝐜𝐥𝐮𝐝𝐢𝐧𝐠 𝐦𝐲 𝐡𝐨𝐮𝐬𝐞, 𝐚𝐧𝐝 𝐰𝐞 𝐡𝐚𝐯𝐞 𝐚𝐛𝐮𝐧𝐝𝐚𝐧𝐭 𝐰𝐢𝐥𝐝𝐥𝐢𝐟𝐞 𝐢𝐧𝐜𝐥𝐮𝐝𝐢𝐧𝐠 𝐫𝐚𝐫𝐞 𝐡𝐚𝐛𝐢𝐭𝐚𝐭𝐬 𝐚𝐧𝐝 𝐬𝐩𝐞𝐜𝐢𝐞𝐬.\n𝐎𝐮𝐫 𝐧𝐚𝐫𝐫𝐨𝐰 𝐬𝐢𝐧𝐠𝐥𝐞-𝐭𝐫𝐚𝐜𝐤 𝐫𝐨𝐚𝐝 𝐰𝐚𝐬 𝐮𝐬𝐞𝐝 𝐛𝐲 𝐝𝐫𝐨𝐯𝐞𝐫𝐬 𝐚𝐧𝐝 𝐨𝐭𝐡𝐞𝐫 𝐭𝐫𝐚𝐯𝐞𝐥𝐥𝐞𝐫𝐬 𝐟𝐨𝐫 𝐜𝐞𝐧𝐭𝐮𝐫𝐢𝐞𝐬, 𝐛𝐮𝐭 𝐨𝐮𝐫 𝐢𝐧𝐟𝐫𝐚𝐬𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐞 𝐰𝐚𝐬 𝐩𝐥𝐚𝐧𝐧𝐞𝐝 𝐚𝐧𝐝 𝐛𝐮𝐢𝐥𝐭 𝐢𝐧 𝐭𝐡𝐞 𝐝𝐚𝐲𝐬 𝐨𝐟 𝐚 𝐩𝐨𝐧𝐲 𝐚𝐧𝐝 𝐚 𝐜𝐚𝐫𝐭.\n𝐀𝐮𝐥𝐭𝐠𝐨𝐰𝐫𝐢𝐞 𝐢𝐬 𝐬𝐢𝐭𝐮𝐚𝐭𝐞𝐝 𝐛𝐞𝐭𝐰𝐞𝐞𝐧 𝐭𝐰𝐨 𝐧𝐚𝐫𝐫𝐨𝐰 𝐡𝐢𝐬𝐭𝐨𝐫𝐢𝐜 𝐛𝐫𝐢𝐝𝐠𝐞𝐬 𝐨𝐧𝐞 𝐨𝐟 𝐰𝐡𝐢𝐜𝐡 𝐢𝐬 𝐆𝐫𝐚𝐝𝐞 𝐁 𝐥𝐢𝐬𝐭𝐞𝐝.  𝐌𝐲 𝐡𝐨𝐮𝐬𝐞 𝐢𝐬 𝟐 𝐦𝐞𝐭𝐫𝐞𝐬 𝐟𝐫𝐨𝐦 𝐭𝐡𝐞 𝐫𝐨𝐚𝐝. 𝐓𝐰𝐨 𝐨𝐟 𝐭𝐡𝐞 𝐭𝐡𝐫𝐞𝐞 𝐧𝐞𝐢𝐠𝐡𝐛𝐨𝐮𝐫𝐢𝐧𝐠 𝐡𝐨𝐮𝐬𝐞𝐬 𝐡𝐚𝐯𝐞 𝐲𝐨𝐮𝐧𝐠 𝐜𝐡𝐢𝐥𝐝𝐫𝐞𝐧 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐡𝐨𝐮𝐬𝐞𝐬 𝐚𝐫𝐞 𝐨𝐩𝐞𝐧 𝐭𝐨 𝐭𝐡𝐞 𝐫𝐨𝐚𝐝. 𝐌𝐲 𝐨𝐭𝐡𝐞𝐫 𝐧𝐞𝐢𝐠𝐡𝐛𝐨𝐮𝐫 𝐢𝐬 𝐚𝐧 𝐞𝐥𝐝𝐞𝐫𝐥𝐲 𝐰𝐨𝐦𝐚𝐧.\n𝐒𝐒𝐄𝐍 𝐚𝐧𝐝 𝐢𝐭𝐬 𝐜𝐨𝐧𝐭𝐫𝐚𝐜𝐭𝐨𝐫𝐬 𝐡𝐚𝐯𝐞 𝐛𝐞𝐞𝐧 𝐰𝐨𝐫𝐤𝐢𝐧𝐠 𝐢𝐧 𝐨𝐮𝐫 𝐚𝐫𝐞𝐚 𝐬𝐢𝐧𝐜𝐞  𝐀𝐮𝐠𝐮𝐬𝐭 𝟐𝟎𝟐𝟓. 𝐓𝐡𝐢𝐬 𝐡𝐚𝐬 𝐢𝐧𝐯𝐨𝐥𝐯𝐞𝐝 𝐭𝐡𝐞 𝐢𝐫𝐫𝐞𝐠𝐮𝐥𝐚𝐫 𝐚𝐧𝐝 𝐮𝐧𝐚𝐧𝐧𝐨𝐮𝐧𝐜𝐞𝐝 𝐩𝐫𝐞𝐬𝐞𝐧𝐜𝐞 𝐨𝐟 𝐟𝐥𝐞𝐞𝐭𝐬 𝐨𝐟 𝐯𝐞𝐡𝐢𝐜𝐥𝐞𝐬, 𝐬𝐨𝐦𝐞 𝐨𝐟 𝐰𝐡𝐢𝐜𝐡 𝐚𝐫𝐞 𝐯𝐞𝐫𝐲 𝐥𝐚𝐫𝐠𝐞 𝐚𝐧𝐝 𝐩𝐫𝐨𝐥𝐨𝐧𝐠𝐞𝐝 𝐭𝐫𝐞𝐞-𝐟𝐞𝐥𝐥𝐢𝐧𝐠, 𝐭𝐫𝐚𝐜𝐤 𝐛𝐮𝐢𝐥𝐝𝐢𝐧𝐠 𝐚𝐧𝐝 𝐝𝐫𝐢𝐥𝐥𝐢𝐧𝐠 𝐢𝐧 𝐭𝐡𝐞 𝐟𝐨𝐫𝐞𝐬𝐭; 𝐰𝐞 𝐡𝐚𝐯𝐞 𝐫𝐞𝐠𝐮𝐥𝐚𝐫𝐥𝐲 𝐡𝐚𝐝 𝐯𝐞𝐫𝐲 𝐥𝐚𝐫𝐠𝐞 𝐯𝐞𝐡𝐢𝐜𝐥𝐞 𝐭𝐫𝐚𝐧𝐬𝐩𝐨𝐫𝐭𝐞𝐫𝐬 𝐝𝐫𝐢𝐯𝐞 𝐮𝐩 𝐚𝐧𝐝 𝐫𝐞𝐯𝐞𝐫𝐬𝐞 𝟔𝟎𝟎 𝐦𝐞𝐭𝐫𝐞𝐬 𝐭𝐡𝐫𝐨𝐮𝐠𝐡 𝐀𝐮𝐥𝐭𝐠𝐨𝐰𝐫𝐢𝐞 𝐛𝐞𝐜𝐚𝐮𝐬𝐞 𝐢𝐭'𝐬 𝐚 𝐬𝐢𝐧𝐠𝐥𝐞-𝐭𝐫𝐚𝐜𝐤 𝐚𝐧𝐝 𝐭𝐡𝐞𝐲 𝐜𝐚𝐧'𝐭 𝐭𝐮𝐫𝐧 𝐫𝐨𝐮𝐧𝐝.\n𝐒𝐒𝐄𝐍 𝐡𝐚𝐯𝐞 𝐨𝐟𝐭𝐞𝐧 𝐡𝐚𝐝 𝐰𝐨𝐫𝐤𝐞𝐫𝐬 𝐬𝐭𝐚𝐭𝐢𝐨𝐧𝐞𝐝 𝐢𝐧 𝐚 𝐯𝐚𝐧 𝐛𝐲 𝐦𝐲 𝐧𝐞𝐱𝐭-𝐝𝐨𝐨𝐫 𝐧𝐞𝐢𝐠𝐡𝐛𝐨𝐮𝐫𝐬, 𝐰𝐡𝐨 𝐡𝐚𝐯𝐞 𝐚 𝐲𝐨𝐮𝐧𝐠 𝐜𝐡𝐢𝐥𝐝. 𝐓𝐡𝐫𝐨𝐮𝐠𝐡 𝐭𝐡𝐞 𝐰𝐢𝐧𝐭𝐞𝐫 𝐭𝐡𝐞 𝐰𝐨𝐫𝐤𝐞𝐫𝐬 𝐡𝐚𝐝 𝐭𝐡𝐞 𝐯𝐚𝐧 𝐢𝐝𝐥𝐢𝐧𝐠 𝐢𝐭𝐬 𝐞𝐧𝐠𝐢𝐧𝐞 𝐚𝐥𝐥 𝐝𝐚𝐲, 𝐛𝐞𝐜𝐚𝐮𝐬𝐞 𝐭𝐡𝐞𝐲 𝐧𝐞𝐞𝐝𝐞𝐝 𝐭𝐨 𝐤𝐞𝐞𝐩 𝐰𝐚𝐫𝐦, 𝐠𝐞𝐧𝐞𝐫𝐚𝐭𝐢𝐧𝐠  𝐚 𝐥𝐨𝐭 𝐨𝐟 𝐞𝐧𝐠𝐢𝐧𝐞 𝐟𝐮𝐦𝐞𝐬. 𝐒𝐒𝐄𝐍 𝐚𝐥𝐬𝐨 𝐡𝐚𝐯𝐞 𝐚 𝐛𝐢𝐨𝐬𝐞𝐜𝐮𝐫𝐢𝐭𝐲 𝐩𝐨𝐢𝐧𝐭 𝐚𝐥𝐦𝐨𝐬𝐭 𝐫𝐢𝐠𝐡𝐭 𝐨𝐮𝐭𝐬𝐢𝐝𝐞 𝐦𝐲 𝐧𝐞𝐢𝐠𝐡𝐛𝐨𝐮𝐫𝐬’ 𝐛𝐚𝐜𝐤 𝐝𝐨𝐨𝐫. 𝐖𝐞 𝐚𝐫𝐞 𝐧𝐨𝐭 𝐬𝐮𝐫𝐞 𝐰𝐡𝐚𝐭 𝐜𝐡𝐞𝐦𝐢𝐜𝐚𝐥𝐬 𝐚𝐫𝐞 𝐛𝐞𝐢𝐧𝐠 𝐬𝐩𝐫𝐚𝐲𝐞𝐝 𝐨𝐧 𝐭𝐡𝐞 𝐭𝐲𝐫𝐞𝐬 𝐨𝐟 𝐭𝐡𝐞 𝐯𝐞𝐡𝐢𝐜𝐥𝐞𝐬. 𝐓𝐡𝐞 𝐬𝐚𝐦𝐞 𝐧𝐞𝐢𝐠𝐡𝐛𝐨𝐮𝐫𝐬 𝐚𝐫𝐞 𝐚𝐥𝐬𝐨 𝐫𝐞𝐠𝐮𝐥𝐚𝐫𝐥𝐲 𝐝𝐢𝐬𝐭𝐮𝐫𝐛𝐞𝐝 𝐛𝐲 𝐒𝐒𝐄𝐍 𝐯𝐞𝐡𝐢𝐜𝐥𝐞𝐬 𝐝𝐫𝐢𝐯𝐢𝐧𝐠 𝐨𝐯𝐞𝐫 𝐚 𝐜𝐚𝐭𝐭𝐥𝐞 𝐠𝐫𝐢𝐝 𝐧𝐞𝐱𝐭 𝐭𝐨 𝐭𝐡𝐞𝐢𝐫 𝐡𝐨𝐮𝐬𝐞, 𝐚𝐥𝐭𝐡𝐨𝐮𝐠𝐡 𝐦𝐲 𝐧𝐞𝐢𝐠𝐡𝐛𝐨𝐮𝐫 𝐰𝐨𝐫𝐤𝐬 𝐧𝐢𝐠𝐡𝐭 𝐬𝐡𝐢𝐟𝐭𝐬. 𝐀𝐧𝐨𝐭𝐡𝐞𝐫 𝐧𝐞𝐢𝐠𝐡𝐛𝐨𝐮𝐫 𝐚𝐧𝐝 𝐈 𝐡𝐚𝐯𝐞 𝐛𝐞𝐞𝐧 𝐰𝐨𝐫𝐤𝐢𝐧𝐠 𝐟𝐨𝐫 𝐦𝐚𝐧𝐲 𝐦𝐨𝐧𝐭𝐡𝐬 𝐭𝐨 𝐫𝐚𝐢𝐬𝐞 𝐭𝐡𝐞𝐬𝐞 𝐢𝐬𝐬𝐮𝐞𝐬 𝐢𝐧𝐜𝐥𝐮𝐝𝐢𝐧𝐠 𝐰𝐢𝐭𝐡 𝐒𝐒𝐄𝐍.  𝐒𝐨𝐦𝐞 𝐨𝐟 𝐭𝐡𝐢𝐬 𝐡𝐚𝐬 𝐛𝐞𝐞𝐧 𝐪𝐮𝐢𝐭𝐞 𝐜𝐨𝐧𝐬𝐭𝐫𝐮𝐜𝐭𝐢𝐯𝐞,  𝐛𝐮𝐭 𝐰𝐞 𝐬𝐭𝐢𝐥𝐥 𝐠𝐞𝐭 𝐭𝐡𝐞 𝐣𝐞𝐞𝐩𝐬 𝐚𝐧𝐝 𝐥𝐚𝐫𝐠𝐞 𝐥𝐨𝐫𝐫𝐢𝐞𝐬 𝐜𝐨𝐦𝐢𝐧𝐠 𝐭𝐡𝐫𝐨𝐮𝐠𝐡 𝐀𝐮𝐥𝐭𝐠𝐨𝐰𝐫𝐢𝐞.\n𝐀 𝐬𝐮𝐦𝐦𝐚𝐫𝐲 𝐨𝐟 𝐨𝐮𝐫 𝐭𝐫𝐚𝐟𝐟𝐢𝐜, 𝐫𝐨𝐚𝐝 𝐚𝐧𝐝 𝐫𝐞𝐥𝐚𝐭𝐞𝐝 𝐬𝐚𝐟𝐞𝐭𝐲 𝐢𝐬𝐬𝐮𝐞𝐬 𝐢𝐧𝐜𝐥𝐮𝐝𝐞:\n𝐀𝐥𝐫𝐞𝐚𝐝𝐲 𝐚 𝐦𝐚𝐬𝐬𝐢𝐯𝐞 𝐢𝐧𝐜𝐫𝐞𝐚𝐬𝐞 𝐢𝐧 𝐭𝐫𝐚𝐟𝐟𝐢𝐜, 𝐢𝐧𝐜𝐥𝐮𝐝𝐢𝐧𝐠 𝐥𝐚𝐫𝐠𝐞 𝐯𝐞𝐡𝐢𝐜𝐥𝐞𝐬\n𝐉𝐞𝐞𝐩𝐬 𝐫𝐞𝐠𝐮𝐥𝐚𝐫𝐥𝐲 𝐬𝐩𝐞𝐞𝐝𝐢𝐧𝐠 𝐭𝐡𝐫𝐨𝐮𝐠𝐡 𝐚 𝐪𝐮𝐢𝐞𝐭 𝐩𝐥𝐚𝐜𝐞 𝐰𝐢𝐭𝐡 𝐲𝐨𝐮𝐧𝐠 𝐜𝐡𝐢𝐥𝐝𝐫𝐞𝐧 𝐚𝐧𝐝 𝐞𝐥𝐝𝐞𝐫𝐥𝐲 𝐫𝐞𝐬𝐢𝐝𝐞𝐧𝐭𝐬\n𝐔𝐬𝐞 𝐨𝐟 𝐮𝐧𝐤𝐧𝐨𝐰𝐧 𝐜𝐡𝐞𝐦𝐢𝐜𝐚𝐥𝐬\n𝐃𝐚𝐦𝐚𝐠𝐞 𝐭𝐨 𝐭𝐡𝐞 𝐫𝐨𝐚𝐝𝐬𝐢𝐝𝐞, 𝐚𝐧𝐝 𝐰𝐨𝐫𝐫𝐲 𝐚𝐛𝐨𝐮𝐭 𝐭𝐡𝐞 𝐭𝐡𝐞 𝐫𝐢𝐬𝐤 𝐨𝐟 𝐝𝐚𝐦𝐚𝐠𝐞 𝐭𝐨 𝐡𝐨𝐮𝐬𝐞𝐬 𝐚𝐧𝐝 𝐛𝐫𝐢𝐝𝐠𝐞𝐬.\n𝐀𝐮𝐥𝐭𝐠𝐨𝐰𝐫𝐢𝐞 𝐢𝐬 𝐚𝐥𝐬𝐨 𝐡𝐞𝐚𝐯𝐢𝐥𝐲 𝐢𝐦𝐩𝐚𝐜𝐭𝐞𝐝 𝐛𝐲 𝐭𝐡𝐞 𝐖𝐞𝐬𝐭𝐞𝐫𝐧 𝐈𝐬𝐥𝐞𝐬 𝐇𝐕𝐃𝐂, 𝐰𝐡𝐢𝐜𝐡 𝐰𝐢𝐥𝐥 𝐜𝐮𝐭 𝐚𝐜𝐫𝐨𝐬𝐬 𝐨𝐮𝐫 𝐬𝐢𝐧𝐠𝐥𝐞-𝐭𝐫𝐚𝐜𝐤 𝐫𝐨𝐚𝐝 𝐢𝐧 𝐛𝐨𝐭𝐡 𝐝𝐢𝐫𝐞𝐜𝐭𝐢𝐨𝐧𝐬 - 𝟓𝟎𝟎𝐦 𝐢𝐧 𝐨𝐧𝐞 𝐝𝐢𝐫𝐞𝐜𝐭𝐢𝐨𝐧 𝐚𝐧𝐝 𝟏 𝐤𝐦 𝐢𝐧 𝐭𝐡𝐞 𝐨𝐭𝐡𝐞𝐫.  𝐬𝐨 𝐰𝐞'𝐫𝐞 𝐬𝐚𝐧𝐝𝐰𝐢𝐜𝐡𝐞𝐝 𝐛𝐞𝐭𝐰𝐞𝐞𝐧 𝐭𝐡𝐚𝐭 𝐚𝐥𝐫𝐞𝐚𝐝𝐲. 𝐀 𝐥𝐚𝐫𝐠𝐞 𝐜𝐨𝐦𝐩𝐨𝐮𝐧𝐝 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐇𝐕𝐃𝐂 𝐢𝐬 𝐚𝐥𝐫𝐞𝐚𝐝𝐲 𝐛𝐞𝐢𝐧𝐠 𝐛𝐮𝐢𝐥𝐭 𝐚𝐫𝐨𝐮𝐧𝐝 𝟏 𝐤𝐦 𝐟𝐫𝐨𝐦 𝐀𝐮𝐥𝐭𝐠𝐨𝐰𝐫𝐢𝐞 𝐒𝐨 𝐰𝐞 𝐚𝐥𝐫𝐞𝐚𝐝𝐲 𝐟𝐚𝐜𝐞 𝐭𝐡𝐞 𝐜𝐮𝐦𝐮𝐥𝐚𝐭𝐢𝐯𝐞 𝐢𝐦𝐩𝐚𝐜𝐭 𝐨𝐟 𝐝𝐢𝐟𝐟𝐞𝐫𝐞𝐧𝐭 𝐒𝐒𝐄𝐍 𝐩𝐫𝐨𝐣𝐞𝐜𝐭𝐬, 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐠𝐫𝐞𝐚𝐭 𝐠𝐫𝐞𝐚𝐭 𝐫𝐢𝐬𝐤 𝐨𝐟 𝐛𝐞𝐢𝐧𝐠 𝐜𝐮𝐭 𝐨𝐟𝐟 𝐢𝐟 𝐨𝐮𝐫 𝐬𝐢𝐧𝐠𝐥𝐞-𝐭𝐫𝐚𝐜𝐤 𝐫𝐨𝐚𝐝 𝐢𝐬 𝐛𝐥𝐨𝐜𝐤𝐞𝐝 𝐢𝐧 𝐨𝐧𝐞 𝐨𝐫 𝐛𝐨𝐭𝐡 𝐝𝐢𝐫𝐞𝐜𝐭𝐢𝐨𝐧𝐬.\n𝐈 𝐫𝐞𝐪𝐮𝐞𝐬𝐭 𝐭𝐡𝐞 𝐑𝐞𝐩𝐨𝐫𝐭𝐞𝐫𝐬 𝐭𝐨:\n𝐁𝐞 𝐚𝐰𝐚𝐫𝐞 𝐨𝐟 𝐭𝐡𝐞 𝐬𝐢𝐠𝐧𝐢𝐟𝐢𝐜𝐚𝐧𝐭 𝐝𝐢𝐬𝐫𝐮𝐩𝐭𝐢𝐨𝐧 𝐭𝐡𝐚𝐭 𝐰𝐞 𝐚𝐫𝐞 𝐚𝐥𝐫𝐞𝐚𝐝𝐲 𝐟𝐚𝐜𝐢𝐧𝐠 𝐚𝐭 𝐀𝐮𝐥𝐭𝐠𝐨𝐰𝐫𝐢𝐞\n𝐓𝐨 𝐬𝐚𝐭𝐢𝐬𝐟𝐲 𝐭𝐡𝐞𝐦𝐬𝐞𝐥𝐯𝐞𝐬 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞 𝐚𝐝𝐝𝐢𝐭𝐢𝐨𝐧𝐚𝐥 𝐝𝐢𝐬𝐫𝐮𝐩𝐭𝐢𝐨𝐧 𝐨𝐟 𝐭𝐡𝐞 𝐩𝐫𝐞𝐬𝐞𝐧𝐭 𝐚𝐩𝐩𝐥𝐢𝐜𝐚𝐭𝐢𝐨𝐧 𝐰𝐢𝐥𝐥 𝐧𝐨𝐭 𝐩𝐫𝐞𝐬𝐞𝐧𝐭 𝐚𝐧 𝐞𝐱𝐜𝐞𝐬𝐬𝐢𝐯𝐞 𝐫𝐢𝐬𝐤 𝐨𝐫 𝐛𝐮𝐫𝐝𝐞𝐧 𝐭𝐨 𝐮𝐬.\n𝐓𝐨 𝐬𝐚𝐭𝐢𝐬𝐟𝐲 𝐭𝐡𝐞𝐦𝐬𝐞𝐥𝐯𝐞𝐬 𝐭𝐡𝐚𝐭 𝐫𝐞𝐬𝐢𝐝𝐞𝐧𝐭𝐬’ 𝐜𝐨𝐧𝐜𝐞𝐫𝐧𝐬 𝐟𝐨𝐫 𝐬𝐚𝐟𝐞𝐭𝐲, 𝐩𝐫𝐨𝐩𝐞𝐫𝐭𝐲 𝐚𝐧𝐝 𝐡𝐞𝐫𝐢𝐭𝐚𝐠𝐞 𝐚𝐫𝐞 𝐩𝐫𝐨𝐩𝐞𝐫𝐥𝐲 𝐚𝐝𝐝𝐫𝐞𝐬𝐬𝐞𝐝 𝐚𝐧𝐝 𝐦𝐢𝐭𝐢𝐠𝐚𝐭𝐞𝐝 𝐛𝐲 𝐒𝐒𝐄𝐍.\n𝐀𝐧𝐝 𝐠𝐞𝐧𝐞𝐫𝐚𝐥𝐥𝐲 𝐭𝐨 𝐞𝐧𝐬𝐮𝐫𝐞 𝐭𝐡𝐚𝐭 𝐀𝐮𝐥𝐭𝐠𝐨𝐰𝐫𝐢𝐞 𝐢𝐬 𝐧𝐨𝐭 𝐮𝐬𝐞𝐝 𝐚𝐬 𝐚 𝐠𝐞𝐧𝐞𝐫𝐚𝐥 𝐚𝐜𝐜𝐞𝐬𝐬 𝐡𝐢𝐠𝐡𝐰𝐚𝐲 𝐰𝐡𝐞𝐧 𝐭𝐡𝐞 𝐢𝐧𝐟𝐫𝐚 𝐢𝐬 𝐬𝐨 𝐯𝐮𝐥𝐧𝐞𝐫𝐚𝐛𝐥𝐞.\n𝐅𝐨𝐫 𝐭𝐡𝐞 𝐬𝐞𝐜𝐨𝐧𝐝 𝐩𝐚𝐫𝐭 𝐨𝐟 𝐦𝐲 𝐬𝐭𝐚𝐭𝐞𝐦𝐞𝐧𝐭, 𝐈 𝐰𝐢𝐥𝐥 𝐭𝐮𝐫𝐧 𝐭𝐨 𝐦𝐲 𝐩𝐫𝐨𝐟𝐞𝐬𝐬𝐢𝐨𝐧𝐚𝐥 𝐞𝐱𝐩𝐞𝐫𝐭𝐢𝐬𝐞 𝐚𝐧𝐝 𝐟𝐨𝐜𝐮𝐬 𝐨𝐧 𝐡𝐮𝐦𝐚𝐧 𝐫𝐢𝐠𝐡𝐭𝐬, 𝐜𝐥𝐢𝐦𝐚𝐭𝐞 𝐚𝐜𝐭𝐢𝐨𝐧 𝐚𝐧𝐝 𝐦𝐞𝐚𝐧𝐢𝐧𝐠𝐟𝐮𝐥 𝐏𝐮𝐛𝐥𝐢𝐜 𝐏𝐚𝐫𝐭𝐢𝐜𝐢𝐩𝐚𝐭𝐢𝐨𝐧.\n𝐈𝐧 𝐢𝐭𝐬 𝐀𝐥𝐢𝐠𝐧𝐦𝐞𝐧𝐭 𝐑𝐞𝐩𝐨𝐫𝐭 𝐨𝐧 𝐓𝐫𝐚𝐧𝐬𝐦𝐢𝐬𝐬𝐢𝐨𝐧 𝐑𝐨𝐮𝐭𝐞 𝐒𝐞𝐥𝐞𝐜𝐭𝐢𝐨𝐧, 𝐒𝐒𝐄𝐍 𝐬𝐭𝐚𝐭𝐞𝐬 𝐭𝐡𝐚𝐭 𝐢𝐭 “𝐝𝐨𝐞𝐬 𝐧𝐨𝐭 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫 𝐭𝐡𝐞 𝐩𝐫𝐨𝐩𝐨𝐬𝐚𝐥𝐬 𝐭𝐨 𝐛𝐫𝐞𝐚𝐜𝐡 𝐭𝐡𝐞 𝐩𝐫𝐨𝐯𝐢𝐬𝐢𝐨𝐧𝐬 𝐨𝐟 𝐭𝐡𝐞 𝐄𝐮𝐫𝐨𝐩𝐞𝐚𝐧 𝐂𝐨𝐧𝐯𝐞𝐧𝐭𝐢𝐨𝐧 𝐨𝐧 𝐇𝐮𝐦𝐚𝐧 𝐑𝐢𝐠𝐡𝐭𝐬”. 𝐈 𝐬𝐮𝐠𝐠𝐞𝐬𝐭 𝐭𝐡𝐢𝐬 𝐜𝐨𝐧𝐜𝐥𝐮𝐬𝐢𝐨𝐧 𝐫𝐞𝐪𝐮𝐢𝐫𝐞𝐬 𝐜𝐥𝐨𝐬𝐞 𝐬𝐜𝐫𝐮𝐭𝐢𝐧𝐲. 𝐓𝐡𝐞 𝐄𝐂𝐇𝐑 𝐚𝐧𝐝 𝐢𝐭𝐬 𝐩𝐫𝐨𝐭𝐨𝐜𝐨𝐥𝐬 𝐢𝐧𝐜𝐥𝐮𝐝𝐞 𝐭𝐡𝐞 𝐫𝐢𝐠𝐡𝐭 𝐭𝐨 𝐩𝐫𝐢𝐯𝐚𝐜𝐲 (𝐚𝐫𝐭𝐢𝐜𝐥𝐞 𝟖) 𝐚𝐧𝐝 𝐩𝐫𝐨𝐭𝐞𝐜𝐭𝐢𝐨𝐧 𝐨𝐟 𝐩𝐫𝐨𝐩𝐞𝐫𝐭𝐲 (𝐩𝐫𝐨𝐭𝐨𝐜𝐨𝐥 𝟏 𝐚𝐫𝐭𝐢𝐜𝐥𝐞 𝟏), 𝐰𝐡𝐢𝐜𝐡 𝐚𝐫𝐞 𝐚𝐥𝐫𝐞𝐚𝐝𝐲 𝐧𝐞𝐠𝐚𝐭𝐢𝐯𝐞𝐥𝐲 𝐢𝐦𝐩𝐚𝐜𝐭𝐞𝐝 𝐛𝐲 𝐭𝐡𝐞 𝐚𝐩𝐩𝐥𝐢𝐜𝐚𝐭𝐢𝐨𝐧.\n𝐓𝐡𝐞 𝟐𝟎𝟏𝟓 𝐏𝐚𝐫𝐢𝐬 𝐀𝐠𝐫𝐞𝐞𝐦𝐞𝐧𝐭 𝐬𝐭𝐚𝐭𝐞𝐬 𝐭𝐡𝐚𝐭 𝐢𝐧 𝐭𝐚𝐤𝐢𝐧𝐠 𝐜𝐥𝐢𝐦𝐚𝐭𝐞 𝐚𝐜𝐭𝐢𝐨𝐧 𝐩𝐚𝐫𝐭𝐢𝐞𝐬 - 𝐢.𝐞. 𝐜𝐨𝐮𝐧𝐭𝐫𝐢𝐞𝐬 - 𝐬𝐡𝐨𝐮𝐥𝐝 𝐫𝐞𝐬𝐩𝐞𝐜𝐭, 𝐩𝐫𝐨𝐦𝐨𝐭𝐞 𝐚𝐧𝐝 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫 𝐭𝐡𝐞𝐢𝐫 𝐡𝐮𝐦𝐚𝐧-𝐫𝐢𝐠𝐡𝐭𝐬 𝐨𝐛𝐥𝐢𝐠𝐚𝐭𝐢𝐨𝐧𝐬, 𝐢𝐧𝐜𝐥𝐮𝐝𝐢𝐧𝐠 𝐭𝐡𝐨𝐬𝐞 𝐫𝐞𝐥𝐚𝐭𝐢𝐧𝐠 𝐭𝐨 𝐡𝐞𝐚𝐥𝐭𝐡, 𝐥𝐨𝐜𝐚𝐥 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬, 𝐯𝐮𝐥𝐧𝐞𝐫𝐚𝐛𝐥𝐞 𝐩𝐞𝐨𝐩𝐥𝐞, 𝐠𝐞𝐧𝐝𝐞𝐫 𝐞𝐪𝐮𝐚𝐥𝐢𝐭𝐲 𝐚𝐧𝐝 𝐢𝐧𝐭𝐞𝐫𝐠𝐞𝐧𝐞𝐫𝐚𝐭𝐢𝐨𝐧𝐚𝐥 𝐞𝐪𝐮𝐢𝐭𝐲. 𝐒𝐜𝐨𝐭𝐥𝐚𝐧𝐝’𝐬 𝐨𝐰𝐧 𝐩𝐥𝐚𝐧 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐏𝐚𝐫𝐢𝐬 𝐀𝐠𝐫𝐞𝐞𝐦𝐞𝐧𝐭 (𝐒𝐜𝐨𝐭𝐥𝐚𝐧𝐝’𝐬 𝐂𝐨𝐧𝐭𝐫𝐢𝐛𝐮𝐭𝐢𝐨𝐧 𝐭𝐨 𝐭𝐡𝐞 𝐏𝐚𝐫𝐢𝐬 𝐀𝐠𝐫𝐞𝐞𝐦𝐞𝐧𝐭, 𝟐𝟎𝟐𝟏) 𝐬𝐭𝐚𝐭𝐞𝐬 𝐭𝐡𝐚𝐭 “𝐟𝐚𝐢𝐫𝐧𝐞𝐬𝐬 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐚𝐭 𝐭𝐡𝐞 𝐡𝐞𝐚𝐫𝐭 𝐨𝐟 𝐨𝐮𝐫 𝐜𝐥𝐢𝐦𝐚𝐭𝐞 𝐚𝐜𝐭𝐢𝐨𝐧, 𝐞𝐧𝐬𝐮𝐫𝐢𝐧𝐠 𝐭𝐡𝐚𝐭 𝐢𝐧𝐝𝐢𝐯𝐢𝐝𝐮𝐚𝐥𝐬 𝐚𝐧𝐝 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐚𝐫𝐞 𝐧𝐨𝐭 𝐥𝐞𝐟𝐭 𝐛𝐞𝐡𝐢𝐧𝐝 𝐢𝐧 𝐭𝐡𝐞 𝐭𝐫𝐚𝐧𝐬𝐢𝐭𝐢𝐨𝐧 𝐭𝐨 𝐧𝐞𝐭-𝐳𝐞𝐫𝐨.”\n𝐓𝐡𝐞 𝟐𝟎𝟐𝟓 𝐫𝐞𝐩𝐨𝐫𝐭 𝐨𝐟 𝐭𝐡𝐞 𝐔𝐍 𝐒𝐩𝐞𝐜𝐢𝐚𝐥 𝐑𝐚𝐩𝐩𝐨𝐫𝐭𝐞𝐮𝐫 𝐨𝐧 𝐡𝐮𝐦𝐚𝐧 𝐫𝐢𝐠𝐡𝐭𝐬 𝐚𝐧𝐝 𝐜𝐥𝐢𝐦𝐚𝐭𝐞 𝐜𝐡𝐚𝐧𝐠𝐞, 𝐀 𝐇𝐮𝐦𝐚𝐧 𝐑𝐢𝐠𝐡𝐭𝐬 𝐀𝐩𝐩𝐫𝐨𝐚𝐜𝐡 𝐭𝐨 𝐭𝐡𝐞 𝐄𝐧𝐞𝐫𝐠𝐲 𝐓𝐫𝐚𝐧𝐬𝐢𝐭𝐢𝐨𝐧 (𝐀/𝟖𝟎/𝟏𝟖𝟖) 𝐞𝐦𝐩𝐡𝐚𝐬𝐢𝐬𝐞𝐬 𝐭𝐡𝐚𝐭 𝐫𝐞𝐧𝐞𝐰𝐚𝐛𝐥𝐞 𝐞𝐧𝐞𝐫𝐠𝐲 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭 𝐚𝐧𝐝 𝐚𝐬𝐬𝐨𝐜𝐢𝐚𝐭𝐞𝐝 𝐢𝐧𝐟𝐫𝐚𝐬𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐞 𝐦𝐮𝐬𝐭 𝐛𝐞 𝐚𝐬𝐬𝐞𝐬𝐬𝐞𝐝 𝐭𝐡𝐫𝐨𝐮𝐠𝐡𝐨𝐮𝐭 𝐭𝐡𝐞𝐢𝐫 𝐥𝐢𝐟𝐞𝐜𝐲𝐜𝐥𝐞 𝐮𝐬𝐢𝐧𝐠 𝐡𝐮𝐦𝐚𝐧-𝐫𝐢𝐠𝐡𝐭𝐬-𝐛𝐚𝐬𝐞𝐝 𝐚𝐧𝐝 𝐞𝐜𝐨𝐬𝐲𝐬𝐭𝐞𝐦-𝐛𝐚𝐬𝐞𝐝 𝐚𝐩𝐩𝐫𝐨𝐚𝐜𝐡𝐞𝐬.\n𝐍𝐏𝐅𝟒 𝐞𝐱𝐩𝐥𝐢𝐜𝐢𝐭𝐥𝐲 𝐜𝐨𝐧𝐧𝐞𝐜𝐭𝐬 𝐒𝐜𝐨𝐭𝐥𝐚𝐧𝐝'𝐬 𝐩𝐥𝐚𝐧𝐧𝐢𝐧𝐠 𝐬𝐭𝐫𝐚𝐭𝐞𝐠𝐲 𝐰𝐢𝐭𝐡 𝐭𝐡𝐞 𝐔𝐍 𝐒𝐮𝐬𝐭𝐚𝐢𝐧𝐚𝐛𝐥𝐞 𝐃𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭 𝐆𝐨𝐚𝐥𝐬 𝐚𝐧𝐝 𝐧𝐚𝐭𝐢𝐨𝐧𝐚𝐥 𝐨𝐮𝐭𝐜𝐨𝐦𝐞𝐬. 𝐓𝐡𝐞 𝐒𝐃𝐆𝐬 𝐚𝐫𝐞 𝐮𝐧𝐝𝐞𝐫𝐰𝐫𝐢𝐭𝐭𝐞𝐧 𝐛𝐲 𝐚 𝐮𝐧𝐢𝐯𝐞𝐫𝐬𝐚𝐥 𝐯𝐚𝐥𝐮𝐞 𝐨𝐟 𝐡𝐮𝐦𝐚𝐧 𝐫𝐢𝐠𝐡𝐭𝐬 𝐚𝐧𝐝 𝐚 𝐡𝐮𝐦𝐚𝐧 𝐫𝐢𝐠𝐡𝐭𝐬-𝐛𝐚𝐬𝐞𝐝 𝐚𝐩𝐩𝐫𝐨𝐚𝐜𝐡. 𝐍𝐏𝐅𝟒 𝐚𝐥𝐬𝐨 𝐚𝐢𝐦𝐬 𝐭𝐨 𝐩𝐫𝐨𝐯𝐢𝐝𝐞 𝐚 𝐟𝐚𝐢𝐫 𝐚𝐧𝐝 𝐢𝐧𝐜𝐥𝐮𝐬𝐢𝐯𝐞 𝐩𝐥𝐚𝐧𝐧𝐢𝐧𝐠 𝐬𝐲𝐬𝐭𝐞𝐦.\n𝐆𝐢𝐯𝐞𝐧 𝐭𝐡𝐚𝐭 𝐡𝐮𝐦𝐚𝐧 𝐫𝐢𝐠𝐡𝐭𝐬 𝐚𝐫𝐞 𝐚 𝐜𝐨𝐦𝐦𝐨𝐧 𝐝𝐞𝐧𝐨𝐦𝐢𝐧𝐚𝐭𝐨𝐫 𝐨𝐟 𝐚 𝐧𝐮𝐦𝐛𝐞𝐫 𝐨𝐟 𝐤𝐞𝐲 𝐟𝐫𝐚𝐦𝐞𝐰𝐨𝐫𝐤𝐬 𝐚𝐧𝐝 𝐚𝐠𝐫𝐞𝐞𝐦𝐞𝐧𝐭𝐬, 𝐭𝐡𝐞𝐲 𝐫𝐞𝐪𝐮𝐢𝐫𝐞 𝐩𝐫𝐨𝐩𝐞𝐫 𝐚𝐭𝐭𝐞𝐧𝐭𝐢𝐨𝐧 𝐚𝐧𝐝 𝐚𝐬𝐬𝐞𝐬𝐬𝐦𝐞𝐧𝐭 𝐢𝐧 𝐬𝐮𝐜𝐡 𝐚 𝐦𝐚𝐣𝐨𝐫 𝐩𝐫𝐨𝐣𝐞𝐜𝐭.\n𝐓𝐡𝐞 𝐩𝐨𝐢𝐧𝐭 𝐨𝐟 𝐭𝐡𝐢𝐬 𝐢𝐬 𝐭𝐡𝐚𝐭 𝐢𝐭'𝐬 𝐧𝐨𝐭 𝐞𝐧𝐨𝐮𝐠𝐡 𝐟𝐨𝐫 𝐒𝐒𝐄𝐍 𝐭𝐨 𝐬𝐚𝐲 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞𝐲 𝐝𝐨 𝐭𝐡𝐢𝐬; 𝐭𝐡𝐞𝐲 𝐬𝐡𝐨𝐮𝐥𝐝 𝐛𝐞 𝐚𝐛𝐥𝐞 𝐭𝐨 𝐬𝐡𝐨𝐰 𝐢𝐭.\n𝐓𝐡𝐞 𝐀𝐚𝐫𝐡𝐮𝐬 𝐂𝐨𝐧𝐯𝐞𝐧𝐭𝐢𝐨𝐧, 𝐟𝐨𝐫 𝐰𝐡𝐢𝐜𝐡 𝐭𝐡𝐞 𝐒𝐜𝐨𝐭𝐭𝐢𝐬𝐡 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐡𝐨𝐥𝐝𝐬 𝐝𝐞𝐯𝐨𝐥𝐯𝐞𝐝 𝐫𝐞𝐬𝐩𝐨𝐧𝐬𝐢𝐛𝐢𝐥𝐢𝐭𝐲 𝐟𝐨𝐫 𝐢𝐦𝐩𝐥𝐞𝐦𝐞𝐧𝐭𝐚𝐭𝐢𝐨𝐧. 𝐢𝐬 𝐩𝐚𝐫𝐭𝐢𝐜𝐮𝐥𝐚𝐫𝐥𝐲 𝐫𝐞𝐥𝐞𝐯𝐚𝐧𝐭, 𝐞𝐬𝐭𝐚𝐛𝐥𝐢𝐬𝐡𝐢𝐧𝐠 𝐭𝐡𝐫𝐞𝐞 𝐫𝐢𝐠𝐡𝐭𝐬 𝐨𝐟 𝐚𝐜𝐜𝐞𝐬𝐬 𝐭𝐨 𝐞𝐧𝐯𝐢𝐫𝐨𝐧𝐦𝐞𝐧𝐭𝐚𝐥 𝐢𝐧𝐟𝐨𝐫𝐦𝐚𝐭𝐢𝐨𝐧, 𝐩𝐮𝐛𝐥𝐢𝐜 𝐩𝐚𝐫𝐭𝐢𝐜𝐢𝐩𝐚𝐭𝐢𝐨𝐧 𝐢𝐧 𝐝𝐞𝐜𝐢𝐬𝐢𝐨𝐧-𝐦𝐚𝐤𝐢𝐧𝐠, 𝐚𝐧𝐝 𝐚𝐜𝐜𝐞𝐬𝐬 𝐭𝐨 𝐣𝐮𝐬𝐭𝐢𝐜𝐞. 𝐀𝐧𝐧𝐞𝐱 𝐈, 𝐩𝐚𝐫𝐚𝐠𝐫𝐚𝐩𝐡 𝟏𝟕, 𝐞𝐱𝐩𝐫𝐞𝐬𝐬𝐥𝐲 𝐢𝐧𝐜𝐥𝐮𝐝𝐞𝐬 𝐨𝐯𝐞𝐫𝐡𝐞𝐚𝐝 𝐞𝐥𝐞𝐜𝐭𝐫𝐢𝐜𝐢𝐭𝐲 𝐩𝐨𝐰𝐞𝐫𝐥𝐢𝐧𝐞𝐬 𝐨𝐟 𝟐𝟐𝟎𝐤𝐕 𝐨𝐫 𝐦𝐨𝐫𝐞 𝐚𝐧𝐝 𝐞𝐱𝐜𝐞𝐞𝐝𝐢𝐧𝐠 𝟏𝟓𝐤𝐦, 𝐰𝐡𝐢𝐜𝐡 𝐢𝐬 𝐚 𝐟𝐫𝐚𝐜𝐭𝐢𝐨𝐧 𝐨𝐟 𝐭𝐡𝐞 𝐒𝐒𝐄𝐍 𝐚𝐩𝐩𝐥𝐢𝐜𝐚𝐭𝐢𝐨𝐧.  𝐀𝐫𝐭𝐢𝐜𝐥𝐞 𝟔 𝐨𝐟 𝐭𝐡𝐞 𝐂𝐨𝐧𝐯𝐞𝐧𝐭𝐢𝐨𝐧 𝐨𝐧 𝐩𝐮𝐛𝐥𝐢𝐜 𝐩𝐚𝐫𝐭𝐢𝐜𝐢𝐩𝐚𝐭𝐢𝐨𝐧, 𝐢𝐬 𝐩𝐚𝐫𝐭𝐢𝐜𝐮𝐥𝐚𝐫𝐥𝐲 𝐫𝐞𝐥𝐞𝐯𝐚𝐧𝐭. 𝐒𝐒𝐄𝐍 𝐫𝐞𝐟𝐞𝐫 𝐭𝐨 𝐭𝐡𝐞 𝐏𝐚𝐫𝐢𝐬 𝐀𝐠𝐫𝐞𝐞𝐦𝐞𝐧𝐭 𝐢𝐧 𝐭𝐡𝐞𝐢𝐫 𝐚𝐩𝐩𝐥𝐢𝐜𝐚𝐭𝐢𝐨𝐧, 𝐛𝐮𝐭 𝐨𝐧𝐥𝐲 𝐢𝐧 𝐫𝐞𝐠𝐚𝐫𝐝 𝐨𝐟 𝐝𝐞𝐜𝐚𝐫𝐛𝐨𝐧𝐢𝐬𝐚𝐭𝐢𝐨𝐧 𝐚𝐧𝐝 𝐟𝐚𝐢𝐥𝐢𝐧𝐠 𝐭𝐨 𝐚𝐜𝐤𝐧𝐨𝐰𝐥𝐞𝐝𝐠𝐞 𝐭𝐡𝐞 𝐟𝐮𝐧𝐝𝐚𝐦𝐞𝐧𝐭𝐚𝐥 𝐩𝐫𝐢𝐧𝐜𝐢𝐩𝐥𝐞𝐬 𝐨𝐟 𝐭𝐡𝐞 𝐀𝐠𝐫𝐞𝐞𝐦𝐞𝐧𝐭. 𝐓𝐡𝐞𝐲 𝐦𝐚𝐤𝐞 𝐧𝐨 𝐦𝐞𝐧𝐭𝐢𝐨𝐧 𝐚𝐭 𝐚𝐥𝐥 𝐨𝐟 𝐭𝐡𝐞 𝐀𝐚𝐫𝐡𝐮𝐬 𝐂𝐨𝐧𝐯𝐞𝐧𝐭𝐢𝐨𝐧, 𝐝𝐞𝐬𝐩𝐢𝐭𝐞 𝐢𝐭𝐬 𝐜𝐥𝐞𝐚𝐫 𝐫𝐞𝐥𝐞𝐯𝐚𝐧𝐜𝐞.\n𝐆𝐨𝐨𝐝 𝐠𝐮𝐢𝐝𝐚𝐧𝐜𝐞 𝐟𝐨𝐫 𝐦𝐞𝐚𝐧𝐢𝐧𝐠𝐟𝐮𝐥 𝐩𝐚𝐫𝐭𝐢𝐜𝐢𝐩𝐚𝐭𝐢𝐨𝐧 𝐚𝐥𝐫𝐞𝐚𝐝𝐲 𝐞𝐱𝐢𝐬𝐭𝐬 𝐢𝐧 𝐭𝐡𝐞 ‘𝐌𝐚𝐚𝐬𝐭𝐫𝐢𝐜𝐡𝐭 𝐑𝐞𝐜𝐨𝐦𝐦𝐞𝐧𝐝𝐚𝐭𝐢𝐨𝐧𝐬 𝐨𝐧 𝐏𝐫𝐨𝐦𝐨𝐭𝐢𝐧𝐠 𝐄𝐟𝐟𝐞𝐜𝐭𝐢𝐯𝐞 𝐏𝐮𝐛𝐥𝐢𝐜 𝐏𝐚𝐫𝐭𝐢𝐜𝐢𝐩𝐚𝐭𝐢𝐨𝐧 𝐢𝐧 𝐃𝐞𝐜𝐢𝐬𝐢𝐨𝐧-𝐦𝐚𝐤𝐢𝐧𝐠 𝐢𝐧 𝐄𝐧𝐯𝐢𝐫𝐨𝐧𝐦𝐞𝐧𝐭𝐚𝐥 𝐌𝐚𝐭𝐭𝐞𝐫𝐬 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐀𝐚𝐫𝐡𝐮𝐬 𝐂𝐨𝐧𝐯𝐞𝐧𝐭𝐢𝐨𝐧’ (𝟐𝟎𝟏𝟓), 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐒𝐜𝐨𝐭𝐭𝐢𝐬𝐡 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭’𝐬 (𝟐𝟎𝟐𝟒) ‘𝐄𝐟𝐟𝐞𝐜𝐭𝐢𝐯𝐞 𝐂𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐄𝐧𝐠𝐚𝐠𝐞𝐦𝐞𝐧𝐭 𝐢𝐧 𝐋𝐨𝐜𝐚𝐥 𝐃𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭 𝐏𝐥𝐚𝐧𝐧𝐢𝐧𝐠: 𝐆𝐮𝐢𝐝𝐚𝐧𝐜𝐞’. 𝐂𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐦𝐮𝐬𝐭 𝐫𝐞𝐜𝐞𝐢𝐯𝐞 𝐚𝐜𝐜𝐞𝐬𝐬𝐢𝐛𝐥𝐞, 𝐜𝐨𝐦𝐩𝐥𝐞𝐭𝐞 𝐚𝐧𝐝 𝐭𝐢𝐦𝐞𝐥𝐲 𝐢𝐧𝐟𝐨𝐫𝐦𝐚𝐭𝐢𝐨𝐧; 𝐡𝐚𝐯𝐞 𝐬𝐮𝐟𝐟𝐢𝐜𝐢𝐞𝐧𝐭 𝐭𝐢𝐦𝐞 𝐚𝐧𝐝 𝐫𝐞𝐬𝐨𝐮𝐫𝐜𝐞𝐬 𝐭𝐨 𝐫𝐞𝐬𝐩𝐨𝐧𝐝; 𝐮𝐧𝐝𝐞𝐫𝐬𝐭𝐚𝐧𝐝 𝐡𝐨𝐰 𝐭𝐡𝐞𝐢𝐫 𝐫𝐞𝐩𝐫𝐞𝐬𝐞𝐧𝐭𝐚𝐭𝐢𝐨𝐧𝐬 𝐡𝐚𝐯𝐞 𝐢𝐧𝐟𝐥𝐮𝐞𝐧𝐜𝐞𝐝 𝐝𝐞𝐜𝐢𝐬𝐢𝐨𝐧𝐬; 𝐚𝐧𝐝 𝐛𝐞 𝐚𝐛𝐥𝐞 𝐭𝐨 𝐜𝐡𝐚𝐥𝐥𝐞𝐧𝐠𝐞 𝐝𝐞𝐜𝐢𝐬𝐢𝐨𝐧𝐬 𝐰𝐡𝐞𝐫𝐞 𝐚𝐩𝐩𝐫𝐨𝐩𝐫𝐢𝐚𝐭𝐞. 𝐏𝐚𝐫𝐭𝐢𝐜𝐢𝐩𝐚𝐭𝐢𝐨𝐧 𝐦𝐮𝐬𝐭 𝐛𝐞 𝐢𝐧𝐜𝐥𝐮𝐬𝐢𝐯𝐞, 𝐢𝐧𝐜𝐥𝐮𝐝𝐢𝐧𝐠 𝐟𝐨𝐫 𝐩𝐞𝐨𝐩𝐥𝐞 𝐰𝐡𝐨 𝐦𝐚𝐲 𝐛𝐞 𝐩𝐚𝐫𝐭𝐢𝐜𝐮𝐥𝐚𝐫𝐥𝐲 𝐯𝐮𝐥𝐧𝐞𝐫𝐚𝐛𝐥𝐞 𝐭𝐨 𝐭𝐡𝐞 𝐞𝐟𝐟𝐞𝐜𝐭𝐬 𝐨𝐟 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭, 𝐚𝐧𝐝 𝐦𝐞𝐚𝐧𝐢𝐧𝐠𝐟𝐮𝐥 𝐢𝐧 𝐭𝐡𝐚𝐭 𝐩𝐚𝐫𝐭𝐢𝐜𝐢𝐩𝐚𝐭𝐢𝐨𝐧 𝐜𝐨𝐧𝐭𝐫𝐢𝐛𝐮𝐭𝐞𝐬 𝐭𝐨 𝐟𝐢𝐧𝐚𝐥 𝐝𝐞𝐜𝐢𝐬𝐢𝐨𝐧𝐬.\n𝐑𝐞𝐪𝐮𝐞𝐬𝐭𝐬 𝐭𝐨 𝐭𝐡𝐞 𝐑𝐞𝐩𝐨𝐫𝐭𝐞𝐫𝐬\n𝐈 𝐚𝐬𝐤 𝐭𝐡𝐞 𝐑𝐞𝐩𝐨𝐫𝐭𝐞𝐫𝐬 𝐭𝐨 𝐬𝐚𝐭𝐢𝐬𝐟𝐲 𝐭𝐡𝐞𝐦𝐬𝐞𝐥𝐯𝐞𝐬 𝐭𝐡𝐚𝐭:\n𝟏.𝐒𝐒𝐄𝐍 𝐡𝐚𝐬 𝐢𝐧𝐝𝐞𝐞𝐝 𝐮𝐧𝐝𝐞𝐫𝐭𝐚𝐤𝐞𝐧 𝐚𝐝𝐞𝐪𝐮𝐚𝐭𝐞 𝐡𝐮𝐦𝐚𝐧-𝐫𝐢𝐠𝐡𝐭𝐬 𝐝𝐮𝐞 𝐝𝐢𝐥𝐢𝐠𝐞𝐧𝐜𝐞, 𝐢𝐧𝐜𝐥𝐮𝐝𝐢𝐧𝐠 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐚𝐭𝐢𝐨𝐧 𝐨𝐟 𝐭𝐡𝐞 𝐀𝐚𝐫𝐡𝐮𝐬 𝐂𝐨𝐧𝐯𝐞𝐧𝐭𝐢𝐨𝐧, 𝐭𝐡𝐞 𝐄𝐂𝐇𝐑, 𝐈𝐂𝐂𝐏𝐑 𝐚𝐧𝐝 𝐨𝐭𝐡𝐞𝐫 𝐫𝐞𝐥𝐞𝐯𝐚𝐧𝐭 𝐚𝐠𝐫𝐞𝐞𝐦𝐞𝐧𝐭𝐬 𝐚𝐧𝐝 𝐠𝐮𝐢𝐝𝐚𝐧𝐜𝐞 \n𝟐.𝐓𝐡𝐚𝐭 𝐒𝐒𝐄𝐍 𝐡𝐚𝐯𝐞 𝐝𝐞𝐦𝐨𝐧𝐬𝐭𝐫𝐚𝐭𝐞𝐝 𝐢𝐧 𝐜𝐨𝐧𝐜𝐫𝐞𝐭𝐞 𝐭𝐞𝐫𝐦𝐬 𝐡𝐨𝐰 𝐩𝐞𝐨𝐩𝐥𝐞 𝐚𝐭 𝐫𝐢𝐬𝐤 𝐨𝐟 𝐞𝐱𝐜𝐥𝐮𝐬𝐢𝐨𝐧 – 𝐧𝐨𝐭𝐚𝐛𝐥𝐲 𝐫𝐮𝐫𝐚𝐥 𝐫𝐞𝐬𝐢𝐝𝐞𝐧𝐭𝐬, 𝐞𝐥𝐝𝐞𝐫𝐥𝐲 𝐩𝐞𝐨𝐩𝐥𝐞, 𝐩𝐞𝐫𝐬𝐨𝐧𝐬 𝐰𝐢𝐭𝐡 𝐝𝐢𝐬𝐚𝐛𝐢𝐥𝐢𝐭𝐢𝐞𝐬, 𝐦𝐢𝐧𝐨𝐫𝐢𝐭𝐢𝐞𝐬, 𝐭𝐡𝐨𝐬𝐞 𝐰𝐢𝐭𝐡𝐨𝐮𝐭 𝐚𝐜𝐜𝐞𝐬𝐬 𝐭𝐨\n𝐭𝐡𝐞 𝐢𝐧𝐭𝐞𝐫𝐧𝐞𝐭, 𝐚𝐧𝐝 𝐨𝐭𝐡𝐞𝐫𝐬 – 𝐰𝐞𝐫𝐞 𝐩𝐫𝐨𝐚𝐜𝐭𝐢𝐯𝐞𝐥𝐲 𝐫𝐞𝐚𝐜𝐡𝐞𝐝 𝐚𝐧𝐝 𝐢𝐧𝐜𝐥𝐮𝐝𝐞𝐝 𝐢𝐧 𝐝𝐞𝐜𝐢𝐬𝐢𝐨𝐧 𝐦𝐚𝐤𝐢𝐧𝐠, 𝐚𝐧𝐝 𝐡𝐨𝐰 𝐭𝐡𝐞𝐢𝐫 𝐜𝐨𝐧𝐭𝐫𝐢𝐛𝐮𝐭𝐢𝐨𝐧𝐬 𝐢𝐧𝐟𝐥𝐮𝐞𝐧𝐜𝐞𝐝 𝐝𝐞𝐜𝐢𝐬𝐢𝐨𝐧𝐬.\n𝟑.𝐂𝐨𝐧𝐬𝐮𝐥𝐭𝐚𝐭𝐢𝐨𝐧 𝐚𝐧𝐝 𝐩𝐚𝐫𝐭𝐢𝐜𝐢𝐩𝐚𝐭𝐢𝐨𝐧 𝐬𝐡𝐨𝐮𝐥𝐝 𝐟𝐮𝐥𝐟𝐢𝐥𝐥 𝐭𝐡𝐞 𝐩𝐫𝐢𝐧𝐜𝐢𝐩𝐥𝐞𝐬 𝐨𝐟 𝐭𝐡𝐞 𝐌𝐚𝐚𝐬𝐭𝐫𝐢𝐜𝐡𝐭 𝐑𝐞𝐜𝐨𝐦𝐦𝐞𝐧𝐝𝐚𝐭𝐢𝐨𝐧𝐬, 𝐒𝐜𝐨𝐭𝐭𝐢𝐬𝐡 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐠𝐮𝐢𝐝𝐚𝐧𝐜𝐞 𝐚𝐧𝐝 𝐨𝐭𝐡𝐞𝐫 𝐠𝐨𝐨𝐝 𝐩𝐫𝐚𝐜𝐭𝐢𝐜𝐞𝐬.\n𝟒.𝐀𝐩𝐩𝐫𝐨𝐯𝐚𝐥 𝐨𝐟 𝐭𝐡𝐞 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐬𝐡𝐨𝐮𝐥𝐝 𝐜𝐨𝐦𝐩𝐥𝐲 𝐰𝐢𝐭𝐡 𝐭𝐡𝐞 𝐒𝐜𝐨𝐭𝐭𝐢𝐬𝐡 𝐠𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭’𝐬 𝐨𝐰𝐧 𝐡𝐮𝐦𝐚𝐧 𝐫𝐢𝐠𝐡𝐭𝐬 𝐚𝐧𝐝 𝐞𝐧𝐯𝐢𝐫𝐨𝐧𝐦𝐞𝐧𝐭𝐚𝐥 𝐜𝐨𝐦𝐦𝐢𝐭𝐦𝐞𝐧𝐭𝐬, 𝐚𝐧𝐝 𝐭𝐡𝐞𝐬𝐞 𝐚𝐬𝐩𝐞𝐜𝐭𝐬 𝐨𝐟 𝐍𝐏𝐅𝟒.\n𝐑𝐞𝐬𝐩𝐨𝐧𝐬𝐢𝐛𝐢𝐥𝐢𝐭𝐲 𝐟𝐨𝐫 𝐮𝐩𝐡𝐨𝐥𝐝𝐢𝐧𝐠 𝐧𝐚𝐭𝐢𝐨𝐧𝐚𝐥 𝐚𝐧𝐝 𝐢𝐧𝐭𝐞𝐫𝐧𝐚𝐭𝐢𝐨𝐧𝐚𝐥 𝐜𝐨𝐦𝐦𝐢𝐭𝐦𝐞𝐧𝐭𝐬 𝐝𝐨𝐞𝐬 𝐧𝐨𝐭 𝐫𝐞𝐬𝐭 𝐰𝐢𝐭𝐡 𝐒𝐒𝐄𝐍 𝐚𝐥𝐨𝐧𝐞, 𝐛𝐮𝐭 𝐰𝐢𝐭𝐡 𝐭𝐡𝐞 𝐔𝐊 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭, 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐝𝐞𝐯𝐨𝐥𝐯𝐞𝐝 𝐒𝐜𝐨𝐭𝐭𝐢𝐬𝐡 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐰𝐢𝐭𝐡𝐢𝐧 𝐢𝐭𝐬 𝐚𝐫𝐞𝐚𝐬 𝐨𝐟 𝐜𝐨𝐦𝐩𝐞𝐭𝐞𝐧𝐜𝐞, 𝐭𝐨 𝐞𝐧𝐬𝐮𝐫𝐞 𝐭𝐡𝐚𝐭 𝐝𝐞𝐜𝐢𝐬𝐢𝐨𝐧𝐬 𝐭𝐚𝐤𝐞𝐧 𝐛𝐲 𝐩𝐮𝐛𝐥𝐢𝐜 𝐚𝐮𝐭𝐡𝐨𝐫𝐢𝐭𝐢𝐞𝐬 𝐚𝐧𝐝 𝐩𝐫𝐢𝐯𝐚𝐭𝐞 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐞𝐫𝐬 𝐝𝐨 𝐧𝐨𝐭 𝐮𝐧𝐝𝐞𝐫𝐦𝐢𝐧𝐞 𝐡𝐮𝐦𝐚𝐧 𝐫𝐢𝐠𝐡𝐭𝐬 𝐨𝐫 𝐞𝐧𝐯𝐢𝐫𝐨𝐧𝐦𝐞𝐧𝐭𝐚𝐥 𝐜𝐨𝐦𝐦𝐢𝐭𝐦𝐞𝐧𝐭𝐬. 𝐓𝐡𝐞 𝐒𝐜𝐨𝐭𝐭𝐢𝐬𝐡 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐦𝐮𝐬𝐭 𝐞𝐧𝐬𝐮𝐫𝐞 𝐭𝐡𝐚𝐭 𝐢𝐭𝐬 𝐩𝐥𝐚𝐧𝐧𝐢𝐧𝐠 𝐚𝐧𝐝 𝐜𝐨𝐧𝐬𝐞𝐧𝐭𝐢𝐧𝐠 𝐝𝐞𝐜𝐢𝐬𝐢𝐨𝐧𝐬 𝐠𝐢𝐯𝐞 𝐞𝐟𝐟𝐞𝐜𝐭 𝐭𝐨 𝐭𝐡𝐞 𝐨𝐛𝐥𝐢𝐠𝐚𝐭𝐢𝐨𝐧𝐬 𝐬𝐞𝐭 𝐨𝐮𝐭 𝐢𝐧 𝐍𝐏𝐅𝟒, 𝐭𝐡𝐞 𝐏𝐚𝐫𝐢𝐬 𝐀𝐠𝐫𝐞𝐞𝐦𝐞𝐧𝐭 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐒𝐮𝐬𝐭𝐚𝐢𝐧𝐚𝐛𝐥𝐞 𝐃𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭 𝐆𝐨𝐚𝐥𝐬, 𝐚𝐧𝐝 𝐭𝐨 𝐨𝐭𝐡𝐞𝐫 𝐚𝐠𝐫𝐞𝐞𝐦𝐞𝐧𝐭𝐬 𝐬𝐮𝐜𝐡 𝐚𝐬 𝐭𝐡𝐞 𝐀𝐚𝐫𝐡𝐮𝐬 𝐂𝐨𝐧𝐯𝐞𝐧𝐭𝐢𝐨𝐧 𝐚𝐧𝐝 𝐈𝐂𝐂𝐏𝐑, 𝐟𝐫𝐨𝐦 𝐚 𝐡𝐮𝐦𝐚𝐧 𝐫𝐢𝐠𝐡𝐭𝐬 𝐩𝐞𝐫𝐬𝐩𝐞𝐜𝐭𝐢𝐯𝐞.\n𝐈 𝐚𝐬𝐤 𝐭𝐡𝐞 𝐑𝐞𝐩𝐨𝐫𝐭𝐞𝐫𝐬 𝐭𝐨 𝐭𝐡𝐨𝐫𝐨𝐮𝐠𝐡𝐥𝐲 𝐞𝐱𝐚𝐦𝐢𝐧𝐞 𝐰𝐡𝐞𝐭𝐡𝐞𝐫 𝐭𝐡𝐞 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭'𝐬 𝐰𝐢𝐝𝐞𝐫 𝐚𝐬𝐩𝐢𝐫𝐚𝐭𝐢𝐨𝐧𝐬 𝐚𝐧𝐝 𝐨𝐛𝐥𝐢𝐠𝐚𝐭𝐢𝐨𝐧𝐬 𝐡𝐚𝐯𝐞 𝐛𝐞𝐞𝐧 𝐚𝐧𝐝 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐮𝐩𝐡𝐞𝐥𝐝 𝐚𝐧𝐝 𝐟𝐮𝐥𝐟𝐢𝐥𝐥𝐞𝐝 𝐭𝐡𝐫𝐨𝐮𝐠𝐡 𝐭𝐡𝐞 𝐩𝐫𝐨𝐣𝐞𝐜𝐭, 𝐛𝐞𝐟𝐨𝐫𝐞 𝐟𝐮𝐫𝐭𝐡𝐞𝐫 𝐜𝐨𝐧𝐬𝐞𝐧𝐭 𝐢𝐬 𝐠𝐫𝐚𝐧𝐭𝐞𝐝.\n𝐓𝐡𝐚𝐧𝐤 𝐲𝐨𝐮 𝐟𝐨𝐫 𝐲𝐨𝐮𝐫 𝐚𝐭𝐭𝐞𝐧𝐭𝐢𝐨𝐧.",
-      "contentFingerprint": "20ea04a7da47fff80348a1f8277c3950d3ec7d234fb6dc767f325965f073437a",
-      "photos": [
-        "media/facebook/1597918372365457/photo_1.png"
-      ],
-      "mediaCount": 1,
-      "categories": [
-        "OHL (Pylons)"
-      ]
-    },
-    {
-      "id": "1597901775700450",
-      "date": "2026-12-05",
-      "title": "Wind Energy's Absurd",
-      "provenance": {
-        "title": {
-          "method": "neutral"
-        },
-        "bodyText": {
-          "method": "content_before_first_comment"
-        },
-        "photos": {
-          "method": "screenshot"
-        },
-        "categories": {
-          "method": "keyword"
-        }
-      },
-      "source": {
-        "type": "facebook_group",
-        "name": "Wind Energy's Absurd",
-        "label": "Facebook · Wind Energy's Absurd",
-        "url": "https://www.facebook.com/WindEnergysAbsurd/posts/1597901775700450"
-      },
-      "thin": false,
-      "bodyText": "Apologies for being so late with the summary of the second of the 𝐂𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐇𝐞𝐚𝐫𝐢𝐧𝐠 𝐒𝐞𝐬𝐬𝐢𝐨𝐧𝐬 𝐚𝐭 𝐒𝐭𝐫𝐚𝐭𝐡𝐩𝐞𝐟𝐟𝐞𝐫.\nThe Reporters were 𝐋𝐨𝐫𝐧𝐚 𝐌𝐜𝐂𝐚𝐥𝐥𝐮𝐦 𝐚𝐧𝐝 𝐊𝐞𝐢𝐭𝐡 𝐁𝐫𝐚𝐲.  There were four people at the other table, but we don't know if they were all SSEN reps.\nThe first person to present was 𝐊𝐚𝐫𝐞𝐧 𝐂𝐚𝐧𝐭𝐞𝐥𝐥, 𝐟𝐨𝐫 𝐁𝐞𝐭𝐭𝐞𝐫 𝐂𝐚𝐛𝐥𝐞 𝐑𝐨𝐮𝐭𝐞 (𝐒𝐭𝐫𝐚𝐭𝐡𝐩𝐞𝐟𝐟𝐞𝐫 & 𝐂𝐨𝐧𝐭𝐢𝐧)\nImpacted to the West and the South West of her house, Karen said what a consultation should be, and then she said what SSEN's consultations were not.\nThey were purely tick box exercises, with no true exchange of information; no collaboration with us the general public; times and dates difficult to attend and often excluding working populations with their “day time” only slots.; SSEN information limited, their visuals unreal. No true perspectives of pylon sizes and maps were blurred and extremely difficult to read.\nThe visuals presented deliberately dumbed down the actual impact. There were no spatial illusions on the visuals.  Karen said that when the sun is low in the sky, anything high appears much, much bigger, So when there's a pylon on a visual, it just looks ridiculous compared to what you actually see.\nThe Community Liaison Groups and virtual chat rooms used to filter feedback acted as a “rubber stamping exercise” rather than genuinely using feedback to influence route designs\nThe applicant are “very proud to have conducted one of the most extensive consultations in the north”. It was one of the most unsuccessful with a 4% satisfaction rating for community engagement. Survey designs implicitly assumed attendees found these “consultations” helpful and feedback forms were structured in a way that defaults to marking attendance at an event as agreeing the session was “helpful” and “informative.” The applicant conducted aerial surveys and pushed ahead with pre-selected “preferred routes” while claiming to be open to alternatives at “consultations”\nShe said that this region of the Highlands is exceptionally rich in cultural heritage, biodiversity, and stunning landscapes. The proposed development will have significant adverse effects on both designated and non-designated heritage assets and that important sites and  archaeological remains face the risk of direct damage or severe degradation of their settings during construction. The applicant’s reliance on the concept of “preservation by record” is wholly inadequate; documenting the destruction of heritage cannot be seen as a substitute for the protection and conservation for future generations\nLocal wildlife and habitats are under serious threat.  The Kinellan woodlands which feature veteran Scots pine, provide essential habitats for rare bird species.\nShe listed the locations which would be subjected to intrusive views of theOHL.\nAn increase in HGV traffic on unsuitable rural roads would pose safety risks and further damage already fragile infrastructure. Communities such as Beauly, Contin, Strathpeffer and Marybank would face direct and disproportionate impacts. These roads are not suitable for a constant stream of HGVs. She said that somebody mentioned earlier today that there was going to be one HGV every 37 seconds.  She works for an HGV company.  One every 37 seconds doesn't show the density. She said that every four weeks the HGVs have to have a Preventative Maintenance inspection because it's the construction industry.  They have to have operator licences; they can't park just where they want to.  'There are scarce resources 'up here' to deliver what the HGVs require'.\nShe went on to say:\n𝐓𝐨𝐮𝐫𝐢𝐬𝐦, 𝐚 𝐜𝐨𝐫𝐧𝐞𝐫𝐬𝐭𝐨𝐧𝐞 𝐨𝐟 𝐭𝐡𝐞 𝐥𝐨𝐜𝐚𝐥 𝐞𝐜𝐨𝐧𝐨𝐦𝐲, 𝐡𝐚𝐬 𝐛𝐞𝐞𝐧 𝐢𝐧𝐚𝐝𝐞𝐪𝐮𝐚𝐭𝐞𝐥𝐲 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐞𝐝 𝐢𝐧 𝐭𝐡𝐞 𝐄𝐧𝐯𝐢𝐫𝐨𝐧𝐦𝐞𝐧𝐭𝐚𝐥 𝐈𝐦𝐩𝐚𝐜𝐭 𝐀𝐬𝐬𝐞𝐬𝐬𝐦𝐞𝐧𝐭 (𝐄𝐈𝐀). 𝐕𝐢𝐬𝐢𝐭𝐨𝐫𝐬 𝐚𝐫𝐞 𝐚𝐭𝐭𝐫𝐚𝐜𝐭𝐞𝐝 𝐭𝐨 𝐭𝐡𝐞 𝐚𝐫𝐞𝐚 𝐛𝐲 𝐢𝐭𝐬 𝐭𝐫𝐚𝐧𝐪𝐮𝐢𝐥𝐥𝐢𝐭𝐲, 𝐧𝐞𝐚𝐫-𝐬𝐢𝐥𝐞𝐧𝐭 𝐞𝐧𝐯𝐢𝐫𝐨𝐧𝐦𝐞𝐧𝐭, 𝐩𝐫𝐢𝐬𝐭𝐢𝐧𝐞 𝐬𝐜𝐞𝐧𝐞𝐫𝐲, 𝐟𝐢𝐬𝐡𝐢𝐧𝐠, 𝐡𝐢𝐥𝐥 𝐰𝐚𝐥𝐤𝐢𝐧𝐠, 𝐜𝐲𝐜𝐥𝐢𝐧𝐠 𝐚𝐧𝐝 𝐦𝐚𝐧𝐲 𝐦𝐨𝐫𝐞 𝐚𝐯𝐚𝐢𝐥𝐚𝐛𝐥𝐞 𝐚𝐜𝐭𝐢𝐯𝐢𝐭𝐢𝐞𝐬. 𝐓𝐡𝐞𝐬𝐞 𝐚𝐭𝐭𝐫𝐚𝐜𝐭𝐢𝐨𝐧𝐬, 𝐚𝐥𝐨𝐧𝐠 𝐰𝐢𝐭𝐡 𝐭𝐡𝐞 𝐫𝐞𝐠𝐢𝐨𝐧’𝐬 𝐫𝐢𝐜𝐡 𝐜𝐮𝐥𝐭𝐮𝐫𝐚𝐥 𝐡𝐞𝐫𝐢𝐭𝐚𝐠𝐞, 𝐚𝐫𝐞 𝐧𝐨𝐭 𝐢𝐧𝐭𝐞𝐫𝐜𝐡𝐚𝐧𝐠𝐞𝐚𝐛𝐥𝐞; 𝐭𝐡𝐞𝐢𝐫 𝐥𝐨𝐬𝐬 𝐰𝐨𝐮𝐥𝐝 𝐢𝐧𝐟𝐥𝐢𝐜𝐭 𝐥𝐨𝐧𝐠-𝐭𝐞𝐫𝐦 𝐝𝐚𝐦𝐚𝐠𝐞 𝐨𝐧 𝐭𝐡𝐞 𝐥𝐨𝐜𝐚𝐥 𝐞𝐜𝐨𝐧𝐨𝐦𝐲 𝐚𝐧𝐝 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐰𝐞𝐥𝐥𝐛𝐞𝐢𝐧𝐠. 𝐓𝐡𝐞 𝐜𝐮𝐦𝐮𝐥𝐚𝐭𝐢𝐯𝐞 𝐞𝐟𝐟𝐞𝐜𝐭𝐬 𝐨𝐟 𝐭𝐡𝐢𝐬 𝐩𝐫𝐨𝐩𝐨𝐬𝐚𝐥 𝐚𝐫𝐞 𝐩𝐚𝐫𝐭𝐢𝐜𝐮𝐥𝐚𝐫𝐥𝐲 𝐬𝐞𝐯𝐞𝐫𝐞. 𝐓𝐡𝐞 𝐩𝐫𝐨𝐩𝐨𝐬𝐚𝐥 𝐟𝐨𝐫 𝐚 𝟏𝟕𝟑 𝐤𝐦 (𝐎𝐇𝐋) 𝐜𝐚𝐧𝐧𝐨𝐭 𝐛𝐞 𝐞𝐯𝐚𝐥𝐮𝐚𝐭𝐞𝐝 𝐢𝐧 𝐢𝐬𝐨𝐥𝐚𝐭𝐢𝐨𝐧. 𝐓𝐡𝐞 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝 𝐫𝐞𝐠𝐢𝐨𝐧 𝐢𝐬 𝐜𝐮𝐫𝐫𝐞𝐧𝐭𝐥𝐲 𝐮𝐧𝐝𝐞𝐫𝐠𝐨𝐢𝐧𝐠 𝐚𝐧 𝐮𝐧𝐩𝐫𝐞𝐜𝐞𝐝𝐞𝐧𝐭𝐞𝐝 𝐬𝐮𝐫𝐠𝐞 𝐢𝐧 𝐞𝐧𝐞𝐫𝐠𝐲 𝐢𝐧𝐟𝐫𝐚𝐬𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐞 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭, 𝐰𝐡𝐢𝐜𝐡 𝐞𝐧𝐜𝐨𝐦𝐩𝐚𝐬𝐬𝐞𝐬 𝐧𝐮𝐦𝐞𝐫𝐨𝐮𝐬 𝐰𝐢𝐧𝐝 𝐟𝐚𝐫𝐦𝐬, 𝐛𝐚𝐭𝐭𝐞𝐫𝐲 𝐞𝐧𝐞𝐫𝐠𝐲 𝐬𝐭𝐨𝐫𝐚𝐠𝐞 𝐢𝐧𝐢𝐭𝐢𝐚𝐭𝐢𝐯𝐞𝐬, 𝐬𝐮𝐛𝐬𝐭𝐚𝐭𝐢𝐨𝐧𝐬, 𝐚𝐧𝐝 𝐞𝐱𝐢𝐬𝐭𝐢𝐧𝐠 𝐭𝐫𝐚𝐧𝐬𝐦𝐢𝐬𝐬𝐢𝐨𝐧 𝐥𝐢𝐧𝐞𝐬. 𝐈𝐭 𝐢𝐬 𝐭𝐡𝐞𝐢𝐫 𝐜𝐮𝐦𝐮𝐥𝐚𝐭𝐢𝐯𝐞 𝐢𝐦𝐩𝐚𝐜𝐭 𝐭𝐡𝐚𝐭 𝐩𝐨𝐬𝐞𝐬 𝐭𝐡𝐞 𝐦𝐨𝐬𝐭 𝐬𝐢𝐠𝐧𝐢𝐟𝐢𝐜𝐚𝐧𝐭 𝐭𝐡𝐫𝐞𝐚𝐭 𝐭𝐨 𝐭𝐡𝐞 𝐢𝐧𝐭𝐞𝐠𝐫𝐢𝐭𝐲 𝐨𝐟 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝 𝐥𝐚𝐧𝐝𝐬𝐜𝐚𝐩𝐞𝐬 𝐚𝐧𝐝 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬.\n𝐓𝐡𝐞 𝐚𝐩𝐩𝐥𝐢𝐜𝐚𝐧𝐭 𝐜𝐨𝐧𝐭𝐞𝐧𝐝𝐬 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞 𝐒𝐩𝐢𝐭𝐭𝐚𝐥 𝐭𝐨 𝐁𝐞𝐚𝐮𝐥𝐲 𝟒𝟎𝟎 𝐤𝐕 𝐎𝐯𝐞𝐫𝐡𝐞𝐚𝐝 𝐋𝐢𝐧𝐞 𝐢𝐬 𝐞𝐬𝐬𝐞𝐧𝐭𝐢𝐚𝐥 𝐟𝐨𝐫 𝐟𝐮𝐥𝐟𝐢𝐥𝐥𝐢𝐧𝐠 𝐒𝐜𝐨𝐭𝐥𝐚𝐧𝐝'𝐬 𝐧𝐞𝐭 𝐳𝐞𝐫𝐨 𝐜𝐨𝐦𝐦𝐢𝐭𝐦𝐞𝐧𝐭𝐬 𝐚𝐧𝐝 𝐞𝐧𝐡𝐚𝐧𝐜𝐢𝐧𝐠 𝐭𝐡𝐞 𝐭𝐫𝐚𝐧𝐬𝐦𝐢𝐬𝐬𝐢𝐨𝐧 𝐧𝐞𝐭𝐰𝐨𝐫𝐤 𝐭𝐨 𝐚𝐜𝐜𝐨𝐦𝐦𝐨𝐝𝐚𝐭𝐞 𝐞𝐱𝐩𝐞𝐜𝐭𝐞𝐝 𝐫𝐞𝐧𝐞𝐰𝐚𝐛𝐥𝐞 𝐞𝐧𝐞𝐫𝐠𝐲 𝐠𝐞𝐧𝐞𝐫𝐚𝐭𝐢𝐨𝐧 𝐢𝐧 𝐭𝐡𝐞 𝐧𝐨𝐫𝐭𝐡𝐞𝐫𝐧 𝐫𝐞𝐠𝐢𝐨𝐧𝐬. 𝐓𝐡𝐞 𝐣𝐮𝐬𝐭𝐢𝐟𝐢𝐜𝐚𝐭𝐢𝐨𝐧 𝐩𝐫𝐨𝐯𝐢𝐝𝐞𝐝 𝐟𝐨𝐫 𝐭𝐡𝐢𝐬 \"𝐧𝐞𝐞𝐝 𝐜𝐚𝐬𝐞\" 𝐢𝐬 𝐬𝐞𝐥𝐞𝐜𝐭𝐢𝐯𝐞, 𝐞𝐱𝐚𝐠𝐠𝐞𝐫𝐚𝐭𝐞𝐝, 𝐚𝐧𝐝 𝐟𝐚𝐢𝐥𝐬 𝐭𝐨 𝐚𝐝𝐡𝐞𝐫𝐞 𝐭𝐨 𝐭𝐡𝐞 𝐬𝐭𝐚𝐧𝐝𝐚𝐫𝐝𝐬 𝐞𝐬𝐭𝐚𝐛𝐥𝐢𝐬𝐡𝐞𝐝 𝐛𝐲 𝐭𝐡𝐞 𝐍𝐚𝐭𝐢𝐨𝐧𝐚𝐥 𝐏𝐥𝐚𝐧𝐧𝐢𝐧𝐠 𝐅𝐫𝐚𝐦𝐞𝐰𝐨𝐫𝐤 𝟒 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝-𝐰𝐢𝐝𝐞 𝐋𝐨𝐜𝐚𝐥 𝐃𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭 𝐏𝐥𝐚𝐧. \n𝐍𝐏𝐅𝟒 𝐏𝐨𝐥𝐢𝐜𝐲 𝟏𝟏 (𝐄𝐧𝐞𝐫𝐠𝐲) 𝐬𝐭𝐢𝐩𝐮𝐥𝐚𝐭𝐞𝐬 𝐭𝐡𝐚𝐭 𝐩𝐫𝐨𝐩𝐨𝐬𝐚𝐥𝐬 𝐟𝐨𝐫 𝐞𝐧𝐞𝐫𝐠𝐲 𝐢𝐧𝐟𝐫𝐚𝐬𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐞 𝐦𝐮𝐬𝐭 𝐜𝐥𝐞𝐚𝐫𝐥𝐲 𝐝𝐞𝐦𝐨𝐧𝐬𝐭𝐫𝐚𝐭𝐞 𝐭𝐡𝐞𝐢𝐫 𝐜𝐨𝐧𝐭𝐫𝐢𝐛𝐮𝐭𝐢𝐨𝐧 𝐭𝐨 𝐫𝐞𝐝𝐮𝐜𝐢𝐧𝐠 𝐠𝐫𝐞𝐞𝐧𝐡𝐨𝐮𝐬𝐞 𝐠𝐚𝐬 𝐞𝐦𝐢𝐬𝐬𝐢𝐨𝐧𝐬, 𝐬𝐚𝐟𝐞𝐠𝐮𝐚𝐫𝐝𝐢𝐧𝐠 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐞𝐧𝐯𝐢𝐫𝐨𝐧𝐦𝐞𝐧𝐭, 𝐚𝐧𝐝 𝐝𝐞𝐥𝐢𝐯𝐞𝐫𝐢𝐧𝐠 𝐩𝐨𝐬𝐢𝐭𝐢𝐯𝐞 𝐨𝐮𝐭𝐜𝐨𝐦𝐞𝐬 𝐟𝐨𝐫 𝐛𝐢𝐨𝐝𝐢𝐯𝐞𝐫𝐬𝐢𝐭𝐲. 𝐓𝐡𝐞 𝐩𝐫𝐨𝐩𝐨𝐬𝐚𝐥 𝐝𝐨𝐞𝐬 𝐧𝐨𝐭 𝐦𝐞𝐞𝐭 𝐭𝐡𝐞𝐬𝐞 𝐜𝐫𝐢𝐭𝐞𝐫𝐢𝐚.\n𝐓𝐡𝐢𝐬 𝐎𝐯𝐞𝐫𝐡𝐞𝐚𝐝 𝐋𝐢𝐧𝐞 𝐢𝐬 𝐨𝐧𝐞 𝐨𝐟 𝐭𝐡𝐞 𝐥𝐚𝐫𝐠𝐞𝐬𝐭 𝐥𝐢𝐧𝐞𝐚𝐫 𝐞𝐧𝐞𝐫𝐠𝐲 𝐢𝐧𝐟𝐫𝐚𝐬𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐞 𝐩𝐫𝐨𝐣𝐞𝐜𝐭𝐬 𝐞𝐯𝐞𝐫 𝐬𝐮𝐠𝐠𝐞𝐬𝐭𝐞𝐝 𝐢𝐧 𝐭𝐡𝐞 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝𝐬. 𝐒𝐩𝐚𝐧𝐧𝐢𝐧𝐠 𝟏𝟕𝟑 𝐤𝐢𝐥𝐨𝐦𝐞𝐭𝐫𝐞𝐬, 𝐢𝐭 𝐰𝐨𝐮𝐥𝐝 𝐡𝐚𝐯𝐞 𝐬𝐢𝐠𝐧𝐢𝐟𝐢𝐜𝐚𝐧𝐭 𝐚𝐧𝐝 𝐥𝐚𝐬𝐭𝐢𝐧𝐠 𝐞𝐟𝐟𝐞𝐜𝐭𝐬 𝐨𝐧 𝐥𝐚𝐧𝐝𝐬𝐜𝐚𝐩𝐞𝐬, 𝐡𝐚𝐛𝐢𝐭𝐚𝐭𝐬, 𝐰𝐚𝐭𝐞𝐫 𝐜𝐚𝐭𝐜𝐡𝐦𝐞𝐧𝐭𝐬, 𝐜𝐮𝐥𝐭𝐮𝐫𝐚𝐥 𝐡𝐞𝐫𝐢𝐭𝐚𝐠𝐞 𝐬𝐢𝐭𝐞𝐬, 𝐭𝐨𝐮𝐫𝐢𝐬𝐦 𝐚𝐬𝐬𝐞𝐭𝐬, 𝐚𝐧𝐝 𝐥𝐨𝐜𝐚𝐥 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲.\n𝐓𝐡𝐞 𝐚𝐫𝐞𝐚 𝐨𝐟 𝐝𝐢𝐬𝐭𝐮𝐫𝐛𝐚𝐧𝐜𝐞 𝐞𝐱𝐭𝐞𝐧𝐝𝐬 𝐬𝐢𝐠𝐧𝐢𝐟𝐢𝐜𝐚𝐧𝐭𝐥𝐲 𝐛𝐞𝐲𝐨𝐧𝐝 𝐭𝐡𝐞 𝐢𝐦𝐦𝐞𝐝𝐢𝐚𝐭𝐞 𝐯𝐢𝐜𝐢𝐧𝐢𝐭𝐲 𝐨𝐟 𝐭𝐡𝐞 𝐭𝐨𝐰𝐞𝐫𝐬. 𝐓𝐡𝐞 𝐜𝐨𝐧𝐬𝐭𝐫𝐮𝐜𝐭𝐢𝐨𝐧 𝐩𝐫𝐨𝐜𝐞𝐬𝐬 𝐰𝐢𝐥𝐥 𝐫𝐞𝐪𝐮𝐢𝐫𝐞 𝐞𝐱𝐭𝐞𝐧𝐬𝐢𝐯𝐞 𝐞𝐱𝐜𝐚𝐯𝐚𝐭𝐢𝐨𝐧𝐬 𝐫𝐞𝐬𝐮𝐥𝐭𝐢𝐧𝐠 𝐢𝐧 𝐥𝐚𝐬𝐭𝐢𝐧𝐠 𝐚𝐥𝐭𝐞𝐫𝐚𝐭𝐢𝐨𝐧𝐬 𝐭𝐨 𝐛𝐨𝐭𝐡 𝐭𝐡𝐞 𝐩𝐡𝐲𝐬𝐢𝐜𝐚𝐥 𝐚𝐧𝐝 𝐞𝐜𝐨𝐥𝐨𝐠𝐢𝐜𝐚𝐥 𝐞𝐧𝐯𝐢𝐫𝐨𝐧𝐦𝐞𝐧𝐭. 𝐓𝐡𝐞 𝐬𝐜𝐡𝐞𝐦𝐞 𝐰𝐢𝐥𝐥 𝐚𝐥𝐬𝐨 𝐧𝐞𝐜𝐞𝐬𝐬𝐢𝐭𝐚𝐭𝐞 𝐬𝐮𝐛𝐬𝐭𝐚𝐧𝐭𝐢𝐚𝐥 𝐜𝐡𝐚𝐧𝐠𝐞𝐬 𝐭𝐨 𝐩𝐮𝐛𝐥𝐢𝐜 𝐫𝐨𝐚𝐝𝐬 𝐭𝐨 𝐚𝐜𝐜𝐨𝐦𝐦𝐨𝐝𝐚𝐭𝐞 𝐜𝐨𝐧𝐬𝐭𝐫𝐮𝐜𝐭𝐢𝐨𝐧 𝐭𝐫𝐚𝐟𝐟𝐢𝐜, 𝐰𝐡𝐢𝐜𝐡 𝐰𝐢𝐥𝐥 𝐡𝐚𝐯𝐞 𝐜𝐨𝐧𝐬𝐞𝐪𝐮𝐞𝐧𝐭𝐢𝐚𝐥 𝐞𝐟𝐟𝐞𝐜𝐭𝐬 𝐨𝐧 𝐥𝐨𝐜𝐚𝐥 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐚𝐧𝐝 𝐭𝐫𝐚𝐧𝐬𝐩𝐨𝐫𝐭 𝐧𝐞𝐭𝐰𝐨𝐫𝐤𝐬. 𝐓𝐡𝐢𝐬 𝐢𝐬 𝐧𝐨𝐭 𝐚 𝐬𝐜𝐡𝐞𝐦𝐞 𝐰𝐡𝐨𝐬𝐞 𝐢𝐦𝐩𝐚𝐜𝐭𝐬 𝐜𝐚𝐧 𝐛𝐞 𝐫𝐞𝐬𝐭𝐫𝐢𝐜𝐭𝐞𝐝 𝐭𝐨 𝐢𝐬𝐨𝐥𝐚𝐭𝐞𝐝 𝐥𝐨𝐜𝐚𝐭𝐢𝐨𝐧𝐬. 𝐈𝐭 𝐢𝐬 𝐚 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐭𝐡𝐚𝐭 𝐰𝐢𝐥𝐥 𝐢𝐦𝐩𝐨𝐬𝐞 𝐰𝐢𝐝𝐞𝐬𝐩𝐫𝐞𝐚𝐝 𝐚𝐧𝐝 𝐞𝐧𝐝𝐮𝐫𝐢𝐧𝐠 𝐝𝐚𝐦𝐚𝐠𝐞 𝐚𝐜𝐫𝐨𝐬𝐬 𝐭𝐡𝐞 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝𝐬.\n𝐓𝐡𝐞 𝐚𝐩𝐩𝐥𝐢𝐜𝐚𝐧𝐭 𝐢𝐬 𝐚𝐥𝐬𝐨 𝐩𝐫𝐨𝐩𝐨𝐬𝐢𝐧𝐠 𝐥𝐚𝐛𝐨𝐮𝐫 𝐜𝐚𝐦𝐩𝐬 𝐰𝐡𝐢𝐜𝐡 𝐰𝐢𝐥𝐥 𝐡𝐨𝐮𝐬𝐞 𝐛𝐞𝐭𝐰𝐞𝐞𝐧 𝟏𝟎𝟎 𝐚𝐧𝐝 𝟖𝟎𝟎 𝐩𝐞𝐫𝐬𝐨𝐧𝐬, 𝐭𝐨 𝐛𝐞 𝐬𝐢𝐭𝐞𝐝 𝐧𝐞𝐚𝐫 𝐬𝐦𝐚𝐥𝐥 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬. 𝐓𝐡𝐞𝐬𝐞 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐡𝐢𝐠𝐡𝐥𝐲 𝐝𝐞𝐭𝐫𝐢𝐦𝐞𝐧𝐭𝐚𝐥 𝐭𝐨 𝐭𝐡𝐞 𝐚𝐞𝐬𝐭𝐡𝐞𝐭𝐢𝐜𝐬 𝐚𝐧𝐝 𝐰𝐞𝐥𝐥𝐛𝐞𝐢𝐧𝐠 𝐨𝐟 𝐚𝐫𝐞𝐚𝐬. 𝐏𝐮𝐭 𝐚 𝐬𝐭𝐫𝐚𝐢𝐧 𝐨𝐧 𝐩𝐨𝐥𝐢𝐜𝐢𝐧𝐠, 𝐦𝐞𝐝𝐢𝐜𝐚𝐥 𝐬𝐞𝐫𝐯𝐢𝐜𝐞𝐬, 𝐫𝐨𝐚𝐝𝐬, 𝐰𝐚𝐭𝐞𝐫, 𝐰𝐚𝐬𝐭𝐞, 𝐞𝐥𝐞𝐜𝐭𝐫𝐢𝐜𝐢𝐭𝐲 𝐚𝐧𝐝 𝐥𝐞𝐚𝐝 𝐭𝐨 𝐝𝐢𝐬𝐭𝐫𝐮𝐬𝐭 𝐚𝐧𝐝 𝐟𝐞𝐚𝐫 𝐢𝐧 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬. 𝐓𝐡𝐞𝐲 𝐰𝐢𝐥𝐥 𝐧𝐨𝐭 𝐚𝐝𝐝 𝐭𝐨 𝐭𝐡𝐞 𝐞𝐜𝐨𝐧𝐨𝐦𝐲. 𝐓𝐨𝐮𝐫𝐢𝐬𝐦 𝐰𝐡𝐢𝐜𝐡 𝐢𝐬 𝐭𝐡𝐞 𝐦𝐚𝐢𝐧𝐬𝐭𝐚𝐲 𝐨𝐟 𝐦𝐚𝐧𝐲 𝐫𝐮𝐫𝐚𝐥 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐬𝐞𝐯𝐞𝐫𝐞𝐥𝐲 𝐚𝐟𝐟𝐞𝐜𝐭𝐞𝐝. 𝐓𝐡𝐞𝐬𝐞 𝐰𝐢𝐥𝐥 𝐧𝐨𝐭 𝐛𝐞 𝐜𝐚𝐦𝐩𝐬 𝐛𝐮𝐭 𝐢𝐧𝐝𝐮𝐬𝐭𝐫𝐢𝐚𝐥𝐢𝐬𝐞𝐝 𝐯𝐢𝐥𝐥𝐚𝐠𝐞𝐬 𝐫𝐞𝐥𝐲𝐢𝐧𝐠 𝐨𝐧 𝐚 𝐟𝐫𝐚𝐠𝐢𝐥𝐞 𝐢𝐧𝐟𝐫𝐚𝐬𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐞 𝐭𝐡𝐚𝐭 𝐢𝐬 𝐚𝐥𝐫𝐞𝐚𝐝𝐲\n𝐚𝐭 𝐛𝐫𝐞𝐚𝐤𝐢𝐧𝐠 𝐩𝐨𝐢𝐧𝐭.\n𝐒𝐒𝐄𝐍 𝐩𝐫𝐞𝐬𝐞𝐧𝐭𝐬 𝐭𝐡𝐞 𝐫𝐨𝐮𝐭𝐢𝐧𝐠 𝐩𝐫𝐨𝐜𝐞𝐬𝐬 𝐚𝐬 𝐚𝐧 𝐢𝐭𝐞𝐫𝐚𝐭𝐢𝐯𝐞 𝐚𝐧𝐝 𝐛𝐚𝐥𝐚𝐧𝐜𝐞𝐝 𝐞𝐱𝐞𝐫𝐜𝐢𝐬𝐞, 𝐚𝐬𝐬𝐞𝐫𝐭𝐢𝐧𝐠 𝐭𝐡𝐚𝐭 𝐞𝐧𝐯𝐢𝐫𝐨𝐧𝐦𝐞𝐧𝐭𝐚𝐥, 𝐭𝐞𝐜𝐡𝐧𝐢𝐜𝐚𝐥, 𝐚𝐧𝐝 𝐞𝐜𝐨𝐧𝐨𝐦𝐢𝐜 𝐟𝐚𝐜𝐭𝐨𝐫𝐬 𝐰𝐞𝐫𝐞 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐞𝐝 𝐢𝐧 𝐬𝐞𝐥𝐞𝐜𝐭𝐢𝐧𝐠 𝐭𝐡𝐞 𝐚𝐥𝐢𝐠𝐧𝐦𝐞𝐧𝐭. 𝐓𝐡𝐢𝐬 𝐚𝐧𝐚𝐥𝐲𝐬𝐢𝐬 𝐢𝐬 𝐬𝐞𝐥𝐞𝐜𝐭𝐢𝐯𝐞 𝐚𝐧𝐝 𝐢𝐧𝐜𝐨𝐦𝐩𝐥𝐞𝐭𝐞, 𝐟𝐚𝐢𝐥𝐢𝐧𝐠 𝐭𝐨 𝐜𝐨𝐦𝐩𝐥𝐲 𝐰𝐢𝐭𝐡 𝐭𝐡𝐞 𝐄𝐈𝐀 𝐑𝐞𝐠𝐮𝐥𝐚𝐭𝐢𝐨𝐧𝐬 𝟐𝟎𝟏𝟕. 𝐓𝐡𝐞𝐬𝐞 𝐫𝐞𝐠𝐮𝐥𝐚𝐭𝐢𝐨𝐧𝐬 𝐫𝐞𝐪𝐮𝐢𝐫𝐞 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐞𝐫𝐬 𝐭𝐨 𝐞𝐯𝐚𝐥𝐮𝐚𝐭𝐞 𝐫𝐞𝐚𝐬𝐨𝐧𝐚𝐛𝐥𝐞 𝐚𝐥𝐭𝐞𝐫𝐧𝐚𝐭𝐢𝐯𝐞𝐬 𝐚𝐧𝐝 𝐣𝐮𝐬𝐭𝐢𝐟𝐲 𝐭𝐡𝐞𝐢𝐫 𝐜𝐡𝐨𝐬𝐞𝐧 𝐨𝐩𝐭𝐢𝐨𝐧 𝐛𝐚𝐬𝐞𝐝 𝐨𝐧 𝐞𝐧𝐯𝐢𝐫𝐨𝐧𝐦𝐞𝐧𝐭𝐚𝐥 𝐢𝐦𝐩𝐚𝐜𝐭𝐬. 𝐓𝐡𝐢𝐬 𝐰𝐚𝐬 𝐧𝐨𝐭 𝐝𝐨𝐧𝐞.\n𝐓𝐡𝐞 𝐎𝐇𝐋 𝐰𝐢𝐥𝐥 𝐬𝐩𝐚𝐧 𝐚𝐜𝐫𝐨𝐬𝐬 𝐬𝐨𝐦𝐞 𝐨𝐟 𝐭𝐡𝐞 𝐦𝐨𝐬𝐭 𝐯𝐚𝐥𝐮𝐞𝐝 𝐚𝐧𝐝 𝐬𝐞𝐧𝐬𝐢𝐭𝐢𝐯𝐞 𝐥𝐚𝐧𝐝𝐬𝐜𝐚𝐩𝐞𝐬 𝐢𝐧 𝐭𝐡𝐢𝐬 𝐚𝐫𝐞𝐚. 𝐓𝐡𝐞 𝐢𝐧𝐬𝐭𝐚𝐥𝐥𝐚𝐭𝐢𝐨𝐧 𝐨𝐟 𝐭𝐚𝐥𝐥 𝐬𝐭𝐞𝐞𝐥 𝐥𝐚𝐭𝐭𝐢𝐜𝐞 𝐭𝐨𝐰𝐞𝐫𝐬, 𝐚𝐜𝐜𝐞𝐬𝐬 𝐭𝐫𝐚𝐜𝐤𝐬, 𝐜𝐥𝐞𝐚𝐫𝐞𝐝 𝐜𝐨𝐫𝐫𝐢𝐝𝐨𝐫𝐬, 𝐚𝐧𝐝 𝐫𝐞𝐥𝐚𝐭𝐞𝐝 𝐰𝐨𝐫𝐤𝐬 𝐰𝐢𝐥𝐥 𝐫𝐞𝐬𝐮𝐥𝐭 𝐢𝐧 𝐞𝐱𝐭𝐞𝐧𝐬𝐢𝐯𝐞 𝐚𝐧𝐝 𝐥𝐚𝐬𝐭𝐢𝐧𝐠 𝐢𝐧𝐝𝐮𝐬𝐭𝐫𝐢𝐚𝐥𝐢𝐬𝐚𝐭𝐢𝐨𝐧 𝐢𝐧 𝐚𝐧 𝐚𝐫𝐞𝐚 𝐜𝐮𝐫𝐫𝐞𝐧𝐭𝐥𝐲 𝐫𝐞𝐧𝐨𝐰𝐧𝐞𝐝 𝐟𝐨𝐫 𝐢𝐭𝐬 𝐬𝐜𝐞𝐧𝐢𝐜 𝐛𝐞𝐚𝐮𝐭𝐲, 𝐬𝐞𝐧𝐬𝐞 𝐨𝐟 𝐫𝐞𝐦𝐨𝐭𝐞𝐧𝐞𝐬𝐬, 𝐚𝐧𝐝 𝐜𝐮𝐥𝐭𝐮𝐫𝐚𝐥 𝐬𝐢𝐠𝐧𝐢𝐟𝐢𝐜𝐚𝐧𝐜𝐞. 𝐓𝐡𝐞 𝐋𝐕𝐈𝐀 𝐚𝐜𝐤𝐧𝐨𝐰𝐥𝐞𝐝𝐠𝐞𝐬 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞𝐫𝐞 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐬𝐢𝐠𝐧𝐢𝐟𝐢𝐜𝐚𝐧𝐭 𝐚𝐝𝐯𝐞𝐫𝐬𝐞 𝐞𝐟𝐟𝐞𝐜𝐭𝐬. 𝐓𝐡𝐞𝐬𝐞 𝐚𝐫𝐞 𝐮𝐧𝐝𝐞𝐫𝐬𝐭𝐚𝐭𝐞𝐝 𝐰𝐡𝐢𝐜𝐡 𝐝𝐢𝐦𝐢𝐧𝐢𝐬𝐡𝐞𝐬 𝐭𝐡𝐞 𝐨𝐯𝐞𝐫𝐚𝐥𝐥 𝐢𝐦𝐩𝐚𝐜𝐭. 𝐓𝐡𝐞 𝐯𝐢𝐬𝐮𝐚𝐥 𝐩𝐫𝐞𝐬𝐞𝐧𝐜𝐞 𝐨𝐟 𝐭𝐡𝐞 𝐭𝐨𝐰𝐞𝐫𝐬 𝐰𝐢𝐥𝐥 𝐧𝐨𝐭 𝐛𝐞 𝐥𝐢𝐦𝐢𝐭𝐞𝐝 𝐭𝐨 𝐧𝐞𝐚𝐫𝐛𝐲 𝐚𝐫𝐞𝐚𝐬 𝐛𝐮𝐭 𝐰𝐢𝐥𝐥 𝐞𝐱𝐭𝐞𝐧𝐝 𝐚𝐜𝐫𝐨𝐬𝐬 𝐠𝐥𝐞𝐧𝐬, 𝐥𝐨𝐜𝐡𝐬, 𝐫𝐢𝐝𝐠𝐞𝐥𝐢𝐧𝐞𝐬, 𝐚𝐧𝐝 𝐬𝐞𝐭𝐭𝐥𝐞𝐦𝐞𝐧𝐭𝐬. 𝐀𝐜𝐜𝐨𝐫𝐝𝐢𝐧𝐠 𝐭𝐨 𝐍𝐏𝐅𝟒 𝐏𝐨𝐥𝐢𝐜𝐲 𝟒 (𝐍𝐚𝐭𝐮𝐫𝐚𝐥 𝐏𝐥𝐚𝐜𝐞𝐬), 𝐢𝐭 𝐢𝐬 𝐞𝐬𝐬𝐞𝐧𝐭𝐢𝐚𝐥 𝐭𝐨 𝐬𝐚𝐟𝐞𝐠𝐮𝐚𝐫𝐝 𝐧𝐚𝐭𝐢𝐨𝐧𝐚𝐥𝐥𝐲, 𝐫𝐞𝐠𝐢𝐨𝐧𝐚𝐥𝐥𝐲, 𝐥𝐨𝐜𝐚𝐥𝐥𝐲, 𝐚𝐧𝐝 𝐜𝐮𝐥𝐭𝐮𝐫𝐚𝐥𝐥𝐲 𝐯𝐚𝐥𝐮𝐞𝐝 𝐧𝐚𝐭𝐮𝐫𝐚𝐥 𝐚𝐬𝐬𝐞𝐭𝐬 𝐚𝐧𝐝 𝐭𝐨 𝐚𝐯𝐨𝐢𝐝 𝐬𝐢𝐠𝐧𝐢𝐟𝐢𝐜𝐚𝐧𝐭 𝐚𝐝𝐯𝐞𝐫𝐬𝐞 𝐞𝐟𝐟𝐞𝐜𝐭𝐬. 𝐓𝐡𝐢𝐬 𝐩𝐫𝐨𝐩𝐨𝐬𝐚𝐥 𝐜𝐨𝐧𝐭𝐫𝐚𝐝𝐢𝐜𝐭𝐬 𝐭𝐡𝐚𝐭 𝐫𝐞𝐪𝐮𝐢𝐫𝐞𝐦𝐞𝐧𝐭.\n𝐇𝐰𝐋𝐃𝐏 𝐏𝐨𝐥𝐢𝐜𝐲 𝟔𝟏 (𝐋𝐚𝐧𝐝𝐬𝐜𝐚𝐩𝐞) 𝐦𝐚𝐧𝐝𝐚𝐭𝐞𝐬 𝐭𝐡𝐚𝐭 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭 𝐬𝐡𝐨𝐮𝐥𝐝 𝐫𝐞𝐟𝐥𝐞𝐜𝐭 𝐥𝐚𝐧𝐝𝐬𝐜𝐚𝐩𝐞 𝐜𝐡𝐚𝐫𝐚𝐜𝐭𝐞𝐫 𝐚𝐧𝐝 𝐚𝐯𝐨𝐢𝐝 𝐮𝐧𝐚𝐜𝐜𝐞𝐩𝐭𝐚𝐛𝐥𝐞 𝐢𝐦𝐩𝐚𝐜𝐭𝐬. 𝐒𝐒𝐄𝐍'𝐬 𝐢𝐦𝐩𝐚𝐜𝐭 𝐚𝐬𝐬𝐞𝐬𝐬𝐦𝐞𝐧𝐭 𝐚𝐝𝐦𝐢𝐭𝐬 𝐭𝐡𝐚𝐭 𝐚𝐝𝐯𝐞𝐫𝐬𝐞 𝐞𝐟𝐟𝐞𝐜𝐭𝐬 𝐞𝐯𝐞𝐫𝐲𝐰𝐡𝐞𝐫𝐞 𝐚𝐧𝐝 𝐭𝐨 𝐞𝐯𝐞𝐫𝐲𝐨𝐧𝐞 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐮𝐧𝐚𝐯𝐨𝐢𝐝𝐚𝐛𝐥𝐞. 𝐓𝐡𝐞 𝐯𝐢𝐬𝐮𝐚𝐥 𝐜𝐡𝐚𝐧𝐠𝐞𝐬 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐩𝐞𝐫𝐦𝐚𝐧𝐞𝐧𝐭 𝐚𝐧𝐝 𝐢𝐧𝐭𝐫𝐢𝐧𝐬𝐢𝐜 𝐭𝐨 𝐭𝐡𝐞 𝐩𝐫𝐨𝐣𝐞𝐜𝐭.\n𝐓𝐨𝐮𝐫𝐢𝐬𝐦 𝐜𝐨𝐧𝐬𝐭𝐢𝐭𝐮𝐭𝐞𝐬 𝐨𝐧𝐞 𝐨𝐟 𝐭𝐡𝐞 𝐦𝐨𝐬𝐭 𝐬𝐢𝐠𝐧𝐢𝐟𝐢𝐜𝐚𝐧𝐭 𝐞𝐜𝐨𝐧𝐨𝐦𝐢𝐜 𝐟𝐚𝐜𝐭𝐨𝐫𝐬 𝐢𝐧 𝐒𝐭𝐫𝐚𝐭𝐡𝐩𝐞𝐟𝐟𝐞𝐫. 𝐈𝐧 𝐭𝐡𝐞 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝𝐬 𝐢𝐭 𝐩𝐫𝐨𝐯𝐢𝐝𝐞𝐬 𝐭𝐡𝐨𝐮𝐬𝐚𝐧𝐝𝐬 𝐨𝐟 𝐣𝐨𝐛𝐬 𝐚𝐧𝐝 𝐦𝐚𝐤𝐞𝐬 𝐚 𝐬𝐮𝐛𝐬𝐭𝐚𝐧𝐭𝐢𝐚𝐥 𝐜𝐨𝐧𝐭𝐫𝐢𝐛𝐮𝐭𝐢𝐨𝐧 𝐭𝐨 𝐥𝐨𝐜𝐚𝐥 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬, 𝐟𝐚𝐫 𝐞𝐱𝐜𝐞𝐞𝐝𝐢𝐧𝐠 𝐭𝐡𝐞 𝐢𝐦𝐩𝐚𝐜𝐭 𝐨𝐟 𝐞𝐧𝐞𝐫𝐠𝐲 𝐭𝐫𝐚𝐧𝐬𝐦𝐢𝐬𝐬𝐢𝐨𝐧 𝐢𝐧𝐟𝐫𝐚𝐬𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐞. 𝐓𝐡𝐞 𝐚𝐩𝐩𝐞𝐚𝐥 𝐨𝐟 𝐭𝐡𝐞 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝𝐬 𝐚𝐬 𝐚 𝐭𝐨𝐮𝐫𝐢𝐬𝐭 𝐝𝐞𝐬𝐭𝐢𝐧𝐚𝐭𝐢𝐨𝐧 𝐢𝐬 𝐥𝐚𝐫𝐠𝐞𝐥𝐲 𝐚𝐭𝐭𝐫𝐢𝐛𝐮𝐭𝐞𝐝 𝐭𝐨 𝐢𝐭𝐬 𝐩𝐫𝐢𝐬𝐭𝐢𝐧𝐞 𝐧𝐚𝐭𝐮𝐫𝐚𝐥 𝐞𝐧𝐯𝐢𝐫𝐨𝐧𝐦𝐞𝐧𝐭 𝐚𝐧𝐝 𝐛𝐫𝐞𝐚𝐭𝐡 𝐭𝐚𝐤𝐢𝐧𝐠 𝐥𝐚𝐧𝐝𝐬𝐜𝐚𝐩𝐞𝐬, 𝐰𝐡𝐢𝐜𝐡 𝐚𝐭𝐭𝐫𝐚𝐜𝐭 𝐯𝐢𝐬𝐢𝐭𝐨𝐫𝐬 𝐟𝐫𝐨𝐦 𝐚𝐜𝐫𝐨𝐬𝐬 𝐭𝐡𝐞 𝐠𝐥𝐨𝐛𝐞.\n𝐓𝐨𝐮𝐫𝐢𝐬𝐦 𝐢𝐬 𝐚 𝐫𝐞𝐧𝐞𝐰𝐚𝐛𝐥𝐞 𝐞𝐜𝐨𝐧𝐨𝐦𝐢𝐜 𝐫𝐞𝐬𝐨𝐮𝐫𝐜𝐞 𝐭𝐡𝐚𝐭 𝐡𝐢𝐧𝐠𝐞𝐬 𝐨𝐧 𝐭𝐡𝐞 𝐩𝐫𝐞𝐬𝐞𝐫𝐯𝐚𝐭𝐢𝐨𝐧 𝐨𝐟 𝐭𝐡𝐞 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝𝐬' 𝐝𝐢𝐬𝐭𝐢𝐧𝐜𝐭𝐢𝐯𝐞 𝐪𝐮𝐚𝐥𝐢𝐭𝐢𝐞𝐬. 𝐁𝐲 𝐜𝐨𝐦𝐩𝐫𝐨𝐦𝐢𝐬𝐢𝐧𝐠 𝐭𝐡𝐞𝐬𝐞 𝐚𝐭𝐭𝐫𝐢𝐛𝐮𝐭𝐞𝐬, 𝐭𝐡𝐞 𝐎𝐇𝐋 𝐩𝐨𝐬𝐞𝐬 𝐚 𝐫𝐢𝐬𝐤 𝐨𝐟 𝐥𝐨𝐧𝐠-𝐭𝐞𝐫𝐦 𝐞𝐜𝐨𝐧𝐨𝐦𝐢𝐜 𝐝𝐚𝐦𝐚𝐠𝐞 𝐭𝐡𝐚𝐭 𝐰𝐨𝐮𝐥𝐝 𝐨𝐮𝐭𝐰𝐞𝐢𝐠𝐡 𝐚𝐧𝐲 𝐩𝐮𝐫𝐩𝐨𝐫𝐭𝐞𝐝 𝐧𝐚𝐭𝐢𝐨𝐧𝐚𝐥 𝐛𝐞𝐧𝐞𝐟𝐢𝐭𝐬.\n𝐖𝐡𝐲 𝐚𝐫𝐞 𝐭𝐡𝐞 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝𝐬 𝐟𝐚𝐜𝐢𝐧𝐠 𝐦𝐨𝐫𝐞 𝐩𝐲𝐥𝐨𝐧𝐬, 𝐬𝐮𝐛𝐬𝐭𝐚𝐭𝐢𝐨𝐧𝐬 𝐚𝐧𝐝 𝐛𝐚𝐭𝐭𝐞𝐫𝐲 𝐢𝐧𝐬𝐭𝐚𝐥𝐥𝐚𝐭𝐢𝐨𝐧𝐬 𝐰𝐢𝐭𝐡𝐨𝐮𝐭 𝐚 𝐩𝐮𝐛𝐥𝐢𝐜𝐥𝐲 𝐝𝐞𝐦𝐨𝐧𝐬𝐭𝐫𝐚𝐭𝐞𝐝 𝐰𝐡𝐨𝐥𝐞-𝐬𝐲𝐬𝐭𝐞𝐦 𝐜𝐨𝐦𝐩𝐚𝐫𝐢𝐬𝐨𝐧 𝐨𝐟 𝐜𝐨𝐬𝐭𝐬 𝐚𝐧𝐝 𝐚𝐥𝐭𝐞𝐫𝐧𝐚𝐭𝐢𝐯𝐞𝐬? 𝐖𝐡𝐞𝐫𝐞 𝐢𝐬 𝐭𝐡𝐞 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐢𝐦𝐩𝐚𝐜𝐭 𝐚𝐬𝐬𝐞𝐬𝐬𝐦𝐞𝐧𝐭? 𝐍𝐨 𝐨𝐧𝐞 𝐢𝐬 𝐚𝐬𝐤𝐢𝐧𝐠 𝐚𝐛𝐨𝐮𝐭 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐞𝐟𝐟𝐞𝐜𝐭 𝐨𝐧 𝐭𝐡𝐞𝐢𝐫 𝐥𝐢𝐯𝐞𝐬. 𝐎𝐮𝐫 𝐛𝐞𝐚𝐮𝐭𝐢𝐟𝐮𝐥 𝐬𝐜𝐞𝐧𝐢𝐜 𝐯𝐢𝐞𝐰𝐬, 𝐡𝐢𝐥𝐥𝐬, 𝐠𝐥𝐞𝐧𝐬, 𝐥𝐨𝐜𝐡𝐬, 𝐫𝐢𝐯𝐞𝐫𝐬, 𝐦𝐨𝐧𝐮𝐦𝐞𝐧𝐭𝐬 𝐚𝐧𝐝 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐚𝐫𝐞 𝐛𝐞𝐢𝐧𝐠 𝐦𝐚𝐝𝐞 𝐭𝐨 𝐩𝐥𝐚𝐲 𝐬𝐞𝐜𝐨𝐧𝐝 𝐟𝐢𝐝𝐝𝐥𝐞 𝐭𝐨 𝐭𝐡𝐞 𝐭𝐮𝐧𝐞 𝐨𝐟 𝐧𝐞𝐭 𝐳𝐞𝐫𝐨. 𝐈𝐧 𝐫𝐞𝐚𝐥𝐢𝐭𝐲 𝐭𝐡𝐢𝐬 𝐩𝐫𝐨𝐩𝐨𝐬𝐚𝐥 𝐰𝐢𝐥𝐥 𝐮𝐧𝐝𝐞𝐫𝐦𝐢𝐧𝐞 𝐒𝐜𝐨𝐭𝐥𝐚𝐧𝐝’𝐬 𝐜𝐨𝐦𝐦𝐢𝐭𝐦𝐞𝐧𝐭𝐬 𝐭𝐨 𝐜𝐥𝐢𝐦𝐚𝐭𝐞 𝐚𝐧𝐝 𝐛𝐢𝐨𝐝𝐢𝐯𝐞𝐫𝐬𝐢𝐭𝐲 𝐚𝐧𝐝 𝐜𝐚𝐮𝐬𝐞 𝐢𝐫𝐫𝐞𝐯𝐞𝐫𝐬𝐢𝐛𝐥𝐞 𝐝𝐚𝐦𝐚𝐠𝐞 𝐭𝐨 𝐨𝐮𝐫 𝐦𝐨𝐬𝐭 𝐭𝐫𝐞𝐚𝐬𝐮𝐫𝐞𝐝 𝐥𝐚𝐧𝐝𝐬𝐜𝐚𝐩𝐞𝐬. 𝐓𝐡𝐞 𝐜𝐨𝐦𝐩𝐥𝐞𝐭𝐞 𝐢𝐧𝐝𝐮𝐬𝐭𝐫𝐢𝐚𝐥𝐢𝐬𝐚𝐭𝐢𝐨𝐧 𝐨𝐟 𝐭𝐡𝐞 𝐡𝐢𝐠𝐡𝐥𝐚𝐧𝐝𝐬 𝐢𝐬 𝐮𝐧𝐧𝐞𝐜𝐞𝐬𝐬𝐚𝐫𝐲 𝐚𝐧𝐝 𝐚 𝐜𝐨𝐧𝐭𝐫𝐚𝐝𝐢𝐜𝐭𝐢𝐨𝐧 𝐢𝐧 𝐭𝐞𝐫𝐦𝐬. 𝐏𝐞𝐨𝐩𝐥𝐞𝐬’ 𝐥𝐢𝐯𝐞𝐬 𝐚𝐧𝐝 𝐥𝐢𝐯𝐞𝐥𝐢𝐡𝐨𝐨𝐝𝐬’ 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐫𝐮𝐢𝐧𝐞𝐝. \n𝐓𝐡𝐢𝐬 𝐩𝐫𝐨𝐩𝐨𝐬𝐚𝐥 𝐦𝐮𝐬𝐭 𝐛𝐞 𝐫𝐞𝐭𝐡𝐨𝐮𝐠𝐡𝐭 𝐚𝐧𝐝 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐠𝐢𝐯𝐞𝐧 𝐚 𝐩𝐫𝐨𝐩𝐞𝐫 𝐡𝐞𝐚𝐫𝐢𝐧𝐠. 𝐏𝐥𝐞𝐚𝐬𝐞 𝐨𝐛𝐣𝐞𝐜𝐭 𝐭𝐨 𝐭𝐡𝐢𝐬.\nThe next speaker was 𝐂𝐚𝐫𝐨𝐥𝐢𝐧𝐞 𝐑𝐡𝐚𝐦 𝐟𝐨𝐫 𝐁𝐞𝐭𝐭𝐞𝐫 𝐂𝐚𝐛𝐥𝐞 𝐑𝐨𝐮𝐭𝐞\nShe has lived in Strathpeffer since 1994 and was formerly editor of the Ross-shire Journal.\nShe said that the area is already disadvantaged and that this project is not about ‘levelling up’, it’s about ‘grinding down’ an already marginal region. \n𝐖𝐞 𝐚𝐫𝐞, 𝐧𝐨 𝐝𝐨𝐮𝐛𝐭, 𝐬𝐞𝐞𝐧 𝐚𝐬 𝐞𝐚𝐬𝐲 𝐩𝐫𝐞𝐲 𝐠𝐢𝐯𝐞𝐧 𝐭𝐡𝐞 𝐚𝐫𝐞𝐚’𝐬 𝐬𝐦𝐚𝐥𝐥 𝐩𝐨𝐩𝐮𝐥𝐚𝐭𝐢𝐨𝐧 𝐚𝐧𝐝 𝐥𝐚𝐜𝐤 𝐨𝐟 𝐜𝐥𝐨𝐮𝐭 𝐢𝐧 𝐚 𝐦𝐚𝐫𝐤𝐞𝐭 𝐞𝐜𝐨𝐧𝐨𝐦𝐲. 𝐀𝐬 𝐆𝐞𝐧𝐞𝐫𝐚𝐥 𝐖𝐨𝐥𝐟𝐞 𝐬𝐚𝐢𝐝 𝐨𝐟 𝐭𝐡𝐞 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝 𝐑𝐞𝐠𝐢𝐦𝐞𝐧𝐭𝐬 𝐢𝐧 𝐭𝐡𝐞 𝐁𝐚𝐭𝐭𝐥𝐞 𝐨𝐟 𝐐𝐮𝐞𝐛𝐞𝐜 ‘𝐍𝐨 𝐠𝐫𝐞𝐚𝐭 𝐦𝐢𝐬𝐜𝐡𝐢𝐞𝐟 𝐢𝐟 𝐭𝐡𝐞𝐲 𝐟𝐚𝐥𝐥.’ \nIn explanation, she said that the Gross Value Adde) per head in the Highlands and Islands is below the UK and Scottish averages, at roughly 95% of the Scottish average and significantly trailing wealthier regions like London and the South-East.\nThis OHL is primarily designed to transport so-called green energy generated in the far north down to the Central Belt and England. It acts to force the Highlands to absorb the localised environmental and visual detriment, while the downstream manufacturing and operational GVA of that electricity is realised elsewhere.\nUnlike the rest of the UK's service and finance-heavy economy their region, because of its geography and location, is largely dependent on its natural assets. Sectors like agriculture, forestry, crofting, and tourism, provide a massive percentage of local employment and economic output. She said that running hundreds of miles of 190ft overhead power lines through pristine environments; a world heritage site; wild landscapes and iconic locations will vandalise our landscape beyond repair. \nShe went on:\n𝐓𝐡𝐢𝐬 ‘𝐢𝐧𝐝𝐮𝐬𝐭𝐫𝐢𝐚𝐥𝐢𝐬𝐚𝐭𝐢𝐨𝐧’ 𝐨𝐟 𝐨𝐮𝐫 𝐰𝐢𝐥𝐝 𝐚𝐧𝐝 𝐛𝐞𝐚𝐮𝐭𝐢𝐟𝐮𝐥 𝐭𝐞𝐫𝐫𝐚𝐢𝐧 𝐰𝐢𝐥𝐥, 𝐰𝐢𝐭𝐡𝐨𝐮𝐭 𝐝𝐨𝐮𝐛𝐭, 𝐦𝐨𝐫𝐞 𝐭𝐡𝐚𝐧 𝐝𝐚𝐦𝐩𝐞𝐧 𝐢𝐭𝐬 𝐚𝐩𝐩𝐞𝐚𝐥. 𝐒𝐨 𝐦𝐚𝐧𝐲 𝐢𝐦𝐚𝐠𝐞𝐬 𝐭𝐡𝐚𝐭 𝐜𝐮𝐫𝐫𝐞𝐧𝐭𝐥𝐲 𝐜𝐚𝐮𝐬𝐞 𝐰𝐨𝐧𝐝𝐞𝐫 𝐚𝐧𝐝 𝐞𝐱𝐜𝐢𝐭𝐞𝐦𝐞𝐧𝐭 𝐚𝐫𝐨𝐮𝐧𝐝 𝐭𝐡𝐞 𝐰𝐨𝐫𝐥𝐝, 𝐚𝐧𝐝 𝐚 𝐤𝐞𝐞𝐧𝐧𝐞𝐬𝐬 𝐭𝐨 𝐞𝐱𝐩𝐞𝐫𝐢𝐞𝐧𝐜𝐞 𝐨𝐮𝐫 𝐛𝐞𝐚𝐮𝐭𝐢𝐟𝐮𝐥 𝐫𝐞𝐠𝐢𝐨𝐧, 𝐚𝐫𝐞 𝐬𝐞𝐭 𝐭𝐨 𝐛𝐞 𝐛𝐥𝐢𝐠𝐡𝐭𝐞𝐝 𝐛𝐲 𝐭𝐡𝐞𝐬𝐞 𝐬𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐞𝐬, 𝐚𝐧𝐝 𝐭𝐡𝐚𝐭 𝐢𝐧 𝐭𝐮𝐫𝐧, 𝐭𝐡𝐫𝐞𝐚𝐭𝐞𝐧𝐬 𝐚 𝐜𝐨𝐧𝐭𝐫𝐚𝐜𝐭𝐢𝐨𝐧 𝐢𝐧 𝐭𝐡𝐞 𝐥𝐨𝐧𝐠-𝐭𝐞𝐫𝐦 𝐬𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐚𝐥 𝐆𝐕𝐀 𝐨𝐟 𝐨𝐮𝐫 𝐛𝐢𝐠𝐠𝐞𝐬𝐭 𝐞𝐜𝐨𝐧𝐨𝐦𝐢𝐜 𝐬𝐞𝐜𝐭𝐨𝐫 – 𝐭𝐨𝐮𝐫𝐢𝐬𝐦. 𝐓𝐡𝐞 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝𝐬 𝐡𝐚𝐬 𝐥𝐨𝐰𝐞𝐫-𝐬𝐤𝐢𝐥𝐥𝐞𝐝 𝐞𝐦𝐩𝐥𝐨𝐲𝐦𝐞𝐧𝐭, 𝐥𝐨𝐰𝐞𝐫-𝐭𝐡𝐚𝐧-𝐚𝐯𝐞𝐫𝐚𝐠𝐞 𝐰𝐚𝐠𝐞𝐬, 𝐚𝐧𝐝 𝐚 𝐫𝐨𝐮𝐠𝐡𝐥𝐲 𝟏𝟎% 𝐬𝐡𝐨𝐫𝐭𝐟𝐚𝐥𝐥 𝐢𝐧 𝐩𝐞𝐫 𝐜𝐚𝐩𝐢𝐭𝐚 𝐚𝐯𝐞𝐫𝐚𝐠𝐞 𝐞𝐚𝐫𝐧𝐢𝐧𝐠𝐬 𝐜𝐨𝐦𝐩𝐚𝐫𝐞𝐝 𝐭𝐨 𝐭𝐡𝐞 𝐫𝐞𝐬𝐭 𝐨𝐟 𝐒𝐜𝐨𝐭𝐥𝐚𝐧𝐝.\n𝐓𝐡𝐢𝐬 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐰𝐢𝐥𝐥 𝐝𝐨 𝐧𝐨𝐭𝐡𝐢𝐧𝐠 𝐭𝐨 𝐢𝐦𝐩𝐫𝐨𝐯𝐞 𝐭𝐡𝐚𝐭 𝐥𝐨𝐧𝐠-𝐭𝐞𝐫𝐦. \n𝐓𝐡𝐞 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝𝐬 𝐜𝐮𝐫𝐫𝐞𝐧𝐭𝐥𝐲 𝐡𝐚𝐬 𝐭𝐡𝐞 𝐛𝐢𝐠𝐠𝐞𝐬𝐭 𝐬𝐡𝐚𝐫𝐞 𝐨𝐟 𝐒𝐒𝐄𝐍 𝐓𝐫𝐚𝐧𝐬𝐦𝐢𝐬𝐬𝐢𝐨𝐧 𝐫𝐞𝐧𝐞𝐰𝐚𝐛𝐥𝐞𝐬 𝐩𝐫𝐨𝐣𝐞𝐜𝐭𝐬 𝐛𝐮𝐭 𝐥𝐞𝐬𝐬 𝐭𝐡𝐚𝐧 𝟏𝟓% 𝐨𝐟 𝐢𝐭𝐬 𝐞𝐦𝐩𝐥𝐨𝐲𝐞𝐞𝐬 𝐥𝐢𝐯𝐞 𝐥𝐨𝐜𝐚𝐥𝐥𝐲. 𝐅𝐮𝐫𝐭𝐡𝐞𝐫, 𝐭𝐡𝐞 𝐩𝐫𝐨𝐟𝐢𝐭𝐬 𝐚𝐫𝐞 𝐠𝐨𝐢𝐧𝐠 𝐭𝐨 𝐟𝐨𝐫𝐞𝐢𝐠𝐧 𝐢𝐧𝐯𝐞𝐬𝐭𝐨𝐫𝐬, 𝐰𝐢𝐭𝐡 ‘𝐛𝐞𝐧𝐞𝐟𝐢𝐭𝐬’ 𝐭𝐨 𝐥𝐨𝐜𝐚𝐥 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐬𝐞𝐭 𝐚𝐭 𝐥𝐞𝐯𝐞𝐥𝐬 𝐬𝐮𝐠𝐠𝐞𝐬𝐭𝐞𝐝 𝐛𝐲 𝐭𝐡𝐞 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐞𝐫𝐬 𝐭𝐡𝐞𝐦𝐬𝐞𝐥𝐯𝐞𝐬, (𝐢𝐧 𝐭𝐡𝐞 𝐬𝐚𝐦𝐞 𝐰𝐚𝐲 𝐭𝐡𝐚𝐭 𝐧𝐚𝐭𝐢𝐯𝐞 𝐈𝐧𝐝𝐢𝐚𝐧𝐬 𝐰𝐞𝐫𝐞 𝐨𝐟𝐟𝐞𝐫𝐞𝐝 𝐝𝐞𝐫𝐢𝐬𝐨𝐫𝐲 𝐜𝐨𝐦𝐩𝐞𝐧𝐬𝐚𝐭𝐢𝐨𝐧 𝐟𝐨𝐫 𝐭𝐡𝐞𝐢𝐫 𝐥𝐚𝐧𝐝 𝐛𝐲 𝐄𝐮𝐫𝐨𝐩𝐞𝐚𝐧 𝐜𝐨𝐥𝐨𝐧𝐢𝐬𝐞𝐫𝐬.) 𝐒𝐒𝐄𝐍 𝐚𝐫𝐞 𝐠𝐫𝐨𝐬𝐬𝐥𝐲 𝐨𝐯𝐞𝐫-𝐢𝐧𝐟𝐥𝐚𝐭𝐢𝐧𝐠 𝐭𝐡𝐞 𝐛𝐞𝐧𝐞𝐟𝐢𝐭𝐬 𝐥𝐨𝐜𝐚𝐥 𝐫𝐞𝐬𝐢𝐝𝐞𝐧𝐭𝐬 𝐰𝐢𝐥𝐥 𝐠𝐚𝐢𝐧 𝐟𝐫𝐨𝐦 𝐭𝐡𝐢𝐬 𝐩𝐫𝐨𝐣𝐞𝐜𝐭. 𝐀𝐬 𝐨𝐮𝐭𝐥𝐢𝐧𝐞𝐝 𝐛𝐲 𝐨𝐭𝐡𝐞𝐫 𝐬𝐭𝐚𝐭𝐞𝐦𝐞𝐧𝐭𝐬, 𝐢𝐭 𝐰𝐢𝐥𝐥 𝐧𝐨𝐭 𝐫𝐞𝐬𝐮𝐥𝐭 𝐢𝐧 𝐜𝐡𝐞𝐚𝐩𝐞𝐫 𝐞𝐥𝐞𝐜𝐭𝐫𝐢𝐜𝐢𝐭𝐲 𝐚𝐧𝐝 𝐭𝐡𝐞 ‘𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐛𝐞𝐧𝐞𝐟𝐢𝐭𝐬’ 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐚 𝐭𝐢𝐧𝐲 𝐟𝐫𝐚𝐜𝐭𝐢𝐨𝐧 𝐨𝐟 𝐭𝐡𝐞 𝐩𝐫𝐨𝐟𝐢𝐭 𝐚𝐜𝐜𝐫𝐮𝐞𝐝 𝐛𝐲 𝐞𝐧𝐞𝐫𝐠𝐲 𝐜𝐨𝐦𝐩𝐚𝐧𝐢𝐞𝐬.\n𝐓𝐡𝐞 𝐠𝐞𝐨𝐠𝐫𝐚𝐩𝐡𝐲 𝐨𝐟 𝐭𝐡𝐞 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝𝐬 𝐜𝐫𝐞𝐚𝐭𝐞𝐬 𝐢𝐦𝐦𝐞𝐧𝐬𝐞 𝐟𝐫𝐢𝐜𝐭𝐢𝐨𝐧 𝐜𝐨𝐦𝐩𝐚𝐫𝐞𝐝 𝐭𝐨 𝐭𝐡𝐞 𝐫𝐞𝐬𝐭 𝐨𝐟 𝐭𝐡𝐞 𝐔𝐊. 𝐁𝐮𝐬𝐢𝐧𝐞𝐬𝐬𝐞𝐬 𝐬𝐮𝐟𝐟𝐞𝐫 𝐟𝐫𝐨𝐦 𝐬𝐞𝐯𝐞𝐫𝐞 𝐭𝐫𝐚𝐧𝐬𝐩𝐨𝐫𝐭 𝐛𝐨𝐭𝐭𝐥𝐞𝐧𝐞𝐜𝐤𝐬, 𝐢𝐧𝐜𝐥𝐮𝐝𝐢𝐧𝐠 𝐝𝐞𝐥𝐚𝐲𝐞𝐝 𝐫𝐨𝐚𝐝 𝐝𝐮𝐚𝐥𝐥𝐢𝐧𝐠 (𝐨𝐧 𝐭𝐡𝐞 𝐀𝟗 𝐚𝐧𝐝 𝐀𝟗𝟔), 𝐟𝐫𝐚𝐠𝐢𝐥𝐞 𝐢𝐬𝐥𝐚𝐧𝐝 𝐟𝐞𝐫𝐫𝐲 𝐧𝐞𝐭𝐰𝐨𝐫𝐤𝐬, 𝐚𝐧𝐝 𝐝𝐢𝐠𝐢𝐭𝐚𝐥/𝐦𝐨𝐛𝐢𝐥𝐞 𝐛𝐥𝐚𝐜𝐤𝐬𝐩𝐨𝐭𝐬 𝐭𝐡𝐚𝐭 𝐫𝐞𝐬𝐭𝐫𝐢𝐜𝐭 𝐩𝐫𝐨𝐝𝐮𝐜𝐭𝐢𝐯𝐢𝐭𝐲.\n𝐈 𝐰𝐨𝐧’𝐭 𝐫𝐞𝐩𝐞𝐚𝐭 𝐭𝐡𝐞 𝐬𝐩𝐞𝐜𝐢𝐟𝐢𝐜 𝐢𝐬𝐬𝐮𝐞𝐬 𝐫𝐚𝐢𝐬𝐞𝐝 𝐢𝐧 𝐨𝐭𝐡𝐞𝐫 𝐬𝐮𝐛𝐦𝐢𝐬𝐬𝐢𝐨𝐧𝐬 𝐫𝐞𝐠𝐚𝐫𝐝𝐢𝐧𝐠 𝐭𝐡𝐞 𝐭𝐫𝐚𝐟𝐟𝐢𝐜 𝐢𝐦𝐩𝐥𝐢𝐜𝐚𝐭𝐢𝐨𝐧𝐬 𝐭𝐡𝐢𝐬 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐡𝐨𝐥𝐝𝐬 𝐟𝐨𝐫 𝐨𝐮𝐫 𝐫𝐞𝐠𝐢𝐨𝐧. 𝐁𝐮𝐭 𝐨𝐧 𝐭𝐨𝐩 𝐨𝐟 𝐭𝐡𝐞 𝐝𝐢𝐟𝐟𝐢𝐜𝐮𝐥𝐭𝐢𝐞𝐬 𝐰𝐞 𝐚𝐥𝐫𝐞𝐚𝐝𝐲 𝐟𝐚𝐜𝐞 𝐫𝐞𝐠𝐚𝐫𝐝𝐢𝐧𝐠 𝐭𝐫𝐚𝐧𝐬𝐩𝐨𝐫𝐭 𝐢𝐧𝐟𝐫𝐚𝐬𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐞, 𝐭𝐨 𝐟𝐨𝐫𝐜𝐞 𝐚 𝐭𝐬𝐮𝐧𝐚𝐦𝐢 𝐨𝐟 𝐜𝐨𝐧𝐬𝐭𝐫𝐮𝐜𝐭𝐢𝐨𝐧 𝐭𝐫𝐚𝐟𝐟𝐢𝐜 𝐮𝐩𝐨𝐧 𝐭𝐡𝐞 𝐩𝐨𝐩𝐮𝐥𝐚𝐭𝐢𝐨𝐧 – 𝐇𝐆𝐕 𝐜𝐨𝐧𝐯𝐨𝐲𝐬 𝐠𝐨𝐢𝐧𝐠 𝐭𝐡𝐫𝐨𝐮𝐠𝐡 𝐬𝐦𝐚𝐥𝐥 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐧𝐨𝐭 𝐟𝐨𝐫 𝐝𝐚𝐲𝐬, 𝐛𝐮𝐭 𝐲𝐞𝐚𝐫𝐬, 𝐨𝐧 𝐫𝐨𝐚𝐝𝐬 𝐦𝐚𝐧𝐲 𝐨𝐟 𝐰𝐡𝐢𝐜𝐡 𝐰𝐞𝐫𝐞 𝐧𝐞𝐯𝐞𝐫 𝐝𝐞𝐬𝐢𝐠𝐧𝐞𝐝 𝐟𝐨𝐫 𝐭𝐨𝐝𝐚𝐲’𝐬 𝐜𝐚𝐫𝐬, 𝐥𝐞𝐭 𝐚𝐥𝐨𝐧𝐞 𝐭𝐡𝐞 𝐬𝐢𝐳𝐞 𝐨𝐟 𝐥𝐨𝐫𝐫𝐢𝐞𝐬 𝐩𝐫𝐨𝐩𝐨𝐬𝐞𝐝, 𝐢𝐬 𝐢𝐧𝐡𝐮𝐦𝐚𝐧.\n𝐇𝐢𝐬𝐭𝐨𝐫𝐢𝐜𝐚𝐥𝐥𝐲 𝐜𝐨𝐧𝐟𝐢𝐝𝐞𝐧𝐜𝐞 𝐡𝐚𝐬 𝐛𝐞𝐞𝐧 𝐚𝐧 𝐢𝐬𝐬𝐮𝐞 𝐟𝐨𝐫 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝 𝐛𝐮𝐬𝐢𝐧𝐞𝐬𝐬 𝐥𝐞𝐚𝐝𝐞𝐫𝐬. 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝𝐬 𝐚𝐧𝐝 𝐈𝐬𝐥𝐚𝐧𝐝𝐬 𝐄𝐧𝐭𝐞𝐫𝐩𝐫𝐢𝐬𝐞 𝐡𝐚𝐬 𝐟𝐫𝐞𝐪𝐮𝐞𝐧𝐭𝐥𝐲 𝐥𝐚𝐦𝐞𝐧𝐭𝐞𝐝 𝐭𝐡𝐞 𝐛𝐚𝐫𝐫𝐢𝐞𝐫𝐬 𝐭𝐨 𝐚𝐦𝐛𝐢𝐭𝐢𝐨𝐧 𝐭𝐡𝐚𝐭 𝐚𝐧 𝐞𝐧𝐝𝐞𝐦𝐢𝐜 𝐜𝐮𝐥𝐭𝐮𝐫𝐞 𝐨𝐟 𝐜𝐚𝐮𝐭𝐢𝐨𝐧 𝐰𝐢𝐭𝐡𝐢𝐧 𝐨𝐮𝐫 𝐟𝐫𝐚𝐠𝐢𝐥𝐞 𝐞𝐜𝐨𝐧𝐨𝐦𝐲, 𝐡𝐚𝐬 𝐰𝐫𝐨𝐮𝐠𝐡𝐭. 𝐇𝐨𝐰𝐞𝐯𝐞𝐫, 𝐭𝐡𝐞𝐫𝐞 𝐚𝐫𝐞 𝐬𝐢𝐠𝐧𝐬 𝐨𝐟 𝐩𝐨𝐬𝐢𝐭𝐢𝐯𝐞 𝐜𝐡𝐚𝐧𝐠𝐞. 𝐀𝐬 𝐭𝐡𝐞 𝐔𝐊 𝐨𝐯𝐞𝐫𝐡𝐞𝐚𝐭𝐬, 𝐭𝐡𝐞 𝐧𝐚𝐭𝐮𝐫𝐚𝐥 𝐫𝐞𝐬𝐨𝐮𝐫𝐜𝐞𝐬 𝐭𝐡𝐚𝐭 𝐰𝐞𝐫𝐞 𝐛𝐚𝐫𝐫𝐢𝐞𝐫𝐬 𝐭𝐨 𝐨𝐮𝐫 𝐬𝐮𝐜𝐜𝐞𝐬𝐬 𝐚𝐫𝐞 𝐛𝐞𝐜𝐨𝐦𝐢𝐧𝐠 𝐨𝐮𝐫 𝐛𝐢𝐠𝐠𝐞𝐬𝐭 𝐚𝐬𝐬𝐞𝐭𝐬. 𝐀𝐩𝐚𝐫𝐭 𝐟𝐫𝐨𝐦 𝐡𝐚𝐫𝐝 𝐢𝐧𝐝𝐮𝐬𝐭𝐫𝐢𝐞𝐬 𝐬𝐮𝐜𝐡 𝐚𝐬 𝐜𝐨𝐧𝐭𝐢𝐧𝐮𝐢𝐧𝐠 𝐬𝐮𝐩𝐩𝐨𝐫𝐭 𝐟𝐨𝐫 𝐨𝐢𝐥 𝐚𝐧𝐝 𝐠𝐚𝐬 𝐩𝐫𝐨𝐝𝐮𝐜𝐭𝐢𝐨𝐧 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐜𝐮𝐫𝐫𝐞𝐧𝐭 𝐬𝐮𝐛𝐬𝐞𝐚 𝐜𝐚𝐛𝐥𝐞 𝐚𝐜𝐭𝐢𝐯𝐢𝐭𝐲 𝐢𝐧 𝐄𝐚𝐬𝐭𝐞𝐫 𝐑𝐨𝐬𝐬, 𝐨𝐮𝐫 𝐢𝐬𝐨𝐥𝐚𝐭𝐢𝐨𝐧 𝐚𝐧𝐝 𝐥𝐚𝐧𝐝𝐬𝐜𝐚𝐩𝐞 𝐚𝐫𝐞 𝐛𝐞𝐠𝐢𝐧𝐧𝐢𝐧𝐠 𝐭𝐨 𝐛𝐞 𝐬𝐨𝐮𝐠𝐡𝐭 𝐚𝐟𝐭𝐞𝐫. 𝐄𝐧𝐭𝐫𝐞𝐩𝐫𝐞𝐧𝐞𝐮𝐫𝐬 𝐬𝐮𝐜𝐡 𝐚𝐬 𝐀𝐧𝐝𝐞𝐫𝐬 𝐏𝐨𝐯𝐥𝐬𝐞𝐧 𝐚𝐧𝐝 𝐒𝐨𝐟𝐢𝐞 𝐊𝐫𝐢𝐬𝐭𝐢𝐚𝐧𝐬𝐞𝐧 𝐚𝐫𝐞 𝐢𝐧𝐯𝐞𝐬𝐭𝐢𝐧𝐠 𝐦𝐢𝐥𝐥𝐢𝐨𝐧𝐬 𝐢𝐧 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝 𝐄𝐬𝐭𝐚𝐭𝐞𝐬 – 𝐫𝐞𝐜𝐨𝐠𝐧𝐢𝐬𝐢𝐧𝐠 𝐭𝐡𝐚𝐭 𝐨𝐮𝐫 𝐮𝐧𝐬𝐩𝐨𝐢𝐥𝐞𝐝 𝐥𝐚𝐧𝐝𝐬𝐜𝐚𝐩𝐞 𝐢𝐬 𝐚 𝐬𝐜𝐚𝐫𝐜𝐞 𝐫𝐞𝐬𝐨𝐮𝐫𝐜𝐞 𝐰𝐡𝐢𝐜𝐡 𝐜𝐚𝐧 𝐧𝐨 𝐥𝐨𝐧𝐠𝐞𝐫 𝐛𝐞 𝐫𝐞𝐩𝐥𝐢𝐜𝐚𝐭𝐞𝐝 𝐚𝐧𝐲𝐰𝐡𝐞𝐫𝐞 𝐞𝐥𝐬𝐞 𝐢𝐧 𝐭𝐡𝐞 𝐔𝐊.\n𝐓𝐡𝐞 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝 𝐭𝐨𝐮𝐫𝐢𝐬𝐭 𝐢𝐧𝐝𝐮𝐬𝐭𝐫𝐲 𝐡𝐚𝐬 𝐛𝐞𝐞𝐧 𝐠𝐢𝐯𝐞𝐧 ‘𝐛𝐨𝐨𝐬𝐭𝐞𝐫 𝐫𝐨𝐜𝐤𝐞𝐭𝐬’ (𝐭𝐡𝐞 𝐁𝐁𝐂'𝐬 𝐭𝐞𝐫𝐦) 𝐛𝐲 𝐭𝐡𝐞 𝐩𝐨𝐰𝐞𝐫 𝐨𝐟 𝐬𝐜𝐞𝐧𝐢𝐜 𝐢𝐦𝐚𝐠𝐞𝐬 𝐨𝐧 𝐬𝐨𝐜𝐢𝐚𝐥 𝐦𝐞𝐝𝐢𝐚, 𝐦𝐚𝐧𝐲 𝐬𝐢𝐠𝐧𝐢𝐟𝐢𝐜𝐚𝐧𝐭 𝐛𝐮𝐬𝐢𝐧𝐞𝐬𝐬𝐞𝐬 𝐚𝐫𝐞 𝐭𝐡𝐫𝐢𝐯𝐢𝐧𝐠 𝐬𝐢𝐧𝐜𝐞 𝐭𝐡𝐞 𝐢𝐧𝐭𝐫𝐨𝐝𝐮𝐜𝐭𝐢𝐨𝐧 𝐨𝐟 𝐭𝐡𝐞 𝐍𝐂𝟓𝟎𝟎 𝐦𝐚𝐫𝐤𝐞𝐭𝐢𝐧𝐠 𝐜𝐚𝐦𝐩𝐚𝐢𝐠𝐧.\n𝐓𝐡𝐞 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝𝐬 𝐢𝐬, 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐟𝐢𝐫𝐬𝐭 𝐭𝐢𝐦𝐞 𝐢𝐧 𝐜𝐞𝐧𝐭𝐮𝐫𝐢𝐞𝐬, 𝐫𝐞𝐚𝐥𝐢𝐬𝐢𝐧𝐠 𝐭𝐡𝐞 𝐨𝐩𝐩𝐨𝐫𝐭𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐭𝐡𝐚𝐭 𝐢𝐭𝐬 𝐟𝐨𝐫𝐦𝐞𝐫 𝐝𝐢𝐬𝐚𝐝𝐯𝐚𝐧𝐭𝐚𝐠𝐞𝐬 𝐧𝐨𝐰 𝐨𝐟𝐟𝐞𝐫. 𝐈𝐟 𝐰𝐞 𝐥𝐨𝐨𝐤 𝐚𝐭 𝐒𝐭𝐫𝐚𝐭𝐡𝐩𝐞𝐟𝐟𝐞𝐫 𝐢𝐧 𝐩𝐚𝐫𝐭𝐢𝐜𝐮𝐥𝐚𝐫, 𝐝𝐞𝐬𝐩𝐢𝐭𝐞 𝐢𝐭𝐬 𝐮𝐧𝐢𝐪𝐮𝐞 𝐡𝐢𝐬𝐭𝐨𝐫𝐲, 𝐝𝐮𝐫𝐢𝐧𝐠 𝐭𝐡𝐞 𝟏𝟗𝟗𝟎𝐬 𝐭𝐡𝐞 𝐦𝐚𝐠𝐧𝐢𝐟𝐢𝐜𝐞𝐧𝐭 𝐛𝐮𝐢𝐥𝐝𝐢𝐧𝐠 𝐰𝐞’𝐫𝐞 𝐢𝐧 𝐭𝐡𝐢𝐬 𝐞𝐯𝐞𝐧𝐢𝐧𝐠 – 𝐭𝐡𝐞 𝐒𝐩𝐚 𝐏𝐚𝐯𝐢𝐥𝐢𝐨𝐧 – 𝐥𝐚𝐲 𝐝𝐞𝐫𝐞𝐥𝐢𝐜𝐭 𝐚𝐧𝐝 𝐛𝐨𝐚𝐫𝐝𝐞𝐝 𝐮𝐩. 𝐓𝐡𝐞𝐫𝐞 𝐰𝐞𝐫𝐞 𝐧𝐨 𝐜𝐨𝐟𝐟𝐞𝐞 𝐬𝐡𝐨𝐩𝐬 𝐨𝐫 𝐫𝐞𝐬𝐭𝐚𝐮𝐫𝐚𝐧𝐭𝐬 𝐚𝐧𝐝 𝐧𝐨 𝐩𝐮𝐛. 𝐒𝐢𝐧𝐜𝐞 𝐭𝐡𝐞𝐧 𝐭𝐡𝐞 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐢𝐭𝐬𝐞𝐥𝐟 𝐡𝐚𝐬 𝐰𝐨𝐫𝐤𝐞𝐝 𝐡𝐚𝐫𝐝 𝐚𝐧𝐝 𝐭𝐨𝐠𝐞𝐭𝐡𝐞𝐫 𝐭𝐨 𝐭𝐮𝐫𝐧 𝐭𝐡𝐢𝐧𝐠𝐬 𝐚𝐫𝐨𝐮𝐧𝐝. 𝐓𝐡𝐞 𝐩𝐚𝐯𝐢𝐥𝐢𝐨𝐧 𝐰𝐚𝐬 𝐫𝐞𝐬𝐭𝐨𝐫𝐞𝐝 𝐚𝐭 𝐚 𝐜𝐨𝐬𝐭 𝐨𝐟 𝐦𝐢𝐥𝐥𝐢𝐨𝐧𝐬; 𝐚 𝐧𝐞𝐰 𝐩𝐥𝐚𝐲𝐩𝐚𝐫𝐤, 𝐛𝐢𝐤𝐞 𝐭𝐫𝐚𝐜𝐤 𝐚𝐧𝐝 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐨𝐫𝐜𝐡𝐚𝐫𝐝 𝐡𝐚𝐯𝐞 𝐛𝐞𝐞𝐧 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐞𝐝; 𝐭𝐡𝐞𝐫𝐞 𝐚𝐫𝐞 𝐧𝐨𝐰 𝐟𝐢𝐯𝐞 𝐬𝐦𝐚𝐥𝐥 𝐜𝐚𝐟𝐞𝐬 𝐚𝐧𝐝 𝐫𝐞𝐬𝐭𝐚𝐮𝐫𝐚𝐧𝐭𝐬. 𝐓𝐡𝐞𝐫𝐞 𝐢𝐬 𝐚 𝐩𝐨𝐩𝐮𝐥𝐚𝐫 𝐟𝐨𝐨𝐭𝐩𝐚𝐭𝐡 𝐧𝐞𝐭𝐰𝐨𝐫𝐤 𝐚𝐧𝐝 𝐜𝐲𝐜𝐥𝐞 𝐭𝐫𝐚𝐜𝐤𝐬 𝐭𝐡𝐚𝐭 𝐚𝐭𝐭𝐫𝐚𝐜𝐭 𝐲𝐨𝐮𝐧𝐠 𝐩𝐞𝐨𝐩𝐥𝐞 𝐟𝐫𝐨𝐦 𝐟𝐚𝐫 𝐚𝐧𝐝 𝐰𝐢𝐝𝐞, 𝐰𝐡𝐢𝐜𝐡 𝐈 𝐤𝐧𝐨𝐰 𝐲𝐨𝐮 𝐡𝐞𝐚𝐫𝐝 𝐚𝐛𝐨𝐮𝐭 𝐭𝐡𝐢𝐬 𝐚𝐟𝐭𝐞𝐫𝐧𝐨𝐨𝐧, 𝐚𝐧𝐝 𝐣𝐮𝐬𝐭 𝐭𝐡𝐢𝐬 𝐲𝐞𝐚𝐫 𝐭𝐡𝐞 𝐟𝐢𝐯𝐞 𝐦𝐢𝐥𝐞, 𝐨𝐟𝐟-𝐫𝐨𝐚𝐝, 𝐚𝐥𝐥-𝐚𝐛𝐢𝐥𝐢𝐭𝐢𝐞𝐬 𝐏𝐞𝐟𝐟𝐫𝐞𝐲 𝐖𝐚𝐲 𝐰𝐚𝐬 𝐜𝐨𝐦𝐩𝐥𝐞𝐭𝐞𝐝, 𝐥𝐢𝐧𝐤𝐢𝐧𝐠 𝐒𝐭𝐫𝐚𝐭𝐡𝐩𝐞𝐟𝐟𝐞𝐫 𝐭𝐨 𝐃𝐢𝐧𝐠𝐰𝐚𝐥𝐥 𝐩𝐫𝐨𝐯𝐢𝐝𝐢𝐧𝐠 𝐦𝐚𝐠𝐧𝐢𝐟𝐢𝐜𝐞𝐧𝐭 𝐯𝐢𝐬𝐭𝐚𝐬 𝐨𝐟 𝐭𝐡𝐞 𝐇𝐞𝐢𝐠𝐡𝐭𝐬 𝐨𝐟 𝐀𝐜𝐡𝐭𝐞𝐫𝐧𝐞𝐞𝐝 𝐟𝐨𝐫 𝐰𝐚𝐥𝐤𝐞𝐫𝐬 𝐚𝐧𝐝 𝐜𝐲𝐜𝐥𝐢𝐬𝐭𝐬.\n𝐀𝐥𝐥 𝐨𝐟 𝐭𝐡𝐞𝐬𝐞 𝐚𝐫𝐞 𝐬𝐦𝐚𝐥𝐥 𝐬𝐜𝐚𝐥𝐞 𝐛𝐮𝐬𝐢𝐧𝐞𝐬𝐬 𝐞𝐦𝐩𝐥𝐨𝐲𝐢𝐧𝐠 𝐥𝐨𝐜𝐚𝐥 𝐩𝐞𝐨𝐩𝐥𝐞 𝐚𝐧𝐝 𝐭𝐡𝐚𝐭 𝐦𝐨𝐧𝐞𝐲, 𝐢𝐧 𝐭𝐮𝐫𝐧, 𝐢𝐬 𝐫𝐞𝐭𝐮𝐫𝐧𝐞𝐝 𝐭𝐨 𝐨𝐮𝐫 𝐥𝐨𝐜𝐚𝐥  𝐞𝐜𝐨𝐧𝐨𝐦𝐲.  𝐈𝐭'𝐬 𝐣𝐮𝐬𝐭 𝐭𝐡𝐞 𝐬𝐨𝐫𝐭 𝐨𝐟 𝐭𝐡𝐢𝐧𝐠 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞 𝐟𝐮𝐭𝐮𝐫𝐞 𝐬𝐡𝐨𝐮𝐥𝐝 𝐡𝐨𝐥𝐝. 𝐀𝐩𝐩𝐫𝐨𝐯𝐚𝐥 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐒𝐩𝐢𝐭𝐭𝐚𝐥 𝐭𝐨 𝐁𝐞𝐚𝐮𝐥𝐲 𝐎𝐇𝐋 𝐰𝐢𝐥𝐥 𝐣𝐞𝐨𝐩𝐚𝐫𝐝𝐢𝐬𝐞 𝐭𝐡𝐞𝐬𝐞 ‘𝐠𝐫𝐞𝐞𝐧 𝐬𝐡𝐨𝐨𝐭𝐬’. 𝐓𝐡𝐞 ‘𝐥𝐨𝐰𝐞𝐬𝐭 𝐜𝐨𝐬𝐭’ 𝐫𝐨𝐮𝐭𝐞 𝐰𝐢𝐥𝐥 𝐭𝐫𝐚𝐯𝐞𝐫𝐬𝐞 𝐬𝐨𝐦𝐞 𝐨𝐟 𝐒𝐭𝐫𝐚𝐭𝐡𝐩𝐞𝐟𝐟𝐞𝐫’𝐬 𝐦𝐨𝐬𝐭 𝐛𝐞𝐚𝐮𝐭𝐢𝐟𝐮𝐥 𝐬𝐜𝐞𝐧𝐞𝐫𝐲. 𝐓𝐡𝐞 𝐬𝐭𝐮𝐧𝐧𝐢𝐧𝐠 𝐯𝐢𝐞𝐰𝐬 𝐟𝐫𝐨𝐦 𝐭𝐡𝐞 𝐏𝐞𝐟𝐟𝐞𝐫𝐲 𝐖𝐚𝐲, 𝐬𝐨 𝐡𝐚𝐫𝐝 𝐰𝐨𝐧 𝐛𝐲 𝐯𝐨𝐥𝐮𝐧𝐭𝐞𝐞𝐫𝐬, 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐦𝐚𝐫𝐫𝐞𝐝 𝐛𝐲 𝐚 𝐡𝐮𝐠𝐞 𝐩𝐲𝐥𝐨𝐧 𝐥𝐢𝐧𝐞 𝐰𝐡𝐢𝐥𝐞 𝐢𝐭𝐬 𝐜𝐨𝐧𝐬𝐭𝐫𝐮𝐜𝐭𝐢𝐨𝐧 𝐰𝐢𝐥𝐥 𝐢𝐦𝐩𝐨𝐬𝐞 𝐮𝐧𝐛𝐞𝐚𝐫𝐚𝐛𝐥𝐞 𝐝𝐢𝐬𝐫𝐮𝐩𝐭𝐢𝐨𝐧 𝐭𝐨 𝐨𝐮𝐫 𝐚𝐥𝐫𝐞𝐚𝐝𝐲 𝐟𝐫𝐚𝐠𝐢𝐥𝐞 𝐢𝐧𝐟𝐫𝐚𝐬𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐞. 𝐁𝐮𝐬𝐢𝐧𝐞𝐬𝐬𝐞𝐬 𝐭𝐡𝐚𝐭 𝐚𝐫𝐞 𝐬𝐭𝐚𝐫𝐭𝐢𝐧𝐠 𝐭𝐨 𝐠𝐚𝐢𝐧 𝐭𝐫𝐚𝐜𝐭𝐢𝐨𝐧 𝐚𝐧𝐝 𝐚𝐭𝐭𝐫𝐚𝐜𝐭 𝐥𝐨𝐧𝐠-𝐭𝐞𝐫𝐦 𝐞𝐦𝐩𝐥𝐨𝐲𝐞𝐞𝐬 𝐭𝐨 𝐭𝐡𝐞 𝐚𝐫𝐞𝐚 𝐰𝐢𝐥𝐥 𝐡𝐚𝐯𝐞 𝐭𝐡𝐞𝐢𝐫 𝐛𝐚𝐬𝐢𝐜 ‘𝐜𝐨𝐦𝐩𝐚𝐫𝐚𝐭𝐢𝐯𝐞 𝐚𝐝𝐯𝐚𝐧𝐭𝐚𝐠𝐞’…𝐭𝐡𝐞𝐢𝐫 𝐛𝐞𝐚𝐮𝐭𝐢𝐟𝐮𝐥 𝐥𝐨𝐜𝐚𝐭𝐢𝐨𝐧…𝐜𝐨𝐦𝐩𝐫𝐞𝐡𝐞𝐧𝐬𝐢𝐯𝐞𝐥𝐲 𝐭𝐫𝐚𝐬𝐡𝐞𝐝.\n𝐀𝐟𝐭𝐞𝐫 𝐠𝐞𝐧𝐞𝐫𝐚𝐭𝐢𝐨𝐧𝐬 𝐨𝐟 𝐡𝐚𝐫𝐝𝐬𝐡𝐢𝐩 𝐭𝐡𝐨𝐬𝐞 𝐰𝐡𝐨 𝐥𝐢𝐯𝐞 𝐡𝐞𝐫𝐞 𝐬𝐡𝐨𝐮𝐥𝐝 𝐛𝐞 𝐚𝐥𝐥𝐨𝐰𝐞𝐝 𝐭𝐨 𝐞𝐧𝐣𝐨𝐲 𝐭𝐡𝐞 𝐨𝐩𝐩𝐨𝐫𝐭𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐭𝐡𝐚𝐭 𝐚 𝐭𝐫𝐚𝐧𝐬𝐢𝐭𝐢𝐨𝐧 𝐟𝐫𝐨𝐦 𝐚 𝐜𝐚𝐫𝐛𝐨𝐧 𝐝𝐞𝐩𝐞𝐧𝐝𝐞𝐧𝐭 𝐭𝐨 𝐚 𝐜𝐥𝐞𝐚𝐧𝐞𝐫 𝐞𝐧𝐞𝐫𝐠𝐲 𝐬𝐨𝐜𝐢𝐞𝐭𝐲 𝐨𝐟𝐟𝐞𝐫𝐬 𝐭𝐡𝐞𝐦, 𝐰𝐢𝐭𝐡𝐨𝐮𝐭 𝐛𝐞𝐢𝐧𝐠 𝐞𝐱𝐩𝐞𝐜𝐭𝐞𝐝 𝐭𝐨 𝐬𝐡𝐨𝐮𝐥𝐝𝐞𝐫 𝐭𝐡𝐞 𝐛𝐮𝐫𝐝𝐞𝐧 𝐨𝐟 𝐚𝐧 𝐨𝐩𝐩𝐨𝐫𝐭𝐮𝐧𝐢𝐬𝐭𝐢𝐜 𝐞𝐧𝐞𝐫𝐠𝐲 𝐬𝐭𝐫𝐚𝐭𝐞𝐠𝐲 𝐭𝐡𝐚𝐭 𝐩𝐮𝐭𝐬 𝐩𝐫𝐨𝐟𝐢𝐭𝐬 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐫𝐢𝐜𝐡, 𝐚𝐡𝐞𝐚𝐝 𝐨𝐟 𝐭𝐡𝐢𝐬 𝐬𝐩𝐚𝐫𝐬𝐞 𝐩𝐨𝐩𝐮𝐥𝐚𝐭𝐢𝐨𝐧’𝐬 𝐩𝐚𝐬𝐬𝐢𝐨𝐧 𝐟𝐨𝐫 𝐨𝐮𝐫 𝐮𝐧𝐬𝐩𝐨𝐢𝐥𝐞𝐝 𝐥𝐚𝐧𝐝𝐬𝐜𝐚𝐩𝐞.\n𝐇𝐞𝐥𝐞𝐧 𝐒𝐦𝐢𝐭𝐡, 𝐟𝐨𝐫 𝐁𝐞𝐭𝐭𝐞𝐫 𝐂𝐚𝐛𝐥𝐞 𝐑𝐨𝐮𝐭𝐞 𝐚𝐧𝐝 𝐟𝐨𝐫 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝 𝐇𝐞𝐫𝐢𝐭𝐚𝐠𝐞 𝐔𝐧𝐝𝐞𝐫 𝐓𝐡𝐫𝐞𝐚𝐭 was the next person to present.\nHelen  lives near Strathpeffer and has run a consultancy company specialising in tourism and heritage in the Highlands for the past 26 years.  Prior to that, she was the Highland Council's Tourism Development & Marketing Manager with responsibility for the Council's strategic tourism development.  And she has qualifications in archaelogy, interpretation and forestry.\nThis is what she said: \n𝐓𝐡𝐢𝐬 𝐞𝐯𝐞𝐧𝐢𝐧𝐠, 𝐈 𝐰𝐨𝐮𝐥𝐝 𝐥𝐢𝐤𝐞 𝐭𝐨 𝐟𝐨𝐜𝐮𝐬 𝐨𝐧 𝐭𝐡𝐞 𝐚𝐝𝐯𝐞𝐫𝐬𝐞 𝐢𝐦𝐩𝐚𝐜𝐭𝐬 𝐰𝐡𝐢𝐜𝐡 𝐈 𝐛𝐞𝐥𝐢𝐞𝐯𝐞 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞 𝐩𝐫𝐨𝐩𝐨𝐬𝐞𝐝 𝟒𝟎𝟎𝐊𝐯 𝐨𝐯𝐞𝐫𝐡𝐞𝐚𝐝 𝐥𝐢𝐧𝐞 𝐰𝐢𝐥𝐥 𝐡𝐚𝐯𝐞 𝐨𝐧 𝐂𝐮𝐥𝐭𝐮𝐫𝐚𝐥 𝐡𝐞𝐫𝐢𝐭𝐚𝐠𝐞; 𝐭𝐨𝐮𝐫𝐢𝐬𝐦; 𝐰𝐨𝐨𝐝𝐥𝐚𝐧𝐝𝐬 𝐚𝐧𝐝 𝐛𝐢𝐨𝐝𝐢𝐯𝐞𝐫𝐬𝐢𝐭𝐲.\n𝐓𝐡𝐞 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝𝐬, 𝐚𝐧𝐝 𝐩𝐚𝐫𝐭𝐢𝐜𝐮𝐥𝐚𝐫𝐥𝐲 𝐭𝐡𝐞 𝐬𝐭𝐫𝐚𝐭𝐡𝐬 𝐨𝐟 𝐭𝐡𝐞 𝐄𝐚𝐬𝐭 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝𝐬  𝐚𝐫𝐞 𝐮𝐧𝐮𝐬𝐮𝐚𝐥 𝐢𝐧 𝐡𝐚𝐯𝐢𝐧𝐠 𝐚 𝐫𝐢𝐜𝐡 𝐯𝐚𝐫𝐢𝐞𝐭𝐲 𝐨𝐟 𝐚𝐫𝐜𝐡𝐚𝐞𝐨𝐥𝐨𝐠𝐢𝐜𝐚𝐥 𝐬𝐢𝐭𝐞𝐬 𝐚𝐧𝐝 𝐥𝐚𝐧𝐝𝐬𝐜𝐚𝐩𝐞𝐬 𝐝𝐚𝐭𝐢𝐧𝐠 𝐛𝐚𝐜𝐤 𝐭𝐨 𝐩𝐫𝐞𝐡𝐢𝐬𝐭𝐨𝐫𝐢𝐜 𝐭𝐢𝐦𝐞𝐬. 𝐓𝐡𝐞𝐬𝐞 𝐬𝐢𝐭𝐞𝐬 𝐚𝐧𝐝 𝐥𝐚𝐧𝐝𝐬𝐜𝐚𝐩𝐞𝐬 𝐚𝐫𝐞 𝐩𝐫𝐞𝐜𝐢𝐨𝐮𝐬 𝐢𝐧 𝐚𝐫𝐜𝐡𝐚𝐞𝐨𝐥𝐨𝐠𝐢𝐜𝐚𝐥 𝐭𝐞𝐫𝐦𝐬 𝐚𝐛𝐮𝐭 𝐭𝐡𝐞𝐲 𝐚𝐥𝐬𝐨 𝐡𝐚𝐯𝐞 𝐚 𝐰𝐢𝐝𝐞𝐫 𝐬𝐢𝐠𝐧𝐢𝐟𝐢𝐜𝐚𝐧𝐜𝐞 𝐟𝐨𝐫 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝𝐞𝐫𝐬 𝐥𝐢𝐤𝐞 𝐦𝐞, 𝐚𝐬 𝐭𝐡𝐞𝐲 𝐚𝐫𝐞 𝐚 𝐤𝐞𝐲 𝐩𝐚𝐫𝐭 𝐨𝐟 𝐭𝐡𝐞 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝 𝐆𝐚𝐞𝐥𝐢𝐜 𝐜𝐨𝐧𝐜𝐞𝐩𝐭 𝐨𝐟 ‘𝐝𝐮̀𝐭𝐡𝐜𝐡𝐚𝐬’ – 𝐭𝐡𝐞 𝐢𝐝𝐞𝐚 𝐨𝐟 𝐝𝐞𝐞𝐩 𝐢𝐧𝐡𝐞𝐫𝐢𝐭𝐞𝐝 𝐛𝐨𝐧𝐝 𝐛𝐚𝐬𝐞𝐝 𝐨𝐧 𝐭𝐡𝐞 𝐢𝐝𝐞𝐚 𝐨𝐟 𝐬𝐭𝐞𝐰𝐚𝐫𝐝𝐬𝐡𝐢𝐩 𝐨𝐟 𝐭𝐡𝐞 𝐥𝐚𝐧𝐝 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐮𝐧𝐢𝐭𝐲 𝐛𝐞𝐭𝐰𝐞𝐞𝐧 𝐥𝐚𝐧𝐝, 𝐩𝐞𝐨𝐩𝐥𝐞, 𝐧𝐚𝐭𝐮𝐫𝐞 𝐚𝐧𝐝 𝐜𝐮𝐥𝐭𝐮𝐫𝐞.\n𝐂𝐮𝐥𝐭𝐮𝐫𝐚𝐥 𝐡𝐞𝐫𝐢𝐭𝐚𝐠𝐞 𝐞𝐱𝐭𝐞𝐧𝐝𝐬 𝐛𝐞𝐲𝐨𝐧𝐝 𝐭𝐚𝐧𝐠𝐢𝐛𝐥𝐞 𝐫𝐞𝐦𝐚𝐢𝐧𝐬 𝐭𝐨 𝐞𝐧𝐜𝐨𝐦𝐩𝐚𝐬𝐬 𝐢𝐧𝐭𝐚𝐧𝐠𝐢𝐛𝐥𝐞 𝐜𝐮𝐥𝐭𝐮𝐫𝐚𝐥 𝐡𝐞𝐫𝐢𝐭𝐚𝐠𝐞 (𝐈𝐂𝐇), 𝐰𝐡𝐢𝐜𝐡, 𝐟𝐨𝐫 𝐦𝐞, 𝐢𝐧𝐜𝐥𝐮𝐝𝐞𝐬 𝐬𝐢𝐭𝐞𝐬 𝐨𝐟 𝐡𝐢𝐬𝐭𝐨𝐫𝐢𝐜 𝐞𝐯𝐞𝐧𝐭𝐬 𝐚𝐧𝐝 𝐥𝐢𝐭𝐞𝐫𝐚𝐫𝐲 𝐢𝐦𝐩𝐨𝐫𝐭𝐚𝐧𝐜𝐞. 𝐈𝐧 𝟐𝟎𝟐𝟑, 𝐭𝐡𝐞 𝐔𝐊 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐚𝐧𝐧𝐨𝐮𝐧𝐜𝐞𝐝 𝐢𝐭𝐬 𝐢𝐧𝐭𝐞𝐧𝐭𝐢𝐨𝐧 𝐭𝐨 𝐫𝐚𝐭𝐢𝐟𝐲 𝐭𝐡𝐞 𝟐𝟎𝟎𝟑 𝐔𝐍𝐄𝐒𝐂𝐎 𝐂𝐨𝐧𝐯𝐞𝐧𝐭𝐢𝐨𝐧 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐒𝐚𝐟𝐞𝐠𝐮𝐚𝐫𝐝𝐢𝐧𝐠 𝐨𝐟 𝐈𝐂𝐇, 𝐚𝐧𝐝 𝐭𝐡𝐢𝐬 𝐚𝐧𝐧𝐨𝐮𝐧𝐜𝐞𝐦𝐞𝐧𝐭 𝐰𝐚𝐬 𝐰𝐞𝐥𝐜𝐨𝐦𝐞𝐝 𝐛𝐲 𝐭𝐡𝐞 𝐈𝐧𝐭𝐚𝐧𝐠𝐢𝐛𝐥𝐞 𝐂𝐮𝐥𝐭𝐮𝐫𝐚𝐥 𝐇𝐞𝐫𝐢𝐭𝐚𝐠𝐞 𝐒𝐜𝐨𝐭𝐥𝐚𝐧𝐝 𝐏𝐚𝐫𝐭𝐧𝐞𝐫𝐬𝐡𝐢𝐩. 𝐒𝐒𝐄𝐍’𝐬 𝐄𝐈𝐀 𝐡𝐚𝐬 𝐧𝐨𝐭 𝐚𝐝𝐞𝐪𝐮𝐚𝐭𝐞𝐥𝐲 𝐚𝐝𝐝𝐫𝐞𝐬𝐬𝐞𝐝 𝐭𝐡𝐞 𝐈𝐂𝐇 𝐰𝐡𝐢𝐜𝐡 𝐭𝐡𝐞 𝐎𝐇𝐋 𝐰𝐢𝐥𝐥 𝐚𝐝𝐯𝐞𝐫𝐬𝐞𝐥𝐲 𝐚𝐟𝐟𝐞𝐜𝐭 𝐚𝐩𝐚𝐫𝐭 𝐟𝐫𝐨𝐦 𝐭𝐡𝐞 𝐨𝐝𝐝 𝐦𝐞𝐧𝐭𝐢𝐨𝐧 𝐚𝐧𝐝 𝐰𝐢𝐭𝐡 𝐧𝐨 𝐬𝐮𝐠𝐠𝐞𝐬𝐭𝐢𝐨𝐧𝐬 𝐫𝐞 𝐦𝐢𝐭𝐢𝐠𝐚𝐭𝐢𝐨𝐧.  𝐓𝐡𝐢𝐬 𝐢𝐬 𝐚 𝐦𝐚𝐣𝐨𝐫 𝐟𝐚𝐢𝐥𝐢𝐧𝐠 𝐨𝐟 𝐭𝐡𝐞𝐢𝐫 𝐩𝐫𝐨𝐩𝐨𝐬𝐚𝐥.\n𝐂𝐮𝐥𝐭𝐮𝐫𝐚𝐥 𝐡𝐞𝐫𝐢𝐭𝐚𝐠𝐞 (𝐭𝐚𝐧𝐠𝐢𝐛𝐥𝐞 𝐚𝐧𝐝 𝐢𝐧𝐭𝐚𝐧𝐠𝐢𝐛𝐥𝐞) 𝐢𝐬 𝐢𝐦𝐩𝐨𝐫𝐭𝐚𝐧𝐭 𝐭𝐨 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬. 𝐁𝐨𝐭𝐡 𝐩𝐫𝐨𝐟𝐞𝐬𝐬𝐢𝐨𝐧𝐚𝐥𝐥𝐲 𝐚𝐧𝐝 𝐚𝐬 𝐚 𝐯𝐨𝐥𝐮𝐧𝐭𝐞𝐞𝐫, 𝐈 𝐡𝐚𝐯𝐞 𝐮𝐧𝐝𝐞𝐫𝐭𝐚𝐤𝐞𝐧 𝐦𝐚𝐧𝐲 𝐩𝐫𝐨𝐣𝐞𝐜𝐭𝐬 𝐨𝐯𝐞𝐫 𝐭𝐡𝐞 𝐲𝐞𝐚𝐫𝐬 𝐢𝐧 𝐭𝐡𝐞 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝𝐬 𝐚𝐢𝐦𝐞𝐝 𝐚𝐭 𝐡𝐞𝐥𝐩𝐢𝐧𝐠 𝐩𝐞𝐨𝐩𝐥𝐞 𝐝𝐢𝐬𝐜𝐨𝐯𝐞𝐫 𝐚𝐧𝐝 𝐞𝐧𝐣𝐨𝐲 𝐭𝐡𝐞 𝐚𝐫𝐜𝐡𝐚𝐞𝐨𝐥𝐨𝐠𝐲, 𝐡𝐢𝐬𝐭𝐨𝐫𝐲 𝐚𝐧𝐝 𝐜𝐮𝐥𝐭𝐮𝐫𝐚𝐥 𝐡𝐞𝐫𝐢𝐭𝐚𝐠𝐞 𝐨𝐟 𝐭𝐡𝐞𝐢𝐫 𝐥𝐨𝐜𝐚𝐥 𝐚𝐫𝐞𝐚. 𝐓𝐡𝐞𝐬𝐞 𝐩𝐫𝐨𝐣𝐞𝐜𝐭𝐬 𝐧𝐨𝐭 𝐨𝐧𝐥𝐲 𝐡𝐞𝐥𝐩 𝐩𝐚𝐫𝐭𝐢𝐜𝐢𝐩𝐚𝐧𝐭𝐬 𝐞𝐱𝐩𝐥𝐨𝐫𝐞 𝐭𝐡𝐞𝐢𝐫 𝐥𝐨𝐜𝐚𝐥 𝐡𝐞𝐫𝐢𝐭𝐚𝐠𝐞; 𝐭𝐡𝐞𝐲 𝐚𝐥𝐬𝐨 𝐞𝐧𝐜𝐨𝐮𝐫𝐚𝐠𝐞 𝐚 𝐬𝐞𝐧𝐬𝐞 𝐨𝐟 𝐥𝐨𝐜𝐚𝐥 𝐩𝐥𝐚𝐜𝐞 𝐚𝐧𝐝 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲, 𝐚𝐧𝐝 𝐩𝐥𝐚𝐲 𝐚𝐧 𝐢𝐦𝐩𝐨𝐫𝐭𝐚𝐧𝐭 𝐫𝐨𝐥𝐞 𝐢𝐧 𝐛𝐮𝐢𝐥𝐝𝐢𝐧𝐠 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐜𝐨𝐧𝐟𝐢𝐝𝐞𝐧𝐜𝐞, 𝐜𝐚𝐩𝐚𝐜𝐢𝐭𝐲 𝐚𝐧𝐝 𝐚𝐧𝐝 𝐬𝐤𝐢𝐥𝐥𝐬 𝐢𝐧 𝐟𝐫𝐚𝐠𝐢𝐥𝐞 𝐩𝐥𝐚𝐜𝐞𝐬 𝐚𝐧𝐝  𝐚𝐫𝐞 𝐢𝐦𝐩𝐨𝐫𝐭𝐚𝐧𝐭 𝐢𝐧 𝐬𝐮𝐩𝐩𝐨𝐫𝐭𝐢𝐧𝐠 𝐬𝐨𝐜𝐢𝐚𝐥 𝐚𝐧𝐝 𝐞𝐜𝐨𝐧𝐨𝐦𝐢𝐜 𝐰𝐞𝐥𝐥𝐛𝐞𝐢𝐧𝐠. 𝐖𝐡𝐚𝐭 𝐚𝐫𝐞 𝐰𝐞 𝐬𝐚𝐲𝐢𝐧𝐠 𝐭𝐨 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐢𝐟 𝐢𝐭 𝐢𝐬 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐞𝐝 𝐚𝐜𝐜𝐞𝐩𝐭𝐚𝐛𝐥𝐞 𝐟𝐨𝐫 𝐭𝐡𝐞𝐢𝐫 𝐡𝐞𝐫𝐢𝐭𝐚𝐠𝐞 𝐭𝐨 𝐛𝐞 𝐝𝐞𝐬𝐭𝐫𝐨𝐲𝐞𝐝 𝐨𝐫 𝐝𝐚𝐦𝐚𝐠𝐞𝐝?\n𝐓𝐡𝐞 𝐞𝐜𝐨𝐧𝐨𝐦𝐢𝐜 𝐢𝐦𝐩𝐨𝐫𝐭𝐚𝐧𝐜𝐞 𝐨𝐟 𝐭𝐚𝐧𝐠𝐢𝐛𝐥𝐞 𝐚𝐧𝐝 𝐢𝐧𝐭𝐚𝐧𝐠𝐢𝐛𝐥𝐞 𝐜𝐮𝐥𝐭𝐮𝐫𝐚𝐥 𝐡𝐞𝐫𝐢𝐭𝐚𝐠𝐞 𝐢𝐧 𝐭𝐞𝐫𝐦𝐬 𝐨𝐟 𝐭𝐨𝐮𝐫𝐢𝐬𝐦 𝐢𝐬 𝐰𝐞𝐥𝐥-𝐞𝐬𝐭𝐚𝐛𝐥𝐢𝐬𝐡𝐞𝐝. 𝐕𝐢𝐬𝐢𝐭𝐒𝐜𝐨𝐭𝐥𝐚𝐧𝐝’𝐬 𝐒𝐜𝐨𝐭𝐥𝐚𝐧𝐝 𝐕𝐢𝐬𝐢𝐭𝐨𝐫 𝐒𝐮𝐫𝐯𝐞𝐲 𝟐𝟎𝟐𝟑 𝐬𝐡𝐨𝐰𝐞𝐝 𝐭𝐡𝐚𝐭 𝟓𝟗% 𝐨𝐟 𝐯𝐢𝐬𝐢𝐭𝐨𝐫𝐬 𝐭𝐨 𝐭𝐡𝐞 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝𝐬 𝐦𝐞𝐧𝐭𝐢𝐨𝐧𝐞𝐝 𝐡𝐢𝐬𝐭𝐨𝐫𝐲 𝐚𝐧𝐝 𝐜𝐮𝐥𝐭𝐮𝐫𝐞 𝐚𝐬 𝐚 𝐦𝐨𝐭𝐢𝐯𝐚𝐭𝐢𝐨𝐧 𝐭𝐨 𝐯𝐢𝐬𝐢𝐭. 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝 𝐜𝐮𝐥𝐭𝐮𝐫𝐚𝐥 𝐡𝐞𝐫𝐢𝐭𝐚𝐠𝐞 𝐢𝐬 𝐚𝐧 𝐢𝐦𝐩𝐨𝐫𝐭𝐚𝐧𝐭 𝐞𝐥𝐞𝐦𝐞𝐧𝐭 𝐨𝐟 𝐭𝐡𝐞 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝 𝐭𝐨𝐮𝐫𝐢𝐬𝐦 𝐩𝐫𝐨𝐝𝐮𝐜𝐭. 𝐋𝐨𝐨𝐤𝐢𝐧𝐠 𝐚𝐭 𝐭𝐚𝐧𝐠𝐢𝐛𝐥𝐞 𝐡𝐞𝐫𝐢𝐭𝐚𝐠𝐞, 𝐭𝐡𝐞 𝐧𝐞𝐞𝐝 𝐭𝐨 𝐬𝐚𝐟𝐞𝐠𝐮𝐚𝐫𝐝 𝐛𝐮𝐢𝐥𝐭 𝐡𝐞𝐫𝐢𝐭𝐚𝐠𝐞 𝐢𝐬 𝐞𝐦𝐛𝐞𝐝𝐝𝐞𝐝 𝐢𝐧 𝐧𝐚𝐭𝐢𝐨𝐧𝐚𝐥 𝐩𝐥𝐚𝐧𝐧𝐢𝐧𝐠 𝐩𝐨𝐥𝐢𝐜𝐲. 𝐍𝐏𝐅𝟒’𝐬 𝐏𝐨𝐥𝐢𝐜𝐲 𝟕 𝐚𝐢𝐦𝐬 𝐭𝐨’ 𝐩𝐫𝐨𝐭𝐞𝐜𝐭 𝐚𝐧𝐝 𝐞𝐧𝐡𝐚𝐧𝐜𝐞 𝐡𝐢𝐬𝐭𝐨𝐫𝐢𝐜 𝐞𝐧𝐯𝐢𝐫𝐨𝐧𝐦𝐞𝐧𝐭 𝐚𝐬𝐬𝐞𝐭𝐬 𝐚𝐧𝐝 𝐩𝐥𝐚𝐜𝐞𝐬’, 𝐚𝐧𝐝 𝐢𝐭 𝐫𝐞𝐜𝐨𝐠𝐧𝐢𝐬𝐞𝐬 𝐭𝐡𝐞 ‘𝐭𝐡𝐞 𝐬𝐨𝐜𝐢𝐚𝐥, 𝐞𝐧𝐯𝐢𝐫𝐨𝐧𝐦𝐞𝐧𝐭𝐚𝐥 𝐚𝐧𝐝 𝐞𝐜𝐨𝐧𝐨𝐦𝐢𝐜 𝐯𝐚𝐥𝐮𝐞 𝐨𝐟 𝐭𝐡𝐞 𝐡𝐢𝐬𝐭𝐨𝐫𝐢𝐜 𝐞𝐧𝐯𝐢𝐫𝐨𝐧𝐦𝐞𝐧𝐭, 𝐭𝐨 𝐨𝐮𝐫 𝐞𝐜𝐨𝐧𝐨𝐦𝐲 𝐚𝐧𝐝 𝐜𝐮𝐥𝐭𝐮𝐫𝐚𝐥 𝐢𝐝𝐞𝐧𝐭𝐢𝐭𝐲’.\n𝐒𝐚𝐝𝐥𝐲, 𝐭𝐡𝐢𝐬 𝐢𝐦𝐩𝐨𝐫𝐭𝐚𝐧𝐜𝐞 𝐡𝐚𝐬 𝐧𝐨𝐭 𝐛𝐞𝐞𝐧 𝐫𝐞𝐜𝐨𝐠𝐧𝐢𝐬𝐞𝐝, 𝐡𝐨𝐰𝐞𝐯𝐞𝐫, 𝐛𝐲 𝐭𝐡𝐞 𝐚𝐩𝐩𝐥𝐢𝐜𝐚𝐧𝐭. 𝐓𝐡𝐞 𝐩𝐫𝐨𝐩𝐨𝐬𝐞𝐝 𝐥𝐢𝐧𝐞 𝐰𝐢𝐥𝐥 𝐡𝐚𝐯𝐞 𝐧𝐞𝐠𝐚𝐭𝐢𝐯𝐞 𝐢𝐦𝐩𝐚𝐜𝐭𝐬, 𝐬𝐨𝐦𝐞 𝐬𝐞𝐯𝐞𝐫𝐞, 𝐨𝐧 𝟕𝟔 𝐧𝐚𝐭𝐢𝐨𝐧𝐚𝐥𝐥𝐲 𝐢𝐦𝐩𝐨𝐫𝐭𝐚𝐧𝐭 𝐬𝐢𝐭𝐞𝐬 𝐚𝐧𝐝 𝐭𝐰𝐞𝐥𝐯𝐞 𝐮𝐧𝐝𝐞𝐬𝐢𝐠𝐧𝐚𝐭𝐞𝐝 𝐬𝐢𝐭𝐞𝐬. 𝐂𝐨𝐮𝐧𝐭𝐥𝐞𝐬𝐬 𝐨𝐭𝐡𝐞𝐫 𝐮𝐧𝐝𝐞𝐬𝐢𝐠𝐧𝐚𝐭𝐞𝐝, 𝐮𝐧𝐫𝐞𝐜𝐨𝐫𝐝𝐞𝐝 𝐚𝐧𝐝 𝐮𝐧𝐝𝐢𝐬𝐜𝐨𝐯𝐞𝐫𝐞𝐝 𝐬𝐢𝐭𝐞𝐬 𝐚𝐫𝐞 𝐚𝐥𝐬𝐨 𝐚𝐭 𝐫𝐢𝐬𝐤 𝐛𝐨𝐭𝐡 𝐟𝐫𝐨𝐦 𝐭𝐡𝐞 𝐥𝐢𝐧𝐞 𝐚𝐧𝐝 𝐚𝐬𝐬𝐨𝐜𝐢𝐚𝐭𝐞𝐝 𝐚𝐜𝐜𝐞𝐬𝐬 𝐭𝐫𝐚𝐜𝐤𝐬 𝐚𝐧𝐝 𝐛𝐨𝐫𝐫𝐨𝐰 𝐩𝐢𝐭𝐬 𝐞𝐭𝐜.\n𝐓𝐡𝐞 𝐚𝐩𝐩𝐥𝐢𝐜𝐚𝐧𝐭 𝐡𝐚𝐬 𝐝𝐢𝐬𝐦𝐢𝐬𝐬𝐞𝐝 𝐮𝐧𝐝𝐞𝐬𝐢𝐠𝐧𝐚𝐭𝐞𝐝 𝐚𝐫𝐜𝐡 𝐬𝐢𝐭𝐞𝐬 𝐚𝐬 𝐛𝐞𝐢𝐧𝐠 𝐨𝐟 ‘𝐥𝐨𝐰 𝐢𝐦𝐩𝐨𝐫𝐭𝐚𝐧𝐜𝐞’ 𝐛𝐮𝐭 𝐭𝐡𝐞𝐫𝐞 𝐢𝐬 𝐜𝐮𝐫𝐫𝐞𝐧𝐭𝐥𝐲 𝐧𝐨 𝐰𝐚𝐲 𝐨𝐟 𝐤𝐧𝐨𝐰𝐢𝐧𝐠 𝐡𝐨𝐰 𝐢𝐦𝐩𝐨𝐫𝐭𝐚𝐧𝐭 𝐭𝐡𝐞𝐲 𝐦𝐚𝐲 𝐛𝐞. 𝐅𝐨𝐫 𝐞𝐱𝐚𝐦𝐩𝐥𝐞, 𝐢𝐧 𝐒𝐭𝐫𝐚𝐭𝐡 𝐒𝐠𝐢𝐭𝐡𝐞𝐚𝐜𝐡, 𝐰𝐡𝐢𝐜𝐡 𝐞𝐯𝐞𝐧 𝐭𝐡𝐞 𝐚𝐩𝐩𝐥𝐢𝐜𝐚𝐧𝐭 𝐢𝐝𝐞𝐧𝐭𝐢𝐟𝐢𝐞𝐬 𝐚𝐬 𝐛𝐞𝐢𝐧𝐠 𝐨𝐟 𝐞𝐥𝐞𝐯𝐚𝐭𝐞𝐝 𝐚𝐫𝐜𝐡𝐚𝐞𝐨𝐥𝐨𝐠𝐢𝐜𝐚𝐥 𝐩𝐨𝐭𝐞𝐧𝐭𝐢𝐚𝐥, 𝐢𝐭 𝐢𝐬 𝐬𝐢𝐦𝐩𝐥𝐲 𝐧𝐨𝐭 𝐩𝐨𝐬𝐬𝐢𝐛𝐥𝐞 𝐭𝐨 𝐬𝐚𝐲 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞 𝐎𝐇𝐋 𝐰𝐢𝐥𝐥 𝐡𝐚𝐯𝐞 𝐚 𝐧𝐞𝐠𝐥𝐢𝐠𝐞𝐚𝐛𝐥𝐞 𝐞𝐟𝐟𝐞𝐜𝐭 𝐨𝐧 𝐚𝐬 𝐲𝐞𝐭 𝐮𝐧𝐝𝐢𝐬𝐜𝐨𝐯𝐞𝐫𝐞𝐝 𝐬𝐢𝐭𝐞𝐬 𝐨𝐫 𝐭𝐡𝐞 𝐧𝐞𝐰 𝐮𝐧𝐝𝐞𝐫𝐬𝐭𝐚𝐧𝐝𝐢𝐧𝐠 𝐨𝐟 𝐮𝐧𝐝𝐞𝐬𝐢𝐠𝐧𝐚𝐭𝐞𝐝 𝐬𝐢𝐭𝐞𝐬 𝐰𝐡𝐢𝐜𝐡 𝐧𝐞𝐰 𝐝𝐢𝐬𝐜𝐨𝐯𝐞𝐫𝐢𝐞𝐬 𝐦𝐢𝐠𝐡𝐭 𝐫𝐞𝐯𝐞𝐚𝐥; 𝐰𝐞 𝐬𝐢𝐦𝐩𝐥𝐲 𝐝𝐨 𝐧𝐨𝐭 𝐤𝐧𝐨𝐰 𝐰𝐡𝐚𝐭 𝐡𝐚𝐬 𝐧𝐨𝐭 𝐲𝐞𝐭 𝐛𝐞𝐞𝐧 𝐝𝐢𝐬𝐜𝐨𝐯𝐞𝐫𝐞𝐝 𝐭𝐡𝐞𝐫𝐞 𝐨𝐫 𝐡𝐨𝐰 𝐢𝐦𝐩𝐨𝐫𝐭𝐚𝐧𝐭 𝐭𝐡𝐞 𝐚𝐫𝐞𝐚 𝐦𝐢𝐠𝐡𝐭 𝐛𝐞 𝐭𝐨 𝐭𝐡𝐞 𝐟𝐮𝐭𝐮𝐫𝐞 𝐮𝐧𝐝𝐞𝐫𝐬𝐭𝐚𝐧𝐝𝐢𝐧𝐠 𝐨𝐟 𝐄𝐚𝐬𝐭 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝 𝐡𝐞𝐫𝐢𝐭𝐚𝐠𝐞.\n𝐈𝐧 𝐦𝐲 𝐨𝐰𝐧 𝐥𝐨𝐜𝐚𝐥 𝐚𝐫𝐞𝐚, 𝐈 𝐨𝐛𝐣𝐞𝐜𝐭 𝐭𝐨: 𝐭𝐡𝐞 𝐬𝐞𝐯𝐞𝐫𝐞 𝐢𝐦𝐩𝐚𝐜𝐭 𝐭𝐡𝐞 𝐩𝐫𝐨𝐩𝐨𝐬𝐚𝐥 𝐰𝐢𝐥𝐥 𝐡𝐚𝐯𝐞 𝐨𝐧 𝐭𝐡𝐞 𝐚𝐫𝐜𝐡𝐚𝐞𝐨𝐥𝐨𝐠𝐲 𝐨𝐟 𝐒𝐭𝐫𝐚𝐭𝐡 𝐒𝐠𝐢𝐭𝐡𝐞𝐚𝐜𝐡, 𝐚𝐧 𝐚𝐫𝐞𝐚 𝐰𝐢𝐭𝐡 𝐚 𝐰𝐞𝐚𝐥𝐭𝐡 𝐨𝐟 𝐚𝐫𝐜𝐡𝐚𝐞𝐨𝐥𝐨𝐠𝐢𝐜𝐚𝐥 𝐬𝐢𝐭𝐞𝐬; 𝐭𝐡𝐞 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭’𝐬 𝐚𝐝𝐯𝐞𝐫𝐬𝐞 𝐞𝐟𝐟𝐞𝐜𝐭𝐬 𝐨𝐧 𝐭𝐡𝐞 𝐢𝐧𝐭𝐚𝐧𝐠𝐢𝐛𝐥𝐞 𝐜𝐮𝐥𝐭𝐮𝐫𝐚𝐥 𝐡𝐞𝐫𝐢𝐭𝐚𝐠𝐞 𝐨𝐟 𝐒𝐭𝐫𝐚𝐭𝐡 𝐒𝐠𝐢𝐭𝐡𝐞𝐚𝐜𝐡, 𝐢𝐧𝐜𝐥𝐮𝐝𝐢𝐧𝐠 𝐢𝐭𝐬 𝐥𝐢𝐧𝐤𝐬 𝐰𝐢𝐭𝐡 𝐭𝐡𝐞 𝐧𝐨𝐯𝐞𝐥𝐬 𝐨𝐟 𝐍𝐞𝐢𝐥 𝐆𝐮𝐧𝐧 (𝐨𝐧𝐞 𝐨𝐟 𝐒𝐜𝐨𝐭𝐥𝐚𝐧𝐝’𝐬 𝐥𝐞𝐚𝐝𝐢𝐧𝐠 𝟐𝟎𝐭𝐡 𝐜𝐞𝐧𝐭𝐮𝐫𝐲 𝐰𝐫𝐢𝐭𝐞𝐫𝐬), 𝐝𝐫𝐨𝐯𝐢𝐧𝐠 𝐚𝐧𝐝 𝐭𝐫𝐚𝐝𝐢𝐭𝐢𝐨𝐧𝐚𝐥 𝐫𝐨𝐮𝐭𝐞𝐬 , 𝐚𝐧𝐝 𝐜𝐥𝐞𝐚𝐫𝐚𝐧𝐜𝐞 𝐡𝐞𝐫𝐢𝐭𝐚𝐠𝐞; 𝐭𝐡𝐞 𝐚𝐩𝐩𝐥𝐢𝐜𝐚𝐧𝐭’𝐬 𝐟𝐚𝐢𝐥𝐮𝐫𝐞 𝐭𝐨 𝐚𝐬𝐬𝐞𝐬𝐬 𝐭𝐡𝐞 𝐢𝐦𝐩𝐚𝐜𝐭 𝐨𝐧 𝐊𝐧𝐨𝐜𝐤𝐟𝐚𝐫𝐫𝐞𝐥𝐥, 𝐨𝐧𝐞 𝐨𝐟 𝐭𝐡𝐞 𝐦𝐨𝐬𝐭 𝐢𝐦𝐩𝐫𝐞𝐬𝐬𝐢𝐯𝐞 𝐚𝐧𝐝 𝐚𝐜𝐜𝐞𝐬𝐬𝐢𝐛𝐥𝐞 𝐩𝐫𝐞𝐡𝐢𝐬𝐭𝐨𝐫𝐢𝐜 𝐡𝐢𝐥𝐥𝐟𝐨𝐫𝐭𝐬 𝐢𝐧 𝐭𝐡𝐞 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝𝐬. 𝐓𝐡𝐞 𝐟𝐨𝐫𝐭’𝐬 𝐞𝐱𝐭𝐞𝐧𝐬𝐢𝐯𝐞 𝐯𝐢𝐞𝐰𝐬 𝐨𝐯𝐞𝐫 𝐭𝐡𝐞 𝐇𝐞𝐢𝐠𝐡𝐭𝐬, 𝐰𝐡𝐢𝐜𝐡 𝐦𝐮𝐬𝐭 𝐡𝐚𝐯𝐞 𝐛𝐞𝐞𝐧 𝐚𝐧 𝐢𝐦𝐩𝐨𝐫𝐭𝐚𝐧𝐭 𝐫𝐞𝐚𝐬𝐨𝐧 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐬𝐞𝐥𝐞𝐜𝐭𝐢𝐨𝐧 𝐨𝐟 𝐭𝐡𝐞 𝐟𝐨𝐫𝐭’𝐬 𝐥𝐨𝐜𝐚𝐭𝐢𝐨𝐧, 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐦𝐚𝐫𝐫𝐞𝐝 𝐛𝐲 𝐭𝐡𝐞 𝐩𝐫𝐨𝐩𝐨𝐬𝐞𝐝 𝐥𝐢𝐧𝐞; 𝐭𝐡𝐞 𝐚𝐝𝐯𝐞𝐫𝐬𝐞 𝐞𝐟𝐟𝐞𝐜𝐭𝐬 𝐨𝐧 𝐭𝐡𝐞 𝐒𝐭𝐫𝐚𝐭𝐡𝐩𝐞𝐟𝐟𝐞𝐫 𝐂𝐨𝐧𝐬𝐞𝐫𝐯𝐚𝐭𝐢𝐨𝐧 𝐀𝐫𝐞𝐚. 𝐓𝐡𝐞 𝐄𝐈𝐀 𝐬𝐡𝐨𝐰𝐬 𝐪𝐮𝐢𝐭𝐞 𝐜𝐥𝐞𝐚𝐫𝐥𝐲 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞 𝐥𝐢𝐧𝐞 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐯𝐢𝐬𝐢𝐛𝐥𝐞 𝐟𝐫𝐨𝐦 𝐯𝐚𝐫𝐢𝐨𝐮𝐬 𝐩𝐨𝐢𝐧𝐭𝐬 𝐰𝐢𝐭𝐡𝐢𝐧 𝐭𝐡𝐞 𝐂𝐨𝐧𝐬𝐞𝐫𝐯𝐚𝐭𝐢𝐨𝐧 𝐀𝐫𝐞𝐚 𝐢𝐧𝐜𝐥𝐮𝐝𝐢𝐧𝐠 𝐯𝐢𝐞𝐰𝐬 𝐟𝐫𝐨𝐦 𝐭𝐡𝐞 𝐯𝐢𝐥𝐥𝐚𝐠𝐞 𝐚𝐥𝐨𝐧𝐠 𝐭𝐡𝐞 𝐇𝐞𝐢𝐠𝐡𝐭𝐬 𝐭𝐨𝐰𝐚𝐫𝐝𝐬 𝐃𝐢𝐧𝐠𝐰𝐚𝐥𝐥; 𝐭𝐡𝐞𝐬𝐞 𝐯𝐢𝐞𝐰𝐬 𝐚𝐫𝐞 𝐚𝐧 𝐢𝐦𝐩𝐨𝐫𝐭𝐚𝐧𝐭 𝐩𝐚𝐫𝐭 𝐨𝐟 𝐭𝐡𝐞 𝐂𝐀 𝐝𝐞𝐬𝐢𝐠𝐧𝐚𝐭𝐢𝐨𝐧 \n𝐈 𝐚𝐥𝐬𝐨 𝐨𝐛𝐣𝐞𝐜𝐭 𝐭𝐨 𝐭𝐡𝐞 𝐚𝐝𝐯𝐞𝐫𝐬𝐞 𝐞𝐟𝐟𝐞𝐜𝐭𝐬 𝐨𝐧 𝐭𝐡𝐞 𝐬𝐞𝐭𝐭𝐢𝐧𝐠𝐬 𝐨𝐟 𝐂𝐚𝐬𝐭𝐥𝐞 𝐋𝐞𝐨𝐝, 𝐂𝐨𝐮𝐥 𝐇𝐨𝐮𝐬𝐞, 𝐊𝐢𝐧𝐞𝐥𝐥𝐚𝐧 𝐂𝐫𝐚𝐧𝐧𝐨𝐠 𝐚𝐧𝐝 𝐅𝐚𝐢𝐫𝐛𝐮𝐫𝐧 𝐓𝐨𝐰𝐞𝐫 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐫𝐨𝐮𝐭𝐢𝐧𝐠 𝐨𝐟 𝐭𝐡𝐞 𝐎𝐇𝐋 𝐨𝐯𝐞𝐫 𝐁𝐥𝐚𝐫 𝐧𝐚 𝐏𝐚𝐢𝐫𝐜𝐞, 𝐧𝐞𝐚𝐫 𝐉𝐚𝐦𝐞𝐬𝐭𝐨𝐰𝐧, 𝐭𝐡𝐞 𝐬𝐢𝐭𝐞 𝐨𝐟 𝐚 𝐬𝐢𝐠𝐧𝐢𝐟𝐢𝐜𝐚𝐧𝐭 𝐦𝐞𝐝𝐢𝐞𝐯𝐚𝐥 𝐛𝐚𝐭𝐭𝐥𝐞 𝐰𝐡𝐢𝐜𝐡 𝐫𝐞𝐬𝐮𝐥𝐭𝐞𝐝 𝐢𝐧 𝐭𝐡𝐞 𝐝𝐞𝐜𝐥𝐢𝐧𝐞 𝐨𝐟 𝐭𝐡𝐞 𝐩𝐨𝐰𝐞𝐫 𝐨𝐟 𝐭𝐡𝐞 𝐋𝐨𝐫𝐝𝐬𝐡𝐢𝐩 𝐨𝐟 𝐭𝐡𝐞 𝐈𝐬𝐥𝐞𝐬 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐫𝐢𝐬𝐞 𝐨𝐟 𝐭𝐡𝐞 𝐒𝐜𝐨𝐭𝐭𝐢𝐬𝐡 𝐂𝐫𝐨𝐰𝐧.  𝐓𝐡𝐢𝐬 𝐛𝐚𝐭𝐭𝐥𝐞 𝐰𝐚𝐬 𝐚 𝐜𝐫𝐮𝐜𝐢𝐚𝐥 𝐭𝐮𝐫𝐧𝐢𝐧𝐠 𝐩𝐨𝐢𝐧𝐭 𝐢𝐧 𝐭𝐡𝐞 𝐡𝐢𝐬𝐭𝐨𝐫𝐲 𝐨𝐟 𝐭𝐡𝐞 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝𝐬.\n𝐖𝐞 𝐬𝐡𝐨𝐮𝐥𝐝 𝐛𝐞 𝐩𝐫𝐨𝐭𝐞𝐜𝐭𝐢𝐧𝐠 𝐭𝐡𝐞 𝐜𝐮𝐥𝐭𝐮𝐫𝐚𝐥 𝐡𝐞𝐫𝐢𝐭𝐚𝐠𝐞 𝐨𝐟 𝐭𝐡𝐞 𝐄𝐚𝐬𝐭 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝𝐬. 𝐈𝐭 𝐛𝐞𝐥𝐨𝐧𝐠𝐬 𝐭𝐨 𝐭𝐡𝐞 𝐩𝐞𝐨𝐩𝐥𝐞, 𝐩𝐫𝐞𝐬𝐞𝐧𝐭 𝐚𝐧𝐝 𝐟𝐮𝐭𝐮𝐫𝐞, 𝐰𝐡𝐨 𝐥𝐢𝐯𝐞 𝐡𝐞𝐫𝐞, 𝐚𝐬 𝐰𝐞𝐥𝐥 𝐚𝐬 𝐭𝐨 𝐭𝐡𝐞 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝 𝐝𝐢𝐚𝐬𝐩𝐨𝐫𝐚 𝐚𝐧𝐝 𝐦𝐚𝐧𝐲 𝐨𝐭𝐡𝐞𝐫 𝐯𝐢𝐬𝐢𝐭𝐨𝐫𝐬.𝐈𝐭 𝐢𝐬 𝐧𝐨𝐭 𝐮𝐩 𝐭𝐨 𝐒𝐒𝐄𝐍 𝐭𝐨 𝐝𝐞𝐜𝐢𝐝𝐞 𝐰𝐡𝐚𝐭 𝐡𝐞𝐫𝐢𝐭𝐚𝐠𝐞 𝐬𝐮𝐫𝐯𝐢𝐯𝐞𝐬 𝐚𝐧𝐝 𝐰𝐡𝐚𝐭 𝐢𝐬 𝐝𝐞𝐬𝐭𝐫𝐨𝐲𝐞𝐝 𝐨𝐫 𝐝𝐚𝐦𝐚𝐠𝐞𝐝; 𝐢𝐭 𝐢𝐬 𝐧𝐨𝐭 𝐮𝐩 𝐭𝐨 𝐒𝐒𝐄𝐍 𝐭𝐨 𝐚𝐬𝐬𝐞𝐬𝐬 𝐚𝐧𝐲 𝐨𝐟 𝐨𝐮𝐫 𝐡𝐞𝐫𝐢𝐭𝐚𝐠𝐞 𝐚𝐬 𝐛𝐞𝐢𝐧𝐠 𝐨𝐟 ‘𝐥𝐨𝐰 𝐢𝐦𝐩𝐨𝐫𝐭𝐚𝐧𝐜𝐞’. 𝐀𝐬 𝐚 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝𝐞𝐫, 𝐈 𝐬𝐞𝐞 𝐭𝐡𝐢𝐬 𝐩𝐫𝐨𝐩𝐨𝐬𝐞𝐝 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭 𝐚𝐬 𝐧𝐨𝐭𝐡𝐢𝐧𝐠 𝐥𝐞𝐬𝐬 𝐭𝐡𝐚𝐧 𝐚𝐧 𝐚𝐭𝐭𝐚𝐜𝐤 𝐨𝐧 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝 𝐜𝐮𝐥𝐭𝐮𝐫𝐚𝐥 𝐡𝐞𝐫𝐢𝐭𝐚𝐠𝐞.\n𝐖𝐡𝐞𝐧 𝐢𝐭 𝐜𝐨𝐦𝐞𝐬 𝐭𝐨 𝐒𝐒𝐄𝐍’𝐬 𝐩𝐫𝐨𝐩𝐨𝐬𝐞𝐝 𝐦𝐢𝐭𝐢𝐠𝐚𝐭𝐢𝐨𝐧 𝐦𝐞𝐚𝐬𝐮𝐫𝐞𝐬 𝐭𝐡𝐞𝐬𝐞 𝐚𝐫𝐞  𝐰𝐡𝐨𝐥𝐥𝐲 𝐢𝐧𝐚𝐝𝐞𝐪𝐮𝐚𝐭𝐞. 𝐈 𝐟𝐮𝐥𝐥𝐲 𝐚𝐠𝐫𝐞𝐞 𝐰𝐢𝐭𝐡 𝐭𝐡𝐞 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝 𝐇𝐞𝐫𝐢𝐭𝐚𝐠𝐞 𝐔𝐧𝐝𝐞𝐫 𝐓𝐡𝐫𝐞𝐚𝐭 𝐆𝐫𝐨𝐮𝐩’𝐬 𝐅𝐨𝐫𝐦𝐚𝐥 𝐖𝐫𝐢𝐭𝐭𝐞𝐧 𝐒𝐭𝐚𝐭𝐞𝐦𝐞𝐧𝐭 𝐰𝐡𝐢𝐜𝐡 𝐚𝐝𝐝𝐫𝐞𝐬𝐬𝐞𝐬 𝐭𝐡𝐞 𝐬𝐡𝐨𝐫𝐭𝐜𝐨𝐦𝐢𝐧𝐠𝐬 𝐢𝐧 𝐝𝐞𝐭𝐚𝐢𝐥.  𝐒𝐒𝐄𝐍’𝐬 𝐩𝐫𝐨𝐩𝐨𝐬𝐚𝐥𝐬 𝐚𝐫𝐞 𝐜𝐨𝐦𝐩𝐥𝐞𝐭𝐞𝐥𝐲 𝐚𝐭 𝐨𝐝𝐝𝐬 𝐰𝐢𝐭𝐡 𝐢𝐧𝐭𝐞𝐫𝐧𝐚𝐭𝐢𝐨𝐧𝐚𝐥 𝐚𝐧𝐝 𝐧𝐚𝐭𝐢𝐨𝐧𝐚𝐥 𝐩𝐨𝐥𝐢𝐜𝐢𝐞𝐬 𝐨𝐧 𝐡𝐞𝐫𝐢𝐭𝐚𝐠𝐞. 𝐓𝐡𝐢𝐬 𝐰𝐨𝐮𝐥𝐝 𝐛𝐞 𝐛𝐚𝐝 𝐞𝐧𝐨𝐮𝐠𝐡 𝐢𝐟 𝐭𝐡𝐞 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭 𝐰𝐚𝐬 𝐚𝐜𝐭𝐮𝐚𝐥𝐥𝐲 𝐧𝐞𝐞𝐝𝐞𝐝, 𝐚𝐧𝐝 𝐢𝐟 𝐭𝐡𝐞𝐫𝐞 𝐡𝐚𝐝 𝐛𝐞𝐞𝐧 𝐚 𝐫𝐢𝐠𝐨𝐫𝐨𝐮𝐬 𝐞𝐱𝐚𝐦𝐢𝐧𝐚𝐭𝐢𝐨𝐧 𝐨𝐟 𝐫𝐨𝐮𝐭𝐞 𝐨𝐩𝐭𝐢𝐨𝐧𝐬. 𝐔𝐧𝐟𝐨𝐫𝐭𝐮𝐧𝐚𝐭𝐞𝐥𝐲, 𝐧𝐞𝐢𝐭𝐡𝐞𝐫 𝐨𝐟 𝐭𝐡𝐞𝐬𝐞 𝐢𝐬 𝐭𝐡𝐞 𝐜𝐚𝐬𝐞.\n𝐖𝐡𝐞𝐧 𝐢𝐭 𝐜𝐨𝐦𝐞𝐬 𝐭𝐨 𝐭𝐨𝐮𝐫𝐢𝐬𝐦, 𝐚𝐬 𝐡𝐚𝐬 𝐛𝐞𝐞𝐧 𝐬𝐚𝐢𝐝, 𝐭𝐨𝐮𝐫𝐢𝐬𝐦 𝐢𝐬 𝐢𝐦𝐦𝐞𝐧𝐬𝐞𝐥𝐲 𝐢𝐦𝐩𝐨𝐫𝐭𝐚𝐧𝐭 𝐭𝐨 𝐭𝐡𝐞 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝 𝐞𝐜𝐨𝐧𝐨𝐦𝐲, 𝐬𝐮𝐩𝐩𝐨𝐫𝐭𝐢𝐧𝐠 𝐣𝐨𝐛𝐬 𝐚𝐧𝐝 𝐚𝐥𝐬𝐨 𝐡𝐞𝐥𝐩𝐢𝐧𝐠 𝐭𝐨 𝐬𝐮𝐩𝐩𝐨𝐫𝐭 𝐥𝐢𝐟𝐞𝐥𝐢𝐧𝐞 𝐥𝐨𝐜𝐚𝐥 𝐬𝐞𝐫𝐯𝐢𝐜𝐞𝐬 𝐬𝐮𝐜𝐡 𝐚𝐬 𝐬𝐡𝐨𝐩𝐬.𝐕𝐢𝐬𝐢𝐭𝐒𝐜𝐨𝐭𝐥𝐚𝐧𝐝’𝐬 𝐒𝐜𝐨𝐭𝐥𝐚𝐧𝐝 𝐕𝐢𝐬𝐢𝐭𝐨𝐫 𝐒𝐮𝐫𝐯𝐞𝐲 𝟐𝟎𝟐𝟑 𝐬𝐡𝐨𝐰𝐞𝐝 𝐭𝐡𝐚𝐭 𝟕𝟎% 𝐨𝐟 𝐯𝐢𝐬𝐢𝐭𝐨𝐫𝐬 𝐭𝐨 𝐭𝐡𝐞 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝𝐬 𝐜𝐢𝐭𝐞𝐝 𝐬𝐜𝐞𝐧𝐞𝐫𝐲 𝐚𝐧𝐝 𝐥𝐚𝐧𝐝𝐬𝐜𝐚𝐩𝐞 𝐚𝐬 𝐚 𝐦𝐨𝐭𝐢𝐯𝐚𝐭𝐢𝐨𝐧 𝐭𝐨 𝐯𝐢𝐬𝐢𝐭, 𝐚𝐧𝐝 𝟓𝟗% 𝐰𝐞𝐫𝐞 𝐦𝐨𝐭𝐢𝐯𝐚𝐭𝐞𝐝 𝐭𝐨 𝐭𝐡𝐞 𝐚𝐫𝐞𝐚 𝐛𝐲 𝐜𝐮𝐥𝐭𝐮𝐫𝐞 𝐚𝐧𝐝 𝐡𝐞𝐫𝐢𝐭𝐚𝐠𝐞.\n𝐔𝐧𝐟𝐨𝐫𝐭𝐮𝐧𝐚𝐭𝐞𝐥𝐲 𝐭𝐡𝐞𝐫𝐞 𝐡𝐚𝐬 𝐛𝐞𝐞𝐧 𝐥𝐢𝐭𝐭𝐥𝐞 𝐫𝐞𝐬𝐞𝐚𝐫𝐜𝐡 𝐢𝐧𝐭𝐨 𝐭𝐡𝐞 𝐞𝐟𝐟𝐞𝐜𝐭𝐬 𝐨𝐧 𝐭𝐨𝐮𝐫𝐢𝐬𝐦 𝐨𝐟 𝐥𝐚𝐫𝐠𝐞-𝐬𝐜𝐚𝐥𝐞 𝐭𝐫𝐚𝐧𝐬𝐦𝐢𝐬𝐬𝐢𝐨𝐧 𝐢𝐧𝐟𝐫𝐚𝐬𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐞 𝐢𝐧 𝐒𝐜𝐨𝐭𝐥𝐚𝐧𝐝. 𝐇𝐨𝐰𝐞𝐯𝐞𝐫, 𝐭𝐡𝐞𝐫𝐞 𝐡𝐚𝐬 𝐛𝐞𝐞𝐧 𝐫𝐞𝐬𝐞𝐚𝐫𝐜𝐡 𝐢𝐧 𝐈𝐜𝐞𝐥𝐚𝐧𝐝 𝐰𝐡𝐨𝐬𝐞 𝐭𝐨𝐮𝐫𝐢𝐬𝐦 𝐨𝐟𝐟𝐞𝐫𝐢𝐧𝐠 𝐢𝐬 𝐬𝐢𝐦𝐢𝐥𝐚𝐫 𝐭𝐨 𝐭𝐡𝐞 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝𝐬 𝐢𝐧 𝐭𝐞𝐫𝐦𝐬 𝐨𝐟 𝐛𝐞𝐢𝐧𝐠 𝐩𝐞𝐫𝐜𝐞𝐢𝐯𝐞𝐝 𝐚𝐬 𝐮𝐧𝐬𝐩𝐨𝐢𝐥𝐭 𝐚𝐧𝐝 𝐫𝐢𝐜𝐡 𝐢𝐧 𝐧𝐚𝐭𝐮𝐫𝐞, 𝐓𝐡𝐚𝐭 𝐫𝐞𝐬𝐞𝐚𝐫𝐜𝐡 𝐬𝐮𝐠𝐠𝐞𝐬𝐭𝐬 𝐭𝐡𝐚𝐭 𝐭𝐫𝐚𝐧𝐬𝐦𝐢𝐬𝐬𝐢𝐨𝐧 𝐥𝐢𝐧𝐞𝐬 𝐜𝐚𝐧 𝐝𝐞𝐜𝐫𝐞𝐚𝐬𝐞 𝐦𝐨𝐬𝐭 𝐭𝐨𝐮𝐫𝐢𝐬𝐭𝐬’ 𝐢𝐧𝐭𝐞𝐫𝐞𝐬𝐭 𝐢𝐧 𝐭𝐫𝐚𝐯𝐞𝐥𝐥𝐢𝐧𝐠 𝐭𝐡𝐫𝐨𝐮𝐠𝐡 𝐚𝐟𝐟𝐞𝐜𝐭𝐞𝐝 𝐚𝐫𝐞𝐚𝐬.  𝐈𝐧 𝐟𝐫𝐚𝐠𝐢𝐥𝐞 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬, 𝐜𝐚𝐧 𝐰𝐞 𝐫𝐞𝐚𝐥𝐥𝐲 𝐫𝐢𝐬𝐤 𝐥𝐨𝐬𝐢𝐧𝐠 𝐯𝐢𝐬𝐢𝐭𝐨𝐫𝐬 𝐝𝐮𝐞 𝐭𝐨 𝐭𝐡𝐢𝐬 𝐎𝐇𝐋?  𝐄𝐯𝐞𝐧 𝐚 𝐬𝐦𝐚𝐥𝐥 𝐩𝐞𝐫𝐜𝐞𝐧𝐭𝐚𝐠𝐞 𝐝𝐫𝐨𝐩 𝐢𝐧 𝐯𝐢𝐬𝐢𝐭𝐨𝐫𝐬 𝐜𝐚𝐧 𝐚𝐟𝐟𝐞𝐜𝐭 𝐭𝐡𝐞 𝐯𝐢𝐚𝐛𝐢𝐥𝐢𝐭𝐲 𝐨𝐟 𝐭𝐨𝐮𝐫𝐢𝐬𝐦 𝐛𝐮𝐬𝐢𝐧𝐞𝐬𝐬𝐞𝐬, 𝐞𝐬𝐩𝐞𝐜𝐢𝐚𝐥𝐥𝐲 𝐭𝐡𝐞 𝐦𝐢𝐜𝐫𝐨 𝐭𝐨𝐮𝐫𝐢𝐬𝐦 𝐛𝐮𝐬𝐢𝐧𝐞𝐬𝐬𝐞𝐬 𝐢𝐧 𝐭𝐡𝐞 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝𝐬.\n𝐋𝐨𝐨𝐤𝐢𝐧𝐠 𝐚𝐭 𝐰𝐨𝐨𝐝𝐥𝐚𝐧𝐝𝐬 𝐚𝐧𝐝 𝐛𝐢𝐨𝐝𝐢𝐯𝐞𝐫𝐬𝐢𝐭𝐲, 𝐭𝐡𝐞 𝐩𝐫𝐨𝐩𝐨𝐬𝐚𝐥 𝐰𝐢𝐥𝐥 𝐫𝐞𝐬𝐮𝐥𝐭 𝐢𝐧 𝐭𝐡𝐞 𝐥𝐨𝐬𝐬 𝐨𝐟 𝐥𝐚𝐫𝐠𝐞 𝐚𝐫𝐞𝐚𝐬 𝐨𝐟 𝐰𝐨𝐨𝐝𝐥𝐚𝐧𝐝.  𝐓𝐡𝐞 𝐚𝐦𝐨𝐮𝐧𝐭 𝐨𝐟 𝐂𝐨𝐦𝐦𝐞𝐫𝐜𝐢𝐚𝐥 𝐩𝐥𝐚𝐧𝐭𝐚𝐭𝐢𝐨𝐧 𝐟𝐞𝐥𝐥𝐢𝐧𝐠  𝐰𝐡𝐢𝐜𝐡 𝐰𝐢𝐥𝐥 𝐡𝐚𝐩𝐩𝐞𝐧 𝐨𝐯𝐞𝐫 𝐚 𝐬𝐡𝐨𝐫𝐭 𝐩𝐞𝐫𝐢𝐨𝐝 𝐰𝐢𝐥𝐥 𝐡𝐚𝐯𝐞 𝐚𝐧 𝐢𝐦𝐦𝐞𝐝𝐢𝐚𝐭𝐞 𝐚𝐧𝐝 𝐡𝐮𝐠𝐞 𝐚𝐝𝐯𝐞𝐫𝐬𝐞 𝐢𝐦𝐩𝐚𝐜𝐭, 𝐛𝐨𝐭𝐡 𝐟𝐨𝐫 𝐰𝐢𝐥𝐝𝐥𝐢𝐟𝐞 𝐚𝐧𝐝 𝐡𝐮𝐦𝐚𝐧 𝐫𝐞𝐜𝐫𝐞𝐚𝐭𝐢𝐨𝐧 𝐢𝐧 𝐨𝐮𝐫 𝐨𝐰𝐧 𝐚𝐫𝐞𝐚 𝐚𝐧𝐝 𝐚𝐥𝐨𝐧𝐠 𝐨𝐭𝐡𝐞𝐫 𝐬𝐭𝐫𝐞𝐭𝐜𝐡𝐞𝐬 𝐨𝐟 𝐭𝐡𝐞 𝐫𝐨𝐮𝐭𝐞. 𝐖𝐨𝐫𝐬𝐞 𝐬𝐭𝐢𝐥𝐥 𝐢𝐬 𝐭𝐡𝐞 𝐩𝐫𝐨𝐣𝐞𝐜𝐭𝐞𝐝 𝐥𝐨𝐬𝐬 𝐨𝐟 𝐧𝐚𝐭𝐢𝐯𝐞 𝐚𝐧𝐝 𝐧𝐞𝐚𝐫-𝐧𝐚𝐭𝐢𝐯𝐞 𝐰𝐨𝐨𝐝𝐥𝐚𝐧𝐝𝐬. 𝐎𝐧𝐥𝐲 𝟒% 𝐨𝐟 𝐒𝐜𝐨𝐭𝐥𝐚𝐧𝐝 𝐡𝐚𝐬 𝐧𝐚𝐭𝐢𝐯𝐞 𝐰𝐨𝐨𝐝𝐥𝐚𝐧𝐝 𝐜𝐨𝐯𝐞𝐫 𝐚𝐧𝐝 𝐰𝐞 𝐜𝐚𝐧𝐧𝐨𝐭 𝐚𝐟𝐟𝐨𝐫𝐝 𝐭𝐨 𝐥𝐨𝐬𝐞 𝐚𝐧𝐲 𝐨𝐟 𝐢𝐭. 𝐀𝐜𝐜𝐨𝐫𝐝𝐢𝐧𝐠 𝐭𝐨 𝐭𝐡𝐞 𝐚𝐩𝐩𝐥𝐢𝐜𝐚𝐧𝐭, 𝐭𝐡𝐞 𝐎𝐇𝐋 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐰𝐢𝐥𝐥 𝐫𝐞𝐬𝐮𝐥𝐭 𝐢𝐧 𝐭𝐡𝐞 𝐥𝐨𝐬𝐬 𝐨𝐟 𝐚𝐫𝐨𝐮𝐧𝐝 𝟐𝟕𝟎𝐡𝐚 𝐨𝐟 𝐬𝐞𝐦𝐢-𝐧𝐚𝐭𝐮𝐫𝐚𝐥, 𝐚𝐧𝐜𝐢𝐞𝐧𝐭, 𝐧𝐚𝐭𝐢𝐯𝐞 𝐨𝐫 𝐧𝐞𝐚𝐫𝐥𝐲 𝐧𝐚𝐭𝐢𝐯𝐞 𝐰𝐨𝐨𝐝𝐥𝐚𝐧𝐝𝐬. 𝐓𝐡𝐞𝐬𝐞 𝐰𝐨𝐨𝐝𝐥𝐚𝐧𝐝𝐬 𝐚𝐫𝐞 𝐯𝐢𝐭𝐚𝐥𝐥𝐲 𝐢𝐦𝐩𝐨𝐫𝐭𝐚𝐧𝐭 𝐟𝐨𝐫 𝐛𝐢𝐨𝐝𝐢𝐯𝐞𝐫𝐬𝐢𝐭𝐲, 𝐚𝐧𝐝 𝐭𝐡𝐞𝐢𝐫 𝐫𝐞𝐦𝐨𝐯𝐚𝐥 𝐰𝐢𝐥𝐥 𝐡𝐚𝐯𝐞 𝐬𝐞𝐫𝐢𝐨𝐮𝐬 𝐧𝐞𝐠𝐚𝐭𝐢𝐯𝐞 𝐢𝐦𝐩𝐥𝐢𝐜𝐚𝐭𝐢𝐨𝐧𝐬 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐰𝐢𝐥𝐝𝐥𝐢𝐟𝐞 𝐭𝐡𝐞𝐲 𝐬𝐮𝐩𝐩𝐨𝐫𝐭. 𝐓𝐡𝐞𝐢𝐫 𝐥𝐨𝐬𝐬 𝐰𝐢𝐥𝐥 𝐚𝐥𝐬𝐨 𝐥𝐞𝐚𝐝 𝐭𝐨 𝐚 𝐫𝐞𝐝𝐮𝐜𝐭𝐢𝐨𝐧 𝐢𝐧 𝐭𝐡𝐞 𝐬𝐮𝐩𝐩𝐥𝐲 𝐨𝐟 𝐬𝐞𝐞𝐝𝐬 𝐨𝐟 𝐥𝐨𝐜𝐚𝐥 𝐩𝐫𝐨𝐯𝐞𝐧𝐚𝐧𝐜𝐞 𝐚𝐯𝐚𝐢𝐥𝐚𝐛𝐥𝐞 𝐟𝐨𝐫 𝐞𝐬𝐭𝐚𝐛𝐥𝐢𝐬𝐡𝐢𝐧𝐠 𝐧𝐚𝐭𝐢𝐯𝐞 𝐰𝐨𝐨𝐝𝐥𝐚𝐧𝐝 𝐥𝐨𝐜𝐚𝐥𝐥𝐲 \n𝐓𝐡𝐞 𝐄𝐈𝐀 𝐬𝐡𝐨𝐰𝐬 𝐭𝐡𝐚𝐭 𝐨𝐧𝐥𝐲 𝐚 𝐯𝐞𝐫𝐲 𝐬𝐦𝐚𝐥𝐥 𝐩𝐫𝐨𝐩𝐨𝐫𝐭𝐢𝐨𝐧 𝐨𝐟 ‘𝐜𝐨𝐦𝐩𝐞𝐧𝐬𝐚𝐭𝐨𝐫𝐲 𝐩𝐥𝐚𝐧𝐭𝐢𝐧𝐠’ 𝐰𝐢𝐥𝐥 𝐡𝐚𝐩𝐩𝐞𝐧 𝐢𝐧 𝐨𝐫 𝐧𝐞𝐚𝐫 𝐭𝐡𝐞 𝐰𝐨𝐨𝐝𝐥𝐚𝐧𝐝𝐬 𝐚𝐟𝐟𝐞𝐜𝐭𝐞𝐝. 𝐌𝐢𝐭𝐢𝐠𝐚𝐭𝐢𝐨𝐧 𝐞𝐥𝐬𝐞𝐰𝐡𝐞𝐫𝐞 𝐢𝐧 𝐭𝐡𝐞 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝𝐬 𝐜𝐚𝐧𝐧𝐨𝐭 𝐦𝐚𝐤𝐞 𝐮𝐩 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐞𝐟𝐟𝐞𝐜𝐭𝐬 𝐨𝐧 𝐛𝐢𝐨𝐝𝐢𝐯𝐞𝐫𝐬𝐢𝐭𝐲 𝐰𝐡𝐢𝐜𝐡 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐬𝐮𝐟𝐟𝐞𝐫𝐞𝐝 𝐨𝐧 𝐭𝐡𝐞 𝐒𝐩𝐢𝐭𝐭𝐚𝐥-𝐁𝐞𝐚𝐮𝐥𝐲 𝐫𝐨𝐮𝐭𝐞. 𝐈𝐭'𝐬 𝐛𝐞𝐞𝐧 𝐬𝐚𝐢𝐝 𝐭𝐡𝐚𝐭 𝐞𝐯𝐞𝐫𝐲 𝐭𝐫𝐞𝐞 𝐟𝐮𝐧𝐜𝐭𝐢𝐨𝐧𝐬 𝐚𝐬 𝐚 ‘𝐧𝐚𝐭𝐮𝐫𝐞 𝐫𝐞𝐬𝐞𝐫𝐯𝐞 𝐨𝐧 𝐚 𝐬𝐭𝐢𝐜𝐤’, 𝐬𝐮𝐩𝐩𝐨𝐫𝐭𝐢𝐧𝐠 𝐢𝐭𝐬 𝐨𝐰𝐧 𝐦𝐢𝐧𝐢-𝐞𝐜𝐨𝐬𝐲𝐬𝐭𝐞𝐦. 𝐈𝐭 𝐰𝐢𝐥𝐥 𝐭𝐚𝐤𝐞 𝟒𝟎-𝟓𝟎 𝐲𝐞𝐚𝐫𝐬 𝐨𝐫 𝐦𝐨𝐫𝐞 𝐟𝐨𝐫 𝐭𝐫𝐞𝐞𝐬 𝐩𝐥𝐚𝐧𝐭𝐞𝐝 𝐧𝐨𝐰 𝐭𝐨 𝐞𝐯𝐞𝐧 𝐬𝐭𝐚𝐫𝐭 𝐚𝐩𝐩𝐫𝐨𝐚𝐜𝐡𝐢𝐧𝐠 𝐭𝐡𝐞 𝐛𝐢𝐨𝐝𝐢𝐯𝐞𝐫𝐬𝐢𝐭𝐲 𝐯𝐚𝐥𝐮𝐞 𝐨𝐟 𝐟𝐞𝐥𝐥𝐞𝐝 𝐦𝐚𝐭𝐮𝐫𝐞 𝐭𝐫𝐞𝐞𝐬 𝐚𝐥𝐨𝐧𝐠 𝐭𝐡𝐞 𝐩𝐫𝐨𝐩𝐨𝐬𝐞𝐝 𝐫𝐨𝐮𝐭𝐞. 𝐍𝐚𝐭𝐮𝐫𝐞𝐒𝐜𝐨𝐭’𝐬 𝐒𝐭𝐚𝐭𝐞 𝐨𝐟 𝐍𝐚𝐭𝐮𝐫𝐞 𝐫𝐞𝐩𝐨𝐫𝐭 (𝟐𝟎𝟐𝟑) 𝐬𝐭𝐚𝐭𝐞𝐝 𝐭𝐡𝐚𝐭 𝐒𝐜𝐨𝐭𝐥𝐚𝐧𝐝 𝐢𝐬 𝐨𝐧𝐞 𝐨𝐟 𝐭𝐡𝐞 𝐰𝐨𝐫𝐥𝐝’𝐬 𝐦𝐨𝐬𝐭 𝐧𝐚𝐭𝐮𝐫𝐞-𝐝𝐞𝐩𝐥𝐞𝐭𝐞𝐝 𝐜𝐨𝐮𝐧𝐭𝐫𝐢𝐞𝐬. 𝐓𝐡𝐢𝐬 𝐩𝐫𝐨𝐩𝐨𝐬𝐚𝐥 𝐢𝐬 𝐚𝐧 𝐨𝐮𝐭𝐫𝐚𝐠𝐞 𝐚𝐠𝐚𝐢𝐧𝐬𝐭 𝐒𝐜𝐨𝐭𝐥𝐚𝐧𝐝’𝐬 𝐛𝐢𝐨𝐝𝐢𝐯𝐞𝐫𝐬𝐢𝐭𝐲, 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐦𝐚𝐧𝐲 𝐢𝐧𝐭𝐞𝐫𝐧𝐚𝐭𝐢𝐨𝐧𝐚𝐥 𝐚𝐧𝐝 𝐧𝐚𝐭𝐢𝐨𝐧𝐚𝐥 𝐩𝐨𝐥𝐢𝐜𝐢𝐞𝐬 𝐚𝐢𝐦𝐢𝐧𝐠 𝐭𝐨 𝐩𝐫𝐨𝐭𝐞𝐜𝐭 𝐧𝐚𝐭𝐮𝐫𝐞 𝐢𝐧 𝐒𝐜𝐨𝐭𝐥𝐚𝐧𝐝.\n 𝐇𝐞𝐧𝐫𝐲 𝐌𝐜𝐆𝐡𝐢𝐞 𝐟𝐨𝐫 𝐂𝐮𝐫𝐚𝐭𝐢𝐧𝐠 𝐓𝐨𝐦𝐨𝐫𝐫𝐨𝐰 was the next speaker and we are going to put up his presentation separately, for some of the text, particularly on policies, and also to highlight some of his photos.\nNext was  𝐀𝐯𝐫𝐢𝐥 𝐌𝐢𝐥𝐥𝐢𝐠𝐚𝐧, 𝐟𝐨𝐫 𝐒𝐭𝐫𝐚𝐭𝐡𝐩𝐞𝐟𝐟𝐞𝐫 𝐂𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐂𝐨𝐮𝐧𝐜𝐢𝐥, who is also a community volunteer, a trustee of the Strathpeffer Residents Association and Chair of the Ben Wyvis Cycle Club.\nThis is what she said:\n𝐈 𝐥𝐢𝐯𝐞 𝐢𝐧 𝐒𝐭𝐫𝐚𝐭𝐡𝐩𝐞𝐟𝐟𝐞𝐫. 𝐏𝐞𝐨𝐩𝐥𝐞 𝐰𝐡𝐨 𝐜𝐡𝐨𝐨𝐬𝐞 𝐭𝐨 𝐬𝐭𝐚𝐲 𝐢𝐧 𝐭𝐡𝐢𝐬 𝐚𝐫𝐞𝐚, 𝐥𝐨𝐜𝐚𝐭𝐞 𝐭𝐨 𝐭𝐡𝐢𝐬 𝐚𝐫𝐞𝐚, 𝐨𝐫 𝐡𝐨𝐥𝐢𝐝𝐚𝐲 𝐢𝐧 𝐭𝐡𝐢𝐬 𝐚𝐫𝐞𝐚 𝐝𝐨 𝐬𝐨 𝐛𝐞𝐜𝐚𝐮𝐬𝐞 𝐨𝐟 𝐭𝐡𝐞 𝐞𝐧𝐯𝐢𝐫𝐨𝐧𝐦𝐞𝐧𝐭. 𝐈'𝐦 𝐚 𝐮𝐬𝐞𝐫 𝐨𝐟 𝐭𝐡𝐞 𝐨𝐮𝐭𝐝𝐨𝐨𝐫𝐬 𝐛𝐨𝐭𝐡 𝐨𝐧 𝐟𝐨𝐨𝐭 𝐚𝐧𝐝 𝐛𝐲 𝐛𝐢𝐜𝐲𝐜𝐥𝐞, 𝐈 𝐚𝐦 𝐢𝐦𝐦𝐞𝐫𝐬𝐞𝐝 𝐢𝐧 𝐭𝐡𝐞 𝐛𝐞𝐚𝐮𝐭𝐲 𝐚𝐧𝐝 𝐚𝐜𝐜𝐞𝐬𝐬𝐢𝐛𝐢𝐥𝐢𝐭𝐲 𝐨𝐟 𝐭𝐡𝐞 𝐞𝐧𝐯𝐢𝐫𝐨𝐧𝐦𝐞𝐧𝐭 𝐨𝐧 𝐨𝐮𝐫 𝐝𝐨𝐨𝐫𝐬𝐭𝐞𝐩. 𝐓𝐡𝐞 𝐚𝐫𝐞𝐚𝐬 𝐢𝐦𝐩𝐚𝐜𝐭𝐞𝐝 𝐛𝐲 𝐭𝐡𝐞 𝐩𝐫𝐨𝐩𝐨𝐬𝐞𝐝 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐝𝐞𝐜𝐢𝐦𝐚𝐭𝐞𝐝 𝐧𝐨𝐭 𝐣𝐮𝐬𝐭 𝐝𝐮𝐫𝐢𝐧𝐠 𝐭𝐡𝐞 𝐝𝐞𝐥𝐢𝐯𝐞𝐫𝐲 𝐩𝐡𝐚𝐬𝐞, 𝐛𝐮𝐭 𝐢𝐧 𝐭𝐡𝐞 𝐥𝐨𝐧𝐠 𝐭𝐞𝐫𝐦. 𝐂𝐨𝐧𝐭𝐢𝐧 𝐅𝐨𝐫𝐞𝐬𝐭 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐇𝐞𝐢𝐠𝐡𝐭𝐬 𝐚𝐫𝐞𝐚 𝐢𝐬 𝐞𝐱𝐭𝐞𝐧𝐬𝐢𝐯𝐞𝐥𝐲 𝐮𝐬𝐞𝐝 𝐛𝐲 𝐰𝐚𝐥𝐤𝐞𝐫𝐬, 𝐫𝐮𝐧𝐧𝐞𝐫𝐬 𝐚𝐧𝐝 𝐨𝐭𝐡𝐞𝐫 𝐫𝐞𝐜𝐫𝐞𝐚𝐭𝐢𝐨𝐧𝐚𝐥 𝐮𝐬𝐞𝐫𝐬 𝐨𝐟 𝐭𝐡𝐢𝐬 𝐚𝐫𝐞𝐚.\n𝐓𝐡𝐞 𝐝𝐢𝐬𝐫𝐮𝐩𝐭𝐢𝐨𝐧 𝐭𝐨 𝐚𝐜𝐜𝐞𝐬𝐬 𝐚𝐧𝐝 𝐥𝐨𝐬𝐬 𝐨𝐟 𝐚𝐦𝐞𝐧𝐢𝐭𝐲 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐬𝐢𝐠𝐧𝐢𝐟𝐢𝐜𝐚𝐧𝐭. 𝐌𝐲 𝐟𝐨𝐜𝐮𝐬 𝐢𝐧 𝐭𝐡𝐢𝐬 𝐬𝐭𝐚𝐭𝐞𝐦𝐞𝐧𝐭 𝐢𝐬 𝐨𝐧 𝐜𝐲𝐜𝐥𝐢𝐧𝐠 𝐛𝐞𝐜𝐚𝐮𝐬𝐞 𝐭𝐡𝐚𝐭 𝐢𝐬 𝐦𝐲 𝐚𝐫𝐞𝐚 𝐨𝐟 𝐩𝐚𝐫𝐭𝐢𝐜𝐮𝐥𝐚𝐫 𝐤𝐧𝐨𝐰𝐥𝐞𝐝𝐠𝐞 𝐚𝐧𝐝 𝐞𝐱𝐩𝐞𝐫𝐭𝐢𝐬𝐞, 𝐛𝐮𝐭 𝐭𝐡𝐞 𝐬𝐚𝐦𝐞 𝐩𝐫𝐢𝐧𝐜𝐢𝐩𝐥𝐞𝐬 𝐚𝐧𝐝 𝐝𝐫𝐚𝐬𝐭𝐢𝐜 𝐢𝐦𝐩𝐚𝐜𝐭𝐬 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐭𝐫𝐮𝐞 𝐟𝐨𝐫 𝐟𝐨𝐫𝐞𝐬𝐭𝐫𝐲 𝐭𝐫𝐚𝐜𝐤𝐬 𝐚𝐧𝐝 𝐟𝐨𝐨𝐭 𝐩𝐚𝐭𝐡𝐬 𝐚𝐫𝐞 𝐦𝐮𝐥𝐭𝐢-𝐮𝐬𝐞; 𝐫𝐮𝐧𝐧𝐞𝐫𝐬 𝐚𝐧𝐝 𝐰𝐚𝐥𝐤𝐞𝐫𝐬 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐬𝐢𝐦𝐢𝐥𝐚𝐫𝐥𝐲 𝐚𝐟𝐟𝐞𝐜𝐭𝐞𝐝.\n𝐈 𝐜𝐨𝐧𝐭𝐫𝐢𝐛𝐮𝐭𝐞 𝐭𝐨 𝐚𝐧𝐝 𝐭𝐚𝐤𝐞 𝐩𝐚𝐫𝐭 𝐢𝐧 𝐩𝐫𝐨𝐣𝐞𝐜𝐭𝐬 𝐰𝐡𝐢𝐜𝐡 𝐝𝐞𝐯𝐞𝐥𝐨𝐩 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐢𝐧𝐟𝐫𝐚 𝐬𝐮𝐜𝐡 𝐚𝐬 𝐭𝐡𝐞 𝐚𝐥𝐫𝐞𝐚𝐝𝐲 𝐦𝐞𝐧𝐭𝐢𝐨𝐧𝐞𝐝 𝐒𝐭𝐫𝐚𝐭𝐡 𝐂𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐏𝐚𝐫𝐤 𝐨𝐟 𝐰𝐡𝐢𝐜𝐡 𝐰𝐞'𝐫𝐞 𝐯𝐞𝐫𝐲 𝐩𝐫𝐨𝐮𝐝 𝐚𝐧𝐝 𝐭𝐡𝐚𝐭  𝐞𝐧𝐜𝐨𝐮𝐫𝐚𝐠𝐞𝐬 𝐩𝐞𝐨𝐩𝐥𝐞 𝐨𝐟 𝐚𝐥𝐥 𝐚𝐠𝐞𝐬 𝐭𝐨 𝐮𝐬𝐞 𝐭𝐡𝐞 𝐨𝐮𝐭𝐝𝐨𝐨𝐫𝐬 𝐚𝐧𝐝 𝐞𝐧𝐣𝐨𝐲 𝐨𝐮𝐭𝐝𝐨𝐨𝐫 𝐚𝐜𝐭𝐢𝐯𝐢𝐭𝐢𝐞𝐬. 𝐀𝐬 𝐂𝐡𝐚𝐢𝐫𝐩𝐞𝐫𝐬𝐨𝐧 𝐨𝐟 𝐁𝐞𝐧 𝐖𝐲𝐯𝐢𝐬 𝐂𝐲𝐜𝐥𝐞 𝐂𝐥𝐮𝐛 𝐚𝐧𝐝 𝐚 𝐪𝐮𝐚𝐥𝐢𝐟𝐢𝐞𝐝 𝐂𝐲𝐜𝐥𝐞 𝐂𝐨𝐚𝐜𝐡 𝐚𝐧𝐝 𝐌𝐨𝐮𝐧𝐭𝐚𝐢𝐧 𝐁𝐢𝐤𝐞 𝐋𝐞𝐚𝐝𝐞𝐫 𝐈 𝐚𝐦 𝐚𝐜𝐭𝐢𝐯𝐞 𝐢𝐧 𝐞𝐧𝐚𝐛𝐥𝐢𝐧𝐠 𝐲𝐨𝐮𝐧𝐠 𝐩𝐞𝐨𝐩𝐥𝐞 𝐭𝐨 𝐞𝐧𝐠𝐚𝐠𝐞 𝐢𝐧 𝐡𝐞𝐚𝐥𝐭𝐡𝐲 𝐨𝐮𝐭𝐝𝐨𝐨𝐫 𝐚𝐜𝐭𝐢𝐯𝐢𝐭𝐲 𝐚𝐧𝐝 𝐠𝐚𝐢𝐧 𝐜𝐲𝐜𝐥𝐢𝐧𝐠 𝐚𝐧𝐝 𝐥𝐢𝐟𝐞 𝐬𝐤𝐢𝐥𝐥𝐬 𝐰𝐡𝐢𝐜𝐡 𝐭𝐡𝐞𝐲 𝐜𝐚𝐧 𝐭𝐚𝐤𝐞 𝐟𝐨𝐫𝐰𝐚𝐫𝐝. 𝐎𝐮𝐫 𝐂𝐥𝐮𝐛, 𝐥𝐢𝐤𝐞 𝐞𝐯𝐞𝐫𝐲 𝐂𝐲𝐜𝐥𝐞 𝐂𝐥𝐮𝐛 𝐢𝐧 𝐑𝐨𝐬𝐬-𝐬𝐡𝐢𝐫𝐞 𝐭𝐡𝐚𝐭 𝐜𝐚𝐭𝐞𝐫𝐬 𝐟𝐨𝐫 𝐉𝐮𝐧𝐢𝐨𝐫𝐬, 𝐢𝐬 𝐟𝐮𝐥𝐥 𝐰𝐢𝐭𝐡 𝐚 𝐰𝐚𝐢𝐭𝐢𝐧𝐠 𝐥𝐢𝐬𝐭.𝐓𝐡𝐞 𝐝𝐞𝐦𝐚𝐧𝐝 𝐟𝐨𝐫 𝐭𝐡𝐢𝐬 𝐭𝐲𝐩𝐞 𝐨𝐟 𝐚𝐜𝐜𝐞𝐬𝐬 𝐭𝐨 𝐭𝐡𝐞 𝐨𝐮𝐭𝐝𝐨𝐨𝐫𝐬 𝐛𝐲 𝐲𝐨𝐮𝐧𝐠𝐬𝐭𝐞𝐫𝐬 𝐢𝐬 𝐡𝐮𝐠𝐞 𝐚𝐧𝐝 𝐧𝐞𝐞𝐝𝐬 𝐭𝐨 𝐞𝐧𝐜𝐨𝐮𝐫𝐚𝐠𝐞𝐝 𝐧𝐨𝐰𝐚𝐝𝐚𝐲𝐬 𝐦𝐨𝐫𝐞 𝐭𝐡𝐚𝐧 𝐞𝐯𝐞𝐫 𝐛𝐞𝐟𝐨𝐫𝐞. 𝐓𝐡𝐞 𝐥𝐚𝐬𝐭 𝐭𝐡𝐢𝐧𝐠 𝐭𝐡𝐚𝐭 𝐢𝐬 𝐧𝐞𝐞𝐝𝐞𝐝 𝐢𝐬 𝐥𝐨𝐬𝐬 𝐨𝐟 𝐚𝐜𝐜𝐞𝐬𝐬𝐢𝐛𝐥𝐞 𝐟𝐫𝐞𝐞 𝐚𝐦𝐞𝐧𝐢𝐭𝐢𝐞𝐬.\n𝐓𝐡𝐞 𝐭𝐫𝐚𝐢𝐥𝐬 𝐢𝐧 𝐭𝐡𝐞 𝐒𝐭𝐫𝐚𝐭𝐡𝐩𝐞𝐟𝐟𝐞𝐫 𝐚𝐧𝐝 𝐂𝐨𝐧𝐭𝐢𝐧/𝐓𝐨𝐫𝐫𝐚𝐜𝐡𝐢𝐥𝐭𝐲 𝐚𝐫𝐞𝐚 𝐡𝐚𝐯𝐞 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐞𝐝 𝐨𝐯𝐞𝐫 𝐝𝐞𝐜𝐚𝐝𝐞𝐬 𝐚𝐬 𝐃𝐚𝐧 𝐁𝐚𝐢𝐥𝐞𝐲 𝐦𝐞𝐧𝐭𝐢𝐨𝐧𝐞𝐝 𝐞𝐚𝐫𝐥𝐢𝐞𝐫 𝐨𝐧, 𝐚𝐧𝐝 𝐭𝐡𝐞𝐬𝐞 𝐭𝐫𝐚𝐢𝐥𝐬 𝐚𝐫𝐞 𝐛𝐮𝐢𝐥𝐭 𝐨𝐯𝐞𝐫 𝐚 𝐧𝐮𝐦𝐛𝐞𝐫 𝐨𝐟 𝐲𝐞𝐚𝐫𝐬.  𝐖𝐡𝐚𝐭 𝐰𝐞 𝐡𝐚𝐯𝐞 𝐧𝐨𝐰 𝐚𝐭 𝐂𝐨𝐧𝐭𝐢𝐧 𝐢𝐬 𝐚 𝐝𝐞𝐬𝐭𝐢𝐧𝐚𝐭𝐢𝐨𝐧 𝐦𝐨𝐮𝐧𝐭𝐚𝐢𝐧 𝐛𝐢𝐤𝐞 𝐜𝐞𝐧𝐭𝐫𝐞 𝐚𝐧𝐝 𝐢𝐭'𝐬 𝐮𝐧𝐢𝐪𝐮𝐞𝐥𝐲 𝐫𝐞𝐧𝐨𝐰𝐧𝐞𝐝 𝐟𝐨𝐫 𝐢𝐭𝐬 𝐧𝐚𝐭𝐮𝐫𝐚𝐥 𝐫𝐚𝐰  𝐜𝐫𝐨𝐬𝐬-𝐜𝐨𝐮𝐧𝐭𝐫𝐲 𝐚𝐧𝐝 𝐦𝐮𝐥𝐭𝐢-𝐮𝐬𝐞 𝐬𝐢𝐧𝐠𝐥𝐞𝐭𝐫𝐚𝐜𝐤.\n𝐓𝐡𝐞 𝐩𝐥𝐚𝐧𝐬 𝐟𝐚𝐢𝐥 𝐭𝐨 𝐞𝐯𝐞𝐧 𝐫𝐞𝐜𝐨𝐠𝐧𝐢𝐳𝐞 𝐭𝐡𝐞 𝐞𝐱𝐢𝐬𝐭𝐞𝐧𝐜𝐞 𝐨𝐟 𝐭𝐡𝐞𝐬𝐞 𝐭𝐫𝐚𝐢𝐥𝐬 𝐚𝐧𝐝 𝐭𝐡𝐞𝐫𝐞 𝐢𝐬 𝐧𝐨 𝐜𝐨𝐯𝐞𝐫𝐚𝐠𝐞 𝐢𝐧 𝐭𝐡𝐞 𝐩𝐥𝐚𝐧 𝐜𝐥𝐚𝐫𝐢𝐟𝐲𝐢𝐧𝐠 𝐭𝐡𝐞 𝐝𝐞𝐭𝐚𝐢𝐥𝐞𝐝 𝐢𝐦𝐩𝐚𝐜𝐭𝐬 𝐨𝐧 𝐭𝐡𝐞 𝐦𝐨𝐮𝐧𝐭𝐚𝐢𝐧-𝐛𝐢𝐤𝐞 𝐭𝐫𝐚𝐢𝐥𝐬 𝐨𝐫 𝐟𝐨𝐨𝐭𝐩𝐚𝐭𝐡 𝐧𝐞𝐭𝐰𝐨𝐫𝐤𝐬, 𝐡𝐨𝐰 𝐚𝐜𝐜𝐞𝐬𝐬 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐦𝐚𝐢𝐧𝐭𝐚𝐢𝐧𝐞𝐝 𝐝𝐮𝐫𝐢𝐧𝐠 𝐜𝐨𝐧𝐬𝐭𝐫𝐮𝐜𝐭𝐢𝐨𝐧 𝐚𝐧𝐝 𝐚𝐧𝐲 𝐬𝐩𝐞𝐜𝐢𝐟𝐢𝐜 𝐫𝐞𝐦𝐞𝐝𝐢𝐚𝐭𝐢𝐨𝐧 𝐰𝐨𝐫𝐤. 𝐓𝐡𝐞 𝐜𝐨𝐧𝐬𝐭𝐫𝐮𝐜𝐭𝐢𝐨𝐧 𝐦𝐚𝐩𝐬 𝐩𝐫𝐨𝐯𝐢𝐝𝐞𝐝 𝐚𝐫𝐞 𝐡𝐢𝐠𝐡 𝐥𝐞𝐯𝐞𝐥 𝐚𝐧𝐝 𝐝𝐨 𝐧𝐨𝐭 𝐝𝐞𝐟𝐢𝐧𝐞 𝐭𝐡𝐞 𝐢𝐦𝐩𝐚𝐜𝐭𝐞𝐝 𝐜𝐨𝐫𝐫𝐢𝐝𝐨𝐫𝐬 𝐢𝐧 𝐝𝐞𝐭𝐚𝐢𝐥 𝐨𝐫 𝐬𝐡𝐨𝐰 𝐚𝐧𝐲 𝐚𝐜𝐜𝐞𝐬𝐬 𝐫𝐨𝐮𝐭𝐞𝐬 𝐚𝐧𝐝 𝐜𝐨𝐧𝐧𝐞𝐜𝐭𝐢𝐨𝐧𝐬 𝐭𝐨 𝐭𝐡𝐞 𝐩𝐫𝐨𝐩𝐨𝐬𝐞𝐝 𝐛𝐮𝐢𝐥𝐝 𝐚𝐫𝐞𝐚𝐬 𝐨𝐭𝐡𝐞𝐫 𝐭𝐡𝐚𝐧 𝐨𝐧-𝐫𝐨𝐚𝐝 𝐬𝐞𝐜𝐭𝐨𝐫𝐬 𝐰𝐡𝐢𝐜𝐡 𝐭𝐚𝐤𝐞 𝐮𝐬 𝐮𝐩 𝐭𝐨 𝐭𝐡𝐞 𝐞𝐝𝐠𝐞 𝐨𝐟 𝐭𝐡𝐞 𝐟𝐨𝐫𝐞𝐬𝐭.\n𝐓𝐡𝐞 𝐦𝐨𝐮𝐧𝐭𝐚𝐢𝐧-𝐛𝐢𝐤𝐞 𝐭𝐫𝐚𝐢𝐥𝐬 𝐚𝐫𝐞 𝐦𝐚𝐧𝐚𝐠𝐞𝐝 𝐛𝐲 𝐨𝐧𝐠𝐨𝐢𝐧𝐠 𝐦𝐚𝐢𝐧𝐭𝐞𝐧𝐚𝐧𝐜𝐞 𝐛𝐲 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐯𝐨𝐥𝐮𝐧𝐭𝐞𝐞𝐫𝐬 𝐚𝐧𝐝 𝐓𝐫𝐚𝐢𝐥 𝐀𝐬𝐬𝐨𝐜𝐢𝐚𝐭𝐢𝐨𝐧𝐬. 𝐈𝐟 𝐚𝐜𝐜𝐞𝐬𝐬 𝐭𝐨 𝐭𝐫𝐚𝐢𝐥𝐬 𝐢𝐬 𝐜𝐮𝐭 𝐨𝐟𝐟 𝐟𝐨𝐫 𝐚𝐧 𝐞𝐱𝐭𝐞𝐧𝐝𝐞𝐝 𝐩𝐞𝐫𝐢𝐨𝐝, 𝐭𝐡𝐞 𝐭𝐫𝐚𝐢𝐥𝐬 𝐰𝐡𝐢𝐜𝐡 𝐭𝐨𝐨𝐤 𝐝𝐞𝐜𝐚𝐝𝐞𝐬 𝐭𝐨 𝐝𝐞𝐯𝐞𝐥𝐨𝐩 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐥𝐨𝐬𝐭 𝐜𝐨𝐦𝐩𝐥𝐞𝐭𝐞𝐥𝐲 𝐚𝐬 𝐭𝐡𝐞𝐲 𝐫𝐞𝐭𝐮𝐫𝐧 𝐭𝐨 𝐭𝐡𝐞𝐢𝐫  𝐰𝐢𝐥𝐝 𝐬𝐭𝐚𝐭𝐞. 𝐖𝐞 𝐜𝐚𝐧𝐧𝐨𝐭 𝐚𝐟𝐟𝐨𝐫𝐝 𝐭𝐨 𝐥𝐨𝐬𝐞 𝐭𝐡𝐞𝐬𝐞 𝐫𝐞𝐬𝐨𝐮𝐫𝐜𝐞𝐬.\n𝐈'𝐦 𝐩𝐚𝐫𝐭𝐢𝐜𝐮𝐥𝐚𝐫𝐥𝐲 𝐢𝐧𝐭𝐞𝐫𝐞𝐬𝐭𝐞𝐝 𝐢𝐧 𝐠𝐫𝐚𝐬𝐬𝐫𝐨𝐨𝐭𝐬 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐢𝐦𝐩𝐚𝐜𝐭𝐬 𝐚𝐧𝐝 𝐈 𝐚𝐦 𝐧𝐨𝐭 𝐭𝐚𝐥𝐤𝐢𝐧𝐠 𝐚𝐛𝐨𝐮𝐭 𝐟𝐫𝐞𝐞 𝐜𝐡𝐢𝐥𝐝𝐜𝐚𝐫𝐞 𝐟𝐨𝐫 𝐲𝐨𝐮𝐫 𝐥𝐢𝐭𝐭𝐥𝐞 𝐜𝐲𝐜𝐥𝐢𝐬𝐭 𝐟𝐨𝐫 𝐚 𝐜𝐨𝐮𝐩𝐥𝐞 𝐨𝐟 𝐡𝐨𝐮𝐫 𝐚 𝐰𝐞𝐞𝐤. \n𝐓𝐡𝐞 𝐠𝐫𝐚𝐬𝐬𝐫𝐨𝐨𝐭𝐬 𝐛𝐞𝐧𝐞𝐟𝐢𝐭𝐬 𝐟𝐫𝐨𝐦 𝐚𝐜𝐜𝐞𝐬𝐬 𝐭𝐨 𝐭𝐡𝐞𝐬𝐞 𝐚𝐦𝐞𝐧𝐢𝐭𝐢𝐞𝐬 𝐢𝐬 𝐯𝐞𝐫𝐲 𝐬𝐢𝐠𝐧𝐢𝐟𝐢𝐜𝐚𝐧𝐭. 𝐖𝐞 𝐡𝐚𝐯𝐞 𝐬𝐨𝐦𝐞 𝐡𝐞𝐚𝐝𝐥𝐢𝐧𝐞 𝐛𝐢𝐠 𝐧𝐚𝐦𝐞𝐬: 𝐅𝐢𝐧𝐧 𝐆𝐫𝐚𝐡𝐚𝐦; 𝐦𝐮𝐥𝐭𝐢𝐩𝐥𝐞 𝐎𝐥𝐲𝐦𝐩𝐢𝐜 𝐚𝐧𝐝 𝐖𝐨𝐫𝐥𝐝 𝐂𝐡𝐚𝐦𝐩𝐢𝐨𝐧 𝐢𝐧 𝐩𝐚𝐫𝐚-𝐜𝐲𝐜𝐥𝐢𝐧𝐠, 𝐄𝐥𝐥𝐚 𝐂𝐨𝐧𝐧𝐞𝐥𝐥𝐲; 𝐜𝐮𝐫𝐫𝐞𝐧𝐭 𝐖𝐨𝐫𝐥𝐝 𝐄𝐧𝐝𝐮𝐫𝐨 𝐂𝐡𝐚𝐦𝐩𝐢𝐨𝐧 𝐚𝐧𝐝 𝐅𝐢𝐧 𝐂𝐫𝐨𝐜𝐤𝐞𝐭𝐭; 𝐒𝐜𝐨𝐭𝐭𝐢𝐬𝐡 𝐂𝐨𝐦𝐦𝐨𝐧𝐰𝐞𝐚𝐥𝐭𝐡 𝐆𝐚𝐦𝐞𝐬 𝐑𝐨𝐚𝐝 𝐑𝐚𝐜𝐞 𝐛𝐫𝐨𝐧𝐳𝐞 𝐦𝐞𝐝𝐚𝐥𝐥𝐢𝐬𝐭, 𝐧𝐨𝐰 𝐚 𝐩𝐫𝐨𝐟𝐞𝐬𝐬𝐢𝐨𝐧𝐚𝐥 𝐫𝐨𝐚𝐝 𝐫𝐚𝐜𝐞𝐫.  𝐓𝐡𝐫𝐞𝐞 𝐩𝐫𝐨𝐟𝐞𝐬𝐬𝐢𝐨𝐧𝐚𝐥 𝐜𝐲𝐜𝐥𝐢𝐬𝐭𝐬 𝐟𝐫𝐨𝐦 𝐭𝐡𝐢𝐬 𝐬𝐦𝐚𝐥𝐥 𝐚𝐫𝐞𝐚.\n𝐓𝐡𝐨𝐬𝐞 𝐚𝐫𝐞 𝐭𝐡𝐞 𝐛𝐢𝐠 𝐧𝐚𝐦𝐞𝐬.\n𝐓𝐡𝐞 𝐧𝐚𝐦𝐞𝐬 𝐲𝐨𝐮 𝐡𝐚𝐯𝐞𝐧’𝐭 𝐡𝐞𝐚𝐫𝐝 𝐨𝐟 𝐚𝐫𝐞 𝐭𝐡𝐞 𝐧𝐚𝐦𝐞𝐬 𝐨𝐟 𝐭𝐡𝐞 𝐧𝐞𝐱𝐭 𝐠𝐞𝐧𝐞𝐫𝐚𝐭𝐢𝐨𝐧 𝐨𝐟 𝐜𝐲𝐜𝐥𝐢𝐬𝐭𝐬 𝐥𝐨𝐨𝐤𝐢𝐧𝐠 𝐮𝐩 𝐚𝐭 𝐭𝐡𝐞𝐢𝐫 𝐩𝐫𝐞𝐝𝐞𝐜𝐞𝐬𝐬𝐨𝐫𝐬 𝐚𝐧𝐝 𝐭𝐡𝐢𝐧𝐤𝐢𝐧𝐠 “𝐈 𝐜𝐚𝐧 𝐝𝐨 𝐭𝐡𝐚𝐭”.  𝐒𝐨𝐦𝐞 𝐨𝐟 𝐭𝐡𝐨𝐬𝐞 𝐲𝐨𝐮𝐧𝐠𝐬𝐭𝐞𝐫𝐬 𝐚𝐫𝐞 𝐚𝐥𝐫𝐞𝐚𝐝𝐲 𝐡𝐢𝐭𝐭𝐢𝐧𝐠 𝐭𝐡𝐞 𝐭𝐨𝐩 𝟑 𝐢𝐧 𝐭𝐡𝐞 𝐔𝐊 𝐢𝐧 𝐭𝐡𝐞𝐢𝐫 𝐝𝐢𝐬𝐜𝐢𝐩𝐥𝐢𝐧𝐞𝐬. 𝐘𝐨𝐮 𝐰𝐨𝐧'𝐭 𝐤𝐧𝐨𝐰 𝐭𝐡𝐞 𝐧𝐚𝐦𝐞𝐬 𝐨𝐟 𝐜𝐡𝐢𝐥𝐝𝐫𝐞𝐧 𝐰𝐡𝐨 𝐬𝐭𝐫𝐮𝐠𝐠𝐥𝐞𝐝 𝐚𝐭 𝐬𝐜𝐡𝐨𝐨𝐥 𝐛𝐮𝐭 𝐧𝐨𝐰 𝐚𝐬 𝐚𝐝𝐮𝐥𝐭𝐬 𝐡𝐚𝐯𝐞 𝐬𝐮𝐜𝐜𝐞𝐬𝐬𝐟𝐮𝐥 𝐜𝐚𝐫𝐞𝐞𝐫𝐬 𝐢𝐧 𝐭𝐡𝐞 𝐥𝐞𝐢𝐬𝐮𝐫𝐞 𝐢𝐧𝐝𝐮𝐬𝐭𝐫𝐲 𝐚𝐬 𝐛𝐢𝐤𝐞 𝐦𝐞𝐜𝐡𝐚𝐧𝐢𝐜𝐬 𝐨𝐫 𝐎𝐮𝐭𝐝𝐨𝐨𝐫 𝐈𝐧𝐬𝐭𝐫𝐮𝐜𝐭𝐨𝐫𝐬.\n𝐖𝐞 𝐚𝐫𝐞 𝐜𝐮𝐫𝐫𝐞𝐧𝐭𝐥𝐲 𝐰𝐨𝐫𝐤𝐢𝐧𝐠 𝐰𝐢𝐭𝐡 𝐜𝐡𝐢𝐥𝐝𝐫𝐞𝐧 𝐰𝐡𝐨 𝐡𝐚𝐯𝐞 𝐀𝐃𝐇𝐃, 𝐨𝐫 𝐰𝐡𝐨 𝐚𝐫𝐞 𝐝𝐲𝐬𝐥𝐞𝐱𝐢𝐜, 𝐨𝐫 𝐰𝐡𝐨 𝐚𝐫𝐞 𝐯𝐞𝐫𝐲 𝐮𝐧𝐜𝐨𝐦𝐟𝐨𝐫𝐭𝐚𝐛𝐥𝐞 𝐨𝐧 𝐭𝐡𝐞 𝐬𝐩𝐞𝐜𝐭𝐫𝐮𝐦. 𝐒𝐨𝐦𝐞 𝐚𝐫𝐞 𝐜𝐡𝐢𝐥𝐝𝐫𝐞𝐧 𝐰𝐡𝐨 𝐝𝐨𝐧'𝐭 𝐟𝐮𝐧𝐜𝐭𝐢𝐨𝐧 𝐰𝐞𝐥𝐥 𝐚𝐭 𝐬𝐜𝐡𝐨𝐨𝐥 𝐛𝐮𝐭 𝐡𝐚𝐯𝐞 𝐟𝐨𝐮𝐧𝐝 𝐬𝐨𝐦𝐞𝐭𝐡𝐢𝐧𝐠 𝐭𝐡𝐞𝐲'𝐫𝐞 𝐠𝐨𝐨𝐝 𝐚𝐭. 𝐀 𝐩𝐨𝐬𝐢𝐭𝐢𝐯𝐞 𝐨𝐮𝐭𝐥𝐞𝐭 𝐟𝐨𝐫 𝐭𝐡𝐞𝐢𝐫 𝐞𝐧𝐞𝐫𝐠𝐲.  𝐀 𝐩𝐞𝐞𝐫 𝐠𝐫𝐨𝐮𝐩 𝐨𝐟 𝐜𝐲𝐜𝐥𝐢𝐬𝐭𝐬 𝐭𝐡𝐚𝐭'𝐬 𝐭𝐡𝐞𝐢𝐫 𝐬𝐚𝐟𝐞 𝐩𝐥𝐚𝐜𝐞 𝐰𝐡𝐞𝐫𝐞 𝐭𝐡𝐞𝐲'𝐫𝐞 𝐯𝐚𝐥𝐮𝐞𝐝 𝐟𝐨𝐫 𝐭𝐡𝐞𝐢𝐫 𝐚𝐛𝐢𝐥𝐢𝐭𝐲 𝐭𝐨 𝐝𝐨 𝐰𝐡𝐞𝐞𝐥𝐢𝐞𝐬 𝐫𝐚𝐭𝐡𝐞𝐫 𝐭𝐡𝐚𝐧 𝐭𝐫𝐢𝐠𝐨𝐧𝐨𝐦𝐞𝐭𝐫𝐲.  𝐖𝐞 𝐡𝐚𝐯𝐞 𝐲𝐨𝐮𝐧𝐠𝐬𝐭𝐞𝐫𝐬 𝐰𝐡𝐨 𝐡𝐚𝐯𝐞 𝐬𝐭𝐞𝐩𝐩𝐞𝐝 𝐮𝐩 𝐭𝐨 𝐝𝐨 𝐘𝐨𝐮𝐭𝐡 𝐂𝐨𝐚𝐜𝐡𝐢𝐧𝐠 𝐪𝐮𝐚𝐥𝐢𝐟𝐢𝐜𝐚𝐭𝐢𝐨𝐧𝐬 𝐚𝐧𝐝 𝐚𝐫𝐞 𝐧𝐨𝐰 𝐫𝐨𝐥𝐞 𝐦𝐨𝐝𝐞𝐥𝐬 𝐟𝐨𝐫 𝐲𝐨𝐮𝐧𝐠𝐞𝐫 𝐜𝐲𝐜𝐥𝐢𝐬𝐭𝐬. 𝐓𝐡𝐞𝐬𝐞 𝐘𝐨𝐮𝐭𝐡 𝐂𝐨𝐚𝐜𝐡𝐞𝐬 𝐦𝐚𝐲 𝐜𝐨𝐧𝐭𝐢𝐧𝐮𝐞 𝐭𝐨 𝐛𝐞𝐜𝐨𝐦𝐞 𝐩𝐫𝐨𝐟𝐞𝐬𝐬𝐢𝐨𝐧𝐚𝐥 𝐜𝐨𝐚𝐜𝐡𝐞𝐬, 𝐨𝐫 𝐦𝐚𝐲 𝐥𝐢𝐤𝐞 𝐦𝐲𝐬𝐞𝐥𝐟 𝐛𝐞 𝐰𝐨𝐫𝐤𝐢𝐧𝐠 𝐢𝐧 𝐭𝐡𝐞𝐢𝐫 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬; 𝐚 𝐯𝐨𝐥𝐮𝐧𝐭𝐚𝐫𝐲 𝐜𝐨𝐚𝐜𝐡 𝐰𝐨𝐫𝐤𝐢𝐧𝐠 𝐰𝐢𝐭𝐡 𝐭𝐡𝐞 𝐧𝐞𝐱𝐭 𝐠𝐞𝐧𝐞𝐫𝐚𝐭𝐢𝐨𝐧. 𝐄𝐯𝐞𝐫𝐲 𝐨𝐧𝐞 𝐨𝐟 𝐭𝐡𝐞𝐬𝐞 𝐢𝐬 𝐚 𝐫𝐞𝐚𝐥 𝐞𝐱𝐚𝐦𝐩𝐥𝐞 𝐟𝐫𝐨𝐦 𝐭𝐡𝐞 𝐜𝐚𝐭𝐜𝐡𝐦𝐞𝐧𝐭 𝐚𝐫𝐞𝐚 𝐨𝐟 𝐒𝐭𝐫𝐚𝐭𝐡𝐩𝐞𝐟𝐟𝐞𝐫 𝐚𝐧𝐝 𝐢𝐭'𝐬  𝐧𝐨𝐭 𝐚 𝐜𝐨𝐢𝐧𝐜𝐢𝐝𝐞𝐧𝐜𝐞 𝐭𝐡𝐚𝐭 𝐰𝐞 𝐡𝐚𝐯𝐞 𝐭𝐡𝐞𝐬𝐞 𝐨𝐮𝐭𝐜𝐨𝐦𝐞𝐬. 𝐈𝐭 𝐢𝐬 𝐭𝐡𝐞 𝐫𝐞𝐚𝐥𝐢𝐭𝐲 𝐨𝐟 𝐜𝐡𝐢𝐥𝐝𝐫𝐞𝐧 𝐡𝐚𝐯𝐢𝐧𝐠 𝐚𝐜𝐜𝐞𝐬𝐬 𝐭𝐨 𝐭𝐡𝐞 𝐞𝐧𝐯𝐢𝐫𝐨𝐧𝐦𝐞𝐧𝐭 𝐚𝐧𝐝 𝐬𝐮𝐩𝐩𝐨𝐫𝐭 𝐢𝐧 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐢𝐧𝐠 𝐬𝐤𝐢𝐥𝐥𝐬 𝐢𝐧 𝐭𝐡𝐚𝐭 𝐞𝐧𝐯𝐢𝐫𝐨𝐧𝐦𝐞𝐧𝐭 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞𝐲 𝐜𝐚𝐧 𝐭𝐚𝐤𝐞 𝐰𝐢𝐭𝐡 𝐭𝐡𝐞𝐦 𝐭𝐡𝐫𝐨𝐮𝐠𝐡𝐨𝐮𝐭 𝐭𝐡𝐞𝐢𝐫 𝐚𝐝𝐮𝐥𝐭 𝐥𝐢𝐟𝐞.\n𝐓𝐡𝐞𝐬𝐞 𝐠𝐫𝐚𝐬𝐬𝐫𝐨𝐨𝐭𝐬 𝐛𝐞𝐧𝐞𝐟𝐢𝐭𝐬 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐥𝐨𝐬𝐭 𝐰𝐢𝐭𝐡 𝐭𝐡𝐞 𝐝𝐞𝐬𝐭𝐫𝐮𝐜𝐭𝐢𝐨𝐧 𝐨𝐟 𝐭𝐡𝐞 𝐭𝐫𝐚𝐢𝐥𝐬. 𝐓𝐡𝐞 𝐩𝐨𝐭𝐞𝐧𝐭𝐢𝐚𝐥 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐜𝐨𝐬𝐭𝐬 𝐨𝐟 𝐚 𝐜𝐨𝐡𝐨𝐫𝐭 𝐧𝐨𝐭 𝐞𝐧𝐠𝐚𝐠𝐞𝐝 𝐰𝐢𝐭𝐡 𝐭𝐡𝐞𝐢𝐫 𝐞𝐧𝐯𝐢𝐫𝐨𝐧𝐦𝐞𝐧𝐭 𝐢𝐬 𝐡𝐢𝐠𝐡 - 𝐚 𝐜𝐡𝐢𝐥𝐝 𝐫𝐢𝐝𝐢𝐧𝐠 𝐚 𝐛𝐢𝐤𝐞 𝐢𝐧 𝐭𝐡𝐞 𝐟𝐨𝐫𝐞𝐬𝐭 𝐰𝐢𝐭𝐡 𝐭𝐡𝐞𝐢𝐫 𝐟𝐫𝐢𝐞𝐧𝐝𝐬 𝐢𝐬 𝐧𝐨𝐭 𝐬𝐞𝐭𝐭𝐢𝐧𝐠 𝐛𝐮𝐢𝐥𝐝𝐢𝐧𝐠𝐬 𝐨𝐧 𝐟𝐢𝐫𝐞 𝐨𝐫 𝐬𝐩𝐫𝐚𝐲𝐢𝐧𝐠 𝐠𝐫𝐚𝐟𝐟𝐢𝐭𝐢.\n𝐓𝐡𝐞 𝐨𝐭𝐡𝐞𝐫 𝐚𝐫𝐞𝐚 𝐨𝐟 𝐢𝐧𝐭𝐞𝐫𝐞𝐬𝐭 𝐭𝐨 𝐦𝐞 𝐢𝐬 𝐚𝐝𝐯𝐞𝐧𝐭𝐮𝐫𝐞 𝐭𝐨𝐮𝐫𝐢𝐬𝐦.\n𝐓𝐡𝐞 𝐫𝐨𝐮𝐭𝐞 𝐬𝐞𝐜𝐭𝐢𝐨𝐧𝐬 𝟓 𝐭𝐨 𝟕 𝐜𝐨𝐯𝐞𝐫 𝐚𝐫𝐞𝐚𝐬 𝐮𝐬𝐞𝐝 𝐞𝐱𝐭𝐞𝐧𝐬𝐢𝐯𝐞𝐥𝐲 𝐟𝐨𝐫 𝐚𝐝𝐯𝐞𝐧𝐭𝐮𝐫𝐞 𝐭𝐫𝐚𝐯𝐞𝐥, 𝐜𝐲𝐜𝐥𝐞 𝐭𝐨𝐮𝐫𝐢𝐬𝐦 𝐚𝐧𝐝 𝐚 𝐧𝐮𝐦𝐛𝐞𝐫 𝐨𝐟 𝐨𝐟𝐟-𝐫𝐨𝐚𝐝 𝐞𝐯𝐞𝐧𝐭𝐬. 𝐓𝐡𝐞 𝐒𝐭𝐫𝐚𝐭𝐡𝐏𝐮𝐟𝐟𝐞𝐫 𝐞𝐯𝐞𝐧𝐭, 𝐦𝐞𝐧𝐭𝐢𝐨𝐧𝐞𝐝 𝐛𝐲 𝐚 𝐧𝐮𝐦𝐛𝐞𝐫 𝐨𝐟 𝐩𝐞𝐨𝐩𝐥𝐞, 𝐢𝐬 𝐰𝐞𝐥𝐥 𝐤𝐧𝐨𝐰𝐧 𝐞𝐯𝐞𝐧 𝐭𝐨 𝐧𝐨𝐧-𝐜𝐲𝐜𝐥𝐢𝐬𝐭𝐬, 𝐛𝐮𝐭 𝐭𝐡𝐞 𝐭𝐫𝐚𝐢𝐥𝐬 𝐢𝐧 𝐭𝐡𝐢𝐬 𝐚𝐫𝐞𝐚 𝐟𝐨𝐫𝐦 𝐩𝐚𝐫𝐭 𝐨𝐟 𝐭𝐡𝐞 𝐫𝐨𝐮𝐭𝐞𝐬 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝 𝟓𝟓𝟎 𝐨𝐟𝐟-𝐫𝐨𝐚𝐝 𝐞𝐯𝐞𝐧𝐭 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐆𝐁 𝐃𝐮𝐫𝐨 𝐫𝐨𝐮𝐭𝐞𝐬 𝐰𝐡𝐢𝐜𝐡 𝐡𝐚𝐯𝐞 𝐞𝐧𝐜𝐨𝐮𝐫𝐚𝐠𝐞𝐝 𝐩𝐞𝐨𝐩𝐥𝐞 𝐭𝐨 𝐭𝐫𝐲 𝐭𝐡𝐞𝐬𝐞 𝐥𝐨𝐧𝐠-𝐝𝐢𝐬𝐭𝐚𝐧𝐜𝐞 𝐫𝐨𝐮𝐭𝐞𝐬. 𝐓𝐡𝐞 𝐭𝐫𝐚𝐢𝐥𝐬 𝐞𝐧𝐚𝐛𝐥𝐞 𝐨𝐟𝐟-𝐫𝐨𝐚𝐝 𝐥𝐢𝐧𝐤𝐬 𝐟𝐫𝐨𝐦 𝐂𝐨𝐧𝐭𝐢𝐧 𝐭𝐨 𝐁𝐥𝐚𝐜𝐤-𝐁𝐫𝐢𝐝𝐠𝐞, 𝐄𝐯𝐚𝐧𝐭𝐨𝐧, 𝐎𝐲𝐤𝐞𝐥 𝐁𝐫𝐢𝐝𝐠𝐞, 𝐒𝐭𝐫𝐚𝐭𝐡 𝐆𝐥𝐚𝐬𝐬, 𝐒𝐭𝐫𝐚𝐭𝐡 𝐑𝐮𝐬𝐝𝐚𝐥𝐞 – 𝐭𝐡𝐞𝐬𝐞 𝐚𝐫𝐞 𝐚𝐥𝐥 𝐢𝐦𝐩𝐚𝐜𝐭𝐞𝐝 𝐛𝐲 𝐭𝐡𝐞 𝐩𝐫𝐨𝐩𝐨𝐬𝐞𝐝 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭.\n𝐓𝐡𝐞 𝐛𝐢𝐤𝐞 𝐢𝐧𝐝𝐮𝐬𝐭𝐫𝐲 𝐫𝐞𝐩𝐨𝐫𝐭𝐬 𝐭𝐡𝐚𝐭 “𝐠𝐫𝐚𝐯𝐞𝐥 𝐛𝐢𝐤𝐞𝐬 𝐡𝐚𝐯𝐞 𝐟𝐨𝐫𝐦𝐞𝐝 𝐭𝐡𝐞 𝐛𝐢𝐠𝐠𝐞𝐬𝐭 𝐠𝐫𝐨𝐰𝐭𝐡 𝐦𝐚𝐫𝐤𝐞𝐭𝐬 𝐢𝐧 𝐭𝐡𝐞 𝐰𝐨𝐫𝐥𝐝 𝐨𝐟 𝐜𝐲𝐜𝐥𝐢𝐧𝐠 𝐰𝐢𝐭𝐡 𝐬𝐭𝐫𝐚𝐭𝐞𝐠𝐢𝐜 𝐚𝐧𝐚𝐥𝐲𝐬𝐭𝐬 𝐟𝐨𝐫𝐞𝐜𝐚𝐬𝐭𝐢𝐧𝐠 𝟗.𝟖% 𝐠𝐫𝐨𝐰𝐭𝐡 𝐭𝐨 𝟐𝟎𝟐𝟔-𝟑𝟑”. 𝐓𝐡𝐞 𝐠𝐫𝐨𝐰𝐢𝐧𝐠 𝐩𝐨𝐩𝐮𝐥𝐚𝐫𝐢𝐭𝐲 𝐨𝐟 𝐠𝐫𝐚𝐯𝐞𝐥 𝐛𝐢𝐤𝐢𝐧𝐠 𝐚𝐧𝐝 𝐨𝐟𝐟-𝐫𝐨𝐚𝐝 𝐭𝐨𝐮𝐫𝐢𝐧𝐠 𝐡𝐚𝐬 𝐛𝐞𝐞𝐧 𝐫𝐞𝐟𝐥𝐞𝐜𝐭𝐞𝐝 𝐢𝐧 𝐨𝐮𝐫 𝐚𝐫𝐞𝐚. 𝐈𝐭 𝐢𝐬 𝐝𝐞𝐬𝐜𝐫𝐢𝐛𝐞𝐝 𝐛𝐲 𝐭𝐨𝐮𝐫𝐢𝐬𝐦 𝐚𝐧𝐚𝐥𝐲𝐬𝐭𝐬 𝐚𝐬 𝐭𝐡𝐞 𝐭𝐨𝐮𝐫𝐢𝐬𝐭 𝐛𝐨𝐨𝐦 𝐧𝐨-𝐛𝐨𝐝𝐲 𝐢𝐬 𝐭𝐚𝐥𝐤𝐢𝐧𝐠 𝐚𝐛𝐨𝐮𝐭 𝐚𝐧𝐝 𝐢𝐬 𝐝𝐫𝐢𝐯𝐞𝐧 𝐛𝐲 𝐜𝐲𝐜𝐥𝐢𝐧𝐠 𝐭𝐫𝐞𝐧𝐝𝐬 𝐢𝐧𝐜𝐥𝐮𝐝𝐞 𝐭𝐡𝐞 𝐫𝐢𝐬𝐞 𝐨𝐟 𝐞-𝐛𝐢𝐤𝐞𝐬, 𝐠𝐫𝐚𝐯𝐞𝐥 𝐛𝐢𝐤𝐢𝐧𝐠 𝐚𝐧𝐝 𝐛𝐢𝐤𝐞𝐩𝐚𝐜𝐤𝐢𝐧𝐠 𝐚𝐧𝐝 𝐩𝐞𝐨𝐩𝐥𝐞’𝐬 𝐝𝐞𝐬𝐢𝐫𝐞 𝐭𝐨 𝐞𝐬𝐜𝐚𝐩𝐞 𝐮𝐫𝐛𝐚𝐧 𝐞𝐧𝐯𝐢𝐫𝐨𝐧𝐦𝐞𝐧𝐭𝐬.\n𝐂𝐲𝐜𝐥𝐢𝐧𝐠 𝐚𝐧𝐝 𝐦𝐨𝐮𝐧𝐭𝐚𝐢𝐧 𝐛𝐢𝐤𝐢𝐧𝐠 𝐭𝐨𝐮𝐫𝐢𝐬𝐦 𝐦𝐚𝐤𝐞 𝐚 𝐬𝐢𝐠𝐧𝐢𝐟𝐢𝐜𝐚𝐧𝐭 𝐜𝐨𝐧𝐭𝐫𝐢𝐛𝐮𝐭𝐢𝐨𝐧 𝐭𝐨 𝐭𝐡𝐞 𝐒𝐜𝐨𝐭𝐭𝐢𝐬𝐡 𝐞𝐜𝐨𝐧𝐨𝐦𝐲 𝐨𝐟 𝐛𝐞𝐭𝐰𝐞𝐞𝐧 £𝟐𝟒𝟏𝐦 𝐚𝐧𝐝 £𝟑𝟔𝟐𝐦 𝐩𝐞𝐫 𝐲𝐞𝐚𝐫”. \n𝐁𝐨𝐭𝐡 𝐢𝐧𝐝𝐞𝐩𝐞𝐧𝐝𝐞𝐧𝐭 𝐭𝐨𝐮𝐫𝐢𝐧𝐠 𝐜𝐲𝐜𝐥𝐢𝐬𝐭𝐬 𝐚𝐧𝐝 𝐚𝐝𝐯𝐞𝐧𝐭𝐮𝐫𝐞 𝐡𝐨𝐥𝐢𝐝𝐚𝐲 𝐠𝐫𝐨𝐮𝐩𝐬 𝐮𝐬𝐞 𝐭𝐡𝐞 𝐟𝐨𝐫𝐞𝐬𝐭𝐫𝐲 𝐫𝐨𝐮𝐭𝐞𝐬 𝐭𝐡𝐫𝐨𝐮𝐠𝐡 𝐭𝐡𝐞 𝐢𝐦𝐩𝐚𝐜𝐭𝐞𝐝 𝐚𝐫𝐞𝐚𝐬 𝐰𝐢𝐭𝐡 𝐞𝐜𝐨𝐧𝐨𝐦𝐢𝐜 𝐛𝐞𝐧𝐞𝐟𝐢𝐭𝐬 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐫𝐮𝐫𝐚𝐥 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬. 𝐓𝐡𝐞 𝐞𝐜𝐨𝐧𝐨𝐦𝐢𝐜 𝐛𝐞𝐧𝐞𝐟𝐢𝐭𝐬 𝐭𝐨 𝐭𝐡𝐞 𝐔𝐊 𝐰𝐞𝐫𝐞 𝐫𝐞𝐩𝐨𝐫𝐭𝐞𝐝 𝐛𝐲 𝐂𝐲𝐜𝐥𝐢𝐧𝐠 𝐔𝐊 𝐚𝐬 £𝟓𝟐𝟎𝐌 𝐨𝐟 𝐭𝐨𝐮𝐫𝐢𝐬𝐦 𝐬𝐩𝐞𝐧𝐝. 𝐓𝐡𝐢𝐬 𝐰𝐢𝐥𝐥 𝐡𝐚𝐯𝐞 𝐢𝐧𝐜𝐫𝐞𝐚𝐬𝐞𝐝 𝐬𝐢𝐧𝐜𝐞 𝟐𝟎𝟐𝟎 𝐰𝐢𝐭𝐡 𝐭𝐡𝐞 𝐠𝐫𝐨𝐰𝐭𝐡 𝐨𝐟 𝐚𝐝𝐯𝐞𝐧𝐭𝐮𝐫𝐞 𝐫𝐢𝐝𝐢𝐧𝐠 𝐟𝐨𝐫 𝐰𝐡𝐢𝐜𝐡 𝐭𝐡𝐞 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝𝐬, 𝐢𝐧𝐜𝐥𝐮𝐝𝐢𝐧𝐠 𝐨𝐮𝐫 𝐚𝐫𝐞𝐚 𝐢𝐬 𝐚 𝐬𝐭𝐫𝐨𝐧𝐠𝐡𝐨𝐥𝐝 𝐓𝐡𝐞𝐬𝐞 𝐟𝐨𝐫𝐞𝐬𝐭𝐫𝐲 𝐮𝐬𝐞𝐫𝐬 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐚𝐟𝐟𝐞𝐜𝐭𝐞𝐝 𝐛𝐲 𝐭𝐡𝐞 𝐩𝐫𝐨𝐩𝐨𝐬𝐞𝐝 𝐰𝐨𝐫𝐤𝐬. 𝐓𝐡𝐞𝐬𝐞 𝐫𝐢𝐝𝐞𝐫𝐬 𝐰𝐢𝐥𝐥 𝐚𝐥𝐬𝐨 𝐭𝐫𝐚𝐯𝐞𝐥 𝐦𝐮𝐜𝐡 𝐟𝐮𝐫𝐭𝐡𝐞𝐫 𝐚𝐟𝐢𝐞𝐥𝐝 𝐭𝐡𝐚𝐧 𝐭𝐡𝐞 𝐚𝐫𝐞𝐚𝐬 𝐝𝐢𝐫𝐞𝐜𝐭𝐥𝐲 𝐚𝐫𝐨𝐮𝐧𝐝 𝐯𝐢𝐥𝐥𝐚𝐠𝐞𝐬. 𝐓𝐡𝐞 𝐫𝐢𝐬𝐤𝐬 𝐩𝐫𝐞𝐬𝐞𝐧𝐭𝐞𝐝 𝐛𝐲 𝐜𝐲𝐜𝐥𝐢𝐬𝐭𝐬 (𝐚𝐧𝐝 𝐰𝐚𝐥𝐤𝐞𝐫𝐬) 𝐢𝐧𝐭𝐞𝐫𝐬𝐞𝐜𝐭𝐢𝐧𝐠 𝐰𝐢𝐭𝐡 𝐢𝐧𝐝𝐮𝐬𝐭𝐫𝐲 𝐯𝐞𝐡𝐢𝐜𝐥𝐞𝐬 𝐢𝐬 𝐫𝐞𝐚𝐥 𝐚𝐧𝐝 𝐰𝐢𝐥𝐥 𝐚𝐥𝐬𝐨 𝐩𝐫𝐞𝐬𝐞𝐧𝐭 𝐟𝐚𝐫 𝐟𝐫𝐨𝐦 𝐩𝐨𝐩𝐮𝐥𝐚𝐭𝐞𝐝 𝐚𝐫𝐞𝐚𝐬.\n𝐓𝐡𝐞 𝐟𝐨𝐜𝐮𝐬 𝐦𝐮𝐬𝐭 𝐛𝐞 𝐦𝐚𝐢𝐧𝐭𝐚𝐢𝐧𝐢𝐧𝐠 𝐭𝐡𝐞 𝐭𝐫𝐚𝐢𝐥𝐬, 𝐟𝐨𝐫 𝐩𝐞𝐨𝐩𝐥𝐞 𝐠𝐞𝐭𝐭𝐢𝐧𝐠 𝐚𝐰𝐚𝐲 𝐟𝐫𝐨𝐦 𝐚𝐧 𝐢𝐧𝐝𝐮𝐬𝐭𝐫𝐢𝐚𝐥 𝐚𝐫𝐞𝐚, 𝐧𝐨𝐭 𝐜𝐨𝐦𝐢𝐧𝐠 𝐭𝐨 𝐨𝐧𝐞.\n𝐓𝐡𝐞 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐢𝐦𝐩𝐚𝐜𝐭𝐬 𝐡𝐚𝐯𝐞 𝐛𝐞𝐞𝐧 𝐝𝐢𝐟𝐟𝐢𝐜𝐮𝐥𝐭 𝐭𝐨 𝐩𝐫𝐨𝐩𝐞𝐫𝐥𝐲 𝐚𝐬𝐬𝐞𝐬𝐬 𝐚𝐬 𝐢𝐧𝐟𝐨𝐫𝐦𝐚𝐭𝐢𝐨𝐧 𝐩𝐫𝐨𝐯𝐢𝐬𝐢𝐨𝐧 𝐢𝐬 𝐞𝐢𝐭𝐡𝐞𝐫 𝐦𝐢𝐬𝐬𝐢𝐧𝐠, 𝐢𝐧𝐚𝐩𝐩𝐫𝐨𝐩𝐫𝐢𝐚𝐭𝐞 𝐨𝐫 𝐚 𝐝𝐞𝐥𝐮𝐠𝐞 𝐭𝐡𝐚𝐭 𝐢𝐬 𝐢𝐦𝐩𝐨𝐬𝐬𝐢𝐛𝐥𝐞 𝐟𝐨𝐫 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐬𝐭𝐚𝐤𝐞𝐡𝐨𝐥𝐝𝐞𝐫𝐬 𝐥𝐢𝐤𝐞 𝐦𝐲𝐬𝐞𝐥𝐟 𝐭𝐨 𝐚𝐧𝐚𝐥𝐲𝐬𝐞. 𝐓𝐡𝐞 𝐩𝐥𝐚𝐧 𝐨𝐧𝐥𝐲 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐬 𝐚𝐜𝐜𝐞𝐬𝐬 𝐟𝐫𝐨𝐦 𝐚 𝐬𝐢𝐭𝐞 𝐭𝐫𝐚𝐟𝐟𝐢𝐜 𝐩𝐞𝐫𝐬𝐩𝐞𝐜𝐭𝐢𝐯𝐞, 𝐧𝐨𝐭 𝐚 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐮𝐬𝐞 𝐩𝐞𝐫𝐬𝐩𝐞𝐜𝐭𝐢𝐯𝐞. 𝐓𝐡𝐞𝐫𝐞 𝐢𝐬 𝐧𝐨 𝐢𝐝𝐞𝐧𝐭𝐢𝐟𝐢𝐜𝐚𝐭𝐢𝐨𝐧 𝐨𝐟 𝐭𝐡𝐞 𝐬𝐩𝐞𝐜𝐢𝐟𝐢𝐜 𝐩𝐚𝐭𝐡𝐬 𝐚𝐧𝐝 𝐭𝐫𝐚𝐢𝐥𝐬 𝐚𝐟𝐟𝐞𝐜𝐭𝐞𝐝, 𝐡𝐨𝐰 𝐚𝐜𝐜𝐞𝐬𝐬 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐫𝐞𝐭𝐚𝐢𝐧𝐞𝐝 𝐨𝐫 𝐦𝐚𝐧𝐚𝐠𝐞𝐝 𝐝𝐮𝐫𝐢𝐧𝐠 𝐜𝐨𝐧𝐬𝐭𝐫𝐮𝐜𝐭𝐢𝐨𝐧 𝐚𝐧𝐝 𝐰𝐡𝐚𝐭 𝐭𝐡𝐞𝐢𝐫 𝐬𝐩𝐞𝐜𝐢𝐟𝐢𝐜 𝐫𝐞𝐦𝐞𝐝𝐢𝐚𝐭𝐢𝐨𝐧𝐬 𝐰𝐢𝐥𝐥 𝐛𝐞.\n 𝐖𝐡𝐢𝐥𝐞 𝐞𝐧𝐯𝐢𝐫𝐨𝐧𝐦𝐞𝐧𝐭𝐚𝐥 𝐚𝐧𝐝 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐢𝐦𝐩𝐚𝐜𝐭 𝐢𝐬 𝐚𝐜𝐤𝐧𝐨𝐰𝐥𝐞𝐝𝐠𝐞𝐝 𝐛𝐲 𝐒𝐒𝐄𝐍 𝐢𝐧 𝐭𝐡𝐞𝐢𝐫 𝐬𝐮𝐛𝐦𝐢𝐬𝐬𝐢𝐨𝐧, 𝐢𝐭 𝐢𝐬 𝐧𝐨𝐭 𝐝𝐞𝐚𝐥𝐭 𝐰𝐢𝐭𝐡 𝐭𝐨 𝐚𝐧𝐲 𝐥𝐞𝐯𝐞𝐥 𝐨𝐟 𝐝𝐞𝐭𝐚𝐢𝐥 𝐭𝐡𝐚𝐭 𝐢𝐦𝐩𝐥𝐢𝐞𝐬 𝐬𝐞𝐫𝐢𝐨𝐮𝐬 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐚𝐭𝐢𝐨𝐧 𝐨𝐟 𝐭𝐡𝐞 𝐢𝐦𝐩𝐚𝐜𝐭𝐬 𝐨𝐫 𝐢𝐬𝐬𝐮𝐞𝐬 𝐟𝐨𝐫 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬. 𝐓𝐡𝐞𝐢𝐫 𝐫𝐢𝐬𝐤 𝐚𝐬𝐬𝐞𝐬𝐬𝐦𝐞𝐧𝐭 𝐩𝐫𝐞𝐬𝐞𝐧𝐭𝐚𝐭𝐢𝐨𝐧 𝐨𝐟 𝐚𝐥𝐭𝐞𝐫𝐧𝐚𝐭𝐢𝐯𝐞 𝐨𝐩𝐭𝐢𝐨𝐧𝐬 𝐢𝐬 𝐝𝐢𝐬𝐢𝐧𝐠𝐞𝐧𝐮𝐨𝐮𝐬 𝐚𝐬 𝐭𝐡𝐞 𝐟𝐢𝐧𝐚𝐧𝐜𝐢𝐚𝐥 𝐢𝐦𝐩𝐚𝐜𝐭 𝐢𝐬 𝐚𝐬𝐬𝐞𝐬𝐬𝐞𝐝 𝐨𝐯𝐞𝐫 𝐚 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐛𝐮𝐝𝐠𝐞𝐭 𝐜𝐲𝐜𝐥𝐞 𝐰𝐢𝐭𝐡 𝐞𝐧𝐯𝐢𝐫𝐨𝐧𝐦𝐞𝐧𝐭𝐚𝐥 𝐢𝐦𝐩𝐚𝐜𝐭 𝐫𝐚𝐭𝐞𝐝 𝐫𝐞𝐥𝐚𝐭𝐢𝐯𝐞𝐥𝐲 𝐥𝐨𝐰 𝐫𝐞𝐥𝐚𝐭𝐢𝐯𝐞 𝐭𝐨 𝐭𝐡𝐚𝐭. 𝐓𝐡𝐞 𝐫𝐞𝐚𝐥𝐢𝐭𝐲 𝐨𝐟 𝐞𝐧𝐯𝐢𝐫𝐨𝐧𝐦𝐞𝐧𝐭𝐚𝐥 𝐢𝐦𝐩𝐚𝐜𝐭 𝐟𝐨𝐫 𝐚 𝐩𝐞𝐫𝐢𝐨𝐝 𝐨𝐟 𝟔𝟎+ 𝐲𝐞𝐚𝐫𝐬 𝐢𝐬 𝐯𝐞𝐫𝐲 𝐡𝐢𝐠𝐡; 𝐭𝐡𝐢𝐬 𝐢𝐦𝐩𝐚𝐜𝐭 𝐢𝐬 𝐦𝐢𝐬-𝐫𝐞𝐩𝐫𝐞𝐬𝐞𝐧𝐭𝐞𝐝.\n𝐓𝐡𝐞𝐫𝐞 𝐡𝐚𝐬 𝐛𝐞𝐞𝐧 𝐥𝐢𝐭𝐭𝐥𝐞 𝐠𝐞𝐧𝐮𝐢𝐧𝐞 𝐞𝐧𝐠𝐚𝐠𝐞𝐦𝐞𝐧𝐭 𝐰𝐢𝐭𝐡 𝐭𝐡𝐞 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐚𝐬 𝐚 𝐩𝐚𝐫𝐭𝐧𝐞𝐫 𝐢𝐧 𝐭𝐡𝐢𝐬 𝐩𝐫𝐨𝐣𝐞𝐜𝐭. 𝐀𝐬 𝐨𝐭𝐡𝐞𝐫 𝐩𝐫𝐞𝐬𝐞𝐧𝐭𝐞𝐫𝐬 𝐡𝐚𝐯𝐞 𝐬𝐚𝐢𝐝, 𝐢𝐭 𝐟𝐞𝐞𝐥𝐬 𝐥𝐢𝐤𝐞 𝐧𝐨𝐭𝐡𝐢𝐧𝐠 𝐛𝐮𝐭 𝐥𝐢𝐩 𝐬𝐞𝐫𝐯𝐢𝐜𝐞 𝐭𝐨 𝐭𝐡𝐞𝐢𝐫 𝐜𝐨𝐧𝐬𝐮𝐥𝐭𝐚𝐭𝐢𝐨𝐧 𝐨𝐛𝐥𝐢𝐠𝐚𝐭𝐢𝐨𝐧𝐬 𝐰𝐢𝐭𝐡 𝐭𝐡𝐞 𝐫𝐞𝐬𝐮𝐥𝐭 𝐧𝐨𝐰 𝐭𝐡𝐚𝐭 𝐨𝐮𝐫 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐜𝐨𝐦𝐩𝐥𝐞𝐭𝐞𝐥𝐲 𝐝𝐢𝐬𝐭𝐫𝐮𝐬𝐭 𝐭𝐡𝐞 𝐨𝐫𝐠𝐚𝐧𝐢𝐬𝐚𝐭𝐢𝐨𝐧 𝐚𝐧𝐝 𝐟𝐞𝐚𝐫 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐨𝐮𝐭𝐜𝐨𝐦𝐞𝐬 𝐟𝐨𝐫 𝐭𝐡𝐞𝐢𝐫 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬.  𝐖𝐞 𝐡𝐚𝐯𝐞 𝐧𝐨 𝐜𝐨𝐧𝐟𝐢𝐝𝐞𝐧𝐜𝐞 𝐭𝐡𝐚𝐭 𝐰𝐡𝐚𝐭 𝐰𝐢𝐥𝐥 𝐫𝐞𝐬𝐮𝐥𝐭 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐚𝐧𝐲𝐭𝐡𝐢𝐧𝐠 𝐨𝐭𝐡𝐞𝐫 𝐭𝐡𝐚𝐧 𝐚 𝐡𝐢𝐠𝐡𝐥𝐲 𝐝𝐢𝐬𝐫𝐮𝐩𝐭𝐢𝐯𝐞 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭 𝐚𝐧𝐝 𝐚 𝐝𝐞𝐬𝐞𝐜𝐫𝐚𝐭𝐢𝐨𝐧 𝐨𝐟 𝐭𝐡𝐞 𝐞𝐧𝐯𝐢𝐫𝐨𝐧𝐦𝐞𝐧𝐭 𝐰𝐢𝐭𝐡 𝐚 𝐥𝐨𝐬𝐬 𝐨𝐟 𝐰𝐚𝐥𝐤𝐢𝐧𝐠, 𝐜𝐲𝐜𝐥𝐢𝐧𝐠 𝐚𝐧𝐝 𝐫𝐞𝐜𝐫𝐞𝐚𝐭𝐢𝐨𝐧𝐚𝐥 𝐚𝐜𝐜𝐞𝐬𝐬 𝐭𝐨 𝐭𝐡𝐞 𝐚𝐫𝐞𝐚\n𝐈𝐟 𝐢𝐭 𝐢𝐬 𝐭𝐨 𝐩𝐫𝐨𝐜𝐞𝐞𝐝, 𝐒𝐒𝐄𝐍 𝐦𝐮𝐬𝐭 𝐩𝐫𝐨𝐩𝐞𝐫𝐥𝐲 𝐚𝐧𝐝 𝐞𝐧𝐠𝐚𝐠𝐞 𝐰𝐢𝐭𝐡 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐚𝐧𝐝 𝐦𝐚𝐧𝐚𝐠𝐞 𝐚𝐜𝐜𝐞𝐬𝐬, 𝐦𝐚𝐢𝐧𝐭𝐚𝐢𝐧 𝐫𝐨𝐮𝐭𝐞𝐬 𝐚𝐧𝐝 𝐚𝐠𝐫𝐞𝐞 𝐬𝐩𝐞𝐜𝐢𝐟𝐢𝐜 𝐫𝐞𝐦𝐞𝐝𝐢𝐚𝐭𝐢𝐨𝐧 𝐰𝐡𝐞𝐫𝐞 𝐫𝐞𝐪𝐮𝐢𝐫𝐞𝐝. 𝐈𝐭 𝐢𝐬 𝐞𝐬𝐬𝐞𝐧𝐭𝐢𝐚𝐥 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞𝐫𝐞 𝐢𝐬 𝐧𝐨 𝐭𝐞𝐦𝐩𝐨𝐫𝐚𝐫𝐲 𝐨𝐫 𝐩𝐞𝐫𝐦𝐚𝐧𝐞𝐧𝐭 𝐥𝐨𝐬𝐬 𝐨𝐟 𝐚𝐦𝐞𝐧𝐢𝐭𝐲 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐚𝐟𝐟𝐞𝐜𝐭𝐞𝐝 𝐛𝐲 𝐭𝐡𝐢𝐬 𝐩𝐫𝐨𝐣𝐞𝐜𝐭.\n𝐈 𝐮𝐫𝐠𝐞 𝐲𝐨𝐮 - 𝐧𝐨𝐭 𝐧𝐨𝐰, 𝐚𝐧𝐝 𝐧𝐨𝐭 𝐢𝐧 𝐭𝐡𝐢𝐬 𝐰𝐚𝐲.'\n𝐑𝐨𝐧 𝐌𝐜𝐀𝐮𝐥𝐞𝐲, 𝐂𝐡𝐚𝐢𝐫 𝐨𝐟 𝐒𝐭𝐫𝐚𝐭𝐡𝐩𝐞𝐟𝐟𝐞𝐫 𝐂𝐂 presented next and said:\n𝐈 𝐡𝐚𝐯𝐞 𝐦𝐚𝐧𝐲 𝐲𝐞𝐚𝐫𝐬 𝐨𝐟 𝐞𝐱𝐩𝐞𝐫𝐢𝐞𝐧𝐜𝐞 𝐫𝐮𝐧𝐧𝐢𝐧𝐠 𝐥𝐚𝐫𝐠𝐞 𝐨𝐫𝐠𝐚𝐧𝐢𝐬𝐚𝐭𝐢𝐨𝐧𝐬 𝐬𝐮𝐜𝐡 𝐚𝐬 𝐍𝐞𝐭𝐰𝐨𝐫𝐤 𝐑𝐚𝐢𝐥 𝐰𝐢𝐭𝐡 𝐒𝐜𝐨𝐭𝐥𝐚𝐧𝐝 𝐰𝐢𝐝𝐞 𝐫𝐞𝐬𝐩𝐨𝐧𝐬𝐢𝐛𝐢𝐥𝐢𝐭𝐢𝐞𝐬. 𝐓𝐡𝐚𝐭 𝐞𝐱𝐩𝐞𝐫𝐢𝐞𝐧𝐜𝐞 𝐢𝐧𝐜𝐥𝐮𝐝𝐞𝐬 𝐭𝐡𝐞 𝐝𝐞𝐥𝐢𝐯𝐞𝐫𝐲 𝐨𝐟 𝐦𝐚𝐣𝐨𝐫 𝐩𝐫𝐨𝐣𝐞𝐜𝐭𝐬 𝐚𝐜𝐫𝐨𝐬𝐬 𝐒𝐜𝐨𝐭𝐥𝐚𝐧𝐝 𝐬𝐮𝐜𝐡 𝐚𝐬 𝐭𝐡𝐞 𝐫𝐞𝐢𝐧𝐬𝐭𝐚𝐭𝐞𝐦𝐞𝐧𝐭 𝐨𝐟 𝐭𝐡𝐞 𝐀𝐢𝐫𝐝𝐫𝐢𝐞 𝐭𝐨 𝐁𝐚𝐭𝐡𝐠𝐚𝐭𝐞 𝐫𝐚𝐢𝐥𝐰𝐚𝐲, 𝐚 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐰𝐡𝐢𝐜𝐡 𝐫𝐞𝐪𝐮𝐢𝐫𝐞𝐝 𝐞𝐱𝐭𝐞𝐧𝐬𝐢𝐯𝐞 𝐩𝐮𝐛𝐥𝐢𝐜 𝐜𝐨𝐧𝐬𝐮𝐥𝐭𝐚𝐭𝐢𝐨𝐧 𝐛𝐞𝐟𝐨𝐫𝐞 𝐢𝐭 𝐜𝐨𝐦𝐦𝐞𝐧𝐜𝐞𝐝.\n𝐈 𝐦𝐞𝐧𝐭𝐢𝐨𝐧 𝐭𝐡𝐢𝐬 𝐬𝐢𝐦𝐩𝐥𝐲 𝐭𝐨 𝐬𝐭𝐚𝐭𝐞 𝐭𝐡𝐚𝐭 𝐈 𝐤𝐧𝐨𝐰 𝐰𝐡𝐚𝐭 𝐩𝐫𝐨𝐩𝐞𝐫 𝐩𝐮𝐛𝐥𝐢𝐜 𝐜𝐨𝐧𝐬𝐮𝐥𝐭𝐚𝐭𝐢𝐨𝐧 𝐥𝐨𝐨𝐤𝐬 𝐥𝐢𝐤𝐞.\n𝐈 𝐰𝐢𝐬𝐡 𝐭𝐨 𝐜𝐨𝐯𝐞𝐫 𝐟𝐢𝐯𝐞 𝐚𝐫𝐞𝐚𝐬.\n𝐒𝐒𝐄𝐍’𝐬 𝐜𝐨𝐧𝐬𝐮𝐥𝐭𝐚𝐭𝐢𝐨𝐧 𝐩𝐫𝐨𝐜𝐞𝐬𝐬\n𝐎𝐧 𝟐𝐧𝐝 𝐌𝐚𝐲 𝟐𝟎𝟐𝟑, 𝐈 𝐜𝐡𝐚𝐢𝐫𝐞𝐝 𝐚 𝐦𝐞𝐞𝐭𝐢𝐧𝐠 𝐰𝐢𝐭𝐡 𝐬𝐞𝐧𝐢𝐨𝐫 𝐫𝐞𝐩𝐫𝐞𝐬𝐞𝐧𝐭𝐚𝐭𝐢𝐯𝐞𝐬 𝐨𝐟 𝐒𝐒𝐄𝐍 𝐢𝐧 𝐭𝐡𝐞𝐢𝐫 𝐨𝐟𝐟𝐢𝐜𝐞𝐬 𝐢𝐧 𝐈𝐧𝐯𝐞𝐫𝐧𝐞𝐬𝐬. 𝐓𝐡𝐞 𝐦𝐞𝐞𝐭𝐢𝐧𝐠 𝐥𝐚𝐬𝐭𝐞𝐝 𝐟𝐨𝐮𝐫 𝐚𝐧𝐝 𝐚 𝐡𝐚𝐥𝐟 𝐡𝐨𝐮𝐫𝐬. 𝐀𝐦𝐨𝐧𝐠𝐬𝐭 𝐨𝐭𝐡𝐞𝐫 𝐭𝐡𝐢𝐧𝐠𝐬, 𝐰𝐞 𝐩𝐫𝐨𝐩𝐨𝐬𝐞𝐝 𝐠𝐫𝐞𝐚𝐭𝐞𝐫 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐢𝐧𝐯𝐨𝐥𝐯𝐞𝐦𝐞𝐧𝐭 𝐢𝐧 𝐭𝐡𝐞 𝐝𝐞𝐬𝐢𝐠𝐧 𝐨𝐟 𝐭𝐡𝐞𝐢𝐫 𝐩𝐫𝐨𝐩𝐨𝐬𝐚𝐥𝐬 𝐩𝐚𝐫𝐭𝐢𝐜𝐮𝐥𝐚𝐫𝐥𝐲 𝐢𝐧 𝐫𝐞𝐥𝐚𝐭𝐢𝐨𝐧 𝐭𝐨 𝐭𝐡𝐞 𝐫𝐨𝐮𝐭𝐢𝐧𝐠 𝐨𝐟 𝐭𝐡𝐞 𝐎𝐇𝐋. 𝐒𝐒𝐄𝐍 𝐦𝐚𝐝𝐞 𝐩𝐨𝐬𝐢𝐭𝐢𝐯𝐞 𝐧𝐨𝐢𝐬𝐞𝐬 𝐢𝐧𝐜𝐥𝐮𝐝𝐢𝐧𝐠 𝐚 𝐩𝐫𝐨𝐦𝐢𝐬𝐞 𝐭𝐨 𝐰𝐫𝐢𝐭𝐞 𝐚𝐧𝐝 𝐬𝐡𝐚𝐫𝐞 𝐧𝐨𝐭𝐞𝐬 𝐨𝐟 𝐭𝐡𝐞 𝐦𝐞𝐞𝐭𝐢𝐧𝐠. 𝐖𝐞 𝐚𝐫𝐞 𝐬𝐭𝐢𝐥𝐥 𝐰𝐚𝐢𝐭𝐢𝐧𝐠 𝐟𝐨𝐫 𝐭𝐡𝐨𝐬𝐞 𝐧𝐨𝐭𝐞𝐬. 𝐈 𝐥𝐞𝐟𝐭 𝐦𝐢𝐥𝐝𝐥𝐲 𝐨𝐩𝐭𝐢𝐦𝐢𝐬𝐭𝐢𝐜 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞𝐲 𝐰𝐨𝐮𝐥𝐝 𝐭𝐚𝐤𝐞 𝐨𝐧 𝐛𝐨𝐚𝐫𝐝 𝐭𝐡𝐞 𝐜𝐨𝐦𝐦𝐞𝐧𝐭𝐬 𝐫𝐞𝐜𝐞𝐢𝐯𝐞𝐝 𝐟𝐫𝐨𝐦 𝐭𝐡𝐞 𝐥𝐨𝐜𝐚𝐥 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬. 𝐌𝐲 𝐨𝐩𝐭𝐢𝐦𝐢𝐬𝐦 𝐰𝐚𝐬 𝐦𝐢𝐬𝐩𝐥𝐚𝐜𝐞𝐝.\n𝐒𝐒𝐄𝐍 𝐚𝐭𝐭𝐞𝐧𝐝𝐞𝐝 𝐚 𝐦𝐞𝐞𝐭𝐢𝐧𝐠 𝐢𝐧 𝐭𝐡𝐢𝐬 𝐏𝐚𝐯𝐢𝐥𝐢𝐨𝐧 𝐨𝐧 𝟏𝟖𝐭𝐡 𝐌𝐚𝐲 𝟐𝟎𝟐𝟑. 𝐈 𝐜𝐡𝐚𝐢𝐫𝐞𝐝 𝐭𝐡𝐚𝐭 𝐦𝐞𝐞𝐭𝐢𝐧𝐠. 𝐈𝐭 𝐰𝐚𝐬 𝐚𝐭𝐭𝐞𝐧𝐝𝐞𝐝 𝐛𝐲 𝐨𝐯𝐞𝐫 𝟑𝟎𝟎 𝐩𝐞𝐨𝐩𝐥𝐞. 𝐓𝐡𝐞 𝐦𝐨𝐨𝐝 𝐨𝐟 𝐭𝐡𝐞 𝐦𝐞𝐞𝐭𝐢𝐧𝐠 𝐦𝐚𝐝𝐞 𝐯𝐞𝐫𝐲 𝐜𝐥𝐞𝐚𝐫 𝐭𝐡𝐞 𝐝𝐢𝐬𝐜𝐨𝐧𝐭𝐞𝐧𝐭 𝐰𝐢𝐭𝐡𝐢𝐧 𝐭𝐡𝐞 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐚𝐛𝐨𝐮𝐭 𝐭𝐡𝐞𝐢𝐫 𝐩𝐫𝐨𝐩𝐨𝐬𝐚𝐥𝐬.\n𝐓𝐡𝐫𝐨𝐮𝐠𝐡𝐨𝐮𝐭 𝐭𝐡𝐞𝐢𝐫 𝐬𝐨 𝐜𝐚𝐥𝐥𝐞𝐝 ‘𝐜𝐨𝐧𝐬𝐮𝐥𝐭𝐚𝐭𝐢𝐨𝐧’ 𝐩𝐫𝐨𝐜𝐞𝐬𝐬, 𝐒𝐒𝐄𝐍 𝐫𝐞𝐩𝐞𝐚𝐭𝐞𝐝𝐥𝐲 𝐬𝐭𝐚𝐭𝐞𝐝 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞 𝐰𝐚𝐲 𝐭𝐡𝐞𝐲 𝐭𝐨𝐨𝐤 𝐨𝐧 𝐛𝐨𝐚𝐫𝐝 𝐭𝐡𝐞 𝐢𝐦𝐩𝐚𝐜𝐭 𝐨𝐧 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐰𝐚𝐬 𝐭𝐡𝐫𝐨𝐮𝐠𝐡 𝐭𝐡𝐞𝐢𝐫 𝐜𝐨𝐧𝐬𝐮𝐥𝐭𝐚𝐭𝐢𝐨𝐧 𝐞𝐱𝐞𝐫𝐜𝐢𝐬𝐞.\n𝐒𝐨, 𝐰𝐡𝐚𝐭 𝐡𝐚𝐬 𝐜𝐡𝐚𝐧𝐠𝐞𝐝 𝐢𝐧 𝐭𝐡𝐞𝐢𝐫 𝐩𝐫𝐨𝐩𝐨𝐬𝐚𝐥𝐬 𝐚𝐬 𝐚 𝐫𝐞𝐬𝐮𝐥𝐭 𝐨𝐟 𝐭𝐡𝐞 𝐜𝐨𝐧𝐬𝐮𝐥𝐭𝐚𝐭𝐢𝐨𝐧 𝐩𝐫𝐨𝐜𝐞𝐬𝐬? 𝐈’𝐦 𝐧𝐨𝐭 𝐚𝐰𝐚𝐫𝐞 𝐨𝐟 𝐚𝐧𝐲 𝐬𝐢𝐠𝐧𝐢𝐟𝐢𝐜𝐚𝐧𝐭 𝐜𝐡𝐚𝐧𝐠𝐞𝐬. 𝐓𝐡𝐞𝐢𝐫 𝐝𝐨𝐜𝐮𝐦𝐞𝐧𝐭, ‘𝐀𝐥𝐢𝐠𝐧𝐦𝐞𝐧𝐭 𝐑𝐞𝐩𝐨𝐫𝐭 𝐨𝐧 𝐂𝐨𝐧𝐬𝐮𝐥𝐭𝐚𝐭𝐢𝐨𝐧’ 𝐝𝐚𝐭𝐞𝐝 𝐉𝐚𝐧𝐮𝐚𝐫𝐲 𝟐𝟎𝟐𝟓 𝐝𝐨𝐞𝐬 𝐧𝐨𝐭 𝐥𝐢𝐬𝐭 𝐚𝐧𝐲 𝐬𝐢𝐠𝐧𝐢𝐟𝐢𝐜𝐚𝐧𝐭 𝐜𝐡𝐚𝐧𝐠𝐞𝐬 𝐭𝐨 𝐭𝐡𝐞𝐢𝐫 𝐨𝐫𝐢𝐠𝐢𝐧𝐚𝐥 𝐩𝐥𝐚𝐧𝐬. 𝐈𝐧 𝐦𝐲 𝐯𝐢𝐞𝐰, 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐯𝐢𝐞𝐰 𝐨𝐟 𝐧𝐞𝐚𝐫𝐥𝐲 𝐞𝐯𝐞𝐫𝐲 𝐬𝐩𝐞𝐚𝐤𝐞𝐫 𝐰𝐞'𝐯𝐞 𝐡𝐞𝐚𝐫𝐝 𝐭𝐨𝐝𝐚𝐲, 𝐢𝐭 𝐰𝐚𝐬  𝐍𝐎𝐓 𝐚 𝐜𝐨𝐧𝐬𝐮𝐥𝐭𝐚𝐭𝐢𝐨𝐧. 𝐒𝐒𝐄𝐍 𝐬𝐡𝐨𝐮𝐥𝐝 𝐛𝐞 𝐦𝐚𝐝𝐞 𝐭𝐨 𝐬𝐞𝐭 𝐨𝐮𝐭 𝐭𝐡𝐞 𝐜𝐡𝐚𝐧𝐠𝐞𝐬 𝐦𝐚𝐝𝐞 𝐟𝐨𝐥𝐥𝐨𝐰𝐢𝐧𝐠 𝐭𝐡𝐞 𝐜𝐨𝐧𝐬𝐮𝐥𝐭𝐚𝐭𝐢𝐨𝐧 𝐚𝐧𝐝 𝐢𝐟 𝐭𝐡𝐚𝐭 𝐩𝐫𝐨𝐯𝐞𝐬 𝐭𝐨 𝐛𝐞 𝐯𝐞𝐫𝐲 𝐥𝐢𝐭𝐭𝐥𝐞 𝐚𝐧𝐝 𝐢𝐧𝐬𝐢𝐠𝐧𝐢𝐟𝐢𝐜𝐚𝐧𝐭, 𝐭𝐡𝐞𝐲 𝐬𝐡𝐨𝐮𝐥𝐝 𝐛𝐞 𝐦𝐚𝐝𝐞 𝐭𝐨 𝐫𝐞-𝐫𝐮𝐧 𝐭𝐡𝐞 𝐜𝐨𝐧𝐬𝐮𝐥𝐭𝐚𝐭𝐢𝐨𝐧. 𝐓𝐡𝐚𝐭'𝐬 𝐡𝐨𝐰 𝐬𝐞𝐫𝐢𝐨𝐮𝐬𝐥𝐲 𝐈 𝐯𝐢𝐞𝐰 𝐢𝐭.\n𝐓𝐫𝐚𝐟𝐟𝐢𝐜 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐢𝐧𝐚𝐝𝐞𝐪𝐮𝐚𝐭𝐞 𝐫𝐨𝐚𝐝 𝐧𝐞𝐭𝐰𝐨𝐫𝐤\n𝐎𝐮𝐫 𝐫𝐨𝐚𝐝 𝐧𝐞𝐭𝐰𝐨𝐫𝐤 𝐢𝐧 𝐭𝐡𝐞 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝𝐬. 𝐫𝐞𝐥𝐢𝐞𝐬 𝐨𝐧 𝐚 𝐯𝐞𝐫𝐲 𝐬𝐦𝐚𝐥𝐥 𝐧𝐮𝐦𝐛𝐞𝐫 𝐨𝐟 𝐭𝐫𝐮𝐧𝐤 𝐫𝐨𝐚𝐝𝐬 – 𝐭𝐡𝐞 𝐀𝟗, 𝐭𝐡𝐞 𝐀𝟖𝟑𝟓 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐀𝟖𝟑𝟒 𝐛𝐞𝐢𝐧𝐠 𝐭𝐡𝐫𝐞𝐞 𝐤𝐞𝐲 𝐨𝐧𝐞𝐬. 𝐓𝐡𝐞𝐫𝐞 𝐚𝐫𝐞 𝐯𝐞𝐫𝐲 𝐟𝐞𝐰 (𝐢𝐟 𝐚𝐧𝐲) 𝐝𝐢𝐯𝐞𝐫𝐬𝐢𝐨𝐧𝐚𝐫𝐲 𝐫𝐨𝐮𝐭𝐞𝐬 𝐬𝐡𝐨𝐮𝐥𝐝 𝐚𝐧 𝐢𝐧𝐜𝐢𝐝𝐞𝐧𝐭 𝐨𝐜𝐜𝐮𝐫 𝐨𝐧 𝐭𝐡𝐞𝐬𝐞 𝐫𝐨𝐚𝐝𝐬. 𝐂𝐥𝐨𝐬𝐢𝐧𝐠 𝐨𝐧𝐞 𝐨𝐟 𝐭𝐡𝐞𝐬𝐞 𝐫𝐨𝐚𝐝𝐬 𝐜𝐚𝐧 𝐢𝐬𝐨𝐥𝐚𝐭𝐞 𝐚 𝐡𝐮𝐠𝐞 𝐚𝐫𝐞𝐚 𝐟𝐨𝐫 𝐥𝐨𝐧𝐠 𝐩𝐞𝐫𝐢𝐨𝐝𝐬. 𝐓𝐡𝐞 𝐜𝐚𝐩𝐚𝐜𝐢𝐭𝐲 𝐨𝐟 𝐦𝐚𝐧𝐲 𝐨𝐟 𝐭𝐡𝐞𝐬𝐞 𝐫𝐨𝐚𝐝𝐬 𝐢𝐬 𝐥𝐢𝐦𝐢𝐭𝐞𝐝 𝐛𝐲 𝐭𝐡𝐞 𝐟𝐚𝐜𝐭 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞𝐲 𝐫𝐮𝐧 𝐭𝐡𝐫𝐨𝐮𝐠𝐡 𝐬𝐦𝐚𝐥𝐥 𝐯𝐢𝐥𝐥𝐚𝐠𝐞𝐬 𝐰𝐡𝐞𝐫𝐞 𝐭𝐡𝐞 𝐬𝐩𝐞𝐞𝐝 𝐥𝐢𝐦𝐢𝐭 𝐝𝐫𝐨𝐩𝐬 𝐭𝐨 𝟐𝟎𝐦𝐩𝐡. 𝐌𝐚𝐧𝐲 𝐨𝐟 𝐭𝐡𝐞𝐬𝐞 𝐫𝐨𝐚𝐝𝐬 𝐰𝐨𝐮𝐥𝐝 𝐧𝐨𝐭 𝐦𝐞𝐞𝐭 𝐦𝐨𝐝𝐞𝐫𝐧 𝐬𝐭𝐚𝐧𝐝𝐚𝐫𝐝𝐬 𝐢𝐧 𝐭𝐞𝐫𝐦𝐬 𝐨𝐟 𝐰𝐢𝐝𝐭𝐡 𝐨𝐫 𝐜𝐚𝐫𝐫𝐲𝐢𝐧𝐠 𝐜𝐚𝐩𝐚𝐜𝐢𝐭𝐲. 𝐀𝐧 𝐢𝐬𝐬𝐮𝐞 𝐨𝐧 𝐚𝐧𝐲 𝐨𝐟 𝐭𝐡𝐞𝐬𝐞 𝐦𝐚𝐢𝐧 𝐫𝐨𝐚𝐝𝐬 𝐡𝐚𝐬 𝐚 𝐟𝐚𝐫 𝐫𝐞𝐚𝐜𝐡𝐢𝐧𝐠 𝐢𝐦𝐩𝐚𝐜𝐭 𝐨𝐧 𝐚𝐥𝐥 𝐭𝐡𝐞 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐭𝐡𝐚𝐭 𝐫𝐞𝐥𝐲 𝐨𝐧 𝐭𝐡𝐞𝐦 𝐢𝐧𝐜𝐥𝐮𝐝𝐢𝐧𝐠 𝐒𝐭𝐫𝐚𝐭𝐡𝐩𝐞𝐟𝐟𝐞𝐫.\n𝐈𝐟 𝐭𝐡𝐢𝐬 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐡𝐚𝐝 𝐛𝐞𝐞𝐧 𝐩𝐫𝐨𝐩𝐞𝐫𝐥𝐲 𝐚𝐬𝐬𝐞𝐬𝐬𝐞𝐝, 𝐒𝐒𝐄𝐍 𝐰𝐨𝐮𝐥𝐝 𝐡𝐚𝐯𝐞 𝐢𝐧𝐜𝐥𝐮𝐝𝐞𝐝 𝐰𝐢𝐭𝐡𝐢𝐧 𝐭𝐡𝐞𝐢𝐫 𝐜𝐨𝐬𝐭 𝐞𝐬𝐭𝐢𝐦𝐚𝐭𝐢𝐧𝐠, 𝐭𝐡𝐞 𝐡𝐮𝐠𝐞 𝐜𝐨𝐬𝐭 𝐨𝐟 𝐛𝐫𝐢𝐧𝐠𝐢𝐧𝐠 𝐭𝐡𝐞𝐬𝐞 𝐫𝐨𝐚𝐝𝐬 𝐮𝐩 𝐭𝐨 𝐚 𝐩𝐫𝐨𝐩𝐞𝐫 𝐬𝐭𝐚𝐧𝐝𝐚𝐫𝐝. 𝐓𝐡𝐢𝐬 𝐰𝐨𝐮𝐥𝐝 𝐡𝐚𝐯𝐞 𝐢𝐧𝐜𝐥𝐮𝐝𝐞𝐝 𝐜𝐨𝐧𝐬𝐭𝐫𝐮𝐜𝐭𝐢𝐧𝐠 𝐛𝐲𝐩𝐚𝐬𝐬𝐞𝐬 𝐟𝐨𝐫 𝐬𝐨𝐦𝐞 𝐯𝐢𝐥𝐥𝐚𝐠𝐞𝐬, 𝐫𝐞𝐛𝐮𝐢𝐥𝐝𝐢𝐧𝐠 𝐦𝐚𝐧𝐲 𝐛𝐫𝐢𝐝𝐠𝐞𝐬 𝐚𝐧𝐝 𝐰𝐢𝐝𝐞𝐧𝐢𝐧𝐠 𝐬𝐞𝐜𝐭𝐢𝐨𝐧𝐬 𝐭𝐨 𝐭𝐡𝐞 𝐧𝐨𝐫𝐭𝐡 𝐚𝐧𝐝 𝐰𝐞𝐬𝐭 𝐨𝐟 𝐒𝐭𝐫𝐚𝐭𝐡𝐩𝐞𝐟𝐟𝐞𝐫.\n𝐒𝐨, 𝐝𝐢𝐝 𝐒𝐒𝐄𝐍 𝐟𝐚𝐜𝐭𝐨𝐫 𝐢𝐧𝐭𝐨 𝐭𝐡𝐞𝐢𝐫 𝐜𝐨𝐬𝐭 𝐞𝐬𝐭𝐢𝐦𝐚𝐭𝐞𝐬, 𝐭𝐡𝐞 𝐜𝐨𝐬𝐭 𝐨𝐟 𝐩𝐮𝐭𝐭𝐢𝐧𝐠 𝐢𝐧 𝐩𝐥𝐚𝐜𝐞 𝐭𝐡𝐞 𝐚𝐩𝐩𝐫𝐨𝐩𝐫𝐢𝐚𝐭𝐞 𝐢𝐧𝐟𝐫𝐚𝐬𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐞 𝐫𝐞𝐪𝐮𝐢𝐫𝐞𝐝 𝐭𝐨 𝐬𝐮𝐩𝐩𝐨𝐫𝐭 𝐭𝐡𝐞 𝐝𝐞𝐥𝐢𝐯𝐞𝐫𝐲 𝐨𝐟 𝐭𝐡𝐢𝐬 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐚𝐧𝐝 𝐭𝐨 𝐚𝐝𝐝𝐫𝐞𝐬𝐬 𝐭𝐡𝐞 𝐝𝐢𝐬𝐫𝐮𝐩𝐭𝐢𝐨𝐧 𝐭𝐨 𝐥𝐨𝐜𝐚𝐥 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬? 𝐈𝐟 𝐭𝐡𝐞𝐲 𝐝𝐢𝐝, 𝐰𝐨𝐮𝐥𝐝 𝐭𝐡𝐢𝐬 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐬𝐭𝐢𝐥𝐥 𝐜𝐨𝐦𝐞 𝐨𝐮𝐭 𝐚𝐬 𝐛𝐞𝐢𝐧𝐠 𝐥𝐨𝐰𝐞𝐬𝐭 𝐜𝐨𝐬𝐭 𝐭𝐨 𝐜𝐨𝐧𝐬𝐮𝐦𝐞𝐫𝐬?\n𝐒𝐒𝐄𝐍’𝐬 𝐩𝐫𝐨𝐩𝐨𝐬𝐞𝐝 ‘𝐜𝐨𝐧𝐬𝐭𝐫𝐮𝐜𝐭𝐢𝐨𝐧 𝐯𝐞𝐡𝐢𝐜𝐥𝐞 𝐝𝐞𝐥𝐢𝐯𝐞𝐫𝐲 𝐫𝐨𝐮𝐭𝐞’ 𝐩𝐥𝐚𝐧𝐬 𝐬𝐡𝐨𝐰 𝐭𝐡𝐞 𝐀𝟖𝟑𝟒 𝐝𝐢𝐫𝐞𝐜𝐭𝐥𝐲 𝐭𝐡𝐫𝐨𝐮𝐠𝐡 𝐒𝐭𝐫𝐚𝐭𝐡𝐩𝐞𝐟𝐟𝐞𝐫 𝐚𝐬 𝐨𝐧𝐞 𝐨𝐟 𝐭𝐡𝐞𝐢𝐫 ‘𝐢𝐧𝐝𝐢𝐜𝐚𝐭𝐢𝐯𝐞’ 𝐫𝐨𝐮𝐭𝐞𝐬. 𝐈𝐭 𝐬𝐭𝐨𝐩𝐬 𝐚𝐭 𝐭𝐡𝐞 𝐣𝐮𝐧𝐜𝐭𝐢𝐨𝐧 𝐨𝐟 𝐭𝐡𝐞 𝐀𝟖𝟑𝟒 𝐰𝐢𝐭𝐡 𝐭𝐡𝐞 𝐀𝐜𝐡𝐭𝐞𝐫𝐧𝐞𝐞𝐝 𝐑𝐨𝐚𝐝. 𝐖𝐡𝐚𝐭 𝐢𝐬 𝐧𝐨𝐭 𝐜𝐥𝐞𝐚𝐫 𝐢𝐬 𝐡𝐨𝐰 𝐒𝐒𝐄𝐍’𝐬 𝐜𝐨𝐧𝐭𝐫𝐚𝐜𝐭𝐨𝐫𝐬 𝐰𝐢𝐥𝐥 𝐭𝐫𝐚𝐧𝐬𝐩𝐨𝐫𝐭 𝐦𝐚𝐭𝐞𝐫𝐢𝐚𝐥𝐬 𝐚𝐧𝐝 𝐞𝐪𝐮𝐢𝐩𝐦𝐞𝐧𝐭 𝐟𝐫𝐨𝐦 𝐭𝐡𝐢𝐬 𝐣𝐮𝐧𝐜𝐭𝐢𝐨𝐧 𝐭𝐨 𝐭𝐡𝐞 𝐰𝐨𝐫𝐤𝐬𝐢𝐭𝐞𝐬? 𝐓𝐡𝐞 𝐫𝐨𝐚𝐝 𝐟𝐫𝐨𝐦 𝐭𝐡𝐞 𝐣𝐮𝐧𝐜𝐭𝐢𝐨𝐧 𝐚𝐥𝐨𝐧𝐠 𝐭𝐡𝐞 𝐇𝐞𝐢𝐠𝐡𝐭𝐬 𝐨𝐟 𝐀𝐜𝐡𝐭𝐞𝐫𝐧𝐞𝐞𝐝 𝐢𝐬 𝐚 𝐬𝐢𝐧𝐠𝐥𝐞 𝐭𝐫𝐚𝐜𝐤 𝐫𝐨𝐚𝐝 𝐰𝐢𝐭𝐡 𝐡𝐚𝐢𝐫 𝐩𝐢𝐧 𝐛𝐞𝐧𝐝𝐬, 𝐬𝐭𝐞𝐞𝐩 𝐠𝐫𝐚𝐝𝐢𝐞𝐧𝐭𝐬 𝐚𝐧𝐝 𝐚 𝐥𝐞𝐯𝐞𝐥 𝐜𝐫𝐨𝐬𝐬𝐢𝐧𝐠 𝐨𝐯𝐞𝐫 𝐚 𝐫𝐚𝐢𝐥𝐰𝐚𝐲. 𝐈𝐭 𝐢𝐬 𝐬𝐢𝐦𝐩𝐥𝐲 𝐧𝐨𝐭 𝐬𝐮𝐢𝐭𝐚𝐛𝐥𝐞 𝐟𝐨𝐫 𝐜𝐨𝐧𝐬𝐭𝐫𝐮𝐜𝐭𝐢𝐨𝐧 𝐭𝐫𝐚𝐟𝐟𝐢𝐜 𝐚𝐧𝐝 𝐚𝐫𝐭𝐢𝐜𝐮𝐥𝐚𝐭𝐞𝐝 𝐭𝐫𝐮𝐜𝐤𝐬. 𝐔𝐬𝐢𝐧𝐠 𝐭𝐡𝐢𝐬 𝐫𝐨𝐚𝐝 𝐟𝐨𝐫 𝐜𝐨𝐧𝐬𝐭𝐫𝐮𝐜𝐭𝐢𝐨𝐧 𝐭𝐫𝐚𝐟𝐟𝐢𝐜 𝐰𝐨𝐮𝐥𝐝 𝐜𝐮𝐭 𝐨𝐟𝐟 𝐚𝐜𝐜𝐞𝐬𝐬 𝐭𝐨 𝐦𝐚𝐧𝐲 𝐩𝐞𝐨𝐩𝐥𝐞 𝐰𝐡𝐨 𝐥𝐢𝐯𝐞 𝐚𝐥𝐨𝐧𝐠 𝐭𝐡𝐞 𝐇𝐞𝐢𝐠𝐡𝐭𝐬.\n𝐃𝐢𝐫𝐞𝐜𝐭𝐢𝐧𝐠 𝐭𝐫𝐚𝐟𝐟𝐢𝐜 𝐭𝐡𝐫𝐨𝐮𝐠𝐡 𝐒𝐭𝐫𝐚𝐭𝐡𝐩𝐞𝐟𝐟𝐞𝐫 𝐯𝐢𝐥𝐥𝐚𝐠𝐞 𝐰𝐢𝐥𝐥 𝐦𝐞𝐚𝐧 𝐭𝐡𝐚𝐭 𝐥𝐨𝐭𝐬 𝐚𝐧𝐝 𝐥𝐨𝐭𝐬 𝐨𝐟 𝐇𝐆𝐕𝐬 𝐚𝐧𝐝 𝐨𝐭𝐡𝐞𝐫 𝐭𝐫𝐚𝐟𝐟𝐢𝐜 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐫𝐮𝐧𝐧𝐢𝐧𝐠 𝐭𝐡𝐫𝐨𝐮𝐠𝐡 𝐭𝐡𝐞 𝐜𝐞𝐧𝐭𝐫𝐞 𝐨𝐟 𝐭𝐡𝐢𝐬 𝐂𝐨𝐧𝐬𝐞𝐫𝐯𝐚𝐭𝐢𝐨𝐧 𝐀𝐫𝐞𝐚, 𝐩𝐚𝐬𝐬𝐢𝐧𝐠 𝐭𝐡𝐞 𝐩𝐫𝐢𝐦𝐚𝐫𝐲 𝐬𝐜𝐡𝐨𝐨𝐥, 𝐧𝐮𝐫𝐬𝐞𝐫𝐲, 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐜𝐞𝐧𝐭𝐫𝐞 𝐚𝐧𝐝 𝐫𝐢𝐠𝐡𝐭 𝐭𝐡𝐫𝐨𝐮𝐠𝐡 𝐭𝐡𝐞 𝐜𝐞𝐧𝐭𝐫𝐞 𝐨𝐟 𝐭𝐡𝐢𝐬 𝐯𝐢𝐥𝐥𝐚𝐠𝐞. 𝐒𝐒𝐄𝐍 𝐬𝐡𝐨𝐮𝐥𝐝 𝐛𝐞 𝐫𝐞𝐪𝐮𝐢𝐫𝐞𝐝 𝐭𝐨 𝐟𝐢𝐧𝐝 𝐚𝐥𝐭𝐞𝐫𝐧𝐚𝐭𝐢𝐯𝐞 𝐫𝐨𝐮𝐭𝐞𝐬 𝐭𝐡𝐚𝐭 𝐚𝐯𝐨𝐢𝐝 𝐯𝐢𝐥𝐥𝐚𝐠𝐞𝐬 𝐚𝐧𝐝 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬.\n𝐓𝐨𝐮𝐫𝐢𝐬𝐦 𝐚𝐧𝐝 𝐒𝐭𝐫𝐚𝐭𝐡𝐩𝐞𝐟𝐟𝐞𝐫\n𝐒𝐭𝐫𝐚𝐭𝐡𝐩𝐞𝐟𝐟𝐞𝐫 𝐢𝐬 𝐚 𝐛𝐞𝐚𝐮𝐭𝐢𝐟𝐮𝐥 𝐕𝐢𝐜𝐭𝐨𝐫𝐢𝐚𝐧 𝐯𝐢𝐥𝐥𝐚𝐠𝐞 𝐬𝐞𝐭 𝐢𝐧 𝐚 𝐛𝐞𝐚𝐮𝐭𝐢𝐟𝐮𝐥 𝐯𝐚𝐥𝐥𝐞𝐲. 𝐈𝐭 𝐢𝐬 𝐝𝐞𝐬𝐢𝐠𝐧𝐚𝐭𝐞𝐝 𝐚𝐬 𝐚 𝐂𝐨𝐧𝐬𝐞𝐫𝐯𝐚𝐭𝐢𝐨𝐧 𝐀𝐫𝐞𝐚. 𝐈𝐭 𝐢𝐬 𝐚 𝐰𝐞𝐥𝐥-𝐤𝐧𝐨𝐰𝐧 𝐭𝐨𝐮𝐫𝐢𝐬𝐭 𝐝𝐞𝐬𝐭𝐢𝐧𝐚𝐭𝐢𝐨𝐧. 𝐎𝐧𝐞 𝐨𝐟 𝐢𝐭𝐬 𝐦𝐚𝐧𝐲 𝐚𝐭𝐭𝐫𝐚𝐜𝐭𝐢𝐨𝐧𝐬 𝐢𝐧𝐜𝐥𝐮𝐝𝐞𝐬 𝐭𝐡𝐞 𝐦𝐚𝐧𝐲 𝐰𝐚𝐥𝐤𝐬 𝐚𝐧𝐝 𝐜𝐲𝐜𝐥𝐢𝐧𝐠 𝐫𝐨𝐮𝐭𝐞𝐬 𝐢𝐧 𝐭𝐡𝐞 𝐜𝐨𝐮𝐧𝐭𝐫𝐲𝐬𝐢𝐝𝐞 𝐚𝐫𝐨𝐮𝐧𝐝 𝐭𝐡𝐞 𝐯𝐢𝐥𝐥𝐚𝐠𝐞 - 𝐲𝐨𝐮'𝐯𝐞 𝐡𝐞𝐚𝐫𝐝 𝐀𝐯𝐫𝐢𝐥 𝐭𝐚𝐥𝐤 𝐚𝐛𝐨𝐮𝐭 𝐭𝐡𝐢𝐬 𝐢𝐧 𝐡𝐞𝐫 𝐩𝐫𝐞𝐬𝐞𝐧𝐭𝐚𝐭𝐢𝐨𝐧. 𝐖𝐡𝐢𝐥𝐞 𝐭𝐡𝐞𝐫𝐞 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐧𝐨 𝐩𝐲𝐥𝐨𝐧𝐬 𝐥𝐨𝐜𝐚𝐭𝐞𝐝 𝐰𝐢𝐭𝐡𝐢𝐧 𝐭𝐡𝐞 𝐂𝐨𝐧𝐬𝐞𝐫𝐯𝐚𝐭𝐢𝐨𝐧 𝐀𝐫𝐞𝐚, 𝐭𝐡𝐞𝐲 𝐰𝐢𝐥𝐥 𝐟𝐨𝐫𝐦 𝐚 𝐛𝐚𝐜𝐤 𝐝𝐫𝐨𝐩 𝐭𝐨 𝐭𝐡𝐞 𝐯𝐢𝐥𝐥𝐚𝐠𝐞 𝐚𝐧𝐝 𝐭𝐡𝐞𝐲 𝐰𝐢𝐥𝐥 𝐢𝐧𝐭𝐞𝐫𝐟𝐞𝐫𝐞 𝐰𝐢𝐭𝐡 𝐭𝐡𝐞 𝐯𝐢𝐞𝐰𝐬 𝐰𝐡𝐢𝐜𝐡 𝐚𝐫𝐞 𝐚 𝐤𝐞𝐲 𝐩𝐚𝐫𝐭 𝐨𝐟 𝐰𝐡𝐚𝐭 𝐩𝐞𝐨𝐩𝐥𝐞 𝐜𝐮𝐫𝐫𝐞𝐧𝐭𝐥𝐲 𝐞𝐧𝐣𝐨𝐲 𝐰𝐡𝐞𝐧 𝐯𝐢𝐬𝐢𝐭𝐢𝐧𝐠 𝐭𝐡𝐞 𝐚𝐫𝐞𝐚. 𝐌𝐲 𝐟𝐞𝐥𝐥𝐨𝐰 𝐬𝐩𝐞𝐚𝐤𝐞𝐫 𝐌𝐚𝐫𝐜𝐮𝐬  𝐰𝐢𝐥𝐥 𝐩𝐫𝐨𝐯𝐢𝐝𝐞 𝐦𝐨𝐫𝐞 𝐜𝐨𝐦𝐦𝐞𝐧𝐭 𝐨𝐧 𝐭𝐡𝐢𝐬.\n𝐓𝐨𝐮𝐫𝐢𝐬𝐦 𝐢𝐬 𝐚𝐥𝐫𝐞𝐚𝐝𝐲 𝐚 𝐯𝐞𝐫𝐲 𝐟𝐫𝐚𝐠𝐢𝐥𝐞 𝐢𝐧𝐝𝐮𝐬𝐭𝐫𝐲. 𝐓𝐡𝐢𝐬 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐡𝐚𝐬 𝐭𝐡𝐞 𝐩𝐨𝐭𝐞𝐧𝐭𝐢𝐚𝐥 𝐭𝐨 𝐬𝐞𝐭 𝐢𝐭 𝐛𝐚𝐜𝐤 𝐦𝐚𝐧𝐲 𝐲𝐞𝐚𝐫𝐬 𝐢𝐟 𝐧𝐨𝐭 𝐩𝐞𝐫𝐦𝐚𝐧𝐞𝐧𝐭𝐥𝐲. 𝐖𝐞 𝐚𝐥𝐥 𝐚𝐜𝐜𝐞𝐩𝐭 𝐭𝐡𝐞 𝐧𝐞𝐞𝐝 𝐭𝐨 𝐚𝐝𝐝𝐫𝐞𝐬𝐬 𝐜𝐥𝐢𝐦𝐚𝐭𝐞 𝐜𝐡𝐚𝐧𝐠𝐞 𝐛𝐮𝐭 𝐬𝐡𝐨𝐮𝐥𝐝 𝐰𝐞 𝐛𝐞 𝐝𝐞𝐬𝐭𝐫𝐨𝐲𝐢𝐧𝐠 𝐨𝐮𝐫 𝐛𝐞𝐚𝐮𝐭𝐢𝐟𝐮𝐥 𝐜𝐨𝐮𝐧𝐭𝐫𝐲𝐬𝐢𝐝𝐞 𝐭𝐨 𝐝𝐨 𝐬𝐨?\n𝐓𝐡𝐞 𝐞𝐥𝐞𝐜𝐭𝐫𝐢𝐜𝐢𝐭𝐲 𝐢𝐧𝐝𝐮𝐬𝐭𝐫𝐲 𝐚𝐧𝐝 𝐩𝐫𝐨𝐯𝐢𝐧𝐠 𝐭𝐡𝐞 𝐧𝐞𝐞𝐝 𝐟𝐨𝐫 𝐭𝐡𝐢𝐬 𝐩𝐫𝐨𝐣𝐞𝐜𝐭\n𝐖𝐞 𝐡𝐚𝐯𝐞 𝐚𝐧 𝐮𝐧𝐝𝐞𝐫𝐬𝐭𝐚𝐧𝐝𝐢𝐧𝐠 𝐨𝐟 𝐡𝐨𝐰 𝐭𝐡𝐞 𝐞𝐥𝐞𝐜𝐭𝐫𝐢𝐜𝐢𝐭𝐲 𝐢𝐧𝐝𝐮𝐬𝐭𝐫𝐲 𝐢𝐬 𝐫𝐞𝐠𝐮𝐥𝐚𝐭𝐞𝐝. 𝐖𝐞 𝐫𝐞𝐜𝐨𝐠𝐧𝐢𝐬𝐞 𝐭𝐡𝐚𝐭 𝐒𝐒𝐄𝐍 𝐚𝐫𝐞 𝐬𝐢𝐦𝐩𝐥𝐲 𝐚𝐠𝐞𝐧𝐭𝐬 𝐚𝐜𝐭𝐢𝐧𝐠 𝐮𝐧𝐝𝐞𝐫 𝐢𝐧𝐬𝐭𝐫𝐮𝐜𝐭𝐢𝐨𝐧 𝐟𝐫𝐨𝐦 𝐎𝐅𝐆𝐄𝐌 𝐰𝐢𝐭𝐡 𝐭𝐡𝐞 𝐨𝐟𝐟𝐞𝐫 𝐨𝐟 𝐡𝐢𝐠𝐡 𝐫𝐞𝐰𝐚𝐫𝐝𝐬 𝐟𝐨𝐫 𝐬𝐮𝐜𝐜𝐞𝐬𝐬𝐟𝐮𝐥, 𝐭𝐢𝐦𝐞𝐥𝐲 𝐝𝐞𝐥𝐢𝐯𝐞𝐫𝐲 𝐚𝐧𝐝 𝐭𝐡𝐫𝐞𝐚𝐭𝐬 𝐨𝐟 𝐩𝐞𝐧𝐚𝐥𝐭𝐢𝐞𝐬 𝐟𝐨𝐫 𝐥𝐚𝐭𝐞 𝐝𝐞𝐥𝐢𝐯𝐞𝐫𝐲 𝐨𝐟 𝐭𝐡𝐢𝐬 𝐩𝐫𝐨𝐣𝐞𝐜𝐭. 𝐖𝐞 𝐛𝐞𝐥𝐢𝐞𝐯𝐞 𝐭𝐡𝐚𝐭 𝐎𝐅𝐆𝐄𝐌 𝐡𝐚𝐬 𝐧𝐨𝐭 𝐩𝐫𝐨𝐯𝐞𝐧 𝐭𝐡𝐞 𝐧𝐞𝐞𝐝 𝐟𝐨𝐫 𝐭𝐡𝐢𝐬 𝐩𝐫𝐨𝐣𝐞𝐜𝐭. 𝐖𝐞 𝐝𝐨 𝐧𝐨𝐭 𝐛𝐞𝐥𝐢𝐞𝐯𝐞 𝐭𝐡𝐢𝐬 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐚𝐧𝐝 𝐢𝐭𝐬 𝐫𝐞𝐥𝐢𝐚𝐧𝐜𝐞 𝐨𝐧 𝐰𝐢𝐧𝐝 𝐚𝐧𝐝 𝐬𝐨𝐥𝐚𝐫 𝐩𝐨𝐰𝐞𝐫 𝐰𝐢𝐥𝐥 𝐦𝐞𝐞𝐭 𝐭𝐡𝐞 𝐧𝐞𝐞𝐝𝐬 𝐨𝐟 𝐭𝐡𝐢𝐬 𝐜𝐨𝐮𝐧𝐭𝐫𝐲 𝐭𝐨 𝐚𝐝𝐝𝐫𝐞𝐬𝐬 𝐨𝐮𝐫 𝐟𝐮𝐭𝐮𝐫𝐞 𝐞𝐧𝐞𝐫𝐠𝐲 𝐧𝐞𝐞𝐝𝐬. 𝐏𝐫𝐨𝐟𝐞𝐬𝐬𝐨𝐫 𝐒𝐢𝐫 𝐃𝐢𝐞𝐭𝐞𝐫 𝐇𝐞𝐥𝐦 𝐠𝐚𝐯𝐞 𝐞𝐯𝐢𝐝𝐞𝐧𝐜𝐞 𝐭𝐨 𝐭𝐡𝐞 𝐄𝐜𝐨𝐧𝐨𝐦𝐲, 𝐓𝐨𝐮𝐫𝐢𝐬𝐦 𝐚𝐧𝐝 𝐄𝐧𝐞𝐫𝐠𝐲 𝐜𝐨𝐦𝐦𝐢𝐭𝐭𝐞𝐞 𝐚𝐭 𝐭𝐡𝐞 𝐒𝐜𝐨𝐭𝐭𝐢𝐬𝐡 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐨𝐧 𝟏𝐬𝐭 𝐒𝐞𝐩𝐭𝐞𝐦𝐛𝐞𝐫, 𝟐𝟎𝟐𝟔.\n𝐖𝐡𝐲 𝐡𝐚𝐬 𝐭𝐡𝐞 𝐒𝐜𝐨𝐭𝐭𝐢𝐬𝐡 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐧𝐨𝐭 𝐭𝐚𝐤𝐞𝐧 𝐡𝐞𝐞𝐝 𝐨𝐟 𝐰𝐡𝐚𝐭 𝐏𝐫𝐨𝐟𝐞𝐬𝐬𝐨𝐫 𝐒𝐢𝐫 𝐃𝐢𝐞𝐭𝐞𝐫 𝐇𝐞𝐥𝐦 𝐡𝐚𝐬 𝐭𝐨𝐥𝐝 𝐭𝐡𝐞𝐦? 𝐖𝐡𝐲 𝐢𝐬 𝐒𝐒𝐄𝐍 𝐛𝐞𝐢𝐧𝐠 𝐩𝐞𝐫𝐯𝐞𝐫𝐬𝐞𝐥𝐲 𝐢𝐧𝐜𝐞𝐧𝐭𝐢𝐯𝐢𝐬𝐞𝐝 𝐭𝐨 𝐫𝐮𝐬𝐡 𝐭𝐡𝐫𝐨𝐮𝐠𝐡 𝐭𝐡𝐢𝐬 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐰𝐡𝐞𝐧 𝐭𝐡𝐞 𝐜𝐚𝐬𝐞 𝐟𝐨𝐫 𝐢𝐭 𝐡𝐚𝐬 𝐧𝐨𝐭 𝐲𝐞𝐭 𝐛𝐞𝐞𝐧 𝐩𝐫𝐨𝐯𝐞𝐧? 𝐖𝐡𝐲 𝐢𝐬 𝐢𝐭 𝐛𝐞𝐢𝐧𝐠 𝐩𝐮𝐬𝐡𝐞𝐝 𝐭𝐡𝐫𝐨𝐮𝐠𝐡 𝐛𝐞𝐟𝐨𝐫𝐞 𝐭𝐡𝐞 𝐒𝐭𝐫𝐚𝐭𝐞𝐠𝐢𝐜 𝐒𝐩𝐚𝐭𝐢𝐚𝐥 𝐄𝐧𝐞𝐫𝐠𝐲 𝐏𝐥𝐚𝐧 𝐢𝐬 𝐩𝐮𝐛𝐥𝐢𝐬𝐡𝐞𝐝? 𝐓𝐡𝐚𝐭 𝐩𝐥𝐚𝐧 𝐢𝐬 𝐧𝐨𝐭 𝐝𝐮𝐞 𝐭𝐨 𝐛𝐞 𝐩𝐮𝐛𝐥𝐢𝐬𝐡𝐞𝐝 𝐮𝐧𝐭𝐢𝐥 𝟐𝟎𝟐𝟕.\n𝐈 𝐦𝐞𝐧𝐭𝐢𝐨𝐧𝐞𝐝 𝐨𝐮𝐫 𝐞𝐚𝐫𝐥𝐲 𝐦𝐞𝐞𝐭𝐢𝐧𝐠 𝐰𝐢𝐭𝐡 𝐒𝐒𝐄𝐍 𝐡𝐞𝐥𝐝 𝐨𝐧 𝟐𝐧𝐝 𝐌𝐚𝐲 𝟐𝟎𝟐𝟑. 𝐖𝐡𝐢𝐥𝐞 𝐰𝐞 𝐚𝐫𝐞 𝐬𝐭𝐢𝐥𝐥 𝐚𝐰𝐚𝐢𝐭𝐢𝐧𝐠 𝐚 𝐜𝐨𝐩𝐲 𝐨𝐟 𝐭𝐡𝐞 𝐧𝐨𝐭𝐞𝐬 𝐒𝐒𝐄𝐍 𝐩𝐫𝐨𝐦𝐢𝐬𝐞𝐝 𝐭𝐨 𝐰𝐫𝐢𝐭𝐞, 𝐈 𝐰𝐫𝐨𝐭𝐞 𝐦𝐲 𝐨𝐰𝐧 𝐧𝐨𝐭𝐞𝐬 𝐨𝐟 𝐭𝐡𝐚𝐭 𝐦𝐞𝐞𝐭𝐢𝐧𝐠. 𝐎𝐧𝐞 𝐨𝐟 𝐭𝐡𝐞 𝐩𝐨𝐢𝐧𝐭𝐬 𝐈 𝐧𝐨𝐭𝐞𝐝 𝐫𝐞𝐥𝐚𝐭𝐞𝐬 𝐭𝐨 𝐭𝐡𝐞 𝐭𝐫𝐚𝐧𝐬𝐦𝐢𝐬𝐬𝐢𝐨𝐧 𝐫𝐞𝐪𝐮𝐢𝐫𝐞𝐦𝐞𝐧𝐭𝐬 𝐛𝐞𝐲𝐨𝐧𝐝 𝟐𝟎𝟑𝟎. 𝐀𝐭 𝐭𝐡𝐞 𝐦𝐞𝐞𝐭𝐢𝐧𝐠 𝐭𝐡𝐞𝐲 𝐚𝐝𝐯𝐢𝐬𝐞𝐝 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞𝐢𝐫 ‘𝐏𝐚𝐭𝐡𝐰𝐚𝐲 𝐭𝐨 𝟐𝟎𝟑𝟎’ 𝐩𝐥𝐚𝐧𝐬 𝐫𝐞𝐪𝐮𝐢𝐫𝐞𝐝 𝐚 𝐭𝐫𝐚𝐧𝐬𝐦𝐢𝐬𝐬𝐢𝐨𝐧 𝐜𝐚𝐩𝐚𝐜𝐢𝐭𝐲 𝐨𝐟 𝟏𝟏𝐆𝐖 𝐛𝐲 𝟐𝟎𝟑𝟎, 𝟔𝐆𝐖 𝐨𝐟 𝐰𝐡𝐢𝐜𝐡 𝐰𝐨𝐮𝐥𝐝 𝐛𝐞 𝐭𝐡𝐫𝐨𝐮𝐠𝐡 𝐭𝐡𝐢𝐬 𝐩𝐫𝐨𝐣𝐞𝐜𝐭. 𝐓𝐡𝐞𝐲 𝐰𝐞𝐧𝐭 𝐨𝐧 𝐭𝐨 𝐚𝐝𝐯𝐢𝐬𝐞 𝐭𝐡𝐚𝐭 𝐚 𝐟𝐮𝐫𝐭𝐡𝐞𝐫 𝟏𝟕𝐆𝐖 𝐰𝐨𝐮𝐥𝐝 𝐛𝐞 𝐫𝐞𝐪𝐮𝐢𝐫𝐞𝐝 𝐛𝐞𝐲𝐨𝐧𝐝 𝟐𝟎𝟑𝟎. 𝐃𝐨𝐞𝐬 𝐭𝐡𝐢𝐬 𝐦𝐞𝐚𝐧 𝐭𝐡𝐚𝐭 𝐚𝐧𝐨𝐭𝐡𝐞𝐫 𝐨𝐧𝐞 𝐨𝐫 𝐭𝐰𝐨 𝐎𝐇𝐋𝐬 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐫𝐞𝐪𝐮𝐢𝐫𝐞𝐝 𝐚𝐟𝐭𝐞𝐫 𝐭𝐡𝐢𝐬 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐢𝐬 𝐜𝐨𝐦𝐩𝐥𝐞𝐭𝐞𝐝? 𝐖𝐞 𝐛𝐞𝐥𝐢𝐞𝐯𝐞 𝐭𝐡𝐢𝐬 𝐭𝐨 𝐛𝐞 𝐚𝐧𝐨𝐭𝐡𝐞𝐫 𝐫𝐞𝐚𝐬𝐨𝐧 𝐰𝐡𝐲 𝐭𝐡𝐢𝐬 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐬𝐡𝐨𝐮𝐥𝐝 𝐧𝐨𝐭 𝐛𝐞 𝐠𝐢𝐯𝐞𝐧 𝐜𝐨𝐧𝐬𝐞𝐧𝐭 𝐮𝐧𝐭𝐢𝐥 𝐭𝐡𝐞 𝐒𝐭𝐫𝐚𝐭𝐞𝐠𝐢𝐜 𝐒𝐩𝐚𝐭𝐢𝐚𝐥 𝐄𝐧𝐞𝐫𝐠𝐲 𝐏𝐥𝐚𝐧 𝐢𝐬 𝐩𝐮𝐛𝐥𝐢𝐬𝐡𝐞𝐝 𝐚𝐧𝐝 𝐚 𝐜𝐥𝐞𝐚𝐫 𝐩𝐢𝐜𝐭𝐮𝐫𝐞 𝐨𝐟 𝐭𝐡𝐞 𝐟𝐮𝐭𝐮𝐫𝐞 𝐧𝐞𝐞𝐝𝐬 𝐨𝐟 𝐭𝐡𝐞 𝐔𝐊 𝐚𝐬 𝐚 𝐰𝐡𝐨𝐥𝐞 𝐢𝐬 𝐞𝐬𝐭𝐚𝐛𝐥𝐢𝐬𝐡𝐞𝐝 𝐚𝐥𝐨𝐧𝐠 𝐰𝐢𝐭𝐡 𝐚 𝐜𝐥𝐞𝐚𝐫 𝐮𝐧𝐝𝐞𝐫𝐬𝐭𝐚𝐧𝐝𝐢𝐧𝐠 𝐨𝐟 𝐡𝐨𝐰 𝐭𝐡𝐨𝐬𝐞 𝐧𝐞𝐞𝐝𝐬 𝐜𝐚𝐧 𝐛𝐞 𝐦𝐞𝐭.\n𝐏𝐥𝐚𝐧𝐧𝐢𝐧𝐠 𝐜𝐨𝐧𝐝𝐢𝐭𝐢𝐨𝐧𝐬\n𝐈𝐟 𝐭𝐡𝐢𝐬 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐢𝐬 𝐭𝐨 𝐩𝐫𝐨𝐜𝐞𝐞𝐝, 𝐰𝐞 𝐡𝐚𝐯𝐞 𝐡𝐮𝐠𝐞 𝐫𝐞𝐬𝐞𝐫𝐯𝐚𝐭𝐢𝐨𝐧𝐬 𝐚𝐛𝐨𝐮𝐭 𝐡𝐨𝐰 𝐒𝐒𝐄𝐍 𝐰𝐢𝐥𝐥 𝐠𝐨 𝐚𝐛𝐨𝐮𝐭 𝐝𝐞𝐥𝐢𝐯𝐞𝐫𝐢𝐧𝐠 𝐢𝐭. 𝐓𝐡𝐞 𝐢𝐦𝐩𝐚𝐜𝐭 𝐨𝐟 𝐧𝐨𝐢𝐬𝐞, 𝐭𝐫𝐚𝐟𝐟𝐢𝐜, 𝐞𝐭𝐜 𝐨𝐧 𝐨𝐮𝐫 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐯𝐞𝐫𝐲 𝐯𝐞𝐫𝐲 𝐝𝐢𝐬𝐫𝐮𝐩𝐭𝐢𝐯𝐞. 𝐆𝐢𝐯𝐞𝐧 𝐨𝐮𝐫 𝐞𝐱𝐩𝐞𝐫𝐢𝐞𝐧𝐜𝐞 𝐭𝐨 𝐝𝐚𝐭𝐞 𝐨𝐟 𝐒𝐒𝐄𝐍 𝐚𝐧𝐝 𝐭𝐡𝐞𝐢𝐫 𝐮𝐧𝐰𝐢𝐥𝐥𝐢𝐧𝐠𝐧𝐞𝐬𝐬 𝐭𝐨 𝐥𝐢𝐬𝐭𝐞𝐧 𝐭𝐨 𝐥𝐨𝐜𝐚𝐥 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬, 𝐰𝐞 𝐡𝐚𝐯𝐞 𝐡𝐮𝐠𝐞 𝐜𝐨𝐧𝐜𝐞𝐫𝐧𝐬 𝐚𝐛𝐨𝐮𝐭 𝐭𝐡𝐞𝐦 𝐚𝐝𝐡𝐞𝐫𝐢𝐧𝐠 𝐭𝐨 𝐚𝐧𝐲 𝐜𝐨𝐧𝐝𝐢𝐭𝐢𝐨𝐧𝐬 𝐩𝐥𝐚𝐜𝐞𝐝 𝐨𝐧 𝐭𝐡𝐞𝐦 𝐚𝐬 𝐩𝐚𝐫𝐭 𝐨𝐟 𝐚𝐧𝐲 𝐩𝐥𝐚𝐧𝐧𝐢𝐧𝐠 𝐚𝐩𝐩𝐫𝐨𝐯𝐚𝐥.  𝐘𝐨𝐮'𝐯𝐞 𝐡𝐞𝐚𝐫𝐝 𝐟𝐫𝐨𝐦 𝐨𝐭𝐡𝐞𝐫 𝐬𝐩𝐞𝐚𝐤𝐞𝐫𝐬 𝐭𝐨𝐝𝐚𝐲 - 𝐭𝐫𝐮𝐬𝐭 𝐢𝐧 𝐒𝐒𝐄𝐍 𝐝𝐨𝐞𝐬 𝐧𝐨𝐭 𝐚𝐩𝐩𝐞𝐚𝐫 𝐭𝐨 𝐞𝐱𝐢𝐬𝐭.  𝐃𝐚𝐯𝐢𝐝 𝐆𝐚𝐫𝐯𝐢𝐞 𝐟𝐫𝐨𝐦 𝐊𝐢𝐥𝐭𝐚𝐫𝐥𝐢𝐭𝐲 𝐂𝐂 𝐞𝐚𝐫𝐥𝐢𝐞𝐫 𝐨𝐧 𝐡𝐢𝐠𝐡𝐥𝐢𝐠𝐡𝐭𝐞𝐝 𝐞𝐱𝐚𝐦𝐩𝐥𝐞𝐬 𝐨𝐟 𝐒𝐒𝐄𝐍'𝐬 𝐨𝐧𝐠𝐨𝐢𝐧𝐠 𝐝𝐢𝐬𝐫𝐞𝐠𝐚𝐫𝐝 𝐟𝐨𝐫 𝐚𝐝𝐡𝐞𝐫𝐢𝐧𝐠 𝐭𝐨 𝐜𝐨𝐧𝐝𝐢𝐭𝐢𝐨𝐧𝐬 𝐖𝐢𝐥𝐥 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝 𝐂𝐨𝐮𝐧𝐜𝐢𝐥 𝐛𝐞 𝐠𝐢𝐯𝐞𝐧 𝐭𝐡𝐞 𝐩𝐨𝐰𝐞𝐫𝐬 𝐚𝐧𝐝 𝐫𝐞𝐬𝐨𝐮𝐫𝐜𝐞𝐬 𝐭𝐨 𝐦𝐚𝐤𝐞 𝐬𝐮𝐫𝐞 𝐒𝐒𝐄𝐍 𝐚𝐝𝐡𝐞𝐫𝐞 𝐭𝐨 𝐚𝐧𝐲 𝐩𝐥𝐚𝐧𝐧𝐢𝐧𝐠 𝐜𝐨𝐧𝐝𝐢𝐭𝐢𝐨𝐧𝐬 𝐩𝐥𝐚𝐜𝐞𝐝 𝐨𝐧 𝐭𝐡𝐞𝐦? 𝐓𝐡𝐞𝐲 𝐧𝐞𝐞𝐝 𝐭𝐨 𝐛𝐞 𝐩𝐮𝐧𝐢𝐭𝐢𝐯𝐞.\n𝐖𝐞 𝐚𝐥𝐬𝐨 𝐟𝐞𝐞𝐥 𝐭𝐡𝐞 𝐧𝐞𝐞𝐝 𝐭𝐨 𝐡𝐢𝐠𝐡𝐥𝐢𝐠𝐡𝐭 𝐭𝐡𝐞 𝐟𝐚𝐜𝐭 𝐭𝐡𝐚𝐭 𝐒𝐒𝐄𝐍 𝐢𝐬 𝐚𝐥𝐫𝐞𝐚𝐝𝐲 𝐰𝐨𝐫𝐤𝐢𝐧𝐠 𝐢𝐧 𝐨𝐮𝐫 𝐚𝐫𝐞𝐚 𝐥𝐚𝐲𝐢𝐧𝐠 𝐚𝐧 𝐮𝐧𝐝𝐞𝐫𝐠𝐫𝐨𝐮𝐧𝐝 𝐜𝐚𝐛𝐥𝐞 𝐟𝐫𝐨𝐦 𝐭𝐡𝐞 𝐖𝐞𝐬𝐭𝐞𝐫𝐧 𝐈𝐬𝐥𝐞𝐬 𝐭𝐨 𝐅𝐚𝐧𝐞𝐥𝐥𝐚𝐧. 𝐈𝐟 𝐭𝐡𝐢𝐬 𝐎𝐇𝐋 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐩𝐫𝐨𝐜𝐞𝐞𝐝𝐬, 𝐰𝐞 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐡𝐢𝐭 𝐰𝐢𝐭𝐡 𝐭𝐰𝐨 𝐦𝐚𝐣𝐨𝐫 𝐝𝐢𝐬𝐫𝐮𝐩𝐭𝐢𝐯𝐞 𝐩𝐫𝐨𝐣𝐞𝐜𝐭𝐬 𝐠𝐨𝐢𝐧𝐠 𝐨𝐧 𝐚𝐭 𝐭𝐡𝐞 𝐬𝐚𝐦𝐞 𝐭𝐢𝐦𝐞. 𝐆𝐢𝐯𝐞𝐧 𝐒𝐒𝐄𝐍 𝐚𝐫𝐞 𝐭𝐡𝐞 𝐜𝐥𝐢𝐞𝐧𝐭𝐬 𝐨𝐧 𝐛𝐨𝐭𝐡 𝐩𝐫𝐨𝐣𝐞𝐜𝐭𝐬, 𝐰𝐞 𝐰𝐨𝐮𝐥𝐝 𝐞𝐱𝐩𝐞𝐜𝐭 𝐭𝐡𝐞𝐦 𝐭𝐨 𝐦𝐚𝐤𝐞 𝐛𝐨𝐭𝐡 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐭𝐞𝐚𝐦𝐬 𝐰𝐨𝐫𝐤 𝐭𝐨𝐠𝐞𝐭𝐡𝐞𝐫 𝐭𝐨 𝐦𝐢𝐧𝐢𝐦𝐢𝐬𝐞 𝐭𝐡𝐚𝐭 𝐢𝐦𝐩𝐚𝐜𝐭 𝐨𝐧 𝐭𝐡𝐞 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲. 𝐆𝐢𝐯𝐞𝐧 𝐨𝐮𝐫 𝐞𝐱𝐩𝐞𝐫𝐢𝐞𝐧𝐜𝐞 𝐰𝐢𝐭𝐡 𝐒𝐒𝐄𝐍 𝐨𝐯𝐞𝐫 𝐭𝐡𝐞 𝐥𝐚𝐬𝐭 𝐭𝐡𝐫𝐞𝐞 𝐚𝐧𝐝 𝐚 𝐡𝐚𝐥𝐟 𝐲𝐞𝐚𝐫𝐬, 𝐰𝐞 𝐛𝐞𝐥𝐢𝐞𝐯𝐞 𝐭𝐡𝐚𝐭 𝐜𝐨𝐧𝐝𝐢𝐭𝐢𝐨𝐧𝐬 𝐬𝐡𝐨𝐮𝐥𝐝 𝐛𝐞 𝐩𝐥𝐚𝐜𝐞𝐝 𝐨𝐧 𝐒𝐒𝐄𝐍 𝐭𝐨 𝐞𝐧𝐬𝐮𝐫𝐞 𝐭𝐡𝐞 𝐭𝐰𝐨 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐭𝐞𝐚𝐦𝐬 𝐰𝐨𝐫𝐤 𝐭𝐨𝐠𝐞𝐭𝐡𝐞𝐫 𝐭𝐨 𝐞𝐧𝐬𝐮𝐫𝐞 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐝𝐨 𝐧𝐨𝐭 𝐬𝐮𝐟𝐟𝐞𝐫. 𝐓𝐡𝐞𝐬𝐞 𝐜𝐨𝐧𝐝𝐢𝐭𝐢𝐨𝐧𝐬 𝐦𝐮𝐬𝐭 𝐛𝐞 𝐞𝐧𝐟𝐨𝐫𝐜𝐞𝐚𝐛𝐥𝐞.\n𝐅𝐢𝐧𝐚𝐥𝐥𝐲, 𝐒𝐒𝐄𝐍 𝐡𝐚𝐯𝐞 𝐦𝐚𝐝𝐞 𝐦𝐮𝐜𝐡 𝐚𝐛𝐨𝐮𝐭 𝐭𝐡𝐞 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐛𝐞𝐧𝐞𝐟𝐢𝐭 𝐬𝐜𝐡𝐞𝐦𝐞𝐬 𝐭𝐡𝐚𝐭 𝐰𝐢𝐥𝐥 𝐚𝐫𝐢𝐬𝐞 𝐟𝐫𝐨𝐦 𝐭𝐡𝐢𝐬 𝐩𝐫𝐨𝐣𝐞𝐜𝐭. 𝐄𝐱𝐩𝐞𝐫𝐢𝐞𝐧𝐜𝐞 𝐨𝐟 𝐭𝐫𝐲𝐢𝐧𝐠 𝐭𝐨 𝐚𝐜𝐜𝐞𝐬𝐬 𝐟𝐮𝐧𝐝𝐢𝐧𝐠 𝐟𝐫𝐨𝐦 𝐒𝐒𝐄 𝐟𝐨𝐫 𝐰𝐨𝐫𝐭𝐡𝐰𝐡𝐢𝐥𝐞 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐩𝐫𝐨𝐣𝐞𝐜𝐭𝐬 𝐢𝐧 𝐭𝐡𝐞 𝐩𝐚𝐬𝐭 𝐬𝐮𝐠𝐠𝐞𝐬𝐭𝐬 𝐭𝐡𝐚𝐭 𝐚𝐜𝐜𝐞𝐬𝐬𝐢𝐧𝐠 𝐭𝐡𝐢𝐬 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐛𝐞𝐧𝐞𝐟𝐢𝐭 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐚𝐭 𝐛𝐞𝐬𝐭 𝐝𝐢𝐟𝐟𝐢𝐜𝐮𝐥𝐭. 𝐈𝐭 𝐬𝐡𝐨𝐮𝐥𝐝 𝐛𝐞 𝐚 𝐜𝐨𝐧𝐝𝐢𝐭𝐢𝐨𝐧 𝐨𝐟 𝐚𝐧𝐲 𝐩𝐥𝐚𝐧𝐧𝐢𝐧𝐠 𝐩𝐞𝐫𝐦𝐢𝐬𝐬𝐢𝐨𝐧 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐛𝐞𝐧𝐞𝐟𝐢𝐭 𝐟𝐮𝐧𝐝𝐬 𝐚𝐥𝐥𝐨𝐜𝐚𝐭𝐞𝐝 𝐭𝐨 𝐚𝐧 𝐚𝐫𝐞𝐚 𝐬𝐡𝐨𝐮𝐥𝐝 𝐛𝐞 𝐫𝐢𝐧𝐠 𝐟𝐞𝐧𝐜𝐞𝐝 𝐟𝐨𝐫 𝐭𝐡𝐚𝐭 𝐚𝐫𝐞𝐚 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐦𝐚𝐧𝐚𝐠𝐞𝐦𝐞𝐧𝐭 𝐚𝐧𝐝 𝐚𝐥𝐥𝐨𝐜𝐚𝐭𝐢𝐨𝐧 𝐨𝐟 𝐭𝐡𝐞 𝐟𝐮𝐧𝐝𝐬 𝐬𝐡𝐨𝐮𝐥𝐝 𝐛𝐞 𝐩𝐥𝐚𝐜𝐞𝐝 𝐢𝐧 𝐭𝐡𝐞 𝐡𝐚𝐧𝐝𝐬 𝐨𝐟 𝐚 𝐩𝐫𝐨𝐩𝐞𝐫𝐥𝐲 𝐜𝐨𝐧𝐬𝐭𝐢𝐭𝐮𝐭𝐞𝐝 𝐒𝐜𝐨𝐭𝐭𝐢𝐬𝐡 𝐂𝐡𝐚𝐫𝐢𝐭𝐚𝐛𝐥𝐞 𝐈𝐧𝐜𝐨𝐫𝐩𝐨𝐫𝐚𝐭𝐞𝐝 𝐎𝐫𝐠𝐚𝐧𝐢𝐬𝐚𝐭𝐢𝐨𝐧 (𝐒𝐂𝐈𝐎) 𝐚𝐧𝐝 𝐥𝐨𝐜𝐚𝐥 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭 𝐭𝐫𝐮𝐬𝐭. 𝐈𝐧 𝐭𝐡𝐞 𝐜𝐚𝐬𝐞 𝐨𝐟 𝐒𝐭𝐫𝐚𝐭𝐡𝐩𝐞𝐟𝐟𝐞𝐫,  𝐭𝐡𝐞 𝐨𝐛𝐯𝐢𝐨𝐮𝐬 𝐜𝐡𝐨𝐢𝐜𝐞 𝐰𝐨𝐮𝐥𝐝 𝐛𝐞 𝐭𝐡𝐞 𝐒𝐭𝐫𝐚𝐭𝐡𝐩𝐞𝐟𝐟𝐞𝐫 𝐂𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐃𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭 𝐓𝐫𝐮𝐬𝐭 𝐰𝐢𝐭𝐡, 𝐢𝐟 𝐧𝐞𝐜𝐞𝐬𝐬𝐚𝐫𝐲, 𝐬𝐮𝐩𝐩𝐨𝐫𝐭 𝐟𝐫𝐨𝐦 𝐚𝐧 𝐨𝐫𝐠𝐚𝐧𝐢𝐬𝐚𝐭𝐢𝐨𝐧 𝐬𝐮𝐜𝐡 𝐚𝐬 𝐅𝐨𝐮𝐧𝐝𝐚𝐭𝐢𝐨𝐧 𝐒𝐜𝐨𝐭𝐥𝐚𝐧𝐝 𝐬𝐡𝐨𝐮𝐥𝐝 𝐛𝐞 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐞𝐝.'\n𝐌𝐚𝐫𝐜𝐮𝐬 𝐓𝐡𝐨𝐦𝐬𝐨𝐧, 𝐟𝐨𝐫 𝐒𝐭𝐫𝐚𝐭𝐡𝐩𝐞𝐟𝐟𝐞𝐫 𝐂𝐂 was next to present.\nHe is a  resident of Strathpeffer, and a member of the CC.  His presentation focused on the impact to the Ben Wyvis area, a very important feature of the landscape. He said:\n𝐓𝐡𝐞 𝐁𝐞𝐧 𝐖𝐲𝐯𝐢𝐬 𝐦𝐚𝐬𝐬𝐢𝐟 𝐯𝐢𝐞𝐰𝐞𝐝 𝐟𝐫𝐨𝐦 𝐥𝐨𝐰 𝐠𝐫𝐨𝐮𝐧𝐝 𝐢𝐬 𝐚𝐧 𝐢𝐜𝐨𝐧𝐢𝐜 𝐡𝐢𝐥𝐥 𝐟𝐨𝐫 𝐄𝐚𝐬𝐭𝐞𝐫 𝐑𝐨𝐬𝐬 𝐫𝐞𝐬𝐢𝐝𝐞𝐧𝐭𝐬 𝐚𝐧𝐝 𝐯𝐢𝐬𝐢𝐭𝐨𝐫𝐬. 𝐈𝐭 𝐢𝐬 𝐚 𝐍𝐚𝐭𝐢𝐨𝐧𝐚𝐥 𝐍𝐚𝐭𝐮𝐫𝐞 𝐑𝐞𝐬𝐞𝐫𝐯𝐞 𝐚𝐧𝐝 𝐚 𝐒𝐩𝐞𝐜𝐢𝐚𝐥 𝐋𝐚𝐧𝐝𝐬𝐜𝐚𝐩𝐞 𝐀𝐫𝐞𝐚, 𝐫𝐞𝐜𝐨𝐠𝐧𝐢𝐬𝐞𝐝 𝐚𝐬 𝐚 𝐫𝐞𝐠𝐢𝐨𝐧𝐚𝐥𝐥𝐲 𝐯𝐚𝐥𝐮𝐚𝐛𝐥𝐞 𝐚𝐧𝐝 𝐩𝐫𝐨𝐦𝐢𝐧𝐞𝐧𝐭 𝐥𝐚𝐧𝐝𝐬𝐜𝐚𝐩𝐞 𝐟𝐞𝐚𝐭𝐮𝐫𝐞. 𝐆𝐮𝐢𝐝𝐞𝐬 𝐭𝐨 𝐭𝐡𝐞 𝐚𝐫𝐞𝐚 𝐝𝐞𝐬𝐜𝐫𝐢𝐛𝐞 𝐢𝐭\n𝐚𝐬:\n“𝐁𝐞𝐧 𝐖𝐲𝐯𝐢𝐬 𝐢𝐬 𝐚 𝐯𝐚𝐬𝐭 𝐚𝐧𝐝 𝐬𝐩𝐫𝐚𝐰𝐥𝐢𝐧𝐠 𝐦𝐨𝐮𝐧𝐭𝐚𝐢𝐧 𝐰𝐡𝐨𝐬𝐞 𝐢𝐬𝐨𝐥𝐚𝐭𝐞𝐝 𝐩𝐨𝐬𝐢𝐭𝐢𝐨𝐧 𝐦𝐚𝐤𝐞𝐬 𝐢𝐭 𝐭𝐡𝐞 𝐝𝐨𝐦𝐢𝐧𝐚𝐭𝐢𝐧𝐠 𝐟𝐞𝐚𝐭𝐮𝐫𝐞 𝐨𝐟 𝐚 𝐰𝐢𝐝𝐞 𝐚𝐫𝐞𝐚 𝐨𝐟 𝐭𝐡𝐞 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝𝐬.” - 𝐖𝐚𝐥𝐤𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝𝐬\n“𝐈𝐭𝐬 𝐛𝐫𝐨𝐨𝐝𝐢𝐧𝐠 𝐬𝐥𝐨𝐩𝐞𝐬 𝐚𝐧𝐝 𝐡𝐢𝐠𝐡 𝐰𝐡𝐚𝐥𝐞𝐛𝐚𝐜𝐤 𝐫𝐢𝐝𝐠𝐞 𝐚𝐫𝐞 𝐦𝐚𝐠𝐧𝐞𝐭𝐬 𝐟𝐨𝐫 𝐡𝐢𝐥𝐥𝐰𝐚𝐥𝐤𝐞𝐫𝐬. 𝐀𝐭 𝐭𝐡𝐞 𝐭𝐨𝐩 𝐲𝐨𝐮’𝐥𝐥 𝐟𝐢𝐧𝐝 𝐦𝐚𝐠𝐧𝐢𝐟𝐢𝐜𝐞𝐧𝐭 𝐯𝐢𝐞𝐰𝐬 𝐨𝐟 𝐭𝐡𝐞 𝐂𝐚𝐢𝐫𝐧𝐠𝐨𝐫𝐦𝐬 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐅𝐚𝐧𝐧𝐢𝐜𝐡𝐬.” - 𝐅𝐨𝐫𝐞𝐬𝐭𝐫𝐲 𝐚𝐧𝐝 𝐋𝐚𝐧𝐝 𝐒𝐜𝐨𝐭𝐥𝐚𝐧𝐝\n“𝐓𝐡𝐞 𝐦𝐨𝐮𝐧𝐭𝐚𝐢𝐧 𝐁𝐞𝐧 𝐖𝐲𝐯𝐢𝐬 𝐢𝐬 𝐚 𝐥𝐨𝐜𝐚𝐥 𝐩𝐞𝐫𝐬𝐨𝐧𝐚𝐥𝐢𝐭𝐲. 𝐈𝐭𝐬 𝐟𝐥𝐚𝐭 𝐫𝐢𝐝𝐠𝐞 𝐝𝐨𝐦𝐢𝐧𝐚𝐭𝐞𝐬 𝐭𝐡𝐞 𝐄𝐚𝐬𝐭𝐞𝐫 𝐑𝐨𝐬𝐬 𝐥𝐚𝐧𝐝𝐬𝐜𝐚𝐩𝐞. 𝐓𝐡𝐞 𝐡𝐢𝐤𝐞 𝐭𝐨 𝐭𝐡𝐞 𝐬𝐮𝐦𝐦𝐢𝐭 𝐫𝐞𝐰𝐚𝐫𝐝𝐬 𝐲𝐨𝐮 𝐰𝐢𝐭𝐡 𝐩𝐚𝐧𝐨𝐫𝐚𝐦𝐢𝐜 𝐯𝐢𝐞𝐰𝐬 𝐚𝐜𝐫𝐨𝐬𝐬 𝐭𝐡𝐞 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝𝐬.” - 𝐍𝐚𝐭𝐮𝐫𝐞𝐒𝐜𝐨𝐭\n“𝐁𝐞𝐧 𝐖𝐲𝐯𝐢𝐬 𝐡𝐨𝐥𝐝𝐬 𝐚 𝐬𝐩𝐞𝐜𝐢𝐚𝐥 𝐩𝐥𝐚𝐜𝐞 𝐢𝐧 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝 𝐠𝐞𝐨𝐠𝐫𝐚𝐩𝐡𝐲 𝐚𝐧𝐝 𝐢𝐝𝐞𝐧𝐭𝐢𝐭𝐲. 𝐈𝐭’𝐬 𝐧𝐚𝐦𝐞, 𝐝𝐞𝐫𝐢𝐯𝐞𝐝 𝐟𝐫𝐨𝐦 𝐭𝐡𝐞 𝐆𝐚𝐞𝐥𝐢𝐜 “𝐁𝐞𝐧𝐧 𝐔𝐚𝐢𝐬” (𝐡𝐢𝐥𝐥 𝐨𝐟 𝐚𝐰𝐞), 𝐫𝐞𝐟𝐥𝐞𝐜𝐭𝐬 𝐭𝐡𝐞 𝐫𝐞𝐯𝐞𝐫𝐞𝐧𝐜𝐞 𝐭𝐡𝐞 𝐦𝐨𝐮𝐧𝐭𝐚𝐢𝐧 𝐢𝐧𝐬𝐩𝐢𝐫𝐞𝐬. 𝐕𝐢𝐬𝐢𝐛𝐥𝐞 𝐟𝐫𝐨𝐦 𝐚𝐬 𝐟𝐚𝐫 𝐚𝐬 𝐈𝐧𝐯𝐞𝐫𝐧𝐞𝐬𝐬 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐁𝐥𝐚𝐜𝐤 𝐈𝐬𝐥𝐞, 𝐢𝐭 𝐬𝐭𝐚𝐧𝐝𝐬 𝐚𝐬 𝐚 𝐜𝐨𝐧𝐬𝐭𝐚𝐧𝐭 𝐜𝐨𝐦𝐩𝐚𝐧𝐢𝐨𝐧 𝐨𝐧 𝐭𝐡𝐞 𝐧𝐨𝐫𝐭𝐡𝐞𝐫𝐧 𝐡𝐨𝐫𝐢𝐳𝐨𝐧, 𝐰𝐡𝐞𝐭𝐡𝐞𝐫 𝐲𝐨𝐮’𝐫𝐞 𝐜𝐥𝐢𝐦𝐛𝐢𝐧𝐠 𝐢𝐭 𝐨𝐫 𝐬𝐢𝐦𝐩𝐥𝐲 𝐚𝐝𝐦𝐢𝐫𝐢𝐧𝐠 𝐢𝐭 𝐟𝐫𝐨𝐦 𝐚𝐟𝐚𝐫.” - 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝 𝐆𝐮𝐢𝐝𝐞\n𝐓𝐡𝐞𝐫𝐞 𝐜𝐚𝐧 𝐛𝐞 𝐧𝐨 𝐝𝐨𝐮𝐛𝐭 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞 𝐩𝐫𝐨𝐩𝐨𝐬𝐞𝐝 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭 𝐰𝐢𝐥𝐥 𝐡𝐚𝐯𝐞 𝐚 𝐬𝐞𝐯𝐞𝐫𝐞 𝐚𝐝𝐯𝐞𝐫𝐬𝐞 𝐯𝐢𝐬𝐮𝐚𝐥 𝐢𝐦𝐩𝐚𝐜𝐭 𝐨𝐧 𝐭𝐡𝐢𝐬 𝐧𝐚𝐭𝐢𝐨𝐧𝐚𝐥𝐥𝐲 𝐬𝐢𝐠𝐧𝐢𝐟𝐢𝐜𝐚𝐧𝐭 𝐚𝐧𝐝 𝐞𝐱𝐭𝐫𝐞𝐦𝐞𝐥𝐲 𝐩𝐨𝐩𝐮𝐥𝐚𝐫 𝐌𝐮𝐧𝐫𝐨 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐧𝐞𝐢𝐠𝐡𝐛𝐨𝐮𝐫𝐢𝐧𝐠 𝐂𝐨𝐫𝐛𝐞𝐭𝐭 𝐨𝐟 𝐋𝐢𝐭𝐭𝐥𝐞 𝐖𝐲𝐯𝐢𝐬. 𝐓𝐡𝐞 𝐬𝐡𝐞𝐞𝐫 𝐬𝐢𝐳𝐞 𝐚𝐧𝐝 𝐬𝐜𝐚𝐥𝐞 𝐨𝐟 𝐭𝐡𝐞 𝐭𝐨𝐰𝐞𝐫𝐬 𝐭𝐡𝐞𝐦𝐬𝐞𝐥𝐯𝐞𝐬 𝐭𝐡𝐫𝐞𝐚𝐭𝐞𝐧 𝐭𝐨 𝐨𝐯𝐞𝐫𝐰𝐡𝐞𝐥𝐦 𝐭𝐡𝐞 𝐥𝐚𝐧𝐝𝐬𝐜𝐚𝐩𝐞, 𝐞𝐯𝐞𝐧 𝐛𝐞𝐟𝐨𝐫𝐞 𝐭𝐡𝐞 𝐢𝐦𝐩𝐚𝐜𝐭 𝐨𝐟 𝐚𝐧𝐜𝐢𝐥𝐥𝐚𝐫𝐲 𝐢𝐧𝐟𝐫𝐚𝐬𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐞 𝐢𝐬 𝐭𝐚𝐤𝐞𝐧 𝐢𝐧𝐭𝐨 𝐚𝐜𝐜𝐨𝐮𝐧𝐭. 𝐓𝐡𝐞 𝐩𝐫𝐨𝐩𝐨𝐬𝐞𝐝 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭 𝐰𝐢𝐥𝐥 𝐧𝐞𝐜𝐞𝐬𝐬𝐢𝐭𝐚𝐭𝐞 𝐭𝐡𝐞 𝐜𝐨𝐧𝐬𝐭𝐫𝐮𝐜𝐭𝐢𝐨𝐧 𝐨𝐟 𝐚𝐜𝐜𝐞𝐬𝐬 𝐫𝐨𝐚𝐝𝐬 𝐟𝐨𝐫 𝐡𝐞𝐚𝐯𝐲 𝐞𝐪𝐮𝐢𝐩𝐦𝐞𝐧𝐭. 𝐓𝐡𝐞 𝐚𝐩𝐩𝐥𝐢𝐜𝐚𝐧𝐭 𝐡𝐚𝐬 𝐧𝐨𝐭 𝐩𝐫𝐨𝐯𝐢𝐝𝐞𝐝 𝐝𝐞𝐭𝐚𝐢𝐥𝐬 𝐨𝐟 𝐰𝐡𝐞𝐫𝐞 𝐭𝐡𝐞𝐬𝐞 𝐫𝐨𝐚𝐝𝐬 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐬𝐢𝐭𝐮𝐚𝐭𝐞𝐝 𝐛𝐮𝐭 𝐭𝐡𝐞𝐲 𝐜𝐚𝐧 𝐬𝐭𝐫𝐞𝐭𝐜𝐡 𝐟𝐨𝐫 𝐦𝐢𝐥𝐞𝐬, 𝐚𝐫𝐞 𝐰𝐢𝐝𝐞 𝐚𝐧𝐝 𝐬𝐜𝐚𝐫 𝐭𝐡𝐞 𝐥𝐚𝐧𝐝𝐬𝐜𝐚𝐩𝐞. 𝐓𝐡𝐞𝐲 𝐚𝐫𝐞 𝐡𝐢𝐠𝐡𝐥𝐲 𝐢𝐧𝐭𝐫𝐮𝐬𝐢𝐯𝐞 𝐚𝐧𝐝 𝐚𝐝𝐝 𝐭𝐨 𝐭𝐡𝐞 𝐢𝐦𝐩𝐫𝐞𝐬𝐬𝐢𝐨𝐧 𝐨𝐟 𝐢𝐧𝐝𝐮𝐬𝐭𝐫𝐢𝐚𝐥𝐢𝐬𝐚𝐭𝐢𝐨𝐧.\n𝐓𝐡𝐞𝐬𝐞 𝐯𝐢𝐬𝐮𝐚𝐥 𝐢𝐦𝐩𝐚𝐜𝐭𝐬 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐞𝐱𝐩𝐞𝐫𝐢𝐞𝐧𝐜𝐞𝐝 𝐛𝐨𝐭𝐡 𝐛𝐲 𝐰𝐚𝐥𝐤𝐞𝐫𝐬 𝐨𝐧 𝐭𝐡𝐞 𝐦𝐚𝐬𝐬𝐢𝐟 𝐢𝐭𝐬𝐞𝐥𝐟 𝐛𝐮𝐭 𝐰𝐢𝐥𝐥 𝐚𝐥𝐬𝐨 𝐛𝐞 𝐬𝐭𝐚𝐫𝐤𝐥𝐲 𝐚𝐩𝐩𝐚𝐫𝐞𝐧𝐭 𝐚𝐜𝐫𝐨𝐬𝐬 𝐚 𝐰𝐢𝐝𝐞 𝐚𝐫𝐞𝐚 𝐨𝐟 𝐥𝐨𝐰 𝐠𝐫𝐨𝐮𝐧𝐝 𝐭𝐨 𝐭𝐡𝐞 𝐬𝐨𝐮𝐭𝐡 𝐚𝐧𝐝 𝐞𝐚𝐬𝐭, 𝐢𝐧𝐜𝐥𝐮𝐝𝐢𝐧𝐠 𝐭𝐡𝐞 𝐫𝐞𝐜𝐞𝐧𝐭𝐥𝐲-𝐜𝐨𝐦𝐩𝐥𝐞𝐭𝐞𝐝 𝐏𝐞𝐟𝐟𝐞𝐫𝐲 𝐖𝐚𝐲, 𝐊𝐧𝐨𝐜𝐤𝐟𝐚𝐫𝐫𝐞𝐥, 𝐂𝐚𝐬𝐭𝐥𝐞 𝐋𝐞𝐨𝐝 𝐚𝐧𝐝 𝐋𝐨𝐜𝐡 𝐊𝐢𝐧𝐞𝐥𝐥𝐚𝐧. 𝐓𝐡𝐞 𝐯𝐢𝐬𝐮𝐚𝐥 𝐢𝐦𝐩𝐚𝐜𝐭 𝐚𝐧𝐝 𝐝𝐞𝐭𝐫𝐢𝐦𝐞𝐧𝐭 𝐢𝐬 𝐬𝐮𝐟𝐟𝐢𝐜𝐢𝐞𝐧𝐭𝐥𝐲 𝐬𝐮𝐛𝐬𝐭𝐚𝐧𝐭𝐢𝐚𝐥 𝐚𝐧𝐝 𝐬𝐢𝐠𝐧𝐢𝐟𝐢𝐜𝐚𝐧𝐭 𝐚𝐬 𝐭𝐨 𝐨𝐮𝐭𝐰𝐞𝐢𝐠𝐡 𝐭𝐡𝐞 𝐛𝐞𝐧𝐞𝐟𝐢𝐭𝐬 𝐜𝐥𝐚𝐢𝐦𝐞𝐝 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭.\n𝐖𝐡𝐚𝐭 𝐭𝐡𝐞 𝐚𝐩𝐩𝐥𝐢𝐜𝐚𝐧𝐭 (𝐚𝐧𝐝 𝐠𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭𝐬 𝐚𝐧𝐝 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐞𝐫𝐬 𝐦𝐨𝐫𝐞 𝐠𝐞𝐧𝐞𝐫𝐚𝐥𝐥𝐲) 𝐟𝐚𝐢𝐥 𝐭𝐨 𝐮𝐧𝐝𝐞𝐫𝐬𝐭𝐚𝐧𝐝 𝐢𝐬 𝐭𝐡𝐚𝐭 𝐪𝐮𝐚𝐥𝐢𝐭𝐲 𝐨𝐟 𝐯𝐢𝐬𝐮𝐚𝐥 𝐞𝐱𝐩𝐞𝐫𝐢𝐞𝐧𝐜𝐞 (𝐭𝐡𝐞 𝐯𝐢𝐞𝐰, 𝐭𝐡𝐞 𝐬𝐜𝐞𝐧𝐞𝐫𝐲) 𝐢𝐬 𝐯𝐞𝐫𝐲 𝐢𝐦𝐩𝐨𝐫𝐭𝐚𝐧𝐭 𝐭𝐨 𝐡𝐢𝐥𝐥𝐰𝐚𝐥𝐤𝐞𝐫𝐬 𝐚𝐧𝐝 𝐨𝐭𝐡𝐞𝐫 𝐮𝐬𝐞𝐫𝐬 𝐨𝐟 𝐭𝐡𝐞 𝐜𝐨𝐮𝐧𝐭𝐫𝐲𝐬𝐢𝐝𝐞. 𝐒𝐨 𝐭𝐨𝐨 𝐚𝐫𝐞 𝐩𝐞𝐫𝐜𝐞𝐩𝐭𝐢𝐨𝐧𝐬 𝐜𝐫𝐞𝐚𝐭𝐞𝐝 𝐛𝐲 𝐭𝐫𝐚𝐯𝐞𝐫𝐬𝐢𝐧𝐠 𝐭𝐞𝐫𝐫𝐚𝐢𝐧 𝐭𝐡𝐚𝐭 𝐟𝐞𝐞𝐥𝐬 𝐰𝐢𝐥𝐝 𝐚𝐧𝐝 𝐫𝐞𝐦𝐨𝐭𝐞. 𝐓𝐡𝐞 𝐫𝐞𝐬𝐮𝐥𝐭𝐚𝐧𝐭 𝐛𝐞𝐧𝐞𝐟𝐢𝐭𝐬 𝐭𝐨 𝐩𝐡𝐲𝐬𝐢𝐜𝐚𝐥 𝐚𝐧𝐝 𝐦𝐞𝐧𝐭𝐚𝐥 𝐡𝐞𝐚𝐥𝐭𝐡 𝐚𝐫𝐞 𝐢𝐧𝐜𝐫𝐞𝐚𝐬𝐢𝐧𝐠𝐥𝐲 𝐫𝐞𝐜𝐨𝐠𝐧𝐢𝐬𝐞𝐝 𝐚𝐧𝐝 𝐩𝐫𝐨𝐦𝐨𝐭𝐞𝐝. 𝐓𝐡𝐞𝐬𝐞 𝐛𝐞𝐧𝐞𝐟𝐢𝐭𝐬 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐯𝐞𝐫𝐲 𝐬𝐢𝐠𝐧𝐢𝐟𝐢𝐜𝐚𝐧𝐭𝐥𝐲 𝐝𝐢𝐦𝐢𝐧𝐢𝐬𝐡𝐞𝐝 𝐢𝐟 𝐭𝐡𝐞 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭 𝐢𝐬 𝐩𝐞𝐫𝐦𝐢𝐭𝐭𝐞𝐝 (𝐨𝐫 𝐩𝐞𝐫𝐦𝐢𝐭𝐭𝐞𝐝 𝐢𝐧 𝐢𝐭𝐬 𝐜𝐮𝐫𝐫𝐞𝐧𝐭 𝐟𝐨𝐫𝐦).\n𝐈𝐭 𝐢𝐬𝐧’𝐭 𝐧𝐢𝐦𝐛𝐲𝐢𝐬𝐭 𝐨𝐫 𝐨𝐛𝐬𝐭𝐫𝐮𝐜𝐭𝐢𝐨𝐧𝐢𝐬𝐭 𝐭𝐨 𝐬𝐮𝐠𝐠𝐞𝐬𝐭 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞𝐫𝐞 𝐢𝐬 𝐬𝐮𝐜𝐡 𝐚 𝐭𝐡𝐢𝐧𝐠 𝐚𝐬 𝐧𝐚𝐭𝐮𝐫𝐚𝐥 𝐛𝐞𝐚𝐮𝐭𝐲; 𝐭𝐡𝐚𝐭 𝐢𝐭 𝐦𝐚𝐭𝐭𝐞𝐫𝐬 𝐭𝐨 𝐚 𝐥𝐨𝐭 𝐨𝐟 𝐩𝐞𝐨𝐩𝐥𝐞; 𝐚𝐧𝐝 𝐭𝐡𝐚𝐭 𝐝𝐚𝐦𝐚𝐠𝐢𝐧𝐠 𝐢𝐭 𝐬𝐡𝐨𝐮𝐥𝐝 𝐛𝐞 𝐩𝐞𝐫𝐦𝐢𝐭𝐭𝐞𝐝 𝐨𝐧𝐥𝐲 𝐢𝐟 𝐭𝐡𝐞𝐫𝐞 𝐢𝐬 𝐧𝐨 𝐫𝐞𝐚𝐥𝐢𝐬𝐭𝐢𝐜 𝐚𝐥𝐭𝐞𝐫𝐧𝐚𝐭𝐢𝐯𝐞. 𝐈𝐠𝐧𝐨𝐫𝐢𝐧𝐠 𝐭𝐡𝐞𝐬𝐞 𝐜𝐨𝐧𝐜𝐞𝐫𝐧𝐬 𝐠𝐞𝐧𝐞𝐫𝐚𝐭𝐞𝐬 𝐚𝐧𝐠𝐞𝐫, 𝐫𝐞𝐬𝐢𝐬𝐭𝐚𝐧𝐜𝐞 𝐚𝐧𝐝 𝐫𝐞𝐬𝐞𝐧𝐭𝐦𝐞𝐧𝐭, 𝐰𝐡𝐞𝐧 𝐰𝐡𝐚𝐭 𝐢𝐬 𝐧𝐞𝐞𝐝𝐞𝐝 𝐢𝐬 𝐛𝐫𝐨𝐚𝐝 𝐩𝐮𝐛𝐥𝐢𝐜 𝐬𝐮𝐩𝐩𝐨𝐫𝐭 𝐟𝐨𝐫 𝐝𝐞𝐜𝐚𝐫𝐛𝐨𝐧𝐢𝐬𝐢𝐧𝐠 𝐭𝐡𝐞 𝐠𝐫𝐢𝐝.\n𝐀 '𝐰𝐞 𝐰𝐨𝐧'𝐭 𝐞𝐱𝐩𝐥𝐚𝐢𝐧, 𝐲𝐨𝐮 𝐰𝐨𝐧'𝐭 𝐜𝐨𝐦𝐩𝐥𝐚𝐢𝐧' 𝐚𝐩𝐩𝐫𝐨𝐚𝐜𝐡 𝐭𝐨 𝐜𝐨𝐧𝐬𝐮𝐥𝐭𝐚𝐭𝐢𝐨𝐧 𝐢𝐬𝐧'𝐭  𝐥𝐢𝐤𝐞𝐥𝐲 𝐭𝐨 𝐰𝐢𝐧 𝐚𝐧𝐲 𝐟𝐫𝐢𝐞𝐧𝐝𝐬 𝐢𝐧 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐚𝐟𝐟𝐞𝐜𝐭𝐞𝐝 𝐛𝐲 𝐭𝐡𝐞 𝐩𝐫𝐨𝐩𝐨𝐬𝐚𝐥.\n𝐁𝐨𝐭𝐡 𝐔𝐊 𝐚𝐧𝐝 𝐒𝐜𝐨𝐭𝐭𝐢𝐬𝐡 𝐠𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭𝐬 𝐬𝐚𝐲 𝐭𝐡𝐚𝐭 𝐭𝐚𝐜𝐤𝐥𝐢𝐧𝐠 𝐭𝐡𝐞 𝐜𝐥𝐢𝐦𝐚𝐭𝐞 𝐜𝐫𝐢𝐬𝐢𝐬 𝐢𝐬 𝐚 𝐩𝐫𝐢𝐨𝐫𝐢𝐭𝐲. 𝐒𝐜𝐨𝐭𝐭𝐢𝐬𝐡 𝐠𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐩𝐨𝐥𝐢𝐜𝐲 𝐢𝐬 𝐭𝐡𝐚𝐭 𝟓𝟎% 𝐨𝐟 𝐭𝐨𝐭𝐚𝐥 𝐞𝐧𝐞𝐫𝐠𝐲 𝐜𝐨𝐧𝐬𝐮𝐦𝐩𝐭𝐢𝐨𝐧 (𝐞𝐥𝐞𝐜𝐭𝐫𝐢𝐜𝐢𝐭𝐲, 𝐡𝐞𝐚𝐭 𝐚𝐧𝐝 𝐭𝐫𝐚𝐧𝐬𝐩𝐨𝐫𝐭) 𝐬𝐡𝐨𝐮𝐥𝐝 𝐜𝐨𝐦𝐞 𝐟𝐫𝐨𝐦 𝐫𝐞𝐧𝐞𝐰𝐚𝐛𝐥𝐞𝐬 𝐛𝐲 𝟐𝟎𝟑𝟎, 𝐰𝐢𝐭𝐡 𝐧𝐞𝐭 𝐳𝐞𝐫𝐨 𝐛𝐞𝐢𝐧𝐠 𝐚𝐜𝐡𝐢𝐞𝐯𝐞𝐝 𝐛𝐲 𝟐𝟎𝟒𝟓. 𝐈𝐭 𝐡𝐚𝐬 𝐚𝐜𝐜𝐨𝐫𝐝𝐢𝐧𝐠𝐥𝐲 𝐜𝐫𝐞𝐚𝐭𝐞𝐝 𝐚 𝐩𝐥𝐚𝐧𝐧𝐢𝐧𝐠 𝐞𝐧𝐯𝐢𝐫𝐨𝐧𝐦𝐞𝐧𝐭 𝐭𝐡𝐚𝐭 𝐢𝐬 𝐡𝐢𝐠𝐡𝐥𝐲 𝐬𝐮𝐩𝐩𝐨𝐫𝐭𝐢𝐯𝐞 𝐨𝐟 𝐫𝐞𝐧𝐞𝐰𝐚𝐛𝐥𝐞 𝐞𝐥𝐞𝐜𝐭𝐫𝐢𝐜𝐢𝐭𝐲 𝐠𝐞𝐧𝐞𝐫𝐚𝐭𝐢𝐨𝐧 𝐚𝐧𝐝 𝐚𝐬𝐬𝐨𝐜𝐢𝐚𝐭𝐞𝐝 𝐢𝐧𝐟𝐫𝐚𝐬𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐞 (𝐠𝐫𝐢𝐝 𝐞𝐱𝐩𝐚𝐧𝐬𝐢𝐨𝐧, 𝐛𝐚𝐭𝐭𝐞𝐫𝐲 𝐬𝐭𝐨𝐫𝐚𝐠𝐞 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐥𝐢𝐤𝐞). 𝐒𝐞𝐜𝐮𝐫𝐢𝐧𝐠 𝐚 “𝐉𝐮𝐬𝐭 𝐓𝐫𝐚𝐧𝐬𝐢𝐭𝐢𝐨𝐧” 𝐢𝐬 𝐬𝐚𝐢𝐝 𝐭𝐨 𝐛𝐞 𝐚 𝐜𝐨𝐫𝐧𝐞𝐫𝐬𝐭𝐨𝐧𝐞 𝐨𝐟 𝐭𝐡𝐞 𝐦𝐨𝐯𝐞 𝐭𝐨 𝐚 𝐠𝐫𝐞𝐞𝐧 𝐞𝐜𝐨𝐧𝐨𝐦𝐲:\n“𝐖𝐞 𝐚𝐫𝐞 𝐝𝐞𝐭𝐞𝐫𝐦𝐢𝐧𝐞𝐝 𝐭𝐨 𝐚𝐜𝐡𝐢𝐞𝐯𝐢𝐧𝐠 𝐧𝐞𝐭 𝐳𝐞𝐫𝐨 𝐢𝐧 𝐚 𝐰𝐚𝐲 𝐭𝐡𝐚𝐭 𝐝𝐢𝐬𝐭𝐫𝐢𝐛𝐮𝐭𝐞𝐬 𝐭𝐡𝐞 𝐜𝐨𝐬𝐭𝐬 𝐚𝐧𝐝 𝐛𝐞𝐧𝐞𝐟𝐢𝐭𝐬 𝐟𝐚𝐢𝐫𝐥𝐲, 𝐚𝐧𝐝 𝐰𝐡𝐢𝐜𝐡 𝐭𝐚𝐜𝐤𝐥𝐞𝐬 𝐢𝐧𝐞𝐪𝐮𝐚𝐥𝐢𝐭𝐲 𝐚𝐧𝐝 𝐢𝐧𝐣𝐮𝐬𝐭𝐢𝐜𝐞. 𝐀 𝐣𝐮𝐬𝐭 𝐭𝐫𝐚𝐧𝐬𝐢𝐭𝐢𝐨𝐧 𝐢𝐬 𝐛𝐨𝐭𝐡 𝐭𝐡𝐞 𝐨𝐮𝐭𝐜𝐨𝐦𝐞 – 𝐚 𝐟𝐚𝐢𝐫𝐞𝐫, 𝐠𝐫𝐞𝐞𝐧𝐞𝐫 𝐟𝐮𝐭𝐮𝐫𝐞 𝐟𝐨𝐫 𝐚𝐥𝐥 - 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐩𝐫𝐨𝐜𝐞𝐬𝐬 𝐭𝐡𝐚𝐭 𝐦𝐮𝐬𝐭 𝐛𝐞 𝐮𝐧𝐝𝐞𝐫𝐭𝐚𝐤𝐞𝐧 𝐢𝐧 𝐩𝐚𝐫𝐭𝐧𝐞𝐫𝐬𝐡𝐢𝐩 𝐰𝐢𝐭𝐡 𝐭𝐡𝐨𝐬𝐞 𝐢𝐦𝐩𝐚𝐜𝐭𝐞𝐝 𝐛𝐲 𝐭𝐡𝐞 𝐭𝐫𝐚𝐧𝐬𝐢𝐭𝐢𝐨𝐧 𝐭𝐨 𝐧𝐞𝐭 𝐳𝐞𝐫𝐨.” - 𝐒𝐜𝐨𝐭𝐭𝐢𝐬𝐡 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐄𝐧𝐞𝐫𝐠𝐲 𝐚𝐧𝐝 𝐂𝐥𝐢𝐦𝐚𝐭𝐞 𝐂𝐡𝐚𝐧𝐠𝐞 𝐃𝐢𝐫𝐞𝐜𝐭𝐨𝐫𝐚𝐭𝐞\n𝐈𝐭 𝐢𝐬 𝐚𝐜𝐤𝐧𝐨𝐰𝐥𝐞𝐝𝐠𝐞𝐝 𝐭𝐡𝐚𝐭 𝐬𝐜𝐫𝐮𝐭𝐢𝐧𝐲 𝐨𝐟 𝐠𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐜𝐥𝐢𝐦𝐚𝐭𝐞 𝐬𝐭𝐫𝐚𝐭𝐞𝐠𝐲 𝐢𝐬 𝐛𝐞𝐲𝐨𝐧𝐝 𝐭𝐡𝐞 𝐬𝐜𝐨𝐩𝐞 𝐨𝐟 𝐭𝐡𝐢𝐬 𝐢𝐧𝐪𝐮𝐢𝐫𝐲. 𝐀𝐬 𝐏𝐫𝐨𝐟𝐞𝐬𝐬𝐨𝐫 𝐒𝐢𝐫 𝐃𝐢𝐞𝐭𝐞𝐫 𝐇𝐞𝐥𝐦 𝐡𝐚𝐬 𝐩𝐨𝐢𝐧𝐭𝐞𝐝 𝐨𝐮𝐭, 𝐡𝐨𝐰𝐞𝐯𝐞𝐫, 𝐬𝐢𝐦𝐩𝐥𝐲 𝐫𝐞𝐝𝐮𝐜𝐢𝐧𝐠 𝐭𝐞𝐫𝐫𝐢𝐭𝐨𝐫𝐢𝐚𝐥 𝐜𝐚𝐫𝐛𝐨𝐧 𝐞𝐦𝐢𝐬𝐬𝐢𝐨𝐧𝐬 𝐫𝐞𝐬𝐮𝐥𝐭𝐢𝐧𝐠 𝐟𝐫𝐨𝐦 𝐭𝐡𝐞 𝐠𝐞𝐧𝐞𝐫𝐚𝐭𝐢𝐨𝐧 𝐨𝐟 𝐞𝐥𝐞𝐜𝐭𝐫𝐢𝐜𝐢𝐭𝐲 𝐰𝐢𝐥𝐥 𝐦𝐚𝐤𝐞 𝐥𝐢𝐭𝐭𝐥𝐞 𝐨𝐫 𝐧𝐨 𝐜𝐨𝐧𝐭𝐫𝐢𝐛𝐮𝐭𝐢𝐨𝐧 𝐭𝐨 𝐦𝐢𝐭𝐢𝐠𝐚𝐭𝐢𝐧𝐠 𝐭𝐡𝐞 𝐜𝐥𝐢𝐦𝐚𝐭𝐞 𝐜𝐫𝐢𝐬𝐢𝐬. 𝐌𝐨𝐫𝐞 𝐫𝐞𝐥𝐞𝐯𝐚𝐧𝐭𝐥𝐲 𝐟𝐨𝐫 𝐜𝐮𝐫𝐫𝐞𝐧𝐭 𝐩𝐮𝐫𝐩𝐨𝐬𝐞𝐬, 𝐭𝐡𝐞𝐫𝐞 𝐢𝐬 𝐚𝐛𝐬𝐨𝐥𝐮𝐭𝐞𝐥𝐲 𝐧𝐨𝐭𝐡𝐢𝐧𝐠 𝐣𝐮𝐬𝐭 𝐨𝐫 𝐟𝐚𝐢𝐫 𝐚𝐛𝐨𝐮𝐭 𝐫𝐞𝐪𝐮𝐢𝐫𝐢𝐧𝐠 𝐒𝐜𝐨𝐭𝐭𝐢𝐬𝐡 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐭𝐨 𝐬𝐡𝐨𝐮𝐥𝐝𝐞𝐫 𝐭𝐡𝐞 𝐛𝐮𝐫𝐝𝐞𝐧 𝐨𝐟 𝐡𝐨𝐬𝐭𝐢𝐧𝐠 𝐭𝐡𝐞 𝐩𝐫𝐨𝐩𝐨𝐬𝐞𝐝 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭 - 𝐰𝐢𝐭𝐡 𝐚𝐥𝐥 𝐭𝐡𝐞 𝐝𝐢𝐬𝐫𝐮𝐩𝐭𝐢𝐨𝐧 𝐚𝐧𝐝 𝐝𝐞𝐭𝐫𝐢𝐦𝐞𝐧𝐭 𝐭𝐡𝐚𝐭 𝐰𝐨𝐮𝐥𝐝\n𝐞𝐧𝐭𝐚𝐢𝐥 - 𝐛𝐞𝐜𝐚𝐮𝐬𝐞:\n𝟏. 𝐒𝐜𝐨𝐭𝐥𝐚𝐧𝐝 𝐚𝐥𝐫𝐞𝐚𝐝𝐲 𝐠𝐞𝐧𝐞𝐫𝐚𝐭𝐞𝐬 𝐦𝐨𝐫𝐞 𝐫𝐞𝐧𝐞𝐰𝐚𝐛𝐥𝐞 𝐞𝐧𝐞𝐫𝐠𝐲 𝐭𝐡𝐚𝐧 𝐢𝐭 𝐜𝐚𝐧 𝐮𝐬𝐞 𝐝𝐨𝐦𝐞𝐬𝐭𝐢𝐜𝐚𝐥𝐥𝐲. 𝐓𝐡𝐞 𝐠𝐫𝐢𝐝 𝐢𝐬 𝐛𝐞𝐢𝐧𝐠 𝐞𝐱𝐩𝐚𝐧𝐝𝐞𝐝 𝐩𝐫𝐢𝐦𝐚𝐫𝐢𝐥𝐲 𝐭𝐨 𝐭𝐫𝐚𝐧𝐬𝐟𝐞𝐫 𝐞𝐥𝐞𝐜𝐭𝐫𝐢𝐜𝐢𝐭𝐲 𝐟𝐫𝐨𝐦 𝐭𝐡𝐞 𝐧𝐨𝐫𝐭𝐡 𝐨𝐟 𝐒𝐜𝐨𝐭𝐥𝐚𝐧𝐝 𝐭𝐨 𝐄𝐧𝐠𝐥𝐚𝐧𝐝 𝐚𝐧𝐝 𝐖𝐚𝐥𝐞𝐬 𝐚𝐧𝐝 𝐛𝐞𝐲𝐨𝐧𝐝.\n𝟐. 𝐂𝐨𝐧𝐭𝐫𝐚𝐫𝐲 𝐭𝐨 𝐠𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐚𝐬𝐬𝐮𝐫𝐚𝐧𝐜𝐞𝐬, 𝐫𝐞𝐥𝐢𝐚𝐧𝐜𝐞 𝐨𝐧 𝐫𝐞𝐧𝐞𝐰𝐚𝐛𝐥𝐞 𝐬𝐨𝐮𝐫𝐜𝐞𝐬 𝐨𝐟 𝐞𝐧𝐞𝐫𝐠𝐲 𝐠𝐞𝐧𝐞𝐫𝐚𝐭𝐢𝐨𝐧 𝐰𝐢𝐥𝐥 𝐧𝐨𝐭 𝐥𝐞𝐚𝐝 𝐭𝐨 𝐚 𝐫𝐞𝐝𝐮𝐜𝐭𝐢𝐨𝐧 𝐢𝐧 𝐞𝐧𝐞𝐫𝐠𝐲 𝐛𝐢𝐥𝐥𝐬 𝐟𝐨𝐫 𝐜𝐨𝐧𝐬𝐮𝐦𝐞𝐫𝐬. 𝐈𝐧𝐭𝐞𝐫𝐦𝐢𝐭𝐭𝐞𝐧𝐭 𝐰𝐢𝐧𝐝 𝐚𝐧𝐝 𝐬𝐨𝐥𝐚𝐫 𝐩𝐨𝐰𝐞𝐫 𝐫𝐞𝐪𝐮𝐢𝐫𝐞𝐬, 𝐟𝐢𝐫𝐬𝐭𝐥𝐲, 𝐯𝐞𝐫𝐲 𝐬𝐮𝐛𝐬𝐭𝐚𝐧𝐭𝐢𝐚𝐥 𝐚𝐝𝐝𝐢𝐭𝐢𝐨𝐧𝐚𝐥 𝐭𝐫𝐚𝐧𝐬𝐦𝐢𝐬𝐬𝐢𝐨𝐧 𝐚𝐧𝐝 𝐬𝐭𝐨𝐫𝐚𝐠𝐞 𝐜𝐚𝐩𝐚𝐜𝐢𝐭𝐲; 𝐚𝐧𝐝, 𝐬𝐞𝐜𝐨𝐧𝐝𝐥𝐲, 𝐠𝐚𝐬-𝐟𝐮𝐞𝐥𝐥𝐞𝐝 𝐬𝐭𝐚𝐧𝐝𝐛𝐲 𝐩𝐥𝐚𝐧𝐭𝐬 𝐭𝐨 𝐠𝐞𝐧𝐞𝐫𝐚𝐭𝐞 𝐞𝐥𝐞𝐜𝐭𝐫𝐢𝐜𝐢𝐭𝐲 𝐰𝐡𝐞𝐧 𝐭𝐡𝐞 𝐬𝐮𝐧 𝐝𝐨𝐞𝐬𝐧’𝐭 𝐬𝐡𝐢𝐧𝐞 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐰𝐢𝐧𝐝 𝐝𝐨𝐞𝐬𝐧’𝐭 𝐛𝐥𝐨𝐰. 𝐓𝐡𝐞 𝐍𝐚𝐭𝐢𝐨𝐧𝐚𝐥 𝐒𝐲𝐬𝐭𝐞𝐦 𝐎𝐩𝐞𝐫𝐚𝐭𝐨𝐫 (𝐍𝐞𝐬𝐨) 𝐫𝐞𝐜𝐞𝐧𝐭𝐥𝐲 𝐞𝐬𝐭𝐢𝐦𝐚𝐭𝐞𝐝 𝐭𝐡𝐚𝐭 𝐧𝐞𝐭𝐰𝐨𝐫𝐤 𝐢𝐧𝐯𝐞𝐬𝐭𝐦𝐞𝐧𝐭𝐬 𝐨𝐟 £𝟖𝟗 𝐛𝐢𝐥𝐥𝐢𝐨𝐧 𝐜𝐨𝐮𝐥𝐝 𝐛𝐞 𝐧𝐞𝐞𝐝𝐞𝐝 𝐭𝐨 𝐝𝐞𝐥𝐢𝐯𝐞𝐫 𝐭𝐡𝐞 𝐠𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭’𝐬 𝐬𝐨-𝐜𝐚𝐥𝐥𝐞𝐝 𝐜𝐥𝐞𝐚𝐧 𝐩𝐨𝐰𝐞𝐫 𝐭𝐚𝐫𝐠𝐞𝐭𝐬 𝐚𝐧𝐝 𝐦𝐞𝐞𝐭 𝐭𝐡𝐞 𝐫𝐢𝐬𝐢𝐧𝐠 𝐝𝐞𝐦𝐚𝐧𝐝 𝐟𝐨𝐫 𝐞𝐥𝐞𝐜𝐭𝐫𝐢𝐜𝐢𝐭𝐲. 𝐓𝐡𝐢𝐬 𝐜𝐨𝐬𝐭 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐦𝐞𝐭 𝐛𝐲 𝐜𝐨𝐧𝐬𝐮𝐦𝐞𝐫𝐬 𝐫𝐚𝐭𝐡𝐞𝐫 𝐭𝐡𝐚𝐧 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐞𝐫𝐬 𝐚𝐧𝐝 𝐠𝐞𝐧𝐞𝐫𝐚𝐭𝐨𝐫𝐬.\n𝟑. 𝐌𝐨𝐬𝐭 𝐨𝐟 𝐭𝐡𝐞 𝐰𝐞𝐚𝐥𝐭𝐡 𝐠𝐞𝐧𝐞𝐫𝐚𝐭𝐞𝐝 𝐛𝐲 𝐒𝐜𝐨𝐭𝐥𝐚𝐧𝐝’𝐬 𝐨𝐟𝐟𝐬𝐡𝐨𝐫𝐞 𝐰𝐢𝐧𝐝 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐞𝐱𝐩𝐨𝐫𝐭𝐞𝐝 𝐭𝐨 𝐟𝐨𝐫𝐞𝐢𝐠𝐧 𝐢𝐧𝐯𝐞𝐬𝐭𝐨𝐫𝐬 𝐛𝐞𝐜𝐚𝐮𝐬𝐞 𝐨𝐰𝐧𝐞𝐫𝐬𝐡𝐢𝐩 𝐨𝐟 𝐒𝐜𝐨𝐭𝐰𝐢𝐧𝐝 𝐩𝐫𝐨𝐣𝐞𝐜𝐭𝐬 𝐢𝐬 𝐝𝐨𝐦𝐢𝐧𝐚𝐭𝐞𝐝 𝐛𝐲 𝐟𝐨𝐫𝐞𝐢𝐠𝐧 𝐬𝐭𝐚𝐭𝐞-𝐨𝐰𝐧𝐞𝐝 𝐞𝐧𝐭𝐞𝐫𝐩𝐫𝐢𝐬𝐞𝐬, 𝐩𝐫𝐢𝐯𝐚𝐭𝐞 𝐢𝐧𝐭𝐞𝐫𝐧𝐚𝐭𝐢𝐨𝐧𝐚𝐥 𝐞𝐧𝐞𝐫𝐠𝐲 𝐜𝐨𝐦𝐩𝐚𝐧𝐢𝐞𝐬 𝐚𝐧𝐝 𝐠𝐥𝐨𝐛𝐚𝐥 𝐚𝐬𝐬𝐞𝐭 𝐦𝐚𝐧𝐚𝐠𝐞𝐫𝐬. 𝐋𝐞𝐬𝐬 𝐭𝐡𝐚𝐧 𝟐𝟓% 𝐨𝐟 𝐒𝐜𝐨𝐭𝐖𝐢𝐧𝐝 𝐜𝐚𝐩𝐚𝐜𝐢𝐭𝐲 𝐢𝐬 𝐨𝐰𝐧𝐞𝐝 𝐛𝐲 𝐩𝐚𝐫𝐞𝐧𝐭 𝐜𝐨𝐦𝐩𝐚𝐧𝐢𝐞𝐬 𝐡𝐞𝐚𝐝𝐪𝐮𝐚𝐫𝐭𝐞𝐫𝐞𝐝 𝐢𝐧 𝐭𝐡𝐞 𝐔𝐊. 𝐁𝐢𝐳𝐚𝐫𝐫𝐞𝐥𝐲, 𝐟𝐨𝐫𝐞𝐢𝐠𝐧 𝐠𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭𝐬 𝐬𝐮𝐜𝐡 𝐚𝐬 𝐈𝐫𝐞𝐥𝐚𝐧𝐝, 𝐒𝐰𝐞𝐝𝐞𝐧, 𝐚𝐧𝐝 𝐃𝐞𝐧𝐦𝐚𝐫𝐤 𝐬𝐭𝐚𝐧𝐝 𝐭𝐨 𝐜𝐚𝐩𝐭𝐮𝐫𝐞 𝐚 𝐥𝐚𝐫𝐠𝐞𝐫 𝐬𝐡𝐚𝐫𝐞 𝐨𝐟 𝐒𝐜𝐨𝐭𝐖𝐢𝐧𝐝’𝐬 𝐩𝐫𝐨𝐟𝐢𝐭𝐬 𝐭𝐡𝐚𝐧 𝐭𝐡𝐞 𝐒𝐜𝐨𝐭𝐭𝐢𝐬𝐡 𝐠𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐢𝐭𝐬𝐞𝐥𝐟.\n𝐈𝐧 𝐬𝐡𝐨𝐫𝐭, 𝐭𝐡𝐞 𝐩𝐫𝐨𝐩𝐨𝐬𝐞𝐝 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭 𝐰𝐢𝐥𝐥 𝐧𝐨𝐭 𝐝𝐞𝐥𝐢𝐯𝐞𝐫 𝐭𝐡𝐞 𝐬𝐨𝐜𝐢𝐨-𝐞𝐜𝐨𝐧𝐨𝐦𝐢𝐜 𝐛𝐞𝐧𝐞𝐟𝐢𝐭𝐬 𝐭𝐡𝐚𝐭 𝐚𝐫𝐞 𝐬𝐚𝐢𝐝 𝐭𝐨 𝐣𝐮𝐬𝐭𝐢𝐟𝐲 𝐢𝐭. 𝐀𝐥𝐬𝐨 𝐜𝐨𝐧𝐬𝐩𝐢𝐜𝐮𝐨𝐮𝐬𝐥𝐲 𝐥𝐚𝐜𝐤𝐢𝐧𝐠 𝐢𝐬 𝐚𝐧𝐲 𝐞𝐯𝐢𝐝𝐞𝐧𝐜𝐞 𝐨𝐟 𝐠𝐞𝐧𝐮𝐢𝐧𝐞 𝐩𝐮𝐛𝐥𝐢𝐜 𝐞𝐧𝐠𝐚𝐠𝐞𝐦𝐞𝐧𝐭 𝐰𝐢𝐭𝐡 𝐭𝐡𝐞 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐭𝐡𝐚𝐭 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐝𝐢𝐫𝐞𝐜𝐭𝐥𝐲 𝐚𝐟𝐟𝐞𝐜𝐭𝐞𝐝 𝐛𝐲 𝐭𝐡𝐞 𝐩𝐫𝐨𝐩𝐨𝐬𝐞𝐝 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭. 𝐓𝐡𝐞 𝐜𝐨𝐧𝐬𝐮𝐥𝐭𝐚𝐭𝐢𝐨𝐧 𝐩𝐫𝐨𝐜𝐞𝐬𝐬 𝐡𝐚𝐬 𝐛𝐞𝐞𝐧 𝐰𝐡𝐨𝐥𝐥𝐲 𝐢𝐧𝐚𝐝𝐞𝐪𝐮𝐚𝐭𝐞: 𝐢𝐧 𝐞𝐬𝐬𝐞𝐧𝐜𝐞, 𝐭𝐡𝐞  𝐚𝐩𝐩𝐥𝐢𝐜𝐚𝐧𝐭’𝐬 𝐫𝐞𝐬𝐩𝐨𝐧𝐬𝐞 𝐭𝐨 𝐞𝐧𝐭𝐢𝐫𝐞𝐥𝐲 𝐥𝐞𝐠𝐢𝐭𝐢𝐦𝐚𝐭𝐞 𝐜𝐨𝐧𝐜𝐞𝐫𝐧𝐬 𝐫𝐚𝐢𝐬𝐞𝐝 𝐛𝐲 𝐥𝐨𝐜𝐚𝐥 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐡𝐚𝐬 𝐛𝐞𝐞𝐧 𝐭𝐨 𝐬𝐚𝐲 𝐭𝐡𝐚𝐭 𝐢𝐭 𝐢𝐬 𝐨𝐩𝐞𝐫𝐚𝐭𝐢𝐧𝐠 𝐰𝐢𝐭𝐡𝐢𝐧 𝐜𝐨𝐧𝐬𝐭𝐫𝐚𝐢𝐧𝐭𝐬 𝐢𝐦𝐩𝐨𝐬𝐞𝐝 𝐛𝐲 𝐎𝐟𝐠𝐞𝐦 𝐚𝐧𝐝 𝐭𝐡𝐚𝐭 𝐢𝐭 𝐢𝐬 𝐧𝐨𝐭 𝐩𝐨𝐬𝐬𝐢𝐛𝐥𝐞 𝐭𝐨 𝐦𝐢𝐭𝐢𝐠𝐚𝐭𝐞 𝐭𝐡𝐞 𝐢𝐦𝐩𝐚𝐜𝐭 𝐨𝐟 𝐭𝐡𝐞 𝐩𝐫𝐨𝐩𝐨𝐬𝐞𝐝 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭 𝐢𝐧 𝐚𝐧𝐲 𝐰𝐚𝐲.\n𝐓𝐡𝐞 𝐩𝐫𝐨𝐩𝐨𝐬𝐞𝐝 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭 𝐢𝐬 𝐭𝐡𝐞 𝐩𝐫𝐨𝐝𝐮𝐜𝐭 𝐨𝐟 𝐚 𝐝𝐞𝐞𝐩𝐥𝐲 𝐟𝐥𝐚𝐰𝐞𝐝 𝐞𝐧𝐞𝐫𝐠𝐲 𝐩𝐨𝐥𝐢𝐜𝐲 𝐭𝐡𝐚𝐭 𝐢𝐬 𝐧𝐞𝐢𝐭𝐡𝐞𝐫 𝐫𝐚𝐝𝐢𝐜𝐚𝐥 𝐞𝐧𝐨𝐮𝐠𝐡 𝐧𝐨𝐫 𝐟𝐚𝐢𝐫 𝐞𝐧𝐨𝐮𝐠𝐡 𝐭𝐨 𝐦𝐞𝐞𝐭 𝐭𝐡𝐞 𝐜𝐡𝐚𝐥𝐥𝐞𝐧𝐠𝐞𝐬 𝐩𝐨𝐬𝐞𝐝 𝐛𝐲 𝐭𝐡𝐞 𝐜𝐥𝐢𝐦𝐚𝐭𝐞 𝐜𝐫𝐢𝐬𝐢𝐬. 𝐈𝐭 𝐰𝐢𝐥𝐥 𝐢𝐧𝐝𝐮𝐬𝐭𝐫𝐢𝐚𝐥𝐢𝐬𝐞 𝐚 𝐧𝐚𝐭𝐢𝐨𝐧𝐚𝐥𝐥𝐲 𝐢𝐦𝐩𝐨𝐫𝐭𝐚𝐧𝐭 𝐥𝐚𝐧𝐝𝐬𝐜𝐚𝐩𝐞 𝐚𝐫𝐞𝐚 𝐚𝐧𝐝 𝐟𝐚𝐢𝐥𝐬 𝐭𝐨 𝐬𝐚𝐭𝐢𝐬𝐟𝐲 𝐭𝐡𝐞 𝐒𝐜𝐨𝐭𝐭𝐢𝐬𝐡 𝐠𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭’𝐬 𝐉𝐮𝐬𝐭 𝐓𝐫𝐚𝐧𝐬𝐢𝐭𝐢𝐨𝐧 𝐜𝐫𝐢𝐭𝐞𝐫𝐢𝐚. 𝐓𝐡𝐞 𝐚𝐩𝐩𝐥𝐢𝐜𝐚𝐭𝐢𝐨𝐧 𝐬𝐡𝐨𝐮𝐥𝐝 𝐛𝐞 𝐫𝐞𝐣𝐞𝐜𝐭𝐞𝐝.\n𝐈 𝐰𝐚𝐧𝐭 𝐭𝐨 𝐥𝐞𝐚𝐯𝐞 𝐲𝐨𝐮 𝐰𝐢𝐭𝐡 𝐨𝐧𝐞 𝐟𝐢𝐧𝐚𝐥 𝐭𝐡𝐨𝐮𝐠𝐡𝐭.  𝐈 𝐬𝐚𝐲 𝐭𝐡𝐢𝐬 𝐦𝐨𝐫𝐞 𝐢𝐧 𝐡𝐨𝐩𝐞 𝐭𝐡𝐚𝐧 𝐞𝐱𝐩𝐞𝐜𝐭𝐚𝐭𝐢𝐨𝐧.  𝐖𝐨𝐮𝐥𝐝𝐧'𝐭 𝐢𝐭 𝐛𝐞 𝐟𝐚𝐧𝐭𝐚𝐬𝐭𝐢𝐜 𝐢𝐟, 𝐢𝐧 𝐭𝐞𝐧 𝐲𝐞𝐚𝐫𝐬 𝐭𝐢𝐦𝐞, 𝐨𝐮𝐫 𝐜𝐨𝐧𝐬𝐭𝐚𝐧𝐭 𝐜𝐨𝐦𝐩𝐚𝐧𝐢𝐨𝐧 𝐨𝐧 𝐭𝐡𝐞 𝐍𝐨𝐫𝐭𝐡𝐞𝐫𝐧 𝐡𝐨𝐫𝐢𝐳𝐨𝐧, 𝐰𝐚𝐬 𝐁𝐞𝐧 𝐖𝐲𝐯𝐢𝐬 - 𝐭𝐡𝐞 𝐇𝐢𝐥𝐥 𝐨𝐟 𝐀𝐰𝐞 - 𝐚𝐧𝐝 𝐧𝐨𝐭 𝐚𝐧 𝐞𝐧𝐝𝐮𝐫𝐢𝐧𝐠 𝐦𝐨𝐧𝐮𝐦𝐞𝐧𝐭 𝐭𝐨 𝐭𝐡𝐞 𝐟𝐨𝐥𝐥𝐲 𝐨𝐟 𝐠𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐞𝐧𝐞𝐫𝐠𝐲 𝐩𝐨𝐥𝐢𝐜𝐲? \nThe last presenter was 𝐀𝐧𝐧𝐚 𝐋𝐨𝐮𝐧𝐝, who said:\n𝐖𝐞 𝐜𝐨𝐧𝐭𝐢𝐧𝐮𝐞 𝐭𝐨 𝐨𝐛𝐣𝐞𝐜𝐭 𝐭𝐡𝐢𝐬 𝐩𝐫𝐨𝐩𝐨𝐬𝐚𝐥 𝐚𝐧𝐝 𝐮𝐫𝐠𝐞 𝐲𝐨𝐮- 𝐭𝐡𝐞 𝐑𝐞𝐩𝐨𝐫𝐭𝐞𝐫𝐬 𝐭𝐨 𝐫𝐞𝐣𝐞𝐜𝐭 𝐭𝐡𝐢𝐬 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐚𝐬𝐬𝐨𝐜𝐢𝐚𝐭𝐞𝐝 𝐢𝐧𝐟𝐫𝐚𝐬𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐞. 𝐈 𝐥𝐢𝐯𝐞 𝐰𝐢𝐭𝐡 𝐦𝐲 𝐟𝐚𝐦𝐢𝐥𝐲 𝐢𝐧 𝐨𝐮𝐫 𝐡𝐨𝐦𝐞 𝐢𝐧 𝐂𝐮𝐥𝐛𝐮𝐫𝐧𝐢𝐞, 𝐊𝐢𝐥𝐭𝐚𝐫𝐥𝐢𝐭𝐲, 𝐰𝐡𝐢𝐜𝐡 𝐢𝐬 𝐬𝐢𝐭𝐮𝐚𝐭𝐞𝐝 𝐚𝐩𝐩𝐫𝐨𝐱𝐢𝐦𝐚𝐭𝐞𝐥𝐲 𝟗𝟎𝟎𝐦 𝐟𝐫𝐨𝐦 𝐭𝐡𝐞 𝐩𝐫𝐨𝐩𝐨𝐬𝐞𝐝 𝐅𝐚𝐧𝐞𝐥𝐥𝐚𝐧 𝐬𝐮𝐛𝐬𝐭𝐚𝐭𝐢𝐨𝐧 𝐰𝐡𝐞𝐫𝐞 𝐭𝐡𝐞 𝐒𝐩𝐢𝐭𝐭𝐚𝐥 𝐭𝐨 𝐁𝐞𝐚𝐮𝐥𝐲 𝐨𝐯𝐞𝐫𝐡𝐞𝐚𝐝 𝐥𝐢𝐧𝐞 𝐢𝐬 𝐢𝐧𝐭𝐞𝐧𝐝𝐞𝐝 𝐭𝐨 𝐭𝐞𝐫𝐦𝐢𝐧𝐚𝐭𝐞𝐬.\n𝐓𝐡𝐞 𝐪𝐮𝐢𝐞𝐭 𝐫𝐮𝐫𝐚𝐥 𝐧𝐚𝐭𝐮𝐫𝐞 𝐨𝐟 𝐭𝐡𝐞 𝐞𝐧𝐯𝐢𝐫𝐨𝐧𝐦𝐞𝐧𝐭 𝐰𝐞 𝐥𝐢𝐯𝐞 𝐢𝐧 𝐢𝐬 𝐮𝐧𝐝𝐞𝐫 𝐭𝐡𝐫𝐞𝐚𝐭 𝐟𝐫𝐨𝐦 𝐒𝐒𝐄𝐍’𝐬 𝐩𝐥𝐚𝐧𝐬 𝐭𝐨 𝐛𝐮𝐢𝐥𝐝 𝐭𝐡𝐞 𝐨𝐯𝐞𝐫𝐡𝐞𝐚𝐝 𝐥𝐢𝐧𝐞𝐬 𝐟𝐫𝐨𝐦 𝐏𝐞𝐭𝐞𝐫𝐡𝐞𝐚𝐝 𝐚𝐧𝐝 𝐒𝐩𝐢𝐭𝐭𝐚𝐥, 𝐭𝐡𝐞 𝐚𝐬𝐬𝐨𝐜𝐢𝐚𝐭𝐞𝐝 𝐬𝐮𝐛𝐬𝐭𝐚𝐭𝐢𝐨𝐧 𝐚𝐭 𝐅𝐚𝐧𝐞𝐥𝐥𝐚𝐧, 𝐭𝐡𝐞 𝐖𝐞𝐬𝐭𝐞𝐫𝐧 𝐈𝐬𝐥𝐞𝐬 𝐃𝐂 𝐥𝐢𝐧𝐤, 𝐭𝐡𝐞 𝐫𝐞𝐩𝐥𝐚𝐜𝐞𝐦𝐞𝐧𝐭 𝐨𝐟 𝐭𝐡𝐞 𝐁𝐥𝐚𝐜𝐤𝐛𝐫𝐢𝐝𝐠𝐞 𝐭𝐨 𝐟𝐚𝐜𝐢𝐥𝐢𝐭𝐚𝐭𝐞 𝐭𝐡𝐞 𝐜𝐨𝐧𝐬𝐭𝐫𝐮𝐜𝐭𝐢𝐨𝐧 𝐨𝐟 𝐭𝐡𝐞 𝐬𝐮𝐛𝐬𝐭𝐚𝐭𝐢𝐨𝐧. 𝐀𝐥𝐥 𝐰𝐢𝐭𝐡𝐢𝐧 𝟐𝐤𝐦 𝐨𝐟 𝐨𝐮𝐫 𝐡𝐨𝐦𝐞. 𝐏𝐮𝐭 𝐬𝐢𝐦𝐩𝐥𝐲, 𝐭𝐡𝐞 𝐜𝐮𝐦𝐮𝐥𝐚𝐭𝐢𝐯𝐞 𝐢𝐦𝐩𝐚𝐜𝐭 𝐨𝐟 𝐚𝐥𝐥 𝐭𝐡𝐞𝐬𝐞 𝐩𝐫𝐨𝐣𝐞𝐜𝐭𝐬, 𝐢𝐬 𝐭𝐨𝐨 𝐠𝐫𝐞𝐚𝐭. 𝐈𝐭 𝐢𝐬 𝐧𝐨𝐭 𝐬𝐮𝐬𝐭𝐚𝐢𝐧𝐚𝐛𝐥𝐞 𝐟𝐨𝐫 𝐭𝐡𝐢𝐬 𝐥𝐨𝐜𝐚𝐥 𝐚𝐫𝐞𝐚.\n𝐑𝐚𝐞𝐬𝐡𝐚𝐰 𝐬𝐮𝐩𝐩𝐨𝐫𝐭𝐬 𝐭𝐡𝐞 𝐯𝐢𝐞𝐰 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞 𝐬𝐮𝐛𝐬𝐭𝐚𝐭𝐢𝐨𝐧 𝐚𝐧𝐝 𝐨𝐯𝐞𝐫𝐡𝐞𝐚𝐝 𝐥𝐢𝐧𝐞 𝐬𝐡𝐨𝐮𝐥𝐝 𝐛𝐞 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐞𝐝 𝐭𝐨𝐠𝐞𝐭𝐡𝐞𝐫 𝐟𝐨𝐫 𝐄𝐈𝐀 𝐩𝐮𝐫𝐩𝐨𝐬𝐞𝐬. 𝐈𝐧 𝐚𝐧𝐲 𝐞𝐯𝐞𝐧𝐭, 𝐭𝐡𝐞𝐲 𝐬𝐡𝐨𝐮𝐥𝐝 𝐛𝐞 𝐭𝐫𝐞𝐚𝐭𝐞𝐝 𝐚𝐬 𝐨𝐧𝐞 𝐩𝐫𝐨𝐣𝐞𝐜𝐭. 𝐓𝐡𝐞 𝐬𝐮𝐛𝐬𝐭𝐚𝐭𝐢𝐨𝐧 𝐝𝐞𝐬𝐢𝐠𝐧 𝐝𝐢𝐫𝐞𝐜𝐭𝐥𝐲 𝐬𝐡𝐚𝐩𝐞𝐬 𝐭𝐡𝐞 𝐨𝐯𝐞𝐫𝐡𝐞𝐚𝐝 𝐥𝐢𝐧𝐞 𝐝𝐞𝐬𝐢𝐠𝐧, 𝐢𝐧𝐜𝐥𝐮𝐝𝐢𝐧𝐠 𝐢𝐭𝐬 𝐫𝐨𝐮𝐭𝐞 𝐚𝐧𝐝 𝐬𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐞 𝐭𝐲𝐩𝐞, 𝐰𝐡𝐞𝐭𝐡𝐞𝐫 𝐢𝐭 𝐢𝐬 𝐨𝐯𝐞𝐫𝐡𝐞𝐚𝐝 𝐨𝐫 𝐮𝐧𝐝𝐞𝐫𝐠𝐫𝐨𝐮𝐧𝐝. 𝐖𝐡𝐢𝐥𝐞 𝐭𝐡𝐞 𝐒𝐩𝐢𝐭𝐭𝐚𝐥 𝐜𝐢𝐫𝐜𝐮𝐢𝐭 𝐝𝐞𝐬𝐢𝐠𝐧 𝐚𝐥𝐬𝐨 𝐢𝐧𝐟𝐥𝐮𝐞𝐧𝐜𝐞𝐬 𝐭𝐡𝐞 𝐬𝐮𝐛𝐬𝐭𝐚𝐭𝐢𝐨𝐧 𝐝𝐞𝐬𝐢𝐠𝐧, 𝐢𝐧𝐜𝐥𝐮𝐝𝐢𝐧𝐠 𝐭𝐡𝐞 𝐩𝐨𝐬𝐢𝐭𝐢𝐨𝐧 𝐚𝐧𝐝 𝐭𝐲𝐩𝐞 𝐨𝐟 𝐞𝐪𝐮𝐢𝐩𝐦𝐞𝐧𝐭 𝐫𝐞𝐪𝐮𝐢𝐫𝐞𝐝 𝐭𝐨 𝐟𝐚𝐜𝐢𝐥𝐢𝐭𝐚𝐭𝐞 𝐭𝐡𝐢𝐬 𝐜𝐨𝐧𝐧𝐞𝐜𝐭𝐢𝐨𝐧, 𝐭𝐡𝐞𝐬𝐞 𝐚𝐫𝐞 𝐧𝐨𝐭 𝐬𝐞𝐩𝐚𝐫𝐚𝐭𝐞 𝐩𝐫𝐨𝐣𝐞𝐜𝐭𝐬 𝐜𝐚𝐩𝐚𝐛𝐥𝐞 𝐨𝐟 𝐛𝐞𝐢𝐧𝐠 𝐚𝐬𝐬𝐞𝐬𝐬𝐞𝐝 𝐢𝐧𝐝𝐞𝐩𝐞𝐧𝐝𝐞𝐧𝐭𝐥𝐲 𝐰𝐡𝐞𝐧 𝐞𝐚𝐜𝐡 𝐝𝐞𝐬𝐢𝐠𝐧 𝐝𝐞𝐩𝐞𝐧𝐝𝐬 𝐨𝐧 𝐭𝐡𝐞 𝐨𝐭𝐡𝐞𝐫.\n𝐈𝐭 𝐰𝐚𝐬 𝐬𝐭𝐚𝐭𝐞𝐝 𝐢𝐧 𝐭𝐡𝐞 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝 𝐂𝐨𝐮𝐧𝐜𝐢𝐥’𝐬 𝐫𝐞𝐟𝐮𝐬𝐚𝐥 𝐨𝐟 𝐭𝐡𝐞 𝐩𝐥𝐚𝐧𝐧𝐢𝐧𝐠 𝐩𝐞𝐫𝐦𝐢𝐬𝐬𝐢𝐨𝐧 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐅𝐚𝐧𝐞𝐥𝐥𝐚𝐧 𝐬𝐮𝐛𝐬𝐭𝐚𝐭𝐢𝐨𝐧, 𝐭𝐡𝐚𝐭 𝐢𝐭 𝐰𝐚𝐬 𝐭𝐡𝐞 𝐰𝐫𝐨𝐧𝐠 𝐝𝐞𝐬𝐢𝐠𝐧 𝐢𝐧 𝐭𝐡𝐞 𝐰𝐫𝐨𝐧𝐠 𝐩𝐥𝐚𝐜𝐞. 𝐒𝐒𝐄𝐍 𝐜𝐡𝐨𝐬𝐞 𝐭𝐨 𝐩𝐫𝐨𝐠𝐫𝐞𝐬𝐬 𝐚 𝐠𝐫𝐞𝐞𝐧𝐟𝐢𝐞𝐥𝐝 𝐬𝐢𝐭𝐞, 𝐢𝐧𝐬𝐭𝐞𝐚𝐝 𝐨𝐟 𝐚 𝐛𝐫𝐨𝐰𝐧𝐟𝐢𝐞𝐥𝐝 𝐬𝐢𝐭𝐞 𝐭𝐡𝐚𝐭 𝐰𝐚𝐬 𝐚𝐯𝐚𝐢𝐥𝐚𝐛𝐥𝐞 𝐭𝐨 𝐭𝐡𝐞𝐦. 𝐍𝐨𝐭 𝐨𝐧𝐥𝐲 𝐰𝐨𝐮𝐥𝐝 𝐭𝐡𝐞 𝐬𝐞𝐥𝐞𝐜𝐭𝐢𝐨𝐧 𝐨𝐟 𝐭𝐡𝐞 𝐛𝐫𝐨𝐰𝐧𝐟𝐢𝐞𝐥𝐝 𝐬𝐢𝐭𝐞 𝐡𝐚𝐯𝐞 𝐛𝐞𝐞𝐧 𝐢𝐧 𝐥𝐢𝐧𝐞 𝐰𝐢𝐭𝐡 𝐍𝐚𝐭𝐢𝐨𝐧𝐚𝐥 𝐏𝐥𝐚𝐧𝐧𝐢𝐧𝐠 𝐅𝐫𝐚𝐦𝐞𝐰𝐨𝐫𝐤𝐬 𝐛𝐮𝐭 𝐰𝐨𝐮𝐥𝐝 𝐡𝐚𝐯𝐞 𝐬𝐡𝐨𝐫𝐭𝐞𝐧𝐞𝐝 𝐭𝐡𝐞 𝐏𝐞𝐭𝐞𝐫𝐡𝐞𝐚𝐝 𝐚𝐧𝐝 𝐒𝐩𝐢𝐭𝐭𝐚𝐥 𝐎𝐇𝐋’𝐬 𝐛𝐲 𝟑𝐤𝐦 𝐭𝐡𝐮𝐬 𝐫𝐞𝐝𝐮𝐜𝐢𝐧𝐠 𝐭𝐡𝐞 𝐚𝐬𝐬𝐨𝐜𝐢𝐚𝐭𝐞𝐝 𝐯𝐢𝐬𝐮𝐚𝐥 𝐚𝐧𝐝 𝐞𝐧𝐯𝐢𝐫𝐨𝐧𝐦𝐞𝐧𝐭𝐚𝐥 𝐢𝐦𝐩𝐚𝐜𝐭𝐬.\n𝐀𝐭 𝐩𝐫𝐞𝐬𝐞𝐧𝐭, 𝐰𝐢𝐭𝐡𝐢𝐧 𝐚 𝟏.𝟓𝐤𝐦 𝐫𝐚𝐝𝐢𝐮𝐬 𝐨𝐟 𝐨𝐮𝐫 𝐡𝐨𝐦𝐞, 𝐭𝐡𝐞𝐫𝐞 𝐚𝐫𝐞 𝟓 𝐭𝐨𝐰𝐞𝐫𝐬. 𝐈𝐟 𝐭𝐡𝐞 𝐅𝐚𝐧𝐞𝐥𝐥𝐚𝐧 𝐬𝐮𝐛𝐬𝐭𝐚𝐭𝐢𝐨𝐧 𝐠𝐞𝐭𝐬 𝐭𝐡𝐞 𝐠𝐨 𝐚𝐡𝐞𝐚𝐝 𝐚𝐥𝐨𝐧𝐠 𝐰𝐢𝐭𝐡 𝐭𝐡𝐞 𝐒𝐩𝐢𝐭𝐭𝐚𝐥 𝐭𝐨 𝐁𝐞𝐚𝐮𝐥𝐲, 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐁𝐞𝐚𝐮𝐥𝐲 𝐭𝐨 𝐏𝐞𝐭𝐞𝐫𝐡𝐞𝐚𝐝 𝐨𝐯𝐞𝐫𝐡𝐞𝐚𝐝 𝐥𝐢𝐧𝐞 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐝𝐢𝐯𝐞𝐫𝐬𝐢𝐨𝐧 𝐨𝐟 𝐭𝐡𝐞 𝐞𝐱𝐢𝐬𝐭𝐢𝐧𝐠 𝐁𝐞𝐚𝐮𝐥𝐲 𝐭𝐨 𝐃𝐞𝐧𝐧𝐲 𝐎𝐇𝐋, 𝐭𝐡𝐞 𝐧𝐮𝐦𝐛𝐞𝐫 𝐨𝐟 𝐭𝐨𝐰𝐞𝐫𝐬 𝐢𝐧 𝐭𝐡𝐢𝐬 𝐚𝐫𝐞𝐚 𝐰𝐨𝐮𝐥𝐝 𝐢𝐧𝐜𝐫𝐞𝐚𝐬𝐞 𝐭𝐨 𝟏𝟐.\n𝐖𝐡𝐢𝐥𝐬𝐭 𝐨𝐮𝐫 𝐩𝐫𝐞𝐟𝐞𝐫𝐫𝐞𝐝 𝐨𝐩𝐭𝐢𝐨𝐧 𝐢𝐬 𝐭𝐡𝐚𝐭 𝐭𝐡𝐢𝐬 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐢𝐬 𝐫𝐞𝐟𝐮𝐬𝐞𝐝, 𝐬𝐡𝐨𝐮𝐥𝐝 𝐢𝐭 𝐛𝐞 𝐚𝐥𝐥𝐨𝐰𝐞𝐝 𝐭𝐨 𝐠𝐨 𝐚𝐡𝐞𝐚𝐝, 𝐮𝐧𝐝𝐞𝐫𝐠𝐫𝐨𝐮𝐧𝐝𝐢𝐧𝐠 𝐬𝐞𝐜𝐭𝐢𝐨𝐧𝐬 𝐢𝐧 𝐭𝐡𝐞 𝐦𝐨𝐬𝐭 𝐬𝐞𝐧𝐬𝐢𝐭𝐢𝐯𝐞 𝐨𝐫 𝐬𝐞𝐯𝐞𝐫𝐞𝐥𝐲 𝐢𝐦𝐩𝐚𝐜𝐭𝐞𝐝 𝐚𝐫𝐞𝐚𝐬 𝐢𝐬 𝐩𝐨𝐬𝐬𝐢𝐛𝐥𝐞. 𝐒𝐒𝐄𝐍 𝐬𝐭𝐚𝐭𝐞𝐝 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞𝐢𝐫 𝐬𝐭𝐮𝐝𝐢𝐞𝐬 𝐬𝐡𝐨𝐰𝐞𝐝 𝐭𝐡𝐚𝐭 𝐮𝐩 𝐭𝐨 𝟏𝟎𝐤𝐦 𝐬𝐞𝐜𝐭𝐢𝐨𝐧𝐬 𝐜𝐨𝐮𝐥𝐝 𝐛𝐞 𝐮𝐧𝐝𝐞𝐫𝐠𝐫𝐨𝐮𝐧𝐝𝐞𝐝 𝐰𝐢𝐭𝐡𝐨𝐮𝐭 𝐭𝐡𝐞 𝐧𝐞𝐞𝐝 𝐟𝐨𝐫 𝐚𝐧𝐲 𝐫𝐞𝐚𝐜𝐭𝐢𝐯𝐞 𝐜𝐨𝐦𝐩𝐞𝐧𝐬𝐚𝐭𝐢𝐨𝐧 𝐞𝐪𝐮𝐢𝐩𝐦𝐞𝐧𝐭 𝐛𝐞𝐢𝐧𝐠 𝐢𝐧𝐬𝐭𝐚𝐥𝐥𝐞𝐝. 𝐒𝐮𝐫𝐞𝐥𝐲 𝐭𝐡𝐞 𝐫𝐢𝐠𝐡𝐭 𝐭𝐡𝐢𝐧𝐠 𝐭𝐨 𝐝𝐨 𝐢𝐬 𝐭𝐨 𝐮𝐧𝐝𝐞𝐫𝐠𝐫𝐨𝐮𝐧𝐝 𝐢𝐧 𝐚𝐫𝐞𝐚𝐬 𝐬𝐮𝐜𝐡 𝐚𝐬 𝐅𝐚𝐧𝐞𝐥𝐥𝐚𝐧, 𝐚𝐫𝐞𝐚𝐬 𝐭𝐡𝐚𝐭 𝐚𝐫𝐞 𝐛𝐞𝐢𝐧𝐠 𝐞𝐱𝐩𝐞𝐜𝐭𝐞𝐝 𝐭𝐨 𝐬𝐮𝐟𝐟𝐞𝐫 𝐭𝐡𝐞 𝐢𝐦𝐩𝐚𝐜𝐭 𝐨𝐟 𝐭𝐡𝐞 𝐬𝐮𝐛𝐬𝐭𝐚𝐭𝐢𝐨𝐧 𝐚𝐧𝐝 𝐦𝐮𝐥𝐭𝐢𝐩𝐥𝐞 𝐨𝐯𝐞𝐫𝐡𝐞𝐚𝐝 𝐥𝐢𝐧𝐞𝐬.\n𝐀𝐬 𝐭𝐡𝐞 𝐁𝐚𝐥𝐛𝐥𝐚𝐢𝐫 𝐬𝐮𝐛𝐬𝐭𝐚𝐭𝐢𝐨𝐧 𝐧𝐞𝐚𝐫 𝐁𝐞𝐚𝐮𝐥𝐲 𝐡𝐚𝐝 𝐭𝐡𝐞 𝐟𝐢𝐧𝐚𝐥 𝐬𝐞𝐜𝐭𝐢𝐨𝐧𝐬 𝐢𝐧𝐭𝐨 𝐭𝐡𝐞 𝐬𝐮𝐛𝐬𝐭𝐚𝐭𝐢𝐨𝐧 𝐮𝐧𝐝𝐞𝐫𝐠𝐫𝐨𝐮𝐧𝐝𝐞𝐝 𝐭𝐨 𝐡𝐞𝐥𝐩 𝐫𝐞𝐝𝐮𝐜𝐞 𝐭𝐡𝐞 𝐯𝐢𝐬𝐮𝐚𝐥 𝐢𝐦𝐩𝐚𝐜𝐭, 𝐰𝐞 𝐡𝐚𝐯𝐞 𝐚𝐬𝐤𝐞𝐝 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐬𝐚𝐦𝐞 𝐚𝐩𝐩𝐫𝐨𝐚𝐜𝐡 𝐭𝐨 𝐛𝐞 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐞𝐝 𝐡𝐞𝐫𝐞. 𝐎𝐮𝐫 𝐜𝐨𝐧𝐜𝐞𝐫𝐧 𝐢𝐬 𝐧𝐨𝐭 𝐨𝐧𝐥𝐲 𝐭𝐡𝐞 𝐩𝐫𝐞𝐬𝐞𝐧𝐜𝐞 𝐨𝐟 𝐧𝐞𝐰 𝐥𝐢𝐧𝐞𝐬, 𝐛𝐮𝐭 𝐭𝐡𝐞 𝐜𝐮𝐦𝐮𝐥𝐚𝐭𝐢𝐯𝐞 𝐢𝐦𝐩𝐚𝐜𝐭 𝐨𝐟 𝐬𝐞𝐯𝐞𝐫𝐚𝐥 𝐩𝐫𝐨𝐣𝐞𝐜𝐭𝐬 𝐧𝐞𝐚𝐫 𝐨𝐮𝐫 𝐡𝐨𝐦𝐞 𝐚𝐧𝐝 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲. 𝐖𝐞 𝐟𝐢𝐫𝐦𝐥𝐲 𝐛𝐞𝐥𝐢𝐞𝐯𝐞 𝐭𝐡𝐞 𝐯𝐢𝐬𝐮𝐚𝐥 𝐢𝐦𝐩𝐚𝐜𝐭 𝐨𝐟 𝐭𝐡𝐢𝐬 𝐢𝐧𝐟𝐫𝐚𝐬𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐞 𝐨𝐧 𝐚𝐧 𝐨𝐭𝐡𝐞𝐫𝐰𝐢𝐬𝐞 𝐛𝐞𝐚𝐮𝐭𝐢𝐟𝐮𝐥 𝐚𝐫𝐞𝐚 𝐰𝐨𝐮𝐥𝐝 𝐛𝐞 𝐬𝐞𝐯𝐞𝐫𝐞.\n𝐓𝐡𝐢𝐬 𝐨𝐯𝐞𝐫𝐡𝐞𝐚𝐝 𝐥𝐢𝐧𝐞 𝐩𝐫𝐨𝐩𝐨𝐬𝐚𝐥 𝐡𝐚𝐬 𝐧𝐨𝐭 𝐠𝐢𝐯𝐞𝐧 𝐞𝐧𝐨𝐮𝐠𝐡 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐚𝐭𝐢𝐨𝐧 𝐭𝐨 𝐭𝐡𝐞 𝐥𝐨𝐧𝐠-𝐭𝐞𝐫𝐦 𝐢𝐦𝐩𝐚𝐜𝐭 𝐨𝐧 𝐭𝐡𝐞 𝐩𝐞𝐨𝐩𝐥𝐞 𝐰𝐡𝐨 𝐰𝐢𝐥𝐥 𝐡𝐚𝐯𝐞 𝐭𝐨 𝐥𝐢𝐯𝐞 𝐛𝐞𝐬𝐢𝐝𝐞 𝐭𝐡𝐢𝐬 𝐢𝐧𝐟𝐫𝐚𝐬𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐞 𝐞𝐯𝐞𝐫𝐲 𝐝𝐚𝐲; 𝐚𝐧𝐲 𝐬𝐡𝐨𝐫𝐭-𝐭𝐞𝐫𝐦 𝐬𝐜𝐚𝐫𝐢𝐧𝐠 𝐨𝐟 𝐭𝐡𝐞 𝐥𝐚𝐧𝐝𝐬𝐜𝐚𝐩𝐞 𝐝𝐮𝐫𝐢𝐧𝐠 𝐭𝐡𝐞 𝐜𝐚𝐛𝐥𝐞 𝐢𝐧𝐬𝐭𝐚𝐥𝐥𝐚𝐭𝐢𝐨𝐧 𝐰𝐨𝐮𝐥𝐝 𝐛𝐞 𝐦𝐢𝐧𝐢𝐦𝐚𝐥 𝐜𝐨𝐦𝐩𝐚𝐫𝐞𝐝 𝐭𝐨 𝐭𝐡𝐞 𝐩𝐞𝐫𝐦𝐚𝐧𝐞𝐧𝐭 𝐯𝐢𝐬𝐮𝐚𝐥 𝐢𝐦𝐩𝐚𝐜𝐭 𝐨𝐟 𝐭𝐡𝐞 𝐨𝐯𝐞𝐫𝐡𝐞𝐚𝐝 𝐥𝐢𝐧𝐞. 𝐓𝐡𝐢𝐬 𝐰𝐨𝐮𝐥𝐝 𝐛𝐞 𝐚𝐧 𝐞𝐚𝐬𝐲 𝐜𝐨𝐧𝐜𝐞𝐬𝐬𝐢𝐨𝐧 𝐟𝐨𝐫 𝐒𝐒𝐄𝐍 𝐭𝐨 𝐦𝐚𝐤𝐞 𝐭𝐨 𝐡𝐞𝐥𝐩 𝐫𝐞𝐝𝐮𝐜𝐞 𝐭𝐡𝐞 𝐢𝐦𝐩𝐚𝐜𝐭 𝐨𝐧 𝐭𝐡𝐢𝐬 𝐚𝐫𝐞𝐚; 𝐲𝐞𝐭 𝐢𝐬 𝐨𝐧𝐞 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞𝐲 𝐡𝐚𝐯𝐞 𝐧𝐨𝐭 𝐦𝐚𝐝𝐞.\n𝐀𝐬 𝐚𝐥𝐫𝐞𝐚𝐝𝐲 𝐦𝐞𝐧𝐭𝐢𝐨𝐧𝐞𝐝, 𝐭𝐡𝐞 𝐜𝐮𝐦𝐮𝐥𝐚𝐭𝐢𝐯𝐞 𝐢𝐦𝐩𝐚𝐜𝐭 𝐨𝐧 𝐨𝐮𝐫 𝐚𝐫𝐞𝐚 𝐢𝐬 𝐭𝐨𝐨 𝐠𝐫𝐞𝐚𝐭. 𝐂𝐮𝐫𝐫𝐞𝐧𝐭𝐥𝐲 𝐩𝐥𝐚𝐧𝐧𝐞𝐝 𝐰𝐢𝐭𝐡𝐢𝐧 𝐨𝐮𝐫 𝐥𝐨𝐜𝐚𝐥 𝐚𝐫𝐞𝐚 𝐚𝐫𝐞: 𝐚𝐩𝐩𝐫𝐨𝐱𝐢𝐦𝐚𝐭𝐞𝐥𝐲 𝟏𝟏 𝐦𝐚𝐣𝐨𝐫 𝐞𝐥𝐞𝐜𝐭𝐫𝐢𝐜𝐚𝐥 𝐢𝐧𝐟𝐫𝐚𝐬𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐞 𝐩𝐫𝐨𝐣𝐞𝐜𝐭𝐬 𝐚𝐧𝐝 𝐚𝐭 𝐥𝐞𝐚𝐬𝐭 𝟒 𝐚𝐬𝐬𝐨𝐜𝐢𝐚𝐭𝐞𝐝 𝐩𝐫𝐨𝐣𝐞𝐜𝐭𝐬.\n𝐓𝐚𝐤𝐞𝐧 𝐭𝐨𝐠𝐞𝐭𝐡𝐞𝐫, 𝐭𝐡𝐞𝐬𝐞 𝐩𝐫𝐨𝐩𝐨𝐬𝐚𝐥𝐬 𝐰𝐢𝐥𝐥 𝐜𝐡𝐚𝐧𝐠𝐞 𝐭𝐡𝐞 𝐜𝐡𝐚𝐫𝐚𝐜𝐭𝐞𝐫 𝐨𝐟 𝐰𝐡𝐚𝐭 𝐢𝐬 𝐜𝐮𝐫𝐫𝐞𝐧𝐭𝐥𝐲 𝐚 𝐪𝐮𝐢𝐞𝐭 𝐫𝐮𝐫𝐚𝐥 𝐚𝐫𝐞𝐚, 𝐚𝐧 𝐚𝐫𝐞𝐚 𝐭𝐡𝐚𝐭 𝐡𝐞𝐚𝐯𝐢𝐥𝐲 𝐫𝐞𝐥𝐢𝐞𝐬 𝐨𝐧 𝐭𝐨𝐮𝐫𝐢𝐬𝐦. 𝐒𝐡𝐨𝐮𝐥𝐝 𝐭𝐡𝐞𝐬𝐞 𝐩𝐫𝐨𝐣𝐞𝐜𝐭𝐬 𝐛𝐞 𝐚𝐩𝐩𝐫𝐨𝐯𝐞𝐝, 𝐲𝐨𝐮𝐧𝐠𝐞𝐫 𝐦𝐞𝐦𝐛𝐞𝐫𝐬 𝐨𝐟 𝐨𝐮𝐫 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐰𝐢𝐥𝐥 𝐧𝐨 𝐥𝐨𝐧𝐠𝐞𝐫 𝐰𝐚𝐧𝐭 𝐭𝐨 𝐫𝐞𝐭𝐮𝐫𝐧 𝐭𝐨 𝐭𝐡𝐞𝐢𝐫 𝐟𝐚𝐦𝐢𝐥𝐲 𝐜𝐫𝐨𝐟𝐭𝐬 𝐭𝐨 𝐥𝐢𝐯𝐞. 𝐀𝐬 𝐨𝐧𝐞 𝐨𝐟 𝐨𝐮𝐫 𝐧𝐞𝐢𝐠𝐡𝐛𝐨𝐮𝐫𝐬 𝐫𝐞𝐜𝐞𝐧𝐭𝐥𝐲 𝐬𝐭𝐚𝐭𝐞𝐝, “𝐂𝐮𝐥𝐛𝐮𝐫𝐧𝐢𝐞 𝐰𝐢𝐥𝐥 𝐧𝐨 𝐥𝐨𝐧𝐠𝐞𝐫 𝐛𝐞 𝐚 𝐩𝐥𝐚𝐜𝐞 𝐭𝐨 𝐛𝐫𝐢𝐧𝐠 𝐮𝐩 𝐚 𝐟𝐚𝐦𝐢𝐥𝐲”.\n𝐀𝐬 𝐃𝐚𝐯𝐢𝐝 𝐆𝐚𝐫𝐯𝐢𝐞 𝐟𝐫𝐨𝐦 𝐊𝐢𝐥𝐭𝐚𝐫𝐥𝐢𝐭𝐲 𝐂𝐂 𝐬𝐚𝐢𝐝, 𝐭𝐡𝐞 𝐫𝐞𝐜𝐞𝐧𝐭𝐥𝐲 𝐩𝐮𝐛𝐥𝐢𝐬𝐡𝐞𝐝 𝐭𝐫𝐚𝐟𝐟𝐢𝐜 𝐫𝐞𝐩𝐨𝐫𝐭 𝐬𝐡𝐨𝐮𝐥𝐝 𝐡𝐚𝐯𝐞 𝐚𝐜𝐜𝐨𝐦𝐩𝐚𝐧𝐢𝐞𝐝 𝐭𝐡𝐞 𝐨𝐫𝐢𝐠𝐢𝐧𝐚𝐥 𝐅𝐚𝐧𝐞𝐥𝐥𝐚𝐧 𝐩𝐥𝐚𝐧𝐧𝐢𝐧𝐠 𝐚𝐩𝐩𝐥𝐢𝐜𝐚𝐭𝐢𝐨𝐧, 𝐫𝐚𝐭𝐡𝐞𝐫 𝐭𝐡𝐚𝐧 𝐛𝐞𝐢𝐧𝐠 𝐜𝐨𝐥𝐥𝐞𝐜𝐭𝐞𝐝 𝐚𝐧𝐝 𝐬𝐮𝐛𝐦𝐢𝐭𝐭𝐞𝐝 𝐨𝐧𝐥𝐲 𝐚𝐟𝐭𝐞𝐫 𝐭𝐡𝐞 𝐃𝐏𝐄𝐀 𝐫𝐞𝐪𝐮𝐞𝐬𝐭𝐞𝐝 𝐢𝐭 𝐫𝐞𝐜𝐞𝐧𝐭𝐥𝐲. 𝐓𝐡𝐞 𝐫𝐞𝐩𝐨𝐫𝐭 𝐢𝐬 𝐛𝐨𝐭𝐡 𝐛𝐞𝐰𝐢𝐥𝐝𝐞𝐫𝐢𝐧𝐠 𝐚𝐧𝐝 𝐡𝐢𝐠𝐡𝐥𝐲 𝐚𝐥𝐚𝐫𝐦𝐢𝐧𝐠. 𝐈𝐭 𝐝𝐞𝐦𝐨𝐧𝐬𝐭𝐫𝐚𝐭𝐞𝐬 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞 𝐜𝐮𝐦𝐮𝐥𝐚𝐭𝐢𝐯𝐞 𝐚𝐦𝐨𝐮𝐧𝐭 𝐨𝐟 𝐜𝐨𝐧𝐬𝐭𝐫𝐮𝐜𝐭𝐢𝐨𝐧 𝐭𝐫𝐚𝐟𝐟𝐢𝐜 𝐟𝐫𝐨𝐦 𝐚𝐥𝐥 𝐒𝐒𝐄𝐍'𝐬 𝐩𝐫𝐨𝐩𝐨𝐬𝐞𝐝 𝐢𝐧𝐟𝐫𝐚𝐬𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐞 𝐩𝐫𝐨𝐣𝐞𝐜𝐭𝐬 𝐢𝐬 𝐭𝐨𝐨 𝐦𝐮𝐜𝐡 𝐟𝐨𝐫 𝐭𝐡𝐢𝐬 𝐚𝐫𝐞𝐚 𝐭𝐨 𝐬𝐮𝐬𝐭𝐚𝐢𝐧, 𝐰𝐢𝐭𝐡 𝐨𝐮𝐫 𝐯𝐢𝐥𝐥𝐚𝐠𝐞𝐬 𝐨𝐟 𝐊𝐢𝐥𝐭𝐚𝐫𝐥𝐢𝐭𝐲 𝐚𝐧𝐝 𝐁𝐞𝐚𝐮𝐥𝐲 𝐚𝐧𝐝 𝐒𝐭𝐫𝐚𝐭𝐡𝐩𝐞𝐟𝐟𝐞𝐫 𝐛𝐞𝐢𝐧𝐠 𝐬𝐞𝐯𝐞𝐫𝐞𝐥𝐲 𝐢𝐦𝐩𝐚𝐜𝐭𝐞𝐝.\n𝐖𝐞 𝐬𝐭𝐫𝐨𝐧𝐠𝐥𝐲 𝐛𝐞𝐥𝐢𝐞𝐯𝐞 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞 𝐜𝐮𝐦𝐮𝐥𝐚𝐭𝐢𝐯𝐞 𝐢𝐦𝐩𝐚𝐜𝐭 𝐨𝐟 𝐩𝐫𝐨𝐣𝐞𝐜𝐭𝐬 𝐚𝐥𝐫𝐞𝐚𝐝𝐲 𝐠𝐫𝐚𝐧𝐭𝐞𝐝 𝐩𝐥𝐚𝐧𝐧𝐢𝐧𝐠 𝐩𝐞𝐫𝐦𝐢𝐬𝐬𝐢𝐨𝐧 𝐞𝐱𝐜𝐞𝐞𝐝𝐬 𝐰𝐡𝐚𝐭 𝐭𝐡𝐢𝐬 𝐚𝐫𝐞𝐚 𝐜𝐚𝐧 𝐬𝐮𝐬𝐭𝐚𝐢𝐧. 𝐈𝐟 𝐭𝐡𝐢𝐬 𝐩𝐫𝐨𝐩𝐨𝐬𝐚𝐥 𝐢𝐬 𝐚𝐥𝐥𝐨𝐰𝐞𝐝 𝐭𝐨 𝐩𝐫𝐨𝐜𝐞𝐞𝐝, 𝐭𝐡𝐞 𝐥𝐨𝐜𝐚𝐥𝐬 𝐰𝐢𝐥𝐥 𝐢𝐧𝐞𝐯𝐢𝐭𝐚𝐛𝐥𝐲 𝐞𝐧𝐜𝐨𝐮𝐧𝐭𝐞𝐫 𝐯𝐚𝐬𝐭 𝐚𝐦𝐨𝐮𝐧𝐭𝐬 𝐨𝐟 𝐇𝐆𝐕𝐬 𝐚𝐧𝐝 𝐜𝐨𝐧𝐬𝐭𝐫𝐮𝐜𝐭𝐢𝐨𝐧 𝐯𝐞𝐡𝐢𝐜𝐥𝐞𝐬, 𝐰𝐡𝐢𝐜𝐡 𝐨𝐧 𝐨𝐮𝐫 𝐧𝐚𝐫𝐫𝐨𝐰 𝐬𝐢𝐧𝐠𝐥𝐞 𝐭𝐫𝐚𝐜𝐤 𝐫𝐨𝐚𝐝𝐬 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐯𝐞𝐫𝐲 𝐝𝐚𝐧𝐠𝐞𝐫𝐨𝐮𝐬. 𝐈𝐟 𝐩𝐞𝐨𝐩𝐥𝐞 𝐜𝐚𝐧 𝐧𝐨 𝐥𝐨𝐧𝐠𝐞𝐫 𝐠𝐞𝐭 𝐨𝐮𝐭, 𝐞𝐯𝐞𝐫𝐲𝐨𝐧𝐞 𝐰𝐢𝐥𝐥 𝐬𝐮𝐟𝐟𝐞𝐫 𝐚 𝐬𝐞𝐫𝐢𝐨𝐮𝐬 𝐥𝐨𝐬𝐬 𝐨𝐟 𝐚𝐦𝐞𝐧𝐢𝐭𝐲 𝐚𝐬 𝐀𝐯𝐫𝐢𝐥 𝐦𝐞𝐧𝐭𝐢𝐨𝐧𝐞𝐝 𝐞𝐚𝐫𝐥𝐢𝐞𝐫.\n𝐍𝐨𝐭 𝐨𝐧𝐥𝐲 𝐚𝐫𝐞 𝐭𝐡𝐞𝐬𝐞 𝐩𝐫𝐨𝐩𝐨𝐬𝐚𝐥𝐬 𝐭𝐡𝐫𝐞𝐚𝐭𝐞𝐧𝐢𝐧𝐠 𝐭𝐡𝐞 𝐛𝐞𝐚𝐮𝐭𝐲 𝐚𝐧𝐝 𝐧𝐚𝐭𝐮𝐫𝐞 𝐨𝐟 𝐭𝐡𝐞 𝐥𝐨𝐜𝐚𝐭𝐢𝐨𝐧 𝐰𝐞 𝐥𝐢𝐯𝐞 𝐢𝐧, 𝐛𝐮𝐭 𝐰𝐞 𝐚𝐫𝐞 𝐚𝐥𝐬𝐨 𝐛𝐞𝐢𝐧𝐠 𝐬𝐞𝐯𝐞𝐫𝐞𝐥𝐲 𝐟𝐢𝐧𝐚𝐧𝐜𝐢𝐚𝐥𝐥𝐲 𝐢𝐦𝐩𝐚𝐜𝐭𝐞𝐝 𝐛𝐲 𝐭𝐡𝐞𝐦. 𝐀𝐭 𝐭𝐡𝐞 𝐯𝐞𝐫𝐲 𝐟𝐢𝐫𝐬𝐭 𝐜𝐨𝐧𝐬𝐮𝐥𝐭𝐚𝐭𝐢𝐨𝐧 𝐞𝐯𝐞𝐧𝐭 𝐢𝐧 𝟐𝟎𝟐𝟑 𝐰𝐞 𝐫𝐚𝐢𝐬𝐞𝐝 𝐜𝐨𝐧𝐜𝐞𝐫𝐧𝐬 𝐚𝐛𝐨𝐮𝐭 𝐭𝐡𝐞 𝐢𝐦𝐩𝐚𝐜𝐭 𝐭𝐡𝐞𝐬𝐞 𝐩𝐥𝐚𝐧𝐬 𝐰𝐞𝐫𝐞 𝐚𝐥𝐫𝐞𝐚𝐝𝐲 𝐡𝐚𝐯𝐢𝐧𝐠 𝐨𝐧 𝐨𝐮𝐫 𝐩𝐫𝐨𝐩𝐞𝐫𝐭𝐲 𝐯𝐚𝐥𝐮𝐞. 𝐒𝐒𝐄𝐍 𝐦𝐢𝐬𝐥𝐞𝐝 𝐮𝐬 𝐛𝐲 𝐥𝐞𝐚𝐝𝐢𝐧𝐠 𝐮𝐬 𝐭𝐨 𝐛𝐞𝐥𝐢𝐞𝐯𝐞 𝐭𝐡𝐚𝐭 𝐰𝐞 𝐰𝐨𝐮𝐥𝐝 𝐛𝐞 𝐞𝐧𝐭𝐢𝐭𝐥𝐞𝐝 𝐭𝐨 𝐜𝐨𝐦𝐩𝐞𝐧𝐬𝐚𝐭𝐢𝐨𝐧, 𝐰𝐞 𝐰𝐞𝐫𝐞 𝐭𝐨𝐥𝐝 𝐭𝐨 𝐰𝐚𝐢𝐭 𝐮𝐧𝐭𝐢𝐥 𝐭𝐡𝐞 𝐄𝐈𝐀 𝐰𝐚𝐬 𝐩𝐮𝐛𝐥𝐢𝐬𝐡𝐞𝐝, 𝐨𝐧𝐥𝐲 𝐭𝐨 𝐝𝐢𝐬𝐜𝐨𝐯𝐞𝐫 𝟏𝟖 𝐦𝐨𝐧𝐭𝐡𝐬 𝐥𝐚𝐭𝐞𝐫 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞𝐲 𝐰𝐨𝐮𝐥𝐝𝐧’𝐭 𝐜𝐨𝐦𝐩𝐞𝐧𝐬𝐚𝐭𝐞.  𝐖𝐞 𝐡𝐚𝐯𝐞 𝐡𝐚𝐝 𝐭𝐰𝐨 𝐬𝐞𝐩𝐚𝐫𝐚𝐭𝐞 𝐢𝐧𝐝𝐲 𝐚𝐠𝐞𝐧𝐭𝐬 𝐯𝐢𝐬𝐢𝐭 𝐨𝐮𝐫 𝐩𝐫𝐨𝐩𝐞𝐫𝐭𝐲 𝐰𝐡𝐨 𝐞𝐬𝐭𝐢𝐦𝐚𝐭𝐞 𝐭𝐡𝐞𝐬𝐞 𝐩𝐫𝐨𝐩𝐨𝐬𝐚𝐥𝐬 𝐡𝐚𝐯𝐞 𝐫𝐞𝐝𝐮𝐜𝐞𝐝 𝐭𝐡𝐞 𝐯𝐚𝐥𝐮𝐞 𝐨𝐟 𝐨𝐮𝐫 𝐩𝐫𝐨𝐩𝐞𝐫𝐭𝐲 𝐢𝐧 𝐭𝐡𝐞 𝐨𝐫𝐝𝐞𝐫 𝐨𝐟 £𝟗𝟎,𝟎𝟎𝟎, 𝐭𝐡𝐮𝐬 𝐥𝐞𝐚𝐯𝐢𝐧𝐠 𝐮𝐬 𝐭𝐫𝐚𝐩𝐩𝐞𝐝 𝐚𝐬 𝐰𝐞 𝐜𝐚𝐧𝐧𝐨𝐭 𝐚𝐟𝐟𝐨𝐫𝐝 𝐭𝐨 𝐦𝐨𝐯𝐞.\n𝐖𝐞 𝐡𝐚𝐯𝐞 𝐚𝐭𝐭𝐞𝐧𝐝𝐞𝐝 𝐜𝐨𝐮𝐧𝐭𝐥𝐞𝐬𝐬 𝐜𝐨𝐧𝐬𝐮𝐥𝐭𝐚𝐭𝐢𝐨𝐧 𝐞𝐯𝐞𝐧𝐭𝐬 𝐨𝐯𝐞𝐫 𝐭𝐡𝐞 𝐥𝐚𝐬𝐭 𝟑 𝐲𝐞𝐚𝐫𝐬. 𝐓𝐡𝐫𝐨𝐮𝐠𝐡𝐨𝐮𝐭 𝐭𝐡𝐞 𝐰𝐡𝐨𝐥𝐞 𝐩𝐫𝐨𝐜𝐞𝐬𝐬, 𝐰𝐞 𝐡𝐚𝐯𝐞 𝐟𝐞𝐥𝐭 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞𝐫𝐞 𝐢𝐬 𝐧𝐨 𝐫𝐞𝐚𝐥 𝐨𝐩𝐩𝐨𝐫𝐭𝐮𝐧𝐢𝐭𝐲 𝐭𝐨 𝐩𝐫𝐨𝐩𝐞𝐫𝐥𝐲 𝐜𝐨𝐧𝐬𝐮𝐥𝐭 𝐰𝐢𝐭𝐡 𝐭𝐡𝐞 𝐞𝐱𝐩𝐞𝐫𝐭𝐬 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐝𝐢𝐟𝐟𝐢𝐜𝐮𝐥𝐭𝐲 𝐢𝐬 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞𝐫𝐞 𝐢𝐬 𝐧𝐨 𝐨𝐧𝐞 𝐭𝐨 𝐟𝐚𝐜𝐭 𝐜𝐡𝐞𝐜𝐤.\n𝐎𝐮𝐫 𝐟𝐫𝐢𝐞𝐧𝐝𝐬, 𝐦𝐚𝐧𝐲 𝐨𝐟 𝐰𝐡𝐨𝐦 𝐰𝐢𝐭𝐡 𝐞𝐱𝐩𝐞𝐫𝐢𝐞𝐧𝐜𝐞 𝐰𝐨𝐫𝐤𝐢𝐧𝐠 𝐢𝐧 𝐭𝐡𝐞 𝐞𝐥𝐞𝐜𝐭𝐫𝐢𝐜𝐢𝐭𝐲 𝐢𝐧𝐝𝐮𝐬𝐭𝐫𝐲 𝐡𝐚𝐯𝐞 𝐚𝐬𝐬𝐢𝐬𝐭𝐞𝐝 𝐮𝐬 𝐭𝐨 𝐭𝐫𝐲 𝐚𝐧𝐝 𝐥𝐨𝐨𝐤 𝐟𝐨𝐫 𝐯𝐚𝐥𝐢𝐝 𝐬𝐨𝐥𝐮𝐭𝐢𝐨𝐧𝐬 𝐭𝐨 𝐭𝐡𝐞 𝐩𝐫𝐨𝐛𝐥𝐞𝐦𝐬 𝐭𝐡𝐚𝐭 𝐰𝐞 𝐚𝐫𝐞 𝐟𝐚𝐜𝐢𝐧𝐠 𝐢𝐧 𝐨𝐮𝐫 𝐚𝐫𝐞𝐚, 𝐦𝐚𝐧𝐲 𝐨𝐟 𝐭𝐡𝐞𝐬𝐞 𝐬𝐨𝐥𝐮𝐭𝐢𝐨𝐧𝐬 𝐚𝐫𝐞 𝐜𝐨𝐬𝐭 𝐞𝐟𝐟𝐞𝐜𝐭𝐢𝐯𝐞 𝐚𝐧𝐝 𝐡𝐚𝐯𝐞 𝐚 𝐥𝐞𝐬𝐬 𝐯𝐢𝐬𝐮𝐚𝐥 𝐢𝐦𝐩𝐚𝐜𝐭. 𝐇𝐨𝐰𝐞𝐯𝐞𝐫, 𝐒𝐒𝐄𝐍 𝐡𝐚𝐯𝐞 𝐜𝐨𝐧𝐭𝐢𝐧𝐮𝐚𝐥𝐥𝐲 𝐢𝐠𝐧𝐨𝐫𝐞𝐝 𝐨𝐫 𝐝𝐢𝐬𝐦𝐢𝐬𝐬𝐞𝐝 𝐨𝐮𝐫 𝐢𝐝𝐞𝐚𝐬. 𝐈𝐭 𝐯𝐞𝐫𝐲 𝐦𝐮𝐜𝐡 𝐬𝐞𝐞𝐦𝐬 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞 𝐜𝐨𝐧𝐬𝐮𝐥𝐭𝐚𝐭𝐢𝐨𝐧 𝐢𝐬 𝐚 𝐛𝐨𝐱 𝐭𝐢𝐜𝐤𝐢𝐧𝐠 𝐞𝐱𝐞𝐫𝐜𝐢𝐬𝐞, 𝐩𝐮𝐫𝐞𝐥𝐲 𝐰𝐢𝐭𝐡 𝐭𝐡𝐞 𝐚𝐢𝐦 𝐨𝐟 𝐢𝐧𝐟𝐨𝐫𝐦𝐢𝐧𝐠 𝐥𝐨𝐜𝐚𝐥𝐬 𝐨𝐟 𝐭𝐡𝐞𝐢𝐫 𝐢𝐧𝐭𝐞𝐧𝐭𝐢𝐨𝐧𝐬, 𝐫𝐚𝐭𝐡𝐞𝐫 𝐭𝐡𝐚𝐧 𝐚 𝐠𝐞𝐧𝐮𝐢𝐧𝐞 𝐦𝐞𝐚𝐧𝐬 𝐨𝐟 𝐠𝐚𝐭𝐡𝐞𝐫𝐢𝐧𝐠 𝐥𝐨𝐜𝐚𝐥 𝐨𝐩𝐢𝐧𝐢𝐨𝐧 𝐚𝐧𝐝 𝐢𝐧𝐟𝐨𝐫𝐦𝐚𝐭𝐢𝐨𝐧 𝐚𝐧𝐝 𝐰𝐨𝐫𝐤𝐢𝐧𝐠 𝐰𝐢𝐭𝐡 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐰𝐡𝐨 𝐢𝐧𝐞𝐯𝐢𝐭𝐚𝐛𝐥𝐲 𝐤𝐧𝐨𝐰 𝐭𝐡𝐞 𝐥𝐨𝐜𝐚𝐥 𝐚𝐫𝐞𝐚.\n𝐓𝐡𝐢𝐬 𝐫𝐞𝐟𝐥𝐞𝐜𝐭𝐬 𝐨𝐮𝐫 𝐰𝐢𝐝𝐞𝐫 𝐞𝐱𝐩𝐞𝐫𝐢𝐞𝐧𝐜𝐞 𝐭𝐡𝐫𝐨𝐮𝐠𝐡𝐨𝐮𝐭 𝐭𝐡𝐞 𝐜𝐨𝐧𝐬𝐮𝐥𝐭𝐚𝐭𝐢𝐨𝐧 𝐩𝐫𝐨𝐜𝐞𝐬𝐬. 𝐒𝐭𝐚𝐟𝐟 𝐚𝐭 𝐜𝐨𝐧𝐬𝐮𝐥𝐭𝐚𝐭𝐢𝐨𝐧 𝐞𝐯𝐞𝐧𝐭𝐬 𝐚𝐫𝐞 𝐠𝐞𝐧𝐞𝐫𝐚𝐥𝐥𝐲 𝐰𝐢𝐥𝐥𝐢𝐧𝐠 𝐭𝐨 𝐥𝐢𝐬𝐭𝐞𝐧, 𝐨𝐟𝐭𝐞𝐧 𝐚𝐝𝐯𝐢𝐬𝐢𝐧𝐠 𝐮𝐬 𝐭𝐨 𝐬𝐮𝐛𝐦𝐢𝐭 𝐪𝐮𝐞𝐬𝐭𝐢𝐨𝐧𝐬 𝐛𝐲 𝐞𝐦𝐚𝐢𝐥; 𝐡𝐨𝐰𝐞𝐯𝐞𝐫 𝐨𝐧𝐜𝐞 𝐭𝐡𝐨𝐬𝐞 𝐪𝐮𝐞𝐬𝐭𝐢𝐨𝐧𝐬 𝐚𝐫𝐞 𝐬𝐞𝐧𝐭 𝐢𝐭 𝐜𝐚𝐧 𝐭𝐚𝐤𝐞 𝐦𝐨𝐧𝐭𝐡𝐬 𝐨𝐟 𝐫𝐞𝐩𝐞𝐚𝐭𝐞𝐝 𝐟𝐨𝐥𝐥𝐨𝐰-𝐮𝐩 𝐛𝐞𝐟𝐨𝐫𝐞 𝐰𝐞 𝐫𝐞𝐜𝐞𝐢𝐯𝐞 𝐚𝐧𝐲 𝐫𝐞𝐬𝐩𝐨𝐧𝐬𝐞.\n𝐄𝐯𝐞𝐧 𝐭𝐡𝐞𝐧, 𝐭𝐡𝐞 𝐚𝐧𝐬𝐰𝐞𝐫𝐬 𝐰𝐞 𝐫𝐞𝐜𝐞𝐢𝐯𝐞 𝐨𝐟𝐭𝐞𝐧 𝐟𝐞𝐞𝐥 𝐢𝐧𝐜𝐨𝐦𝐩𝐥𝐞𝐭𝐞 𝐨𝐫 𝐞𝐯𝐚𝐬𝐢𝐯𝐞. 𝐑𝐚𝐭𝐡𝐞𝐫 𝐭𝐡𝐚𝐧 𝐚𝐝𝐝𝐫𝐞𝐬𝐬𝐢𝐧𝐠 𝐭𝐡𝐞 𝐢𝐬𝐬𝐮𝐞𝐬 𝐝𝐢𝐫𝐞𝐜𝐭𝐥𝐲, 𝐰𝐞 𝐟𝐞𝐞𝐥 𝐰𝐞 𝐚𝐫𝐞 𝐩𝐥𝐚𝐜𝐚𝐭𝐞𝐝 𝐨𝐫 𝐠𝐢𝐯𝐞𝐧 𝐫𝐞𝐬𝐩𝐨𝐧𝐬𝐞𝐬 𝐭𝐡𝐚𝐭 𝐝𝐨 𝐧𝐨𝐭 𝐟𝐮𝐥𝐥𝐲 𝐞𝐧𝐠𝐚𝐠𝐞 𝐰𝐢𝐭𝐡 𝐭𝐡𝐞 𝐜𝐨𝐧𝐜𝐞𝐫𝐧𝐬 𝐰𝐞 𝐡𝐚𝐯𝐞 𝐫𝐚𝐢𝐬𝐞𝐝. 𝐈𝐧𝐬𝐭𝐞𝐚𝐝 𝐬𝐞𝐧𝐝𝐢𝐧𝐠 𝐮𝐬 𝐨𝐧 𝐩𝐚𝐩𝐞𝐫 𝐜𝐡𝐚𝐬𝐞𝐬, 𝐡𝐚𝐯𝐢𝐧𝐠 𝐭𝐨 𝐬𝐩𝐞𝐧𝐝 𝐡𝐨𝐮𝐫𝐬 𝐡𝐮𝐧𝐭𝐢𝐧𝐠 𝐭𝐡𝐫𝐨𝐮𝐠𝐡 𝐬𝐞𝐯𝐞𝐫𝐚𝐥 𝐥𝐚𝐫𝐠𝐞 𝐝𝐨𝐜𝐮𝐦𝐞𝐧𝐭𝐬, 𝐨𝐧𝐥𝐲 𝐭𝐨 𝐟𝐢𝐧𝐝 𝐭𝐡𝐞 𝐪𝐮𝐞𝐬𝐭𝐢𝐨𝐧 𝐡𝐚𝐬𝐧’𝐭 𝐛𝐞𝐞𝐧 𝐚𝐧𝐬𝐰𝐞𝐫𝐞𝐝 𝐚𝐧𝐝 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐩𝐫𝐨𝐜𝐞𝐬𝐬 𝐭𝐨 𝐬𝐭𝐚𝐫𝐭 𝐚𝐠𝐚𝐢𝐧.\n𝐀𝐬 𝐩𝐫𝐞𝐯𝐢𝐨𝐮𝐬𝐥𝐲 𝐬𝐭𝐚𝐭𝐞𝐝 𝐒𝐒𝐄𝐍 𝐡𝐚𝐯𝐞 𝐝𝐨𝐧𝐞 𝐧𝐨𝐭𝐡𝐢𝐧𝐠 𝐭𝐨 𝐢𝐧𝐜𝐨𝐫𝐩𝐨𝐫𝐚𝐭𝐞 𝐟𝐞𝐞𝐝𝐛𝐚𝐜𝐤 𝐟𝐫𝐨𝐦 𝐭𝐡𝐞 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲, 𝐡𝐚𝐯𝐢𝐧𝐠 𝐟𝐚𝐢𝐥𝐞𝐝 𝐭𝐨 𝐢𝐧𝐜𝐨𝐫𝐩𝐨𝐫𝐚𝐭𝐞 𝐚𝐧𝐲 𝐨𝐟 𝐭𝐡𝐞𝐢𝐫 𝐬𝐮𝐠𝐠𝐞𝐬𝐭𝐢𝐨𝐧𝐬. 𝐓𝐡𝐞𝐲 𝐡𝐚𝐯𝐞 𝐢𝐭 𝐢𝐧 𝐭𝐡𝐞𝐢𝐫 𝐩𝐨𝐰𝐞𝐫 𝐭𝐨 𝐚𝐝𝐣𝐮𝐬𝐭 𝐭𝐡𝐞 𝐝𝐞𝐬𝐢𝐠𝐧 𝐭𝐨 𝐫𝐞𝐝𝐮𝐜𝐞 𝐭𝐡𝐞 𝐢𝐦𝐩𝐚𝐜𝐭𝐬 𝐨𝐧 𝐭𝐡𝐞 𝐥𝐨𝐜𝐚𝐥 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐚𝐧𝐝 𝐭𝐡𝐞𝐲 𝐡𝐚𝐯𝐞 𝐜𝐡𝐨𝐬𝐞𝐧 𝐧𝐨𝐭 𝐭𝐨. 𝐈𝐧𝐬𝐭𝐞𝐚𝐝 𝐜𝐡𝐨𝐨𝐬𝐢𝐧𝐠 𝐭𝐡𝐞 𝐜𝐡𝐞𝐚𝐩𝐞𝐬𝐭 𝐦𝐨𝐫𝐞 𝐩𝐫𝐨𝐟𝐢𝐭𝐚𝐛𝐥𝐞 𝐨𝐩𝐭𝐢𝐨𝐧 𝐟𝐨𝐫 𝐭𝐡𝐞𝐦.\n𝐒𝐚𝐝𝐥𝐲, 𝐭𝐡𝐞 𝐧𝐚𝐭𝐮𝐫𝐚𝐥 𝐞𝐧𝐯𝐢𝐫𝐨𝐧𝐦𝐞𝐧𝐭 𝐰𝐢𝐥𝐥 𝐩𝐚𝐲 𝐭𝐡𝐞 𝐩𝐫𝐢𝐜𝐞 𝐬𝐡𝐨𝐮𝐥𝐝 𝐭𝐡𝐢𝐬 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐛𝐞 𝐚𝐥𝐥𝐨𝐰𝐞𝐝 𝐭𝐨 𝐠𝐨 𝐚𝐡𝐞𝐚𝐝. 𝐒𝐒𝐄𝐍 𝐜𝐥𝐚𝐢𝐦 𝐭𝐨 𝐨𝐟𝐟𝐞𝐫 𝐁𝐢𝐨𝐝𝐢𝐯𝐞𝐫𝐬𝐢𝐭𝐲 𝐍𝐞𝐭 𝐆𝐚𝐢𝐧 𝐭𝐨 𝐞𝐧𝐡𝐚𝐧𝐜𝐞 𝐛𝐢𝐨𝐝𝐢𝐯𝐞𝐫𝐬𝐢𝐭𝐲 𝐞𝐥𝐬𝐞𝐰𝐡𝐞𝐫𝐞, 𝐭𝐨 𝐞𝐚𝐬𝐞 𝐜𝐨𝐧𝐬𝐜𝐢𝐞𝐧𝐜𝐞𝐬, 𝐡𝐨𝐰𝐞𝐯𝐞𝐫 𝐧𝐨 𝐦𝐚𝐧𝐧𝐞𝐫 𝐨𝐟 𝐜𝐨𝐦𝐩𝐞𝐧𝐬𝐚𝐭𝐨𝐫𝐲 𝐩𝐥𝐚𝐧𝐭𝐢𝐧𝐠 𝐚𝐧𝐝 𝐩𝐞𝐚𝐭𝐥𝐚𝐧𝐝 𝐫𝐞𝐬𝐭𝐨𝐫𝐚𝐭𝐢𝐨𝐧 𝐰𝐢𝐥𝐥 𝐞𝐯𝐞𝐫 𝐦𝐚𝐤𝐞 𝐮𝐩 𝐟𝐨𝐫 𝐡𝐚𝐛𝐢𝐭𝐚𝐭 𝐥𝐨𝐬𝐬 𝐭𝐡𝐢𝐬 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐰𝐢𝐥𝐥 𝐜𝐚𝐮𝐬𝐞 𝐚𝐜𝐫𝐨𝐬𝐬 𝐭𝐡𝐞 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝𝐬.\n𝐅𝐢𝐧𝐚𝐥𝐥𝐲, 𝐚𝐬 𝐰𝐞 𝐡𝐚𝐯𝐞 𝐞𝐱𝐩𝐫𝐞𝐬𝐬𝐞𝐝 𝐭𝐡𝐫𝐨𝐮𝐠𝐡𝐨𝐮𝐭 𝐚𝐥𝐥 𝐨𝐟 𝐭𝐡𝐢𝐬, 𝐡𝐨𝐰 𝐜𝐚𝐧 𝐭𝐡𝐢𝐬 𝐩𝐫𝐨𝐜𝐞𝐬𝐬 𝐚𝐥𝐥𝐨𝐰 𝐟𝐨𝐫 𝐧𝐨𝐛𝐨𝐝𝐲 𝐭𝐨 𝐢𝐧𝐝𝐞𝐩𝐞𝐧𝐝𝐞𝐧𝐭𝐥𝐲 𝐫𝐞𝐯𝐢𝐞𝐰 𝐭𝐡𝐢𝐬 𝐝𝐞𝐬𝐢𝐠𝐧? - 𝐰𝐞 𝐭𝐡𝐞 𝐩𝐮𝐛𝐥𝐢𝐜 𝐚𝐧𝐝 𝐨𝐭𝐡𝐞𝐫𝐬 𝐭𝐚𝐤𝐢𝐧𝐠 𝐩𝐚𝐫𝐭 𝐢𝐧 𝐭𝐡𝐢𝐬 𝐢𝐧𝐪𝐮𝐢𝐫𝐲 𝐚𝐫𝐞 𝐞𝐱𝐩𝐞𝐜𝐭𝐞𝐝 𝐭𝐨 𝐭𝐚𝐤𝐞 𝐰𝐡𝐚𝐭𝐞𝐯𝐞𝐫 𝐒𝐒𝐄𝐍 𝐬𝐚𝐲𝐬 𝐚𝐭 𝐟𝐚𝐜𝐞 𝐯𝐚𝐥𝐮𝐞 𝐚𝐧𝐝 𝐭𝐡𝐞𝐧 𝐭𝐫𝐮𝐬𝐭 𝐭𝐡𝐞𝐢𝐫 𝐝𝐚𝐭𝐚, 𝐩𝐫𝐞𝐬𝐞𝐧𝐭𝐚𝐭𝐢𝐨𝐧 𝐚𝐧𝐝 𝐮𝐥𝐭𝐢𝐦𝐚𝐭𝐞𝐥𝐲 𝐭𝐡𝐞𝐢𝐫 𝐩𝐥𝐚𝐧𝐬. 𝐒𝐒𝐄𝐍 𝐚𝐫𝐞 𝐦𝐚𝐤𝐢𝐧𝐠 𝐣𝐮𝐬𝐭𝐢𝐟𝐢𝐜𝐚𝐭𝐢𝐨𝐧𝐬 𝐭𝐨 𝐬𝐮𝐢𝐭 𝐭𝐡𝐞 𝐝𝐞𝐬𝐢𝐠𝐧 𝐭𝐡𝐞𝐲 𝐰𝐚𝐧𝐭 𝐭𝐨 𝐟𝐢𝐭 𝐭𝐡𝐞𝐢𝐫 𝐧𝐞𝐞𝐝𝐬, 𝐭𝐡𝐞 𝐨𝐧𝐞 𝐰𝐢𝐭𝐡 𝐭𝐡𝐞 𝐪𝐮𝐢𝐜𝐤𝐞𝐬𝐭 𝐝𝐞𝐥𝐢𝐯𝐞𝐫𝐲 𝐭𝐢𝐦𝐞 𝐚𝐧𝐝 𝐰𝐢𝐭𝐡 𝐭𝐡𝐞 𝐡𝐢𝐠𝐡𝐞𝐬𝐭 𝐩𝐫𝐨𝐟𝐢𝐭 𝐦𝐚𝐫𝐠𝐢𝐧. 𝐖𝐡𝐞𝐧 𝐰𝐞 𝐡𝐚𝐯𝐞 𝐛𝐞𝐞𝐧 𝐭𝐫𝐞𝐚𝐭𝐞𝐝 𝐰𝐢𝐭𝐡 𝐮𝐭𝐭𝐞𝐫 𝐜𝐨𝐧𝐭𝐞𝐦𝐩𝐭 𝐚𝐧𝐝 𝐝𝐢𝐬𝐫𝐞𝐬𝐩𝐞𝐜𝐭, 𝐰𝐡𝐲 𝐬𝐡𝐨𝐮𝐥𝐝 𝐰𝐞 𝐚𝐜𝐜𝐞𝐩𝐭 𝐰𝐡𝐚𝐭 𝐭𝐡𝐞𝐲 𝐡𝐚𝐯𝐞 𝐭𝐨 𝐬𝐚𝐲?'\nLorna McCallum confirmed that that was the last Community Hearing Session.  She said the sessions had been very interesting, that the Reporters had learned a lot and that they are very grateful that people have come out to see them.  She wanted to sincerely thank everybody for their time contributing to the inquiry process and preparing and presenting. She said that some of the statements online had parts redacted where they contain sensitive information.  The Reporters would continue to look at all the evidence.  \nShe again thanked everyone for the significant amount of time and effort put in to participating and, with that, she closed the hearing.",
-      "contentFingerprint": "314ed428c3e654401432b28bf3cd5fe3d73a8f09ae498a0d70cc240c3a4e09de",
-      "photos": [
-        "media/facebook/1597901775700450/photo_1.png"
-      ],
-      "mediaCount": 1,
-      "categories": [
-        "OHL (Pylons)"
-      ]
-    },
-    {
-      "id": "1455510306741210",
-      "date": "2026-12-05",
-      "title": "Scottish Electricity Generating Stations",
-      "provenance": {
-        "title": {
-          "method": "neutral"
-        },
-        "bodyText": {
-          "method": "content_before_first_comment"
-        },
-        "photos": {
-          "method": "screenshot"
-        },
-        "categories": {
-          "method": "keyword"
-        }
-      },
-      "source": {
-        "type": "facebook_group",
-        "name": "Scottish Electricity Generating Stations",
-        "label": "Facebook · Scottish Electricity Generating Stations",
-        "url": "https://www.facebook.com/groups/443369301288654/posts/1455510306741210/"
-      },
-      "thin": false,
-      "bodyText": "Inchcape Offshore Windfarm\nWind Turbine Generator Towers, Blades & Necelles being loaded at a the Port of Dundee ready for delivery to the Inchcape Windfarm located of the coast of Montrose. This project will add 1100MW of new wind capacity connected via a grid connection located at Cockenzie.",
-      "contentFingerprint": "7a7c546bc2f5d6dafc572d62e33450f02877ec168a395b6d958305847fa0116c",
-      "photos": [
-        "media/facebook/1455510306741210/photo_1.png"
-      ],
-      "mediaCount": 1,
-      "categories": [
-        "Onshore Wind"
-      ]
-    },
-    {
-      "id": "1455383020087272",
-      "date": "2026-12-05",
-      "title": "Scottish Electricity Generating Stations",
-      "provenance": {
-        "title": {
-          "method": "neutral"
-        },
-        "bodyText": {
-          "method": "content_before_first_comment"
-        },
-        "photos": {
-          "method": "screenshot"
-        }
-      },
-      "source": {
-        "type": "facebook_group",
-        "name": "Scottish Electricity Generating Stations",
-        "label": "Facebook · Scottish Electricity Generating Stations",
-        "url": "https://www.facebook.com/groups/443369301288654/posts/1455383020087272/"
-      },
-      "thin": false,
-      "bodyText": "Drax Hydro assets are at Cruachan, Lanark & Galloway hydro schemes are currently undergoing over £100M investment.\n• Cruachan Unit 3&4 refurbishment in progress with the new equipment arriving\n• Glenlee Unit 1&2 refurbishment parts in manufacture\n• Glenlochar barrage refurbishment taking shape\n• Compliance works including cyber security improvements taking place\n• Staff promotion to allow development and fulfilling potential. New staff bringing a range of new experiences and learning",
-      "contentFingerprint": "0cfb094bf9cc4a62607c732b711296228a815a67e7a2e6495fa802bd8d95449c",
-      "photos": [
-        "media/facebook/1455383020087272/photo_1.png"
-      ],
-      "mediaCount": 1
-    },
-    {
-      "id": "1503461985251566",
-      "date": "2026-12-05",
-      "title": "Smart Design Protects Nature - No BESS Or AI Data Centre (Devon)",
-      "provenance": {
-        "title": {
-          "method": "neutral"
-        },
-        "bodyText": {
-          "method": "content_before_first_comment"
-        },
-        "photos": {
-          "method": "screenshot"
-        }
-      },
-      "source": {
-        "type": "facebook_group",
-        "name": "Smart Design Protects Nature - No BESS Or AI Data Centre (Devon)",
-        "label": "Facebook · Smart Design Protects Nature - No BESS Or AI Data Centre (Devon)",
-        "url": "https://www.facebook.com/groups/1367957378802028/posts/1503461985251566/"
-      },
-      "thin": false,
-      "bodyText": "I cannot make this one as it’s nice day but if you care about Devon please support this movement and show Torridge council that people will no roll over an accept decisions that local people don’t want. \nIt is important that people move their feet. It is important people show that these decisions affect all of us and we will now allow people who are paid by the taxpayers to ignore the wishes of local people.",
-      "contentFingerprint": "05591c1ac63bb7b4cbca8997fa7ab2bbb32ace67be00f3eebac0e33bc087af92",
-      "photos": [
-        "media/facebook/1503461985251566/photo_1.png"
-      ],
-      "mediaCount": 1
-    },
-    {
-      "id": "1628284398579502",
-      "date": "2026-12-05",
+      "id": "1632430104831598",
+      "date": "2026-12-09",
       "title": "Say No To Cato Data Centre",
       "provenance": {
         "title": {
@@ -731,18 +213,474 @@
         "type": "facebook_group",
         "name": "Say No To Cato Data Centre",
         "label": "Facebook · Say No To Cato Data Centre",
-        "url": "https://www.facebook.com/groups/1472242997516977/posts/1628284398579502/"
+        "url": "https://www.facebook.com/groups/1472242997516977/posts/1632430104831598/"
       },
       "thin": false,
-      "bodyText": "This should have applied to the myriad of developments that have been granted planning permission or are in the process of obtaining permission around Auchtertool. Communities that live near the route of the proposed 400kV super grid and it's associated substations now have to keep a constant watch over both the Fife Council Planning Portal, The Scottish Government Energy Consents Unit Portal and the Scottish Power Energy Network Heat Map to find out what developments are being planned for their area. There appears to be no strategy at local or national level to monitor the cumulative impacts and many of the proposed developments are screened as not needing an environmental impact assessment.",
-      "contentFingerprint": "2068cbf09a7637629abaabcd3a70c7be703e6c8773e893fc4c9ecfda041c2724",
+      "bodyText": "9/12/26. Comments by Professor Andrew Watterson, Stirling University on the Scottish Government statement and documents on AI data centres from 8th December 2026\nThe Scottish Ministerial statement on the National data Centre Framework and the two associated documents – one related to the consultation exercise on these data centres and the other on interim planning data centre planning guidance – have provided a good deal of additional information. However, the material and ministerial language used still leaves many things undecided, much that is unclear and a lot that is open to multiple interpretations. These are continuing causes of real and legitimate concern for those vulnerable communities faced with proposed hyperscale data centre developments and the country as a whole. Why do so many issues remain unresolved when they could have been addressed months and years ago by the Scottish Government as well as the UK Government but were not?\nFor example, the minster said she ‘expected’ the information provided to ‘significantly limit’ the number of large scale data centres which can be built in Scotland. Her expectations might change and what exactly does a ‘significant limitation’ mean? Renewable and low carbon fuels are to be used but what exactly are low carbon fuels as many still produce much carbon? Biofuels can directly and indirectly produce carbon, liquid petroleum gas could be categorised as a lower carbon fuel by some but not others. How exactly will ‘energy efficiency’ be determined’ and by whom? How will the Scottish Government define ‘flooding risks’ and at what point would developments be stopped because of flooding risks? What does ‘minimising water consumption mean? And how will community benefits be determined and who will say what are ‘strong’ social and economic benefits?\nMost worrying was the complete absence of any reference to public health and well-being in the minister’s statement. Her silence on the subject was telling and it was only mentioned at all because an MSP raised it in questions. Much was made of the economic benefits of data centres but little detail was provided by the minister on a wide range of evidence-based concerns of communities and bodies like PHM and APRS about the data centres. Odd because the oil industry analogy used by the minister undoubtedly brought immediate economic benefits but also a host of local, national and global environmental, regulatory and sustainability problems with it.\nNor do the documents produced by the Scottish Government following the minister’s statement provide convincing re-assurance that public health and wellbeing will be properly addressed there. For example the Interim Planning Guidance: Data Centres, a 31 p document lacks any references to 'health' generally & 'public health' or ‘wellbeing’|: astonishing & worrying omissions. It does refer to workplace health & safety in a few places but in an even more truncated and less informative form than in similar UK documents. The National Data Centre Framework: consultation paper contains over 30 pages: nowhere does it specifically mention public health or health. Wellbeing is mentioned just 3 times. These are concerning omissions in a planning policy document.\nAs the letter from over 60 public health professionals and researchers to the Scottish Government on Monday indicated, there is a need for a national Health Impact Assessment of data centres in Scotland. This would look at cumulative effects of the centres, impacts on vulnerable communities and alignment with Scottish Government policies on population health, health inequalities, wellbeing and climate targets. If transparent, it would enhance trust in decisions to be taken in the future on AI data centres that properly addressed public health concerns. It should again have been done months and years ago. What will not meet the needs of the Scottish population as a whole and especially communities faced with hyperscale developments is for health to be tacked on to some rushed, fragmented and narrow environmental statement or environmental impact assessment of the industry.",
+      "contentFingerprint": "eafa1d3fbcc308943b36caa520d7d6bf66ea1a0b86b95aaa73a574ec2b50085a",
       "photos": [
-        "media/facebook/1628284398579502/photo_1.png"
+        "media/facebook/1632430104831598/photo_1.png"
       ],
       "mediaCount": 1,
       "categories": [
+        "Data Centre"
+      ]
+    },
+    {
+      "id": "1602193418604619",
+      "date": "2026-12-09",
+      "title": "Wind Energy's Absurd",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Wind Energy's Absurd",
+        "label": "Facebook · Wind Energy's Absurd",
+        "url": "https://www.facebook.com/WindEnergysAbsurd/posts/1602193418604619"
+      },
+      "thin": false,
+      "bodyText": "Hannah Mary Goodlad finished her announcement on the data centres framework/consultation and the interim guidance with:\n𝐓𝐡𝐢𝐬 𝐢𝐬 𝐨𝐮𝐫 𝐦𝐨𝐦𝐞𝐧𝐭—𝐨𝐮𝐫 𝐦𝐨𝐦𝐞𝐧𝐭 𝐭𝐨 𝐠𝐞𝐭 𝐭𝐡𝐢𝐬 𝐫𝐢𝐠𝐡𝐭 𝐟𝐫𝐨𝐦 𝐭𝐡𝐞 𝐬𝐭𝐚𝐫𝐭; 𝐭𝐨 𝐭𝐚𝐤𝐞 𝐚 𝐦𝐨𝐫𝐞 𝐬𝐭𝐫𝐚𝐭𝐞𝐠𝐢𝐜 𝐚𝐩𝐩𝐫𝐨𝐚𝐜𝐡; 𝐭𝐨 𝐦𝐚𝐤𝐞 𝐩𝐫𝐨𝐯𝐢𝐬𝐢𝐨𝐧 𝐟𝐨𝐫 𝐝𝐚𝐭𝐚 𝐬𝐞𝐜𝐮𝐫𝐢𝐭𝐲; 𝐭𝐨 𝐩𝐫𝐨𝐯𝐢𝐝𝐞 𝐰𝐨𝐫𝐥𝐝-𝐥𝐞𝐚𝐝𝐢𝐧𝐠 𝐬𝐚𝐟𝐞𝐠𝐮𝐚𝐫𝐝𝐬; 𝐭𝐨 𝐩𝐮𝐫𝐬𝐮𝐞 𝐬𝐮𝐬𝐭𝐚𝐢𝐧𝐚𝐛𝐥𝐞 𝐞𝐜𝐨𝐧𝐨𝐦𝐢𝐜 𝐨𝐩𝐩𝐨𝐫𝐭𝐮𝐧𝐢𝐭𝐢𝐞𝐬; 𝐚𝐧𝐝 𝐭𝐨 𝐫𝐞𝐚𝐬𝐬𝐮𝐫𝐞 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬. 𝐓𝐡𝐞 𝐟𝐫𝐚𝐦𝐞𝐰𝐨𝐫𝐤 𝐭𝐡𝐚𝐭 𝐈 𝐡𝐚𝐯𝐞 𝐚𝐧𝐧𝐨𝐮𝐧𝐜𝐞𝐝 𝐭𝐨𝐝𝐚𝐲 𝐰𝐢𝐥𝐥 𝐝𝐞𝐥𝐢𝐯𝐞𝐫 𝐚𝐥𝐥 𝐨𝐟 𝐭𝐡𝐚𝐭, 𝐚𝐧𝐝 𝐈 𝐜𝐨𝐦𝐦𝐢𝐭 𝐭𝐡𝐞 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐭𝐨 𝐞𝐧𝐠𝐚𝐠𝐢𝐧𝐠 𝐜𝐨𝐧𝐬𝐭𝐫𝐮𝐜𝐭𝐢𝐯𝐞𝐥𝐲 𝐰𝐢𝐭𝐡 𝐭𝐡𝐞 𝐩𝐞𝐨𝐩𝐥𝐞 𝐨𝐟 𝐒𝐜𝐨𝐭𝐥𝐚𝐧𝐝 𝐢𝐧 𝐝𝐨𝐢𝐧𝐠 𝐬𝐨.\nDaniel Johnson, Labour, said that was not what she had announced earlier - the expectation was that full guidance would be issued.  He said that while he could see why, she should have informed the Scottish Parliament of the change in approach.  He also asked whether the five called-in applications meant that there would be a pause.  He also made the point that communities would feel that they were disempowered by this decision.\nGoodlad said that she had also said:  'Measure twice and cut once' and the SG was taking the time to get it right, although moving at pace.  She said that as far as the pause is concerned, she expects that no decisions will be taken until the consultation has concluded.  \nAs far as the five applications were concerned, under planning legislation, they would be decided on a case-by-case basis,  and on the perception  of communities, \nit was the opposite - it was ensuring that 'the SG and the planning system had the \ncapacity and capability to wrap their arms around communities and local councils and give them the confidence to face the issue head on, with certainty and a fact-based approach;.\nPatrick Harvie, Green, said:\n𝐈 𝐩𝐚𝐲 𝐭𝐫𝐢𝐛𝐮𝐭𝐞 𝐭𝐨 𝐭𝐡𝐞 𝐦𝐚𝐧𝐲 𝐜𝐚𝐦𝐩𝐚𝐢𝐠𝐧𝐞𝐫𝐬 𝐟𝐫𝐨𝐦 𝐚𝐫𝐨𝐮𝐧𝐝 𝐭𝐡𝐞 𝐜𝐨𝐮𝐧𝐭𝐫𝐲 𝐰𝐡𝐨 𝐡𝐚𝐯𝐞 𝐜𝐚𝐥𝐥𝐞𝐝 𝐨𝐧 𝐭𝐡𝐞 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐧𝐨𝐭 𝐭𝐨 𝐠𝐞𝐭 𝐢𝐭 𝐫𝐢𝐠𝐡𝐭 𝐟𝐫𝐨𝐦 𝐭𝐡𝐞 𝐬𝐭𝐚𝐫𝐭 𝐛𝐮𝐭 𝐭𝐨 𝐜𝐚𝐭𝐜𝐡 𝐮𝐩 𝐰𝐢𝐭𝐡 𝐭𝐡𝐞 𝐢𝐬𝐬𝐮𝐞 𝐚𝐧𝐝 𝐩𝐮𝐭 𝐭𝐡𝐞 𝐜𝐨𝐮𝐧𝐭𝐫𝐲’𝐬 𝐢𝐧𝐭𝐞𝐫𝐞𝐬𝐭𝐬 𝐚𝐡𝐞𝐚𝐝 𝐨𝐟 𝐭𝐡𝐞 𝐢𝐧𝐭𝐞𝐫𝐞𝐬𝐭𝐬 𝐨𝐟 𝐭𝐡𝐞 𝐀𝐈 𝐢𝐧𝐝𝐮𝐬𝐭𝐫𝐲.\n𝐓𝐡𝐞 𝐬𝐭𝐚𝐭𝐞𝐦𝐞𝐧𝐭 𝐝𝐢𝐝 𝐧𝐨𝐭 𝐬𝐚𝐲 𝐚𝐧𝐲𝐭𝐡𝐢𝐧𝐠 𝐚𝐛𝐨𝐮𝐭 𝐭𝐡𝐞 𝐧𝐮𝐦𝐛𝐞𝐫 𝐨𝐫 𝐬𝐜𝐚𝐥𝐞 𝐨𝐟 𝐝𝐚𝐭𝐚 𝐜𝐞𝐧𝐭𝐫𝐞𝐬 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐰𝐚𝐧𝐭𝐬 𝐭𝐨 𝐛𝐫𝐢𝐧𝐠 𝐭𝐨 𝐒𝐜𝐨𝐭𝐥𝐚𝐧𝐝, 𝐬𝐨 𝐭𝐡𝐞𝐫𝐞 𝐢𝐬 𝐧𝐨 𝐜𝐥𝐚𝐫𝐢𝐭𝐲 𝐚𝐛𝐨𝐮𝐭 𝐭𝐡𝐞 𝐭𝐨𝐭𝐚𝐥 𝐞𝐧𝐞𝐫𝐠𝐲 𝐮𝐬𝐞 𝐚𝐧𝐝, 𝐭𝐡𝐞𝐫𝐞𝐟𝐨𝐫𝐞, 𝐧𝐨 𝐜𝐥𝐚𝐫𝐢𝐭𝐲 𝐚𝐛𝐨𝐮𝐭 𝐡𝐨𝐰 𝐦𝐮𝐜𝐡 𝐦𝐨𝐫𝐞 𝐨𝐮𝐫 𝐜𝐨𝐧𝐬𝐭𝐢𝐭𝐮𝐞𝐧𝐭𝐬 𝐰𝐢𝐥𝐥 𝐡𝐚𝐯𝐞 𝐭𝐨 𝐩𝐚𝐲 𝐟𝐨𝐫 𝐭𝐡𝐞𝐢𝐫 𝐛𝐢𝐥𝐥𝐬. 𝐈𝐧 𝐈𝐫𝐞𝐥𝐚𝐧𝐝, 𝐩𝐞𝐨𝐩𝐥𝐞 𝐚𝐫𝐞 𝐩𝐚𝐲𝐢𝐧𝐠 𝐡𝐮𝐧𝐝𝐫𝐞𝐝𝐬 𝐨𝐟 𝐞𝐮𝐫𝐨𝐬 𝐦𝐨𝐫𝐞 𝐛𝐞𝐜𝐚𝐮𝐬𝐞 𝐨𝐟 𝐝𝐚𝐭𝐚 𝐜𝐞𝐧𝐭𝐫𝐞𝐬’ 𝐞𝐧𝐞𝐫𝐠𝐲 𝐝𝐞𝐦𝐚𝐧𝐝. 𝐖𝐡𝐞𝐧 𝐰𝐢𝐥𝐥 𝐭𝐡𝐞 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐠𝐢𝐯𝐞 𝐜𝐥𝐚𝐫𝐢𝐭𝐲 𝐨𝐧 𝐭𝐡𝐚𝐭 𝐢𝐬𝐬𝐮𝐞?\nGoodlad thanked him for his continued interest, and she also thanked members of the community, whose views she had heard,  'including those who are in the public gallery, watching with interest'.\nShe said that as far as Ireland is concerned, it isn't true to say that data centres have caused Ireland's high electricity prices - it's Ukraine/Russia having caused the price of steel and copper to rise, and the conflict in the Middle East raising the price of gas, Ireland being  more reliant on gas than the UK.\nDuncan Massey, Reform, asked her if she would confirm whether the use of grid electricity will meet her definition of green data centres?  She said it would.\nAlan Brown, SNP referred to a proposal in his constituency in East Ayrshire - the Rufus hyperscale data centre, the site of which is farmland.  He asked whether, because greenfield and farmland had been ruled out, that meant that the proposal was killed stone dead.\nGoodlad said:  \n𝐈 𝐮𝐧𝐝𝐞𝐫𝐬𝐭𝐚𝐧𝐝 𝐭𝐡𝐞 𝐬𝐞𝐧𝐭𝐢𝐦𝐞𝐧𝐭 𝐛𝐞𝐡𝐢𝐧𝐝 𝐌𝐫 𝐁𝐫𝐨𝐰𝐧’𝐬 𝐪𝐮𝐞𝐬𝐭𝐢𝐨𝐧. 𝐇𝐞 𝐰𝐢𝐥𝐥 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐞 𝐭𝐡𝐚𝐭, 𝐚𝐬 𝐩𝐥𝐚𝐧𝐧𝐢𝐧𝐠 𝐦𝐢𝐧𝐢𝐬𝐭𝐞𝐫, 𝐈 𝐜𝐚𝐧𝐧𝐨𝐭 𝐠𝐢𝐯𝐞 𝐜𝐚𝐬𝐭-𝐢𝐫𝐨𝐧, 𝐜𝐨𝐧𝐜𝐫𝐞𝐭𝐞 𝐠𝐮𝐚𝐫𝐚𝐧𝐭𝐞𝐞𝐬 𝐨𝐧 𝐚𝐧𝐲 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭, 𝐛𝐮𝐭 𝐢𝐭 𝐢𝐬 𝐢𝐦𝐩𝐞𝐫𝐚𝐭𝐢𝐯𝐞 𝐭𝐨 𝐬𝐭𝐫𝐞𝐬𝐬 𝐭𝐡𝐚𝐭, 𝐚𝐬 𝐢𝐬 𝐨𝐮𝐭𝐥𝐢𝐧𝐞𝐝 𝐢𝐧 𝐨𝐮𝐫 𝐠𝐮𝐢𝐝𝐞𝐥𝐢𝐧𝐞𝐬, 𝐩𝐫𝐨𝐩𝐨𝐬𝐚𝐥𝐬 𝐟𝐨𝐫 𝐝𝐚𝐭𝐚 𝐜𝐞𝐧𝐭𝐫𝐞𝐬 𝐨𝐧 𝐩𝐫𝐢𝐦𝐞 𝐚𝐠𝐫𝐢𝐜𝐮𝐥𝐭𝐮𝐫𝐚𝐥 𝐥𝐚𝐧𝐝, 𝐚𝐫𝐞𝐚𝐬 𝐚𝐭 𝐫𝐢𝐬𝐤 𝐨𝐟 𝐟𝐥𝐨𝐨𝐝𝐢𝐧𝐠 𝐨𝐫 𝐠𝐫𝐞𝐞𝐧𝐟𝐢𝐞𝐥𝐝 𝐥𝐚𝐧𝐝 𝐰𝐢𝐥𝐥 𝐧𝐨𝐭 𝐛𝐞 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐞𝐝. 𝐏𝐫𝐨𝐩𝐨𝐬𝐚𝐥𝐬 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐞𝐝 𝐨𝐧𝐥𝐲 𝐰𝐡𝐞𝐧 𝐝𝐚𝐭𝐚 𝐜𝐞𝐧𝐭𝐫𝐞𝐬 𝐚𝐫𝐞 𝐭𝐨 𝐛𝐞 𝐛𝐮𝐢𝐥𝐭 𝐨𝐧 𝐛𝐫𝐨𝐰𝐧𝐟𝐢𝐞𝐥𝐝 𝐬𝐢𝐭𝐞𝐬.\nRachael Hamilton, Cons. said that the SG had been far too slow giving answers to communities.  She also asked:\n𝐈 𝐡𝐚𝐯𝐞 𝐭𝐰𝐨 𝐪𝐮𝐞𝐬𝐭𝐢𝐨𝐧𝐬. 𝐅𝐢𝐫𝐬𝐭, 𝐰𝐢𝐥𝐥 𝐭𝐡𝐞 𝐦𝐢𝐧𝐢𝐬𝐭𝐞𝐫 𝐜𝐨𝐧𝐟𝐢𝐫𝐦 𝐰𝐡𝐞𝐭𝐡𝐞𝐫 𝐭𝐡𝐞 𝐟𝐫𝐚𝐦𝐞𝐰𝐨𝐫𝐤 𝐰𝐢𝐥𝐥 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫 𝐭𝐡𝐞 𝐜𝐮𝐦𝐮𝐥𝐚𝐭𝐢𝐯𝐞 𝐢𝐦𝐩𝐚𝐜𝐭 𝐨𝐟 𝐩𝐫𝐨𝐩𝐨𝐬𝐞𝐝 𝐝𝐚𝐭𝐚 𝐜𝐞𝐧𝐭𝐫𝐞𝐬 𝐚𝐥𝐨𝐧𝐠𝐬𝐢𝐝𝐞 𝐞𝐱𝐢𝐬𝐭𝐢𝐧𝐠 𝐚𝐧𝐝 𝐩𝐥𝐚𝐧𝐧𝐞𝐝 𝐞𝐧𝐞𝐫𝐠𝐲 𝐢𝐧𝐟𝐫𝐚𝐬𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐞, 𝐩𝐚𝐫𝐭𝐢𝐜𝐮𝐥𝐚𝐫𝐥𝐲 𝐢𝐧 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐭𝐡𝐚𝐭 𝐚𝐫𝐞 𝐚𝐥𝐫𝐞𝐚𝐝𝐲 𝐡𝐨𝐬𝐭𝐢𝐧𝐠 𝐦𝐨𝐫𝐞 𝐭𝐡𝐚𝐧 𝐭𝐡𝐞𝐢𝐫 𝐟𝐚𝐢𝐫 𝐬𝐡𝐚𝐫𝐞 𝐨𝐟 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭𝐬? 𝐒𝐞𝐜𝐨𝐧𝐝𝐥𝐲, 𝐝𝐨𝐞𝐬 𝐭𝐡𝐞 𝐦𝐢𝐧𝐢𝐬𝐭𝐞𝐫 𝐬𝐞𝐫𝐢𝐨𝐮𝐬𝐥𝐲 𝐛𝐞𝐥𝐢𝐞𝐯𝐞 𝐭𝐡𝐚𝐭 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐰𝐢𝐥𝐥 𝐡𝐚𝐯𝐞 𝐠𝐫𝐞𝐚𝐭𝐞𝐫 𝐜𝐨𝐧𝐟𝐢𝐝𝐞𝐧𝐜𝐞 𝐢𝐧 𝐭𝐡𝐞 𝐩𝐥𝐚𝐧𝐧𝐢𝐧𝐠 𝐬𝐲𝐬𝐭𝐞𝐦 𝐰𝐡𝐞𝐧 𝐝𝐞𝐜𝐢𝐬𝐢𝐨𝐧𝐬 𝐚𝐟𝐟𝐞𝐜𝐭𝐢𝐧𝐠 𝐭𝐡𝐞𝐢𝐫 𝐥𝐨𝐜𝐚𝐥 𝐚𝐫𝐞𝐚𝐬 𝐚𝐫𝐞 𝐭𝐚𝐤𝐞𝐧 𝐨𝐮𝐭 𝐨𝐟 𝐭𝐡𝐞 𝐡𝐚𝐧𝐝𝐬 𝐨𝐟 𝐭𝐡𝐞𝐢𝐫 𝐞𝐥𝐞𝐜𝐭𝐞𝐝 𝐜𝐨𝐮𝐧𝐜𝐢𝐥𝐥𝐨𝐫𝐬 𝐚𝐧𝐝 𝐩𝐮𝐭 𝐢𝐧𝐭𝐨 𝐭𝐡𝐞 𝐡𝐚𝐧𝐝𝐬 𝐨𝐟 𝐦𝐢𝐧𝐢𝐬𝐭𝐞𝐫𝐬 𝐢𝐧 𝐄𝐝𝐢𝐧𝐛𝐮𝐫𝐠𝐡?\nThis was Goodlad's response:\n𝐎𝐧 𝐭𝐡𝐞 𝐩𝐨𝐢𝐧𝐭 𝐚𝐛𝐨𝐮𝐭 𝐜𝐮𝐦𝐮𝐥𝐚𝐭𝐢𝐯𝐞 𝐢𝐦𝐩𝐚𝐜𝐭, 𝐰𝐞 𝐰𝐢𝐥𝐥 𝐭𝐚𝐤𝐞 𝐚 𝐰𝐡𝐨𝐥𝐞-𝐬𝐲𝐬𝐭𝐞𝐦 𝐚𝐩𝐩𝐫𝐨𝐚𝐜𝐡. 𝐎𝐧 𝐭𝐡𝐞 𝐩𝐨𝐢𝐧𝐭 𝐚𝐛𝐨𝐮𝐭 𝐞𝐧𝐞𝐫𝐠𝐲 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐠𝐫𝐢𝐝, 𝐢𝐭 𝐢𝐬 𝐢𝐦𝐩𝐨𝐫𝐭𝐚𝐧𝐭 𝐭𝐨 𝐮𝐧𝐝𝐞𝐫𝐬𝐭𝐚𝐧𝐝 𝐭𝐡𝐚𝐭 𝐜𝐨𝐥𝐥𝐚𝐛𝐨𝐫𝐚𝐭𝐢𝐨𝐧 𝐰𝐢𝐭𝐡 𝐭𝐡𝐞 𝐔𝐊 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐫𝐞𝐪𝐮𝐢𝐫𝐞𝐝, 𝐛𝐞𝐜𝐚𝐮𝐬𝐞, 𝐚𝐬 𝐑𝐚𝐜𝐡𝐚𝐞𝐥 𝐇𝐚𝐦𝐢𝐥𝐭𝐨𝐧 𝐮𝐧𝐝𝐞𝐫𝐬𝐭𝐚𝐧𝐝𝐬, 𝐰𝐞 𝐚𝐫𝐞 𝐧𝐨𝐭 𝐢𝐧 𝐜𝐨𝐧𝐭𝐫𝐨𝐥 𝐨𝐟 𝐰𝐡𝐞𝐫𝐞 𝐠𝐫𝐢𝐝 𝐜𝐨𝐧𝐧𝐞𝐜𝐭𝐢𝐨𝐧𝐬 𝐭𝐚𝐤𝐞 𝐩𝐥𝐚𝐜𝐞 𝐨𝐫 𝐭𝐡𝐞 𝐩𝐫𝐢𝐨𝐫𝐢𝐭𝐢𝐬𝐚𝐭𝐢𝐨𝐧 𝐢𝐧 𝐭𝐡𝐚𝐭 𝐫𝐞𝐠𝐚𝐫𝐝.\n𝐎𝐧 𝐭𝐡𝐞 𝐢𝐬𝐬𝐮𝐞 𝐨𝐟 𝐥𝐨𝐜𝐚𝐥 𝐜𝐨𝐮𝐧𝐜𝐢𝐥𝐬 𝐚𝐧𝐝 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐡𝐚𝐯𝐢𝐧𝐠 𝐜𝐨𝐧𝐟𝐢𝐝𝐞𝐧𝐜𝐞, 𝐰𝐞 𝐚𝐫𝐞 𝐭𝐚𝐥𝐤𝐢𝐧𝐠 𝐚𝐛𝐨𝐮𝐭 𝐚𝐧 𝐞𝐦𝐞𝐫𝐠𝐢𝐧𝐠 𝐭𝐞𝐜𝐡𝐧𝐨𝐥𝐨𝐠𝐲 𝐚𝐧𝐝 𝐭𝐡𝐞𝐫𝐞 𝐢𝐬 𝐧𝐨 𝐰𝐚𝐲 𝐭𝐡𝐚𝐭 𝐈 𝐚𝐦 𝐠𝐨𝐢𝐧𝐠 𝐭𝐨 𝐚𝐥𝐥𝐨𝐰 𝐚 𝐡𝐚𝐩𝐡𝐚𝐳𝐚𝐫𝐝, 𝐩𝐢𝐞𝐜𝐞𝐦𝐞𝐚𝐥 𝐚𝐩𝐩𝐫𝐨𝐚𝐜𝐡 𝐚𝐜𝐫𝐨𝐬𝐬 𝐨𝐮𝐫 𝐜𝐨𝐮𝐧𝐭𝐫𝐲. 𝐈𝐭 𝐢𝐬 𝐢𝐦𝐩𝐨𝐫𝐭𝐚𝐧𝐭 𝐭𝐡𝐚𝐭 𝐭𝐡𝐢𝐬 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐩𝐫𝐨𝐯𝐢𝐝𝐞𝐬 𝐭𝐡𝐞 𝐟𝐮𝐥𝐥 𝐜𝐨𝐧𝐟𝐢𝐝𝐞𝐧𝐜𝐞, 𝐜𝐚𝐩𝐚𝐜𝐢𝐭𝐲 𝐚𝐧𝐝 𝐜𝐚𝐩𝐚𝐛𝐢𝐥𝐢𝐭𝐲 𝐟𝐨𝐫 𝐨𝐮𝐫 𝐩𝐥𝐚𝐧𝐧𝐢𝐧𝐠 𝐬𝐲𝐬𝐭𝐞𝐦 𝐚𝐧𝐝 𝐠𝐮𝐢𝐝𝐞𝐥𝐢𝐧𝐞𝐬 𝐚𝐧𝐝, 𝐦𝐨𝐬𝐭 𝐢𝐦𝐩𝐨𝐫𝐭𝐚𝐧𝐭𝐥𝐲, 𝐟𝐨𝐫 𝐨𝐮𝐫 𝐩𝐥𝐚𝐧𝐧𝐢𝐧𝐠 𝐩𝐫𝐨𝐟𝐞𝐬𝐬𝐢𝐨𝐧𝐚𝐥𝐬. 𝐈 𝐰𝐢𝐥𝐥 𝐧𝐨𝐭 𝐥𝐞𝐭 𝐢𝐧𝐝𝐢𝐯𝐢𝐝𝐮𝐚𝐥 𝐜𝐨𝐮𝐧𝐜𝐢𝐥𝐬 𝐭𝐚𝐜𝐤𝐥𝐞 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐞𝐫𝐬 𝐚𝐥𝐨𝐧𝐞 𝐰𝐡𝐞𝐧 𝐭𝐡𝐢𝐧𝐠𝐬 𝐚𝐫𝐞 𝐦𝐨𝐯𝐢𝐧𝐠 𝐚𝐭 𝐚 𝐩𝐚𝐜𝐞 𝐭𝐡𝐚𝐭 𝐟𝐚𝐫 𝐞𝐱𝐜𝐞𝐞𝐝𝐬 𝐚𝐧𝐲𝐭𝐡𝐢𝐧𝐠 𝐰𝐞 𝐡𝐚𝐯𝐞 𝐬𝐞𝐞𝐧 𝐛𝐞𝐟𝐨𝐫𝐞.\n𝐈 𝐝𝐨 𝐧𝐨𝐭 𝐚𝐜𝐜𝐞𝐩𝐭 𝐭𝐡𝐞 𝐩𝐫𝐞𝐦𝐢𝐬𝐞 𝐨𝐟 𝐭𝐡𝐞 𝐪𝐮𝐞𝐬𝐭𝐢𝐨𝐧: 𝐈 𝐜𝐨𝐦𝐩𝐥𝐞𝐭𝐞𝐥𝐲 𝐝𝐢𝐬𝐚𝐠𝐫𝐞𝐞. 𝐓𝐡𝐞 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐢𝐬 𝐭𝐚𝐤𝐢𝐧𝐠 𝐚 𝐜𝐚𝐫𝐢𝐧𝐠 𝐚𝐧𝐝 𝐭𝐫𝐮𝐬𝐭𝐰𝐨𝐫𝐭𝐡𝐲 𝐚𝐩𝐩𝐫𝐨𝐚𝐜𝐡 𝐢𝐧 𝐨𝐫𝐝𝐞𝐫 𝐭𝐨 𝐠𝐢𝐯𝐞 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐜𝐨𝐧𝐟𝐢𝐝𝐞𝐧𝐜𝐞 𝐭𝐡𝐚𝐭 𝐰𝐞 𝐰𝐢𝐥𝐥 𝐬𝐭𝐚𝐧𝐝 𝐛𝐲 𝐭𝐡𝐞𝐦 𝐚𝐧𝐝 𝐝𝐨 𝐭𝐡𝐞 𝐫𝐢𝐠𝐡𝐭 𝐭𝐡𝐢𝐧𝐠.\nDavid Green, LD said that guidance alone will go only so far, and communities must still take part in planning decisions. He asked if the Government would give communities the support that they need, and will that support include funding for independent technical expertise to help them to participate on an equal footing?\nGoodlad's response to his question was to say that there is already access to experts and support for capability via the planning hub and Planning Aid Scotland, and she would I stay close to them as they work in this emerging sector to see how we can step up in that regard.\nAlex Kerr, SNP, said that there is a difference between data centres and hyperscale data centres, and would the SG put a stop to the latter.\nGoodlad said that applications must be decided on a case-by-case basis, but the draft policy sets high environmental standards, and that greenfield sites will not be supported, on principle.\nCarol Mochan, Lab. said:\n𝐀𝐦𝐚𝐳𝐢𝐧𝐠 𝐜𝐚𝐦𝐩𝐚𝐢𝐠𝐧𝐞𝐫𝐬 𝐚𝐧𝐝 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐡𝐚𝐯𝐞 𝐡𝐚𝐝 𝐚𝐧 𝐢𝐧𝐜𝐫𝐞𝐝𝐢𝐛𝐥𝐲 𝐝𝐢𝐟𝐟𝐢𝐜𝐮𝐥𝐭 𝐭𝐢𝐦𝐞, 𝐚𝐧𝐝 𝐭𝐨𝐝𝐚𝐲’𝐬 𝐬𝐭𝐚𝐭𝐞𝐦𝐞𝐧𝐭 𝐩𝐫𝐨𝐯𝐢𝐝𝐞𝐬 𝐧𝐨 𝐟𝐮𝐫𝐭𝐡𝐞𝐫 𝐜𝐥𝐚𝐫𝐢𝐭𝐲 𝐚𝐛𝐨𝐮𝐭 𝐭𝐡𝐞 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭’𝐬 𝐩𝐨𝐬𝐢𝐭𝐢𝐨𝐧. 𝐈 𝐚𝐦 𝐬𝐮𝐫𝐞 𝐭𝐡𝐚𝐭 𝐜𝐚𝐦𝐩𝐚𝐢𝐠𝐧𝐞𝐫𝐬 𝐰𝐢𝐥𝐥 𝐰𝐞𝐥𝐜𝐨𝐦𝐞 𝐭𝐡𝐚𝐭 𝐬𝐭𝐚𝐭𝐞𝐦𝐞𝐧𝐭, 𝐛𝐮𝐭 𝐰𝐡𝐚𝐭 𝐡𝐚𝐩𝐩𝐞𝐧𝐬 𝐧𝐞𝐱𝐭 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐚𝐛𝐬𝐨𝐥𝐮𝐭𝐞𝐥𝐲 𝐜𝐫𝐮𝐜𝐢𝐚𝐥. 𝐓𝐡𝐞 𝐦𝐢𝐧𝐢𝐬𝐭𝐞𝐫 𝐟𝐚𝐢𝐥𝐞𝐝 𝐭𝐨 𝐦𝐚𝐤𝐞 𝐚𝐧𝐲 𝐫𝐞𝐟𝐞𝐫𝐞𝐧𝐜𝐞 𝐭𝐨 𝐭𝐡𝐞 𝐩𝐨𝐭𝐞𝐧𝐭𝐢𝐚𝐥 𝐡𝐞𝐚𝐥𝐭𝐡 𝐢𝐦𝐩𝐚𝐜𝐭𝐬 𝐨𝐟 𝐀𝐈 𝐝𝐚𝐭𝐚 𝐜𝐞𝐧𝐭𝐫𝐞𝐬, 𝐝𝐞𝐬𝐩𝐢𝐭𝐞 𝐦𝐨𝐫𝐞 𝐭𝐡𝐚𝐧 𝟔𝟎 𝐡𝐞𝐚𝐥𝐭𝐡 𝐞𝐱𝐩𝐞𝐫𝐭𝐬 𝐚𝐧𝐝 𝐨𝐫𝐠𝐚𝐧𝐢𝐬𝐚𝐭𝐢𝐨𝐧𝐬 𝐰𝐫𝐢𝐭𝐢𝐧𝐠 𝐭𝐨 𝐭𝐡𝐞 𝐒𝐜𝐨𝐭𝐭𝐢𝐬𝐡 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐭𝐨 𝐜𝐚𝐥𝐥 𝐟𝐨𝐫 𝐚𝐧 𝐢𝐧𝐝𝐞𝐩𝐞𝐧𝐝𝐞𝐧𝐭 𝐚𝐬𝐬𝐞𝐬𝐬𝐦𝐞𝐧𝐭 𝐨𝐟 𝐭𝐡𝐞 𝐢𝐬𝐬𝐮𝐞. 𝐀𝐥𝐨𝐧𝐠𝐬𝐢𝐝𝐞 𝐭𝐡𝐞 𝐜𝐨𝐧𝐬𝐮𝐥𝐭𝐚𝐭𝐢𝐨𝐧, 𝐰𝐢𝐥𝐥 𝐭𝐡𝐞 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐜𝐨𝐦𝐦𝐢𝐭 𝐭𝐨 𝐜𝐨𝐦𝐦𝐢𝐬𝐬𝐢𝐨𝐧𝐢𝐧𝐠 𝐚𝐧 𝐢𝐧𝐝𝐞𝐩𝐞𝐧𝐝𝐞𝐧𝐭 𝐚𝐬𝐬𝐞𝐬𝐬𝐦𝐞𝐧𝐭, 𝐬𝐨 𝐭𝐡𝐚𝐭 𝐰𝐞 𝐜𝐚𝐧 𝐟𝐮𝐥𝐥𝐲 𝐮𝐧𝐝𝐞𝐫𝐬𝐭𝐚𝐧𝐝 𝐭𝐡𝐞 𝐩𝐨𝐭𝐞𝐧𝐭𝐢𝐚𝐥 𝐜𝐨𝐧𝐬𝐞𝐪𝐮𝐞𝐧𝐜𝐞𝐬 𝐨𝐟 𝐀𝐈 𝐝𝐚𝐭𝐚 𝐜𝐞𝐧𝐭𝐫𝐞𝐬 𝐟𝐨𝐫 𝐩𝐮𝐛𝐥𝐢𝐜 𝐡𝐞𝐚𝐥𝐭𝐡?\nGoodlad said that she couldn't have been clearer.  In answer to the specific question, she said:\n𝐎𝐧 𝐌𝐬 𝐌𝐨𝐜𝐡𝐚𝐧’𝐬 𝐬𝐩𝐞𝐜𝐢𝐟𝐢𝐜 𝐪𝐮𝐞𝐬𝐭𝐢𝐨𝐧 𝐚𝐛𝐨𝐮𝐭 𝐡𝐞𝐚𝐥𝐭𝐡, 𝐭𝐡𝐞 𝐢𝐦𝐩𝐚𝐜𝐭 𝐚𝐬𝐬𝐞𝐬𝐬𝐦𝐞𝐧𝐭, 𝐰𝐡𝐢𝐜𝐡 𝐦𝐞𝐦𝐛𝐞𝐫𝐬 𝐰𝐢𝐥𝐥 𝐧𝐨𝐭 𝐡𝐚𝐯𝐞 𝐬𝐞𝐞𝐧 𝐢𝐧 𝐭𝐡𝐞 𝐜𝐨𝐧𝐬𝐮𝐥𝐭𝐚𝐭𝐢𝐨𝐧, 𝐢𝐬 𝐜𝐨𝐦𝐢𝐧𝐠 𝐢𝐧 𝟐𝟎𝟐𝟕. 𝐈 𝐰𝐢𝐥𝐥 𝐞𝐧𝐬𝐮𝐫𝐞 𝐭𝐡𝐚𝐭 𝐰𝐞 𝐢𝐧𝐜𝐥𝐮𝐝𝐞 𝐡𝐞𝐚𝐥𝐭𝐡 𝐚𝐬 𝐩𝐚𝐫𝐭 𝐨𝐟 𝐭𝐡𝐞 𝐞𝐧𝐯𝐢𝐫𝐨𝐧𝐦𝐞𝐧𝐭𝐚𝐥 𝐢𝐦𝐩𝐚𝐜𝐭 𝐚𝐬𝐬𝐞𝐬𝐬𝐦𝐞𝐧𝐭. 𝐈 𝐚𝐦 𝐡𝐚𝐩𝐩𝐲 𝐭𝐨 𝐞𝐧𝐠𝐚𝐠𝐞 𝐰𝐢𝐭𝐡 𝐏𝐮𝐛𝐥𝐢𝐜 𝐇𝐞𝐚𝐥𝐭𝐡 𝐒𝐜𝐨𝐭𝐥𝐚𝐧𝐝 𝐨𝐧 𝐭𝐡𝐚𝐭. 𝐈𝐧𝐝𝐞𝐞𝐝, 𝐦𝐲 𝐨𝐟𝐟𝐢𝐜𝐢𝐚𝐥𝐬 𝐡𝐚𝐯𝐞 𝐚𝐥𝐫𝐞𝐚𝐝𝐲 𝐦𝐞𝐭 𝐏𝐮𝐛𝐥𝐢𝐜 𝐇𝐞𝐚𝐥𝐭𝐡 𝐒𝐜𝐨𝐭𝐥𝐚𝐧𝐝 𝐨𝐧 𝐭𝐡𝐞 𝐦𝐚𝐭𝐭𝐞𝐫, 𝐚𝐧𝐝 𝐭𝐡𝐚𝐭 𝐜𝐨𝐧𝐯𝐞𝐫𝐬𝐚𝐭𝐢𝐨𝐧 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐨𝐧𝐠𝐨𝐢𝐧𝐠. 𝐖𝐞 𝐰𝐢𝐥𝐥 𝐧𝐨𝐭 𝐥𝐞𝐚𝐯𝐞 𝐚𝐧𝐲 𝐬𝐭𝐨𝐧𝐞 𝐮𝐧𝐭𝐮𝐫𝐧𝐞𝐝 𝐨𝐧 𝐭𝐡𝐞 𝐢𝐬𝐬𝐮𝐞.\nStuart McMillan, SNP asked if back-up fossil fuel generation would be prohibited.  Goodlad said it would.\nMark Ruskell, Green, said:\n𝐀𝐭 𝐥𝐚𝐬𝐭, 𝐚𝐟𝐭𝐞𝐫 𝐬𝐢𝐱 𝐦𝐨𝐧𝐭𝐡𝐬 𝐨𝐟 𝐚𝐬𝐤𝐢𝐧𝐠, 𝐰𝐞 𝐟𝐢𝐧𝐚𝐥𝐥𝐲 𝐡𝐚𝐯𝐞 𝐚 𝐩𝐮𝐛𝐥𝐢𝐜 𝐜𝐨𝐧𝐬𝐮𝐥𝐭𝐚𝐭𝐢𝐨𝐧, 𝐰𝐡𝐢𝐜𝐡 𝐈 𝐰𝐞𝐥𝐜𝐨𝐦𝐞—𝐭𝐡𝐚𝐭 𝐢𝐬 𝐭𝐡𝐚𝐧𝐤𝐬 𝐭𝐨 𝐭𝐡𝐞 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐭𝐡𝐚𝐭 𝐡𝐚𝐯𝐞 𝐛𝐞𝐞𝐧 𝐚𝐛𝐬𝐨𝐥𝐮𝐭𝐞𝐥𝐲 𝐫𝐞𝐥𝐞𝐧𝐭𝐥𝐞𝐬𝐬 𝐨𝐧 𝐭𝐡𝐞 𝐢𝐬𝐬𝐮𝐞, 𝐦𝐚𝐧𝐲 𝐨𝐟 𝐰𝐡𝐨𝐦 𝐣𝐨𝐢𝐧 𝐮𝐬 𝐢𝐧 𝐭𝐡𝐞 𝐜𝐡𝐚𝐦𝐛𝐞𝐫.\n𝐇𝐨𝐰𝐞𝐯𝐞𝐫, 𝐭𝐡𝐞 𝐦𝐢𝐧𝐢𝐬𝐭𝐞𝐫 𝐡𝐚𝐬 𝐦𝐞𝐧𝐭𝐢𝐨𝐧𝐞𝐝 𝐬𝐞𝐯𝐞𝐫𝐚𝐥 𝐭𝐢𝐦𝐞𝐬 𝐭𝐡𝐚𝐭 𝐬𝐡𝐞 𝐝𝐨𝐞𝐬 𝐧𝐨𝐭 𝐞𝐱𝐩𝐞𝐜𝐭 𝐥𝐢𝐯𝐞 𝐚𝐩𝐩𝐥𝐢𝐜𝐚𝐭𝐢𝐨𝐧𝐬 𝐭𝐨 𝐛𝐞 𝐝𝐞𝐜𝐢𝐝𝐞𝐝 𝐛𝐞𝐟𝐨𝐫𝐞 𝐭𝐡𝐞 𝐠𝐮𝐢𝐝𝐚𝐧𝐜𝐞 𝐢𝐬 𝐟𝐢𝐧𝐚𝐥𝐢𝐬𝐞𝐝. 𝐖𝐢𝐥𝐥 𝐬𝐡𝐞 𝐛𝐞 𝐜𝐥𝐞𝐚𝐫𝐞𝐫 𝐚𝐧𝐝 𝐜𝐨𝐧𝐟𝐢𝐫𝐦 𝐭𝐡𝐚𝐭 𝐧𝐨 𝐝𝐞𝐜𝐢𝐬𝐢𝐨𝐧𝐬 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐦𝐚𝐝𝐞 𝐮𝐧𝐭𝐢𝐥 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐡𝐚𝐯𝐞 𝐡𝐚𝐝 𝐭𝐡𝐞𝐢𝐫 𝐬𝐚𝐲 𝐨𝐧 𝐭𝐡𝐞 𝐠𝐮𝐢𝐝𝐚𝐧𝐜𝐞?\nOn the specific question, Goodland responded:\n𝐀𝐬 𝐈 𝐬𝐚𝐢𝐝, 𝐈 𝐞𝐱𝐩𝐞𝐜𝐭 𝐭𝐡𝐚𝐭 𝐧𝐨𝐭 𝐨𝐧𝐞 𝐩𝐥𝐚𝐧𝐧𝐢𝐧𝐠 𝐝𝐞𝐜𝐢𝐬𝐢𝐨𝐧 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐭𝐚𝐤𝐞𝐧 𝐛𝐞𝐟𝐨𝐫𝐞 𝐂𝐡𝐫𝐢𝐬𝐭𝐦𝐚𝐬, 𝐚𝐧𝐝 𝐭𝐡𝐚𝐭 𝐬𝐭𝐚𝐧𝐝𝐬. 𝐈 𝐚𝐦 𝐬𝐭𝐚𝐧𝐝𝐢𝐧𝐠 𝐡𝐞𝐫𝐞 𝐭𝐨𝐝𝐚𝐲 𝐭𝐨 𝐬𝐚𝐲 𝐭𝐡𝐚𝐭 𝐈 𝐞𝐱𝐩𝐞𝐜𝐭 𝐭𝐡𝐚𝐭 𝐧𝐨𝐭 𝐨𝐧𝐞 𝐩𝐥𝐚𝐧𝐧𝐢𝐧𝐠 𝐝𝐞𝐜𝐢𝐬𝐢𝐨𝐧 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐭𝐚𝐤𝐞𝐧 𝐛𝐞𝐟𝐨𝐫𝐞 𝐭𝐡𝐞 𝐞𝐧𝐝 𝐨𝐟 𝐜𝐨𝐧𝐬𝐮𝐥𝐭𝐚𝐭𝐢𝐨𝐧.\nJamie Langan, Reform, asked, because guidance said no fossil-fuel back-up and data centres need to operate all the time, did that mean that the SG would be reconsidering nuclear.\nGoodlad said that data centres require baseload; that nuclear is one of the lazy options and that between offshore and onshore wind, battery storage and hydro - a mix of types of technology to flatten out intermittency, it was achievable.\nEmma Roddick, SNP, asked:\n𝐂𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐚𝐜𝐫𝐨𝐬𝐬 𝐭𝐡𝐞 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝𝐬 𝐡𝐨𝐬𝐭 𝐞𝐱𝐭𝐞𝐧𝐬𝐢𝐯𝐞 𝐫𝐞𝐧𝐞𝐰𝐚𝐛𝐥𝐞 𝐢𝐧𝐟𝐫𝐚𝐬𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐞, 𝐲𝐞𝐭 𝐬𝐭𝐢𝐥𝐥 𝐟𝐚𝐜𝐞 𝐠𝐫𝐢𝐝 𝐛𝐨𝐭𝐭𝐥𝐞𝐧𝐞𝐜𝐤𝐬 𝐟𝐨𝐫 𝐩𝐫𝐨𝐣𝐞𝐜𝐭𝐬 𝐢𝐧𝐯𝐨𝐥𝐯𝐢𝐧𝐠 𝐭𝐫𝐚𝐧𝐬𝐩𝐨𝐫𝐭, 𝐡𝐨𝐮𝐬𝐢𝐧𝐠 𝐚𝐧𝐝 𝐛𝐮𝐬𝐢𝐧𝐞𝐬𝐬. 𝐇𝐨𝐰 𝐰𝐢𝐥𝐥 𝐭𝐡𝐞 𝐧𝐞𝐰 𝐟𝐫𝐚𝐦𝐞𝐰𝐨𝐫𝐤 𝐞𝐧𝐬𝐮𝐫𝐞 𝐭𝐡𝐚𝐭 𝐡𝐲𝐩𝐞𝐫𝐬𝐜𝐚𝐥𝐞 𝐝𝐚𝐭𝐚 𝐜𝐞𝐧𝐭𝐫𝐞 𝐚𝐩𝐩𝐥𝐢𝐜𝐚𝐭𝐢𝐨𝐧𝐬 𝐝𝐨 𝐧𝐨𝐭 𝐜𝐫𝐨𝐰𝐝 𝐨𝐮𝐭 𝐥𝐨𝐜𝐚𝐥 𝐠𝐫𝐢𝐝 𝐜𝐚𝐩𝐚𝐜𝐢𝐭𝐲 𝐢𝐧 𝐭𝐡𝐞 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝𝐬? 𝐖𝐡𝐚𝐭 𝐫𝐞𝐪𝐮𝐢𝐫𝐞𝐦𝐞𝐧𝐭𝐬 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐩𝐥𝐚𝐜𝐞𝐝 𝐨𝐧 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐞𝐫𝐬 𝐭𝐨 𝐝𝐞𝐥𝐢𝐯𝐞𝐫 𝐚𝐜𝐭𝐮𝐚𝐥 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐛𝐞𝐧𝐞𝐟𝐢𝐭, 𝐫𝐚𝐭𝐡𝐞𝐫 𝐭𝐡𝐚𝐧 𝐭𝐫𝐞𝐚𝐭𝐢𝐧𝐠 𝐒𝐜𝐨𝐭𝐥𝐚𝐧𝐝 𝐩𝐮𝐫𝐞𝐥𝐲 𝐚𝐬 𝐚 𝐬𝐨𝐮𝐫𝐜𝐞 𝐨𝐟 𝐜𝐡𝐞𝐚𝐩 𝐞𝐧𝐞𝐫𝐠𝐲 𝐚𝐧𝐝 𝐥𝐚𝐧𝐝?\nGoodlad said that grid connections is the province of NESO, and that the SG would await the SSEP, and that the two governments should work in tandem.\nOn community benefit, she said that they couldn't mandate it, but they would be creative in exploring every avenue open.\nThe last question came from David Barratt, on waste heat.  He asked if the SG would lay down a clear requirement that developers should fund and develop heat networks.\nThis was Goodlad's answer to that:\n𝐓𝐡𝐞 𝐝𝐫𝐚𝐟𝐭 𝐝𝐞𝐟𝐢𝐧𝐢𝐭𝐢𝐨𝐧 𝐫𝐞𝐪𝐮𝐢𝐫𝐞𝐬 𝐫𝐞𝐮𝐬𝐞 𝐨𝐟 𝐞𝐱𝐜𝐞𝐬𝐬 𝐡𝐞𝐚𝐭, 𝐭𝐚𝐤𝐢𝐧𝐠 𝐢𝐧𝐭𝐨 𝐚𝐜𝐜𝐨𝐮𝐧𝐭 𝐢𝐭𝐬 𝐩𝐫𝐨𝐱𝐢𝐦𝐢𝐭𝐲 𝐭𝐨 𝐚𝐧 𝐞𝐱𝐢𝐬𝐭𝐢𝐧𝐠 𝐨𝐫 𝐩𝐨𝐭𝐞𝐧𝐭𝐢𝐚𝐥 𝐡𝐞𝐚𝐭 𝐧𝐞𝐭𝐰𝐨𝐫𝐤. 𝐓𝐡𝐫𝐨𝐮𝐠𝐡 𝐭𝐡𝐞 𝐜𝐨𝐧𝐬𝐮𝐥𝐭𝐚𝐭𝐢𝐨𝐧 𝐩𝐫𝐨𝐜𝐞𝐬𝐬, 𝐰𝐞 𝐜𝐚𝐧 𝐟𝐮𝐫𝐭𝐡𝐞𝐫 𝐞𝐱𝐩𝐥𝐨𝐫𝐞 𝐭𝐡𝐞 𝐩𝐫𝐚𝐜𝐭𝐢𝐜𝐚𝐥𝐢𝐭𝐢𝐞𝐬 𝐨𝐟 𝐝𝐞𝐥𝐢𝐯𝐞𝐫𝐲.",
+      "contentFingerprint": "a352130917b83e85b15694c7a2d6a2ea59a714dfa64eb7581fa716fce31e29bb",
+      "photos": [
+        "media/facebook/1602193418604619/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "categories": [
+        "BESS",
+        "Data Centre",
+        "Hybrid",
+        "Onshore Wind"
+      ]
+    },
+    {
+      "id": "1883928742647372",
+      "date": "2026-12-09",
+      "title": "Essex Suffolk Norfolk Pylons",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Essex Suffolk Norfolk Pylons",
+        "label": "Facebook · Essex Suffolk Norfolk Pylons",
+        "url": "https://www.facebook.com/groups/pylonseastanglia/posts/1883928742647372/"
+      },
+      "thin": false,
+      "bodyText": "As Richard Rout says here, infrastructure begets infrastructure.\nThe N2T pylons have always been about facilitating things like batteries and solar farms (although we have been told it is about N Sea wind…)\nData centre proposal at Bramford\nhttps://www.eadt.co.uk/.../26789171.suffolk-face-data.../...\nEADT.CO.UK Could Suffolk become the next battleground over controversial data centres?",
+      "contentFingerprint": "83903258fa8414ce7d7932a61db7554ca268cd52255e37508d719353f68901ff",
+      "photos": [
+        "media/facebook/1883928742647372/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "https://www.eadt.co.uk/.../26789171.suffolk-face-data.../...",
+          "url": "https://www.eadt.co.uk/news/26789171.suffolk-face-data-centre-interest-opposition-grows/?ref=rss"
+        },
+        {
+          "text": "EADT.CO.UK Could Suffolk become the next battleground over controversial data centres?",
+          "url": "https://www.eadt.co.uk/news/26789171.suffolk-face-data-centre-interest-opposition-grows/?ref=rss"
+        }
+      ],
+      "categories": [
+        "Data Centre",
+        "OHL (Pylons)",
+        "Solar"
+      ]
+    },
+    {
+      "id": "30471586212443717",
+      "date": "2026-12-09",
+      "title": "Scotland Against Spin",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Scotland Against Spin",
+        "label": "Facebook · Scotland Against Spin",
+        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30471586212443717/"
+      },
+      "thin": false,
+      "bodyText": "THE Scottish Government has announced a record amount of investment in climate action. As part of its proposed Budget for 2027-28, the Government announced that £5.1 billion would be invested in tackling the climate emergency, creating jobs and protecting communities on the frontline of climate change.\nSome £63.5 million has been allocated to supporting Scotland’s offshore wind industry and its supply chain, which the Scottish Government said could help create thousands of green jobs.\nTHENATIONAL.SCOT Scottish Government announces record £5.1bn investment in climate action",
+      "contentFingerprint": "87dbfc527d05b5c40f62d7230a165bd00346aa0835ac05976064e8df743abef5",
+      "photos": [
+        "media/facebook/30471586212443717/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "THENATIONAL.SCOT Scottish Government announces record £5.1bn investment in climate action",
+          "url": "https://www.thenational.scot/news/26798156.scottish-government-announces-record-5-1bn-climate-investment/"
+        }
+      ]
+    },
+    {
+      "id": "1602138231943471",
+      "date": "2026-12-09",
+      "title": "Wind Energy's Absurd",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Wind Energy's Absurd",
+        "label": "Facebook · Wind Energy's Absurd",
+        "url": "https://www.facebook.com/WindEnergysAbsurd/posts/1602138231943471"
+      },
+      "thin": false,
+      "bodyText": "𝐓𝐡𝐞 𝐒𝐆'𝐬 𝐈𝐧𝐭𝐞𝐫𝐢𝐦 𝐏𝐥𝐚𝐧𝐧𝐢𝐧𝐠 𝐆𝐮𝐢𝐝𝐚𝐧𝐜𝐞\n𝐓𝐡𝐞 𝟓𝟎𝐌𝐖 𝐭𝐡𝐫𝐞𝐬𝐡𝐨𝐥𝐝\nThe Scottish Government has introduced a requirement for Environmental Impact Assessment for new data centres exceeding 50MW power capacity.\nIt also requires planning authorities to notify Scottish Ministers within seven days of validating an application exceeding that threshold.\nThe EIA requirement applies to applications already submitted but not yet determined when the relevant Direction came into force.\nBelow 50MW, EIA requirements are still considered on a case-by-case basis under the existing regulations.\nN.B. This is worth noting because the national framework itself asks whether its policy should apply to all large-scale data centres and whether a 50MW threshold should be specified.\nThe consultation is therefore still considering the scope of the final policy, even though the separate EIA Direction already establishes a 50MW threshold for that particular purpose.\n𝐆𝐫𝐢𝐝 𝐜𝐨𝐧𝐧𝐞𝐜𝐭𝐢𝐨𝐧\nParagraph 5.19 is particularly interesting. It expressly states that:\nAn existing grid connection is not however required for a planning application to be made and determined.\nThe guidance explains that grid connection is a separate process managed by NESO and the electricity network operators.\nIt also confirms that Scottish Ministers have no powers to direct NESO's reserved electricity-system functions.\nApplicants are encouraged to engage early with network operators, normally SSE and SPEN, and provide information on:\n- Anticipated final electricity demand.\n- Phasing arrangements.\n- Backup generation and energy storage.\n- Renewable and low-carbon energy opportunities.\n- The status of any connection application or offer.\n- Whether the development could help reduce electricity curtailment and support the wider electricity system.\n𝐁𝐚𝐜𝐤𝐮𝐩 𝐠𝐞𝐧𝐞𝐫𝐚𝐭𝐢𝐨𝐧 𝐚𝐧𝐝 𝐁𝐄𝐒𝐒\nThe guidance acknowledges that data centres require a substantial and continuous electricity supply and may need backup generation and storage, including BESS, to maintain continuity when grid supply is interrupted.\nIt also recognises that fossil-fuel backup generation would add greenhouse gas emissions which have not been accounted for in Scotland's Climate Change Plan.\nApplicants must provide information on expected operating hours and testing regimes for backup generation.\nThere is an interesting point of potential tension between the two documents here.\nThe draft framework's green data centre definition requires emergency backup arrangements which do not rely on fossil fuels.\nThe interim planning guidance, meanwhile, discusses combustion-based backup generation, including bio-based fuels, and the associated air quality and permitting requirements.\n𝐇𝐞𝐚𝐭 𝐫𝐞𝐜𝐨𝐯𝐞𝐫𝐲\nThe guidance places considerable emphasis on waste heat.\nApplicants are encouraged to consider heat network opportunities at the site-selection stage and engage with local authorities, heat network operators and major heat users.\nA Heat and Power Plan should demonstrate how recovered energy will be used.\nHowever, the guidance makes an interesting technical observation: heat recovery temperatures from data centres are not likely to be high enough to support electricity production.\nIt anticipates further Scottish Government guidance on Heat and Power Plans in spring 2027.\n𝐖𝐚𝐭𝐞𝐫 𝐜𝐨𝐧𝐬𝐮𝐦𝐩𝐭𝐢𝐨𝐧\nThis is another substantial issue. The guidance acknowledges growing pressures on Scotland's water resources, particularly in parts of the north and east.\nIt encourages:\n- Recycled or non-drinking water.\n- Closed-loop, non-evaporative cooling.\n- Water-neutral or low-impact solutions.\n- Early engagement with Scottish Water.\n- Assessment of wastewater requirements and potential impacts on existing customers.\nScottish Water considers data centre wastewater to be trade effluent, requiring appropriate consent.\nThe guidance also requires consideration of water availability during periods of scarcity and future climate change.\n𝐋𝐚𝐧𝐝𝐬𝐜𝐚𝐩𝐞, 𝐧𝐨𝐢𝐬𝐞 𝐚𝐧𝐝 𝐜𝐮𝐦𝐮𝐥𝐚𝐭𝐢𝐯𝐞 𝐞𝐟𝐟𝐞𝐜𝐭𝐬\nThere is a fairly comprehensive list of planning considerations.\nThe guidance specifically identifies the potential for industrial-looking buildings to affect landscape character and visual amenity.\nIt also recognises the potential for cumulative effects from data centres, BESS, overhead lines and other energy infrastructure.\nNoise assessments must consider cooling equipment, ventilation, transformers, substations and backup generation.\nTransport assessments must consider construction and operational traffic, including abnormal loads and interactions with associated energy and grid infrastructure.\nThe guidance also addresses biodiversity, protected sites, historic assets, flood risk, soils and climate resilience.\n𝐖𝐡𝐚𝐭 𝐡𝐚𝐩𝐩𝐞𝐧𝐬 𝐧𝐞𝐱𝐭?\nAs we said in Part 1, the consultation will go on until June next year.\nThe SG has said that during the consultation period,  there are several assessments to come:\nStrategic Environmental Assessment Environmental Report \nBusiness and Regulatory Impact Assessment \nEquality Impact Assessment \nFairer Scotland Duty \nChild Rights and Wellbeing Impact Assessment \nIsland Communities Impact Assessment",
+      "contentFingerprint": "d3f074123a937f013fb63bd4ef614fb21708b50025e940e2e8fa47ed4c647f2e",
+      "photos": [
+        "media/facebook/1602138231943471/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "categories": [
+        "BESS",
+        "Data Centre",
+        "OHL (Pylons)",
         "Substation"
       ]
+    },
+    {
+      "id": "30471335625802109",
+      "date": "2026-12-09",
+      "title": "Scotland Against Spin",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Scotland Against Spin",
+        "label": "Facebook · Scotland Against Spin",
+        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30471335625802109/"
+      },
+      "thin": false,
+      "bodyText": "EnergyPathways CEO Ben Clube claims batteries won't be able to handle wind power's multi-day surpluses, and wants to build the UK's largest long-duration energy storage facility to do the job\nTo solve this, EnergyPathways is developing the Marram Energy Storage Hub (MESH), located in the East Irish Sea roughly 11 miles off the Lancashire coast and connected onshore at Barrow-in-Furness.\nUnderground salt caverns. Rather than using chemical batteries, MESH plans to carve massive caverns into natural salt layers beneath the seabed.\nCompressed air and hydrogen. Excess wind electricity will be used to pump compressed air into the caverns and produce green hydrogen. When wind generation drops, the stored air and gas are released to generate electricity.\nMassive scale. Designated as a project of \"National Significance\" by the UK government, the facility aims to deliver 300 MW of power output and 55 GWh of storage capacity—enough to supply continuous power for over 100 hours (more than four days).\nTimeline. Following engineering and design work with Jacobs and regulatory processes with Ofgem, EnergyPathways targets a final investment decision in 2028 and first operations around 2031",
+      "contentFingerprint": "dab32d4ddea8fe50aef6e15becb8ad029db1cf6c8c99ee106012be0590ccfa1c",
+      "photos": [
+        "media/facebook/30471335625802109/photo_1.png"
+      ],
+      "mediaCount": 1
+    },
+    {
+      "id": "1602121748611786",
+      "date": "2026-12-09",
+      "title": "Wind Energy's Absurd",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Wind Energy's Absurd",
+        "label": "Facebook · Wind Energy's Absurd",
+        "url": "https://www.facebook.com/WindEnergysAbsurd/posts/1602121748611786"
+      },
+      "thin": false,
+      "bodyText": "We've now been through the Scottish Government's 𝐍𝐚𝐭𝐢𝐨𝐧𝐚𝐥 𝐃𝐚𝐭𝐚 𝐂𝐞𝐧𝐭𝐫𝐞 𝐅𝐫𝐚𝐦𝐞𝐰𝐨𝐫𝐤, out to consultation until 8 June 2027, and its interim guidance.  We're taking this in three parts.\n1.  The framework\n2.  The interim guidance\n3.  What was said in Holyrood yesterday.\nHannah Mary Goodlad announced that the SG was calling in the five large-scale data centre applications in the planning system - for determination by Ministers.\n𝐓𝐡𝐞 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭'𝐬 𝐬𝐭𝐚𝐭𝐞𝐝 𝐚𝐦𝐛𝐢𝐭𝐢𝐨𝐧\nThe Scottish Government wants to attract investment in data centres, citing:\n- Scotland's renewable energy resources.\n- Its skilled workforce and research base.\n- Opportunities for the digital economy and AI.\n- Greater security and resilience of public services.\n- Digital sovereignty and reduced dependence on a small number of global technology providers.\nThere is also an interesting reference to potential state equity investment in data centres, which could provide both greater data security and a source of revenue for the Scottish Government.\nThat is an option they say they will consider, rather than a firm commitment.\nHowever, the Government acknowledges public concerns about the effects of large-scale data centres on communities, the environment and infrastructure.\nIts proposed response is that only developments meeting high sustainability standards will be supported.\n𝐓𝐡𝐫𝐞𝐞 𝐭𝐞𝐬𝐭𝐬 𝐟𝐨𝐫 𝐬𝐮𝐩𝐩𝐨𝐫𝐭\nThe framework establishes three requirements. A proposal must:\n1. Qualify as a green data centre.\n2. Satisfy the statutory planning requirements, including NPF4 and the relevant Local Development Plan.\n3. Make a further contribution to the social and economic wellbeing of affected communities.\nOnce finalised and adopted, the relevant policy provisions are intended to become a material consideration in planning decisions.\n𝐖𝐡𝐚𝐭 𝐜𝐨𝐧𝐬𝐭𝐢𝐭𝐮𝐭𝐞𝐬 𝐚 𝐠𝐫𝐞𝐞𝐧 𝐝𝐚𝐭𝐚 𝐜𝐞𝐧𝐭𝐫𝐞?\nThe proposed definition has six requirements.\n1.  Energy         Exclusively renewable and low-carbon energy sources, with non-\n                                fossil fuel emergency back-up\n2.  Efficiency Energy-efficient design, with a target PUE of 1.3 or better\n3.  Land         Brownfield land reuse; expressly excluding prime agricultural land,  \n                                greenfield land, and flood-risk areas\n4.  Water         Minimise consumption, favour non-drinking water and closed-loop,\n                                non-evaporative cooling\n5.  Heat         Reuse surplus heat, considering existing or potential heat networks\n6.  Economic and social benefits \n                                Employment, Scottish supply-chain opportunities and  \n                                demonstrable community benefits\nThere are some interesting technical requirements in Annex A.\nApplicants are expected to provide information on:\n- Estimated annual electricity consumption.\n- Power supply arrangements and any co-located generation.\n- Network efficiency and flexible operating arrangements.\n- Backup generation, fuel, testing and anticipated operating hours.\n- Carbon Usage Effectiveness (CUE).\n- Power Usage Effectiveness (PUE).\n- Water Usage Effectiveness (WUE).\n- Forecast water consumption, including peak requirements.\n- Heat recovery arrangements.\n- Construction and permanent operational employment.\nOne important qualification: a PUE of 1.3 or better is a measure of facility energy efficiency, not a measure of the amount of electricity consumed. A very large data centre can have an excellent PUE and still consume enormous quantities of electricity. The framework itself recognises that distinction in its glossary.\n𝐒𝐩𝐚𝐭𝐢𝐚𝐥 𝐩𝐥𝐚𝐧𝐧𝐢𝐧𝐠 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐞𝐥𝐞𝐜𝐭𝐫𝐢𝐜𝐢𝐭𝐲 𝐠𝐫𝐢𝐝\nThe Scottish Government says:\n- It does not expect data centres to be built in every part of Scotland.\n- It anticipates that only a very small number of large-scale developments will actually secure grid connections, obtain permission and be built.\n- It is not proposing a numerical cap or target at this stage.\n- Ministers will only support developments where need is clearly established, cumulative impacts are understood and capacity constraints are not breached.\nThe Government also says it will intervene directly to ensure that planning decisions are consistent with adopted development plan policies and take account of cumulative impacts at national level.\nIt references the proposed AI Growth Zone in Lanarkshire and the Strategic Spatial Energy Plan (SSEP), which is expected to provide evidence about where data centres might offer benefits to the energy system.\nThere is an interesting consultation question (7) here: should Scotland designate areas where data centres can be developed, or exclude particular areas, rather than simply considering applications individually?\n𝐓𝐡𝐞 𝐠𝐫𝐢𝐝 𝐜𝐨𝐧𝐧𝐞𝐜𝐭𝐢𝐨𝐧 𝐢𝐬𝐬𝐮𝐞\nThe framework acknowledges that strategic management of the electricity system is reserved to the UK Government and NESO and that Ministers can't direct NESO.\nThat is an important limitation when considering how much control the Scottish Government can actually exercise over the availability of electricity for these developments.\nThe interim guidance,  which we will post as Part 2, makes another particularly important point: a grid connection does not have to be in place before a planning application can be determined.\n𝐓𝐡𝐞 𝐏𝐮𝐛𝐥𝐢𝐜 𝐁𝐞𝐧𝐞𝐟𝐢𝐭𝐬 𝐅𝐫𝐚𝐦𝐞𝐰𝐨𝐫𝐤\nThe Government recognises that data centres can generate considerable construction expenditure and employment but have relatively small permanent workforces once operational.\nIt therefore wants developers to demonstrate lasting benefits for Scotland and the communities hosting these facilities.\nFive areas are identified:\n1. Construction and supply chains – opportunities for Scottish businesses, including SMEs, with reporting on how much expenditure goes to local and Scottish suppliers.\n2. Jobs, skills and fair work – apprenticeships, training and routes into employment, distinguishing construction jobs from permanent positions.\n3. Research and innovation – collaboration with universities, research organisations and Scottish businesses.\n4. Environmental monitoring and reporting – publication of forecast and actual electricity consumption, water consumption and emissions.\n5. Access to compute and digital capability – making computing capacity available to Scottish businesses and researchers, with details of the amount available and the terms of access.\n𝐂𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐩𝐚𝐲𝐦𝐞𝐧𝐭𝐬\nThe Government expects large-scale data centres to provide host communities with substantial, recurring financial contributions and proposes developing a Scottish reference point for payments, testing an index-linked contribution per MW of IT load per year.\nIt also proposes including any enabling renewable generation developed by the operator.\nIt says the contribution should be significantly higher than that associated with onshore wind developments.\nHowever, no actual payment rate has been set and the Government wants to work with communities, local authorities and industry to establish one.  (Cue Weasels Charter 2)\nBut...will they be enforceable?\nThe framework distinguishes between:\n- Contributions directly related to the planning decision, which can be secured through planning obligations.\n- Additional public benefits, which will be negotiated separately from the statutory planning process.\nDevelopers are expected to produce and publish voluntary Public Benefit Plans, with annual reporting on delivery.\nThe Government says that if existing legislation prevents it from securing sufficient benefits, it will consider introducing legislation.\nThe consultation also asks whether communities should have full or partial ownership stakes in data centre projects, or whether long-term income-sharing arrangements would be more practical.\n𝐌𝐨𝐧𝐢𝐭𝐨𝐫𝐢𝐧𝐠 𝐚𝐧𝐝 𝐚𝐜𝐜𝐨𝐮𝐧𝐭𝐚𝐛𝐢𝐥𝐢𝐭𝐲\nThe Government proposes establishing a national evidence base covering data centres from construction through to operation.\nIt wants to collect comparable information on:\n- Location and capacity.\n- Development phasing.\n- Forecast and actual electricity consumption.\n- Water consumption.\n- Emissions.\n- Heat reuse.\n- Public Benefit Plan commitments and actual delivery.\nThis is intended to help identify cumulative pressures on electricity and water infrastructure and establish whether the promised benefits are actually being delivered.\nThere is also an intention to explore non-domestic rates as another means of securing public value.",
+      "contentFingerprint": "19c1137004fa7040acba31228669245644a6a64fdeec9230a95d3603b9729086",
+      "photos": [
+        "media/facebook/1602121748611786/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "categories": [
+        "Data Centre",
+        "Onshore Wind"
+      ]
+    },
+    {
+      "id": "1687527883083406",
+      "date": "2026-12-09",
+      "title": "Grampian Against Data Centres",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Grampian Against Data Centres",
+        "label": "Facebook · Grampian Against Data Centres",
+        "url": "https://www.facebook.com/groups/1517407306762132/posts/1687527883083406/"
+      },
+      "thin": false,
+      "bodyText": "Movement in the right direction",
+      "contentFingerprint": "7386a51cf03ea78304765682c2da3c75b7b960951f5b9e097e2e9f82d369b7de",
+      "photos": [
+        "media/facebook/1687527883083406/photo_1.png"
+      ],
+      "mediaCount": 1
+    },
+    {
+      "id": "30471121919156813",
+      "date": "2026-12-09",
+      "title": "Scotland Against Spin",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Scotland Against Spin",
+        "label": "Facebook · Scotland Against Spin",
+        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30471121919156813/"
+      },
+      "thin": false,
+      "bodyText": "Herald letters\nTHE recent resignation of the CEO of NESO (“Grid operator chief resigns amid governance concerns”, The Herald, December 4) begs a review of its whole management structure; this is an organisation fully funded by us the taxpayers.the Secretary of State as the only shareholder needs to instigate a total overhaul of the entire 10-member board, primarily because chartered power systems engineers are, critically, disproportionately under-represented.\nNESO in its own board skills assessment within its latest accounts in 2024/25 identified only four of 10 having skills in “energy sources, storage and distribution” and a mere two of 10 in “technology, digital and cyber”, which is a total imbalance.\nThe remainder of the 10 board members, including the non-executive directors whose job it is to keep an eye on the operation of the company, includes accountants, a biologist, a chemist, an economist and an HR specialist. In addition, Michael Shanks, the Minister for Energy, has a degree in history and politics. What are the chances of any of them knowing an amp from a volt?\nNotably AI lists only six MPS from our present 650 Westminster Members as having qualifications in electrical engineering.\nOfgem fairly recently sacked the National Grid Energy System Operator and created NESO (the National Energy System Operator); however it seems to include many staff who shuffled over from NGESO, including the recently departed CEO.\nNESO operates an Enduring Auction Capability (EAC) platform starting daily at 2pm for electricity delivery the following day to clear 12 frequency response and electricity reserve “products”. These include engineers addressing dynamic containment, dynamic moderation, dynamic regulation, balancing reserve, quick reserve and slow reserve, always addressing electricity of the correct type; for example sources with high inertia such as from gas-fired power stations may be essential to support Grid stability even though there is plenty of wind and sun – capability notably inadequate in the recent Spain and Portugal blackout. It has been reported in the technical press that some of the support software having to be utilised by engineers on the control desks was written last century – long before the added major complexity brought by the introduction of renewables, and they are regularly having to resort to hand calculations.\nThis is not resilience. It is roulette.\nIn addition the NESO top management appear to have been running Grid control operations with a bunker mentality.\nAs a chartered electrical engineer frequently published in the technical press agonising over the monumental shambles that the UK Grid has become since privatisation, the most apposite summary that I have read is that it is akin to an orchestra whose output is provided by independent participants motivated only by profit and conducted by a series of politicians who cannot read music.\nNESO needs to get a grip at the highest level or I fear one day there will be a serious miscalculation.\nDB Watson,\nCumbernauld.",
+      "contentFingerprint": "b9a4ade28b8dee729548a9dd2cfd341df5e6d1b33fcfd521e333a0291fd26a27",
+      "photos": [
+        "media/facebook/30471121919156813/photo_1.png"
+      ],
+      "mediaCount": 1
+    },
+    {
+      "id": "1632329088175033",
+      "date": "2026-12-09",
+      "title": "Say No To Cato Data Centre",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Say No To Cato Data Centre",
+        "label": "Facebook · Say No To Cato Data Centre",
+        "url": "https://www.facebook.com/groups/1472242997516977/posts/1632329088175033/"
+      },
+      "thin": false,
+      "bodyText": "The Scottish Government will make the decision on the Auchtertool site. The Interim Guidance makes no reference to greenfield sites or flood risk areas being excluded from development despite Hannah Mary Goodlad stating this would be the case. There is also the grey area regarding land zoned as employment land. My fear is this may well be a fudge by the government to avoid making any unpopular decisions before the May council elections. The Scottish Government has a number of questions to answer and the Auchtertool Action Group will be asking our elected members to ask these questions. The Auchtertool fight is far from over.",
+      "contentFingerprint": "aab447cae1322d1f6cf94921d64e40740d0bad3d36e1b394f9bfe2f0e8c7986a",
+      "photos": [
+        "media/facebook/1632329088175033/photo_1.png"
+      ],
+      "mediaCount": 1
+    },
+    {
+      "id": "30470950809173924",
+      "date": "2026-12-09",
+      "title": "Scotland Against Spin",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Scotland Against Spin",
+        "label": "Facebook · Scotland Against Spin",
+        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30470950809173924/"
+      },
+      "thin": false,
+      "bodyText": "Environmental groups [Greenpeace](https://www.greenpeace.org/.../greenpeace-norden-og.../) and [ClientEarth](https://www.clientearth.org/.../campaigns/future-vs-equinor/) said on Wednesday that they were suing the Norwegian oil and gas giant Equinor to block it from developing new oil and gas fields worldwide.  https://uk.news.yahoo.com/environmental-groups-greenpeace...\nUK.NEWS.YAHOO.COM Environmental groups Greenpeace and ClientEarth sue Norway's Equinor to block new oil fields",
+      "contentFingerprint": "d7846509266d02100a790941cbe3b1740ce8afd7fb191282d3a566fd8d5fbee7",
+      "photos": [
+        "media/facebook/30470950809173924/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "https://www.greenpeace.org/.../greenpeace-norden-og.../",
+          "url": "https://www.greenpeace.org/norway/nyheter/klimaendringer/greenpeace-norden-og-clientearth-varsler-soksmal-mot-equinor/?utm_id=97758_v0_s00_e0_tv4"
+        },
+        {
+          "text": "https://www.clientearth.org/.../campaigns/future-vs-equinor/",
+          "url": "https://www.clientearth.org/latest/campaigns/future-vs-equinor/"
+        },
+        {
+          "text": "https://uk.news.yahoo.com/environmental-groups-greenpeace...",
+          "url": "https://uk.news.yahoo.com/environmental-groups-greenpeace-clientearth-sue-062805212.html"
+        },
+        {
+          "text": "UK.NEWS.YAHOO.COM Environmental groups Greenpeace and ClientEarth sue Norway's Equinor to block new oil fields",
+          "url": "https://uk.news.yahoo.com/environmental-groups-greenpeace-clientearth-sue-062805212.html"
+        }
+      ]
+    },
+    {
+      "id": "30470810122521326",
+      "date": "2026-12-09",
+      "title": "Scotland Against Spin",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Scotland Against Spin",
+        "label": "Facebook · Scotland Against Spin",
+        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30470810122521326/"
+      },
+      "thin": false,
+      "bodyText": "Report commissioned by the industry body RenewableUK\nTHEGUARDIAN.COM Reform UK plans to scrap renewable energy subsidies ‘could cause bills to rise by up to £400 a year’",
+      "contentFingerprint": "a5bc5cea6dadc56836fff42569e5264ee4b6d716def2622ddaebdbac41445199",
+      "photos": [
+        "media/facebook/30470810122521326/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "THEGUARDIAN.COM Reform UK plans to scrap renewable energy subsidies ‘could cause bills to rise by up to £400 a year’",
+          "url": "https://www.theguardian.com/environment/2026/dec/09/reform-uk-plans-to-scrap-renewable-energy-subsidies-could-cause-bills-to-rise-by-up-to-400-a-year"
+        }
+      ]
+    },
+    {
+      "id": "1632251318182810",
+      "date": "2026-12-09",
+      "title": "Say No To Cato Data Centre",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Say No To Cato Data Centre",
+        "label": "Facebook · Say No To Cato Data Centre",
+        "url": "https://www.facebook.com/groups/1472242997516977/posts/1632251318182810/"
+      },
+      "thin": false,
+      "bodyText": "Action to Protect Rural Scotland are delighted to report that the Scottish Government has announced a six month consultation period on a new framework for data centres and are calling in all applications in the meantime - this is an effective moratorium of at least 6 months on data centre decisions to allow the public to have a say. \nDr Kat Jones, Director of APRS, said:\n“As of today, Scotland is the first country in the world to get ahead of the game on hyperscale AI data centres, with Ministers acting before any are built.\n“Communities across Scotland will be sighing with relief after having spent months fighting proposals for gargantuan data centres in their areas. The Minister has listened to the campaigners, and she has listened to the concerns of MSPs from all parties.\n\"Importantly, a proper pause is now in place for at least six months, during which the public, civil society, business and others will get to have their say on these proposals.\n“Useful data centre infrastructure and academic supercomputers that bring benefits to Scotland will have nothing to fear, but the developers, speculators and tech giants who thought they could treat Scotland as a planning pushover will now have to think again.”",
+      "contentFingerprint": "5d758ef06d87a8c5928d496f8a131fb28636954ddc7088099459e88874c47d34",
+      "photos": [
+        "media/facebook/1632251318182810/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "categories": [
+        "Data Centre"
+      ]
+    },
+    {
+      "id": "1459282333030674",
+      "date": "2026-12-09",
+      "title": "Scottish Electricity Generating Stations",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Scottish Electricity Generating Stations",
+        "label": "Facebook · Scottish Electricity Generating Stations",
+        "url": "https://www.facebook.com/groups/443369301288654/posts/1459282333030674/"
+      },
+      "thin": false,
+      "bodyText": "Pattack Hydro Scheme, Ardverikie Estate, Loch Laggan, Scotland\nThe Pattack hydro project is the largest storage project to be built in the Scottish highlands in recent years, and is the third scheme that Gilkes have been supplied equipment to on the Ardverikie estate. Previous schemes were in 1935 and 1986.\nThe project has a new mass concrete dam utilising 3,300m3 of concrete. It has created a new small lochan by impounding 196,000m3 of stored water, which is delivered to the turbine via a 6,500m penstock pipe.\nDue to the storage element of this scheme Francis turbines were selected as the most suitable, achieving a peak efficiency of over 92%. The Gilkes designed control system employs sophisticated programming and algorithms, fine-tuned on site by Gilkes commissioning team, to maximise the storage potential of the site.\nSCOPE OF SUPPLY: Full water to wire package including:\n• 2 x Gilkes Francis Turbines\n• 2 x 1000rpm Synchronous Generators\n• 2 x Main inlet valves (Hydraulic weight to close butterfly valve)\n• Control Panels\n• Hydraulic Control Modules\nThe small footprint of the Francis turbines, and by close co-operation with the civils designers, enabled the powerhouse size to be minimised and also partially buried. This minimises any visual impact in this beautiful area.\nKey statistics: Turbine 1\nTurbine type: Francis\nMechanical power: 3068kW\nElectrical power: 2995kW\nNet head: 142\nFlow: 2390 Ru\nRunner diamater: 625\nSpeed: 1000\nKey statistics: Turbine 2\nTurbine type: Francis\nMechanical power: 2053kW\nElectrical power: 1995kW\nNet head: 152\nFlow: 1525 Ru— at Ardverikie Estate.",
+      "contentFingerprint": "32454ff3d7ed9241c4dada206b62480a97c259df27a4b31a6aa6f77ab29ff417",
+      "photos": [
+        "media/facebook/1459282333030674/photo_1.png"
+      ],
+      "mediaCount": 1
     }
   ]
 }
