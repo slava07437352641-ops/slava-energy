@@ -1,164 +1,164 @@
 {
  "pages": {
   "https://slava.it.com/": {
-   "modified": "2026-12-09",
-   "sha256": "0953039a6d874b7d936097eea5de4648b56b554bce3ec01ad8fa16cd27aff4c1"
+   "modified": "2026-12-10",
+   "sha256": "bb588f9fef60f7b669a42ecd8bcddad691c1b0ccc4b6cde5624ed2113f4335fd"
   },
   "https://slava.it.com/data-centres/": {
-   "modified": "2026-11-16",
-   "sha256": "333a366411f561490a534959f99bf50a98a8f002e38285ffc8fcd28a3f55c977"
+   "modified": "2026-12-10",
+   "sha256": "543fb4741560973dbb247c58413fdafd39e33681fd36943ca27fe3b27ace91f7"
   },
   "https://slava.it.com/projects/arecleoch.html": {
-   "modified": "2026-11-16",
-   "sha256": "002a2c7a6b44ee25edaa4c3c941134c1013a39ce1ba7e6d916fad1c19320adef"
+   "modified": "2026-12-10",
+   "sha256": "6a88b9296e35e2c04cd8c121cc107138836b405e53fa6a3a36fb4f541f840cc4"
   },
   "https://slava.it.com/projects/beauly-to-peterhead-400kv-overhead-line.html": {
-   "modified": "2026-11-16",
-   "sha256": "42bb0825531f89b4f9a91ffcce6e7d0ebe6a66028eb38f61a93eb0bb04f44ea5"
+   "modified": "2026-12-10",
+   "sha256": "10d23ada867791197bc41a0abd448805da69d8a9cd3f0a1de3a43ae8db4c0195"
   },
   "https://slava.it.com/projects/berwick-bank-offshore-wind-farm.html": {
-   "modified": "2026-11-16",
-   "sha256": "4b99c792d8febfaa957e2e547bc96b9e35c6aefd87084af5c11eb3529ae3efa3"
+   "modified": "2026-12-10",
+   "sha256": "10231c3119f8a1d310cfa98e08b2bbf89a94f2da1346e0d3642413f50c11b4b5"
   },
   "https://slava.it.com/projects/blackdog-data-centre-campus.html": {
-   "modified": "2026-11-16",
-   "sha256": "298bdfd1c369f8bcacc458c8cfe81a01bb48eddaad7d66578fa8b96ab0be50fb"
+   "modified": "2026-12-10",
+   "sha256": "4a845acc3dfc4af73d0bf2ff7af186e7798d3c1fb0a284563d826ddc6866bc63"
   },
   "https://slava.it.com/projects/carn-fearna-wind-farm.html": {
-   "modified": "2026-11-16",
-   "sha256": "2be848c6f60fbb6d3914fbe2c89d99485cfa1899d51fe2cd9b2715ad46a9c066"
+   "modified": "2026-12-10",
+   "sha256": "fde54943eb99aaee7ea354635bef1b4b875283e9171b244a826cbb9d46d82255"
   },
   "https://slava.it.com/projects/cato-data-centre-campus-ili-group-auchtertool-fife.html": {
-   "modified": "2026-11-16",
-   "sha256": "2736aa27733bf91eadc637c2dd9763e57f6afacd0bf56f1810f9fc1e5304b2b1"
+   "modified": "2026-12-10",
+   "sha256": "dffd62619781c749829f21e4b99339e339ea9f2dd78b0a5df1da590ee4165874"
   },
   "https://slava.it.com/projects/chapelcross-data-centre-campus-cx-tech.html": {
-   "modified": "2026-11-16",
-   "sha256": "7f3f20978c540f27ff59615b5b9bd7f61a6692e0e331123f922470f4fac93f73"
+   "modified": "2026-12-10",
+   "sha256": "b2e931c9736e240bd7607a5063d7dc77e9a69180711c618dba93c29f4e3f05e5"
   },
   "https://slava.it.com/projects/cockenzie-data-centre-sdcl-former-power-station-site.html": {
-   "modified": "2026-11-16",
-   "sha256": "b77d0587ac95decabb78419dd78de276e85039fb96672d541120ad0a87f8e84d"
+   "modified": "2026-12-10",
+   "sha256": "f7dc0459e44e0bd537cc6619af2ebb3eedb7362b87dda5303fa3cd92be6b8836"
   },
   "https://slava.it.com/projects/ditcher-law.html": {
-   "modified": "2026-11-16",
-   "sha256": "210be1eec5b642da35ebadfa180cee7c94249a0d7f2d082953f5df3b08c7eca2"
+   "modified": "2026-12-10",
+   "sha256": "27bc59a67ca57c616eed443f3955dd52b30f68a18dbc89d2a3a3134febf83aec"
   },
   "https://slava.it.com/projects/giants-burn-wind-farm.html": {
-   "modified": "2026-11-16",
-   "sha256": "0601232c702fc0c6139402b3740f17139536239de1a0c8d527ba6f42a0aaf609"
+   "modified": "2026-12-10",
+   "sha256": "b002d335d5b2a94c3ebe9032b00b08831ab4a82b5268f729d0f50d76f5487865"
   },
   "https://slava.it.com/projects/glen-earrach-pumped-storage-hydro.html": {
-   "modified": "2026-11-16",
-   "sha256": "53c27a5617dcc93e160473b998a9cd50795873246992a51fa0e86fc249999d9b"
+   "modified": "2026-12-10",
+   "sha256": "38aa9b7cae538e6f64852f6829715f322956b3421f9ee8cd9fcb1064cdfb492f"
   },
   "https://slava.it.com/projects/glenvernoch.html": {
-   "modified": "2026-11-16",
-   "sha256": "7253e3100e92198ae3aa7efa2e21c4c2f4775c2f41a78f1fcbb7be73d9bff228"
+   "modified": "2026-12-10",
+   "sha256": "d11b1331c72ed78be599fcb92d09266dee7be36f0fa3e45702bc24a91264be9a"
   },
   "https://slava.it.com/projects/golticlay-wind-farm.html": {
-   "modified": "2026-11-16",
-   "sha256": "c2b99c304b401270ca7e82a8ec71e8262c399ac80f5e23a1e2fad6149fca7bea"
+   "modified": "2026-12-10",
+   "sha256": "7b168afabb157a1042a72e53faf3b1c345aa6951c9d39f7c6c68228ec2ab5f0e"
   },
   "https://slava.it.com/projects/grudie-bridge.html": {
-   "modified": "2026-11-16",
-   "sha256": "a4afd7c75a129ebf3c16af41d5fae0f0b36d360ea3056caaa0480646e59b7199"
+   "modified": "2026-12-10",
+   "sha256": "292c9c1fac01147244d825e9222b636a736a5536e0bba4737a7644ad10a9ea6b"
   },
   "https://slava.it.com/projects/hawks-nest-farm-battery-storage.html": {
-   "modified": "2026-11-16",
-   "sha256": "13c82bc58f68e7a8bbbcc718e0060a80c50cd16d5fa7695907d14ce2f660802f"
+   "modified": "2026-12-10",
+   "sha256": "82dfcad97a3adc7cd300b8212d53d50c019925e24d87f4d6a723fda33c9094d5"
   },
   "https://slava.it.com/projects/hawthorn-pit-solar-farm.html": {
-   "modified": "2026-11-16",
-   "sha256": "678383f9cfbd4388a268dc26a313e745e34d231bfa75bcefd4a0375d61557c1c"
+   "modified": "2026-12-10",
+   "sha256": "3794752c2398186c1cd9e1d8d2dfeece5ecad99934110552a5c5eb8e8fdbb14e"
   },
   "https://slava.it.com/projects/inch-cape.html": {
-   "modified": "2026-11-16",
-   "sha256": "2bc202c0db8c7a95bd4348ba99a5b0ed7eca015973d76dfd8876029f8505b7e7"
+   "modified": "2026-12-10",
+   "sha256": "529e858f4fc8a748ae839c5c0020e89e2fc28221448f4d06cd2a2e3d8e13e22f"
   },
   "https://slava.it.com/projects/kintore-to-tealing-400kv-overhead-line.html": {
-   "modified": "2026-11-16",
-   "sha256": "e6363ce767c1f47202f6b2192ea455410e23b94d4719d0937c8728d549a5bdeb"
+   "modified": "2026-12-10",
+   "sha256": "b48c8baa12cb9984cf7a7f2d249824fa27645e8670bb0317fad1895aeb7c6a9a"
   },
   "https://slava.it.com/projects/lairg-ii-wind-farm.html": {
-   "modified": "2026-11-16",
-   "sha256": "e5496fd172cfc645b94d26e1dd27ff5f12da893df42f4fb8fcc480e3b1b99585"
+   "modified": "2026-12-10",
+   "sha256": "4003ffdfb05cf9f3791fec8d13a14ea87a9450e49c20fa3392395ff0f83ded4e"
   },
   "https://slava.it.com/projects/leithenwater-wind-energy-hub-wind-farm.html": {
-   "modified": "2026-11-16",
-   "sha256": "9758be39dcc28353c6d3803f7527f6a24177e4121a65cae99370db3b063d52da"
+   "modified": "2026-12-10",
+   "sha256": "4338654904a05b34958c82e0fd4726dde7d1a2cb564f25527da219809c311dc4"
   },
   "https://slava.it.com/projects/machair.html": {
-   "modified": "2026-11-16",
-   "sha256": "498914a9d55a08649005c7aa7dadef425c6ca6c5ac1533adc8dbc730e003be57"
+   "modified": "2026-12-10",
+   "sha256": "4b3f90ea46357576b6c6e8c617521d5fa3077a0351454fbd358a19d40e4df8bf"
   },
   "https://slava.it.com/projects/mochrum-fell-wind-farm.html": {
-   "modified": "2026-11-16",
-   "sha256": "b914c1c9a3bc2204725b5371febe304882ded1a9ba94bc872a20ec505386b63e"
+   "modified": "2026-12-10",
+   "sha256": "9c16ecd76839ff2cf3f2bcc8591302a1235981b73f26cce7a2e18d13190c3699"
   },
   "https://slava.it.com/projects/mossy-hill-wind-farm.html": {
-   "modified": "2026-11-16",
-   "sha256": "70e66d84656c6da93b125e96a5f8d539fc8764d46124bff7880d8720a52d7861"
+   "modified": "2026-12-10",
+   "sha256": "f44adaab47fbace2b50a4b78202672f34ad5c10b3b45b581af5ce8517ad15d3d"
   },
   "https://slava.it.com/projects/new-cumnock-bess.html": {
-   "modified": "2026-11-16",
-   "sha256": "d6b8f9363123360d82b658f545821d52078155d6bd2efdf4b6b41335576945a6"
+   "modified": "2026-12-10",
+   "sha256": "2c38b8a3f189f4925154a9c99798acabd7f16a648beff45c150f721efb386966"
   },
   "https://slava.it.com/projects/newlands-hill-wind-energy-hub.html": {
-   "modified": "2026-11-16",
-   "sha256": "10d51538728acb1689c7f4abc2b951502bac065e4767d223688f97f5caac8fc9"
+   "modified": "2026-12-10",
+   "sha256": "57ef43d3067bedca8fd24a9bb3b3f691fa50a875882eeb965b2a56549d91ffc7"
   },
   "https://slava.it.com/projects/norwich-to-tilbury-east-anglia-green.html": {
-   "modified": "2026-11-16",
-   "sha256": "7aa96bde8ba016fbbf6ebd27c9cc374adb29b5a46f192bbec9f3288cf90c08f8"
+   "modified": "2026-12-10",
+   "sha256": "220f05fcca668d62f2f883fa41e57d9b5cea712274eb7a7d601ef97e35d217ee"
   },
   "https://slava.it.com/projects/olrig-mains-wind-farm.html": {
-   "modified": "2026-11-16",
-   "sha256": "99b6baf46d056fe156589d3d448a0498bde87d9a4f9d3bb1b9a584f443ce6617"
+   "modified": "2026-12-10",
+   "sha256": "95da78aed7017d6aeb2ba8117fdffc1fff4e77683465e13eb9acc1c198276887"
   },
   "https://slava.it.com/projects/overhill-wind-farm.html": {
-   "modified": "2026-11-16",
-   "sha256": "f65d5262fb8496ac601926c8162c312f8f5b3eb488095401ae1c9fc080cd9b64"
+   "modified": "2026-12-10",
+   "sha256": "dfc269d5ff7b1bf5a70d58acb565b2794aca6d0cd457919fca617c1283643982"
   },
   "https://slava.it.com/projects/ravenscraig-data-centre-sevenfoureight.html": {
-   "modified": "2026-11-16",
-   "sha256": "f43d5c2b7e8d9bc1ac6379048e0693dc48d4fa38c437ff3735112d9f01df5e25"
+   "modified": "2026-12-10",
+   "sha256": "fcd881fd28d98165f7de642597525802efc5d74b33285d7207775ac7f6349b04"
   },
   "https://slava.it.com/projects/rufus-data-centre-campus-hurlford.html": {
-   "modified": "2026-11-16",
-   "sha256": "1fc8db88a96f28c235328abcee9e5ce98cc4ec9347ad33bfbb7c3011a349a908"
+   "modified": "2026-12-10",
+   "sha256": "e55502c407e8c0d3e111fb02553601a483cc0a3008b47a4e5eb4fa6fd51effb2"
   },
   "https://slava.it.com/projects/sanquhar-ii-wind-farm.html": {
-   "modified": "2026-11-16",
-   "sha256": "da3f0c9d6e37eed68b43a20a7686f53630aaa51e1bae129e0a411069dd6429c3"
+   "modified": "2026-12-10",
+   "sha256": "c7d344b6d9c63b6ae4311321db7bfebee77f9f6f2e4a96f2be829e40623b70a7"
   },
   "https://slava.it.com/projects/scoop-hill-wind-farm.html": {
-   "modified": "2026-11-16",
-   "sha256": "0f0176250df6ca7a39e19e135cc5477e28b6b1246fc14269f97519b4711dc4ef"
+   "modified": "2026-12-10",
+   "sha256": "5a98e24b6dd6030c34f4b8813f742b4f1b64e687e398d35039c3bccdec89f934"
   },
   "https://slava.it.com/projects/seagreen.html": {
-   "modified": "2026-11-16",
-   "sha256": "90eea2a799dc3ccb2b966990e999f18b15107c90f8103851edcea090f590d8e6"
+   "modified": "2026-12-10",
+   "sha256": "6fdb62bee73393d3f3303b4715173619da638f78b0931d23dda99f34487e6807"
   },
   "https://slava.it.com/projects/shinness-wind-farm.html": {
-   "modified": "2026-11-16",
-   "sha256": "903914d7122effa8debb6ca0c0c1196247efeb509a0968b973f7b2e1e5a8033a"
+   "modified": "2026-12-10",
+   "sha256": "37a77ce11205b59a93abda729cff9a90e01881067be44569e8822c50c25afe28"
   },
   "https://slava.it.com/projects/spiorad-na-mara.html": {
-   "modified": "2026-11-16",
-   "sha256": "68d1e92ec249b2756498276eb039f9a5e30f42709fec9e8e96fef05b4a21ef9d"
+   "modified": "2026-12-10",
+   "sha256": "c2b8de413a9e0465253e3cbf0a2948defcc24962644e48569b29b5b1c8863941"
   },
   "https://slava.it.com/projects/whitelee.html": {
-   "modified": "2026-11-16",
-   "sha256": "126f32851a0ad1a2161d89fc8d0c14cc923d321fb5d4a14f49cc3ee63980fae0"
+   "modified": "2026-12-10",
+   "sha256": "a656c17d12562ea0775b4cc7fab8b1149a517bf0d5bcf038ff0e2a6769e40489"
   },
   "https://slava.it.com/pylons-grid/": {
-   "modified": "2026-11-16",
-   "sha256": "0037c83f01a4b8ec9771e7ea325ea18728aab3abb8ebcc664ef8d54d2ea93252"
+   "modified": "2026-12-10",
+   "sha256": "fc251eade02d8ab3b30e9619921d0107d76b93958dce582e0a80d95da104a491"
   },
   "https://slava.it.com/renewables-wind/": {
-   "modified": "2026-11-16",
-   "sha256": "a567b36bd303c0b7b5c4018dd10fae06e21e1e28dedba9f3b3ed3a8f6b3dee4d"
+   "modified": "2026-12-10",
+   "sha256": "dfcdc845c1f91bf59b83c42e20189a1c94d1e72dc0d55fb67faee16c80752ad7"
   }
  },
  "schema": 1

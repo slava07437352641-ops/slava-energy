@@ -507,10 +507,25 @@ def repd_links(records):
     return [(r["id"], r["name"], repd_page_url(r["id"])) for r in records if r["register"] == "repd" and REPD_REF.fullmatch(str(r["id"]))]
 
 
+SHARE_IMAGE = f"{SITE_URL}/assets/share/slava-it-com.jpg"          # 1200 x 630 card for links shared on LinkedIn, X and messengers (owner 2026-12-10, same as slava.energy SEO1209)
+SHARE_ALT = "slava.it.com: public community discussions on UK energy projects"
+NEWSLETTER_URL = "https://slava.energy/weekly"          # the weekly newsletter built from these posts (owner 2026-12-10: link it from every page and from llms.txt)
+
+
+def share_tags(title, desc, url):
+    """Open Graph and Twitter card tags: a shared link shows the site card, the page title and its description."""
+    return (f'<meta property="og:type" content="website">\n<meta property="og:site_name" content="slava.it.com">\n'
+            f'<meta property="og:title" content="{esc(title)}">\n<meta property="og:description" content="{esc(desc)}">\n<meta property="og:url" content="{esc(url)}">\n'
+            f'<meta property="og:image" content="{SHARE_IMAGE}">\n<meta property="og:image:type" content="image/jpeg">\n<meta property="og:image:width" content="1200">\n'
+            f'<meta property="og:image:height" content="630">\n<meta property="og:image:alt" content="{esc(SHARE_ALT)}">\n<meta name="twitter:card" content="summary_large_image">\n'
+            f'<meta name="twitter:title" content="{esc(title)}">\n<meta name="twitter:description" content="{esc(desc)}">\n<meta name="twitter:image" content="{SHARE_IMAGE}">\n')
+
+
 def map_link_html():
     """One plain link from every generated page to the interactive map. No per-project deep link: the map has stable project links for only four pilot projects, none of them on this site."""
     return (f"<p>Interactive map of UK energy projects and grid: <a href=\"{MAP_URL}\">slava.energy</a>. "
-            f"A page for every record in the UK government's Renewable Energy Planning Database: <a href=\"{PLANNING_URL}\">slava.energy/uk-renewable-projects</a>.</p>")
+            f"A page for every record in the UK government's Renewable Energy Planning Database: <a href=\"{PLANNING_URL}\">slava.energy/uk-renewable-projects</a>. "
+            f"Weekly newsletter built from these posts: <a href=\"{NEWSLETTER_URL}\">slava.energy/weekly</a>.</p>")
 
 
 def contact_html():
@@ -530,6 +545,7 @@ def page(title, desc, canonical, body, lds, extra_css=""):
         '<meta name="referrer" content="strict-origin-when-cross-origin">\n'
         f"<title>{esc(title)}</title>\n<meta name=\"description\" content=\"{esc(desc)}\">\n"
         f"<link rel=\"canonical\" href=\"{esc(canonical)}\">\n"
+        f"{share_tags(title, desc, canonical)}"
         f"<link rel=\"alternate\" type=\"application/rss+xml\" title=\"slava.it.com\" href=\"{SITE_URL}/feed.xml\">\n"
         f"{ld}\n"
         "<style>body{font-family:system-ui,sans-serif;max-width:46rem;margin:0 auto;padding:1rem;line-height:1.5;color:#222;background:#faf7f2}"
@@ -803,6 +819,8 @@ def build_files(site, build_date):
         lines.append(f"- [{p['title']}]({SITE_URL}/projects/{p['slug']}.md): {len(p['posts'])} posts from {len(p['groups'])} groups; "
                      f"latest {p['latest']}; {p['vertical'].lower()}.")
     lines += ["", "## Feeds", f"- [All posts feed]({SITE_URL}/feed.xml): newest {FEED_ITEMS} posts", "",
+              "## Related", f"- [UK Energy and Data Centres newsletter]({NEWSLETTER_URL}): weekly digest of these posts, with a PDF per issue; Atom feed {NEWSLETTER_URL}/feed.xml",
+              f"- [UK renewable project pages]({PLANNING_URL}): one page per government planning (REPD) record", "",
               "## Optional", f"- [Full text of hub and project pages]({SITE_URL}/llms-full.txt)", ""]
     F["llms.txt"] = "\n".join(lines)
     F["llms-full.txt"] = "\n\n---\n\n".join([F[f"projects/{p['slug']}.md"] for p in projects]

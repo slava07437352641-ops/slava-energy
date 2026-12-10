@@ -4,7 +4,7 @@
 
 The interactive map of UK energy projects and the grid, and a page for every UK government planning (REPD) record, are on a separate site: https://slava.energy/uk-renewable-projects
 
-Counts are generated from the discussions index on 2026-12-09. Projects with at least two linked posts have a page. The discussions index holds 5,276 records; these pages cover 5,275 because 1 record is excluded from them.
+Counts are generated from the discussions index on 2026-12-10. Projects with at least two linked posts have a page. The discussions index holds 5,276 records; these pages cover 5,275 because 1 record is excluded from them.
 
 ## Hubs
 - [Pylons and grid transmission](https://slava.it.com/pylons-grid/index.md): 4 projects, 6 posts; latest 2026-10-14
@@ -51,6 +51,10 @@ Counts are generated from the discussions index on 2026-12-09. Projects with at 
 
 ## Feeds
 - [All posts feed](https://slava.it.com/feed.xml): newest 50 posts
+
+## Related
+- [UK Energy and Data Centres newsletter](https://slava.energy/weekly): weekly digest of these posts, with a PDF per issue; Atom feed https://slava.energy/weekly/feed.xml
+- [UK renewable project pages](https://slava.energy/uk-renewable-projects): one page per government planning (REPD) record
 
 ## Optional
 - [Full text of hub and project pages](https://slava.it.com/llms-full.txt)

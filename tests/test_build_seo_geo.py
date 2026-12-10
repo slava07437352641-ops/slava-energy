@@ -904,3 +904,28 @@ def test_the_follow_box_is_styled_by_class_not_inline():
             assert ".seo-follow{margin:1.5rem 0 0;font-size:.95em;" in F[k], k
     css = open(os.path.join(ROOT, "assets", "css", "public-discussions.css"), encoding="utf-8").read()
     assert ".seo-follow { margin: 1.5rem 0 0; font-size: .95em; }" in css
+
+
+def test_every_generated_page_has_a_share_card_and_the_newsletter_link():          # owner 2026-12-10, same as slava.energy SEO1209/1210
+    F, _ = built()
+    pages = [k for k in F if k.endswith(".html") and k != "index.html"]
+    assert pages
+    for k in pages:
+        t = F[k]
+        for needle in ('property="og:image" content="https://slava.it.com/assets/share/slava-it-com.jpg"', 'name="twitter:card" content="summary_large_image"',
+                       'property="og:title"', 'property="og:url"', 'href="https://slava.energy/weekly"'):
+            assert needle in t, (k, needle)
+        assert t.count('property="og:image"') == 1, k
+    assert os.path.isfile(os.path.join(sg.SITE_DEFAULT, "assets", "share", "slava-it-com.jpg"))
+
+
+def test_home_page_has_the_card_and_announces_the_feed():
+    F, _ = built()
+    t = F["index.html"]
+    assert 'property="og:image" content="https://slava.it.com/assets/share/slava-it-com.jpg"' in t
+    assert 'content="summary_large_image"' in t and 'type="application/rss+xml"' in t
+
+
+def test_llms_txt_names_the_newsletter_and_the_project_pages():
+    F, _ = built()
+    assert "## Related" in F["llms.txt"] and "https://slava.energy/weekly" in F["llms.txt"] and "https://slava.energy/uk-renewable-projects" in F["llms.txt"]
