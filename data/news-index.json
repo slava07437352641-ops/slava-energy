@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T17:31:51.000Z",
+  "generated": "2026-12-13T20:21:39.000Z",
   "sourceFilter": [
     "Scotland Against Spin",
     "Environmentalists Against Wind Turbines",
@@ -44,23 +44,25 @@
   "selection": "strict global recency (most recent records first, across all tracked sources)",
   "counts": {
     "records": 18,
-    "Scotland Against Spin": 6,
-    "Say No To Cato Data Centre": 5,
-    "Our Power": 1,
-    "Wind Energy's Absurd": 3,
-    "Essex Suffolk Norfolk Pylons": 1,
-    "Grampian Against Data Centres": 1,
-    "Scottish Electricity Generating Stations": 1
+    "Rural Scotland (APRS)": 1,
+    "Say No To Cato Data Centre": 6,
+    "Communities B4 Power Companies": 1,
+    "Scotland Against Spin": 4,
+    "Better Cable Route (Strathpeffer & Contin)": 1,
+    "Scottish Electricity Generating Stations": 2,
+    "Worth Valley against Walshaw Moor Wind Farm": 1,
+    "Say No to West Calder Hyperscale Data Centre": 1,
+    "Smart Design Protects Nature - No BESS Or AI Data Centre (Devon)": 1
   },
   "dateRange": {
-    "from": "2026-12-09",
-    "to": "2026-12-09"
+    "from": "2026-12-12",
+    "to": "2026-12-13"
   },
   "records": [
     {
-      "id": "30474932638775741",
-      "date": "2026-12-09",
-      "title": "Scotland Against Spin",
+      "id": "1627918016047573",
+      "date": "2026-12-13",
+      "title": "Rural Scotland (APRS)",
       "provenance": {
         "title": {
           "method": "neutral"
@@ -70,31 +72,31 @@
         },
         "photos": {
           "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
         }
       },
       "source": {
         "type": "facebook_group",
-        "name": "Scotland Against Spin",
-        "label": "Facebook · Scotland Against Spin",
-        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30474932638775741/"
+        "name": "Rural Scotland (APRS)",
+        "label": "Facebook · Rural Scotland (APRS)",
+        "url": "https://www.facebook.com/APRScotland/posts/1627918016047573"
       },
       "thin": false,
-      "bodyText": "More nonsense from DESNZ: \n- Trash a beautiful part of Scotland \n- Possibly, maybe, save half a billion a year on ballooning constraint costs\n- upfront cost at least £6 billion, mortgaged for decades\n- Add c. 2 hrs worth of GB grid storage - that then has to be re-filled\n- Add zero firm generating capacity\nNOTALOTOFPEOPLEKNOWTHAT.WORDPRESS.COM Govt to Waste Billions on Pumped Hydro",
-      "contentFingerprint": "1c1e7f0106b8d7fe11a47205256f316da9406fad2b53305b526b587afe489abc",
+      "bodyText": "A Christmas themed cartoon from Scott Henderson of the No Larbert Data Centre campaign, commenting on the 200 industrial size backup diesel generators which are proposed at Larbert.",
+      "contentFingerprint": "5519e1d555bebf563414970b12003c8852a480b879de3c8c29907f93ce46d2af",
       "photos": [
-        "media/facebook/30474932638775741/photo_1.png"
+        "media/facebook/1627918016047573/photo_1.png"
       ],
       "mediaCount": 1,
-      "links": [
-        {
-          "text": "NOTALOTOFPEOPLEKNOWTHAT.WORDPRESS.COM Govt to Waste Billions on Pumped Hydro",
-          "url": "https://notalotofpeopleknowthat.wordpress.com/2026/12/09/govt-to-waste-billions-on-pumped-hydro/"
-        }
+      "categories": [
+        "Data Centre"
       ]
     },
     {
-      "id": "1632504858157456",
-      "date": "2026-12-09",
+      "id": "1636646331076642",
+      "date": "2026-12-13",
       "title": "Say No To Cato Data Centre",
       "provenance": {
         "title": {
@@ -114,13 +116,13 @@
         "type": "facebook_group",
         "name": "Say No To Cato Data Centre",
         "label": "Facebook · Say No To Cato Data Centre",
-        "url": "https://www.facebook.com/groups/1472242997516977/posts/1632504858157456/"
+        "url": "https://www.facebook.com/groups/1472242997516977/posts/1636646331076642/"
       },
       "thin": false,
-      "bodyText": "Good news. But the fight is far from over. All that has happened is a 6 month hiatus period. But this temporary U-turn by the Scottish government on AI data centre developments is due to a campaign driven by many people - good campaigning still has a real power and influence.",
-      "contentFingerprint": "62c34e333c27264e86d4a1744b6be59008eec541cc90418b3a101e68c80674b3",
+      "bodyText": "Genuine question:\nWhat’s your opinion / views on “community benefit” from data centres?\nDo you think that:\n1. It changes the views or opinions of you or your neighbours if there’s a potential financial benefit to the local area?\n2. Do you think that the promised “community benefit” will ever materialise, and be of sufficient value to make a positive impact to your local community?",
+      "contentFingerprint": "f3a4b841578bb3d0b08aba1e880bdc763ff520fe40975967e065b9d1414f04d4",
       "photos": [
-        "media/facebook/1632504858157456/photo_1.png"
+        "media/facebook/1636646331076642/photo_1.png"
       ],
       "mediaCount": 1,
       "categories": [
@@ -128,8 +130,8 @@
       ]
     },
     {
-      "id": "1632445821496693",
-      "date": "2026-12-09",
+      "id": "1636732121068063",
+      "date": "2026-12-13",
       "title": "Say No To Cato Data Centre",
       "provenance": {
         "title": {
@@ -149,245 +151,25 @@
         "type": "facebook_group",
         "name": "Say No To Cato Data Centre",
         "label": "Facebook · Say No To Cato Data Centre",
-        "url": "https://www.facebook.com/groups/1472242997516977/posts/1632445821496693/"
+        "url": "https://www.facebook.com/groups/1472242997516977/posts/1636732121068063/"
       },
       "thin": false,
-      "bodyText": "Having lived in the area for 78 years I have enjoyed fishing the wee burns which flow into Raith Lake in Kirkcaldy and into the sea at Linkton . They are not big streams but they are Alive with wildlife all the way from Auchtertool to the sea. \nThis Data centre will have a devastating effect on a very large part of Fife which I must object to !\nPlease do not build this monstrosity we do not want it!!",
-      "contentFingerprint": "862a6d1a27cb0e3e030b3b697eda89d4b2db8944db0bee71ff86e1826bbff61c",
+      "bodyText": "Not a hyperscale Data Centre question but a Fife Ethylene Plant one.\nA huge factory is proposed for the site for an explosives or similar on the site and spreading into the country towards Cowdenbeath. The explosions at a Serbian explosives factory have injured 1700 people last i saw and killed several.\nThe cumulative impact on the area of Mossmorran stretching north and east through various BESS proposals and Cato Data Centre Proposal near Auchtertool, on the natural gas pipeline. I mean what could possibly happen?\nTheres a mandatory EIA requirement for the proposed factory, but the BESS sites and the transmission, and substation upgrades all sail through planning.\nWere it not for pushback the Cato proposal would have not required an EIA.\nYou've got to wonder what the hell are Fife Council awe aboot?",
+      "contentFingerprint": "bc481db3b5df61a359e33535e6742e12701f96b2deae1cc36592b0ecc9c1cd5a",
       "photos": [
-        "media/facebook/1632445821496693/photo_1.png"
-      ],
-      "mediaCount": 1,
-      "categories": [
-        "Data Centre"
-      ]
-    },
-    {
-      "id": "122142543087244466",
-      "date": "2026-12-09",
-      "title": "Our Power",
-      "provenance": {
-        "title": {
-          "method": "neutral"
-        },
-        "bodyText": {
-          "method": "content_before_first_comment"
-        },
-        "photos": {
-          "method": "screenshot"
-        }
-      },
-      "source": {
-        "type": "facebook_group",
-        "name": "Our Power",
-        "label": "Facebook · Our Power",
-        "url": "https://www.facebook.com/ourpower.scot/posts/122142543087244466"
-      },
-      "thin": false,
-      "bodyText": "The Grangemouth closure was a disaster for workers and communities in Scotland's central belt. But, what went wrong? So much. \nA lack of planning & joined up thinking between UK and Scottish Governments being chief among them. \nDig into the lessons to be learned for the Scotland's industrial future with Future Economy Scotland's new report on the lessons learned from the Grangemouth closure and how both UK and Scottish Governments can stop it from happening again",
-      "contentFingerprint": "e721bfe48e793af1fa21cd02849bcbe189698b220d48d17b659f131304ff49e8",
-      "photos": [
-        "media/facebook/122142543087244466/photo_1.png"
-      ],
-      "mediaCount": 1
-    },
-    {
-      "id": "1632430104831598",
-      "date": "2026-12-09",
-      "title": "Say No To Cato Data Centre",
-      "provenance": {
-        "title": {
-          "method": "neutral"
-        },
-        "bodyText": {
-          "method": "content_before_first_comment"
-        },
-        "photos": {
-          "method": "screenshot"
-        },
-        "categories": {
-          "method": "keyword"
-        }
-      },
-      "source": {
-        "type": "facebook_group",
-        "name": "Say No To Cato Data Centre",
-        "label": "Facebook · Say No To Cato Data Centre",
-        "url": "https://www.facebook.com/groups/1472242997516977/posts/1632430104831598/"
-      },
-      "thin": false,
-      "bodyText": "9/12/26. Comments by Professor Andrew Watterson, Stirling University on the Scottish Government statement and documents on AI data centres from 8th December 2026\nThe Scottish Ministerial statement on the National data Centre Framework and the two associated documents – one related to the consultation exercise on these data centres and the other on interim planning data centre planning guidance – have provided a good deal of additional information. However, the material and ministerial language used still leaves many things undecided, much that is unclear and a lot that is open to multiple interpretations. These are continuing causes of real and legitimate concern for those vulnerable communities faced with proposed hyperscale data centre developments and the country as a whole. Why do so many issues remain unresolved when they could have been addressed months and years ago by the Scottish Government as well as the UK Government but were not?\nFor example, the minster said she ‘expected’ the information provided to ‘significantly limit’ the number of large scale data centres which can be built in Scotland. Her expectations might change and what exactly does a ‘significant limitation’ mean? Renewable and low carbon fuels are to be used but what exactly are low carbon fuels as many still produce much carbon? Biofuels can directly and indirectly produce carbon, liquid petroleum gas could be categorised as a lower carbon fuel by some but not others. How exactly will ‘energy efficiency’ be determined’ and by whom? How will the Scottish Government define ‘flooding risks’ and at what point would developments be stopped because of flooding risks? What does ‘minimising water consumption mean? And how will community benefits be determined and who will say what are ‘strong’ social and economic benefits?\nMost worrying was the complete absence of any reference to public health and well-being in the minister’s statement. Her silence on the subject was telling and it was only mentioned at all because an MSP raised it in questions. Much was made of the economic benefits of data centres but little detail was provided by the minister on a wide range of evidence-based concerns of communities and bodies like PHM and APRS about the data centres. Odd because the oil industry analogy used by the minister undoubtedly brought immediate economic benefits but also a host of local, national and global environmental, regulatory and sustainability problems with it.\nNor do the documents produced by the Scottish Government following the minister’s statement provide convincing re-assurance that public health and wellbeing will be properly addressed there. For example the Interim Planning Guidance: Data Centres, a 31 p document lacks any references to 'health' generally & 'public health' or ‘wellbeing’|: astonishing & worrying omissions. It does refer to workplace health & safety in a few places but in an even more truncated and less informative form than in similar UK documents. The National Data Centre Framework: consultation paper contains over 30 pages: nowhere does it specifically mention public health or health. Wellbeing is mentioned just 3 times. These are concerning omissions in a planning policy document.\nAs the letter from over 60 public health professionals and researchers to the Scottish Government on Monday indicated, there is a need for a national Health Impact Assessment of data centres in Scotland. This would look at cumulative effects of the centres, impacts on vulnerable communities and alignment with Scottish Government policies on population health, health inequalities, wellbeing and climate targets. If transparent, it would enhance trust in decisions to be taken in the future on AI data centres that properly addressed public health concerns. It should again have been done months and years ago. What will not meet the needs of the Scottish population as a whole and especially communities faced with hyperscale developments is for health to be tacked on to some rushed, fragmented and narrow environmental statement or environmental impact assessment of the industry.",
-      "contentFingerprint": "eafa1d3fbcc308943b36caa520d7d6bf66ea1a0b86b95aaa73a574ec2b50085a",
-      "photos": [
-        "media/facebook/1632430104831598/photo_1.png"
-      ],
-      "mediaCount": 1,
-      "categories": [
-        "Data Centre"
-      ]
-    },
-    {
-      "id": "1602193418604619",
-      "date": "2026-12-09",
-      "title": "Wind Energy's Absurd",
-      "provenance": {
-        "title": {
-          "method": "neutral"
-        },
-        "bodyText": {
-          "method": "content_before_first_comment"
-        },
-        "photos": {
-          "method": "screenshot"
-        },
-        "categories": {
-          "method": "keyword"
-        }
-      },
-      "source": {
-        "type": "facebook_group",
-        "name": "Wind Energy's Absurd",
-        "label": "Facebook · Wind Energy's Absurd",
-        "url": "https://www.facebook.com/WindEnergysAbsurd/posts/1602193418604619"
-      },
-      "thin": false,
-      "bodyText": "Hannah Mary Goodlad finished her announcement on the data centres framework/consultation and the interim guidance with:\n𝐓𝐡𝐢𝐬 𝐢𝐬 𝐨𝐮𝐫 𝐦𝐨𝐦𝐞𝐧𝐭—𝐨𝐮𝐫 𝐦𝐨𝐦𝐞𝐧𝐭 𝐭𝐨 𝐠𝐞𝐭 𝐭𝐡𝐢𝐬 𝐫𝐢𝐠𝐡𝐭 𝐟𝐫𝐨𝐦 𝐭𝐡𝐞 𝐬𝐭𝐚𝐫𝐭; 𝐭𝐨 𝐭𝐚𝐤𝐞 𝐚 𝐦𝐨𝐫𝐞 𝐬𝐭𝐫𝐚𝐭𝐞𝐠𝐢𝐜 𝐚𝐩𝐩𝐫𝐨𝐚𝐜𝐡; 𝐭𝐨 𝐦𝐚𝐤𝐞 𝐩𝐫𝐨𝐯𝐢𝐬𝐢𝐨𝐧 𝐟𝐨𝐫 𝐝𝐚𝐭𝐚 𝐬𝐞𝐜𝐮𝐫𝐢𝐭𝐲; 𝐭𝐨 𝐩𝐫𝐨𝐯𝐢𝐝𝐞 𝐰𝐨𝐫𝐥𝐝-𝐥𝐞𝐚𝐝𝐢𝐧𝐠 𝐬𝐚𝐟𝐞𝐠𝐮𝐚𝐫𝐝𝐬; 𝐭𝐨 𝐩𝐮𝐫𝐬𝐮𝐞 𝐬𝐮𝐬𝐭𝐚𝐢𝐧𝐚𝐛𝐥𝐞 𝐞𝐜𝐨𝐧𝐨𝐦𝐢𝐜 𝐨𝐩𝐩𝐨𝐫𝐭𝐮𝐧𝐢𝐭𝐢𝐞𝐬; 𝐚𝐧𝐝 𝐭𝐨 𝐫𝐞𝐚𝐬𝐬𝐮𝐫𝐞 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬. 𝐓𝐡𝐞 𝐟𝐫𝐚𝐦𝐞𝐰𝐨𝐫𝐤 𝐭𝐡𝐚𝐭 𝐈 𝐡𝐚𝐯𝐞 𝐚𝐧𝐧𝐨𝐮𝐧𝐜𝐞𝐝 𝐭𝐨𝐝𝐚𝐲 𝐰𝐢𝐥𝐥 𝐝𝐞𝐥𝐢𝐯𝐞𝐫 𝐚𝐥𝐥 𝐨𝐟 𝐭𝐡𝐚𝐭, 𝐚𝐧𝐝 𝐈 𝐜𝐨𝐦𝐦𝐢𝐭 𝐭𝐡𝐞 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐭𝐨 𝐞𝐧𝐠𝐚𝐠𝐢𝐧𝐠 𝐜𝐨𝐧𝐬𝐭𝐫𝐮𝐜𝐭𝐢𝐯𝐞𝐥𝐲 𝐰𝐢𝐭𝐡 𝐭𝐡𝐞 𝐩𝐞𝐨𝐩𝐥𝐞 𝐨𝐟 𝐒𝐜𝐨𝐭𝐥𝐚𝐧𝐝 𝐢𝐧 𝐝𝐨𝐢𝐧𝐠 𝐬𝐨.\nDaniel Johnson, Labour, said that was not what she had announced earlier - the expectation was that full guidance would be issued.  He said that while he could see why, she should have informed the Scottish Parliament of the change in approach.  He also asked whether the five called-in applications meant that there would be a pause.  He also made the point that communities would feel that they were disempowered by this decision.\nGoodlad said that she had also said:  'Measure twice and cut once' and the SG was taking the time to get it right, although moving at pace.  She said that as far as the pause is concerned, she expects that no decisions will be taken until the consultation has concluded.  \nAs far as the five applications were concerned, under planning legislation, they would be decided on a case-by-case basis,  and on the perception  of communities, \nit was the opposite - it was ensuring that 'the SG and the planning system had the \ncapacity and capability to wrap their arms around communities and local councils and give them the confidence to face the issue head on, with certainty and a fact-based approach;.\nPatrick Harvie, Green, said:\n𝐈 𝐩𝐚𝐲 𝐭𝐫𝐢𝐛𝐮𝐭𝐞 𝐭𝐨 𝐭𝐡𝐞 𝐦𝐚𝐧𝐲 𝐜𝐚𝐦𝐩𝐚𝐢𝐠𝐧𝐞𝐫𝐬 𝐟𝐫𝐨𝐦 𝐚𝐫𝐨𝐮𝐧𝐝 𝐭𝐡𝐞 𝐜𝐨𝐮𝐧𝐭𝐫𝐲 𝐰𝐡𝐨 𝐡𝐚𝐯𝐞 𝐜𝐚𝐥𝐥𝐞𝐝 𝐨𝐧 𝐭𝐡𝐞 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐧𝐨𝐭 𝐭𝐨 𝐠𝐞𝐭 𝐢𝐭 𝐫𝐢𝐠𝐡𝐭 𝐟𝐫𝐨𝐦 𝐭𝐡𝐞 𝐬𝐭𝐚𝐫𝐭 𝐛𝐮𝐭 𝐭𝐨 𝐜𝐚𝐭𝐜𝐡 𝐮𝐩 𝐰𝐢𝐭𝐡 𝐭𝐡𝐞 𝐢𝐬𝐬𝐮𝐞 𝐚𝐧𝐝 𝐩𝐮𝐭 𝐭𝐡𝐞 𝐜𝐨𝐮𝐧𝐭𝐫𝐲’𝐬 𝐢𝐧𝐭𝐞𝐫𝐞𝐬𝐭𝐬 𝐚𝐡𝐞𝐚𝐝 𝐨𝐟 𝐭𝐡𝐞 𝐢𝐧𝐭𝐞𝐫𝐞𝐬𝐭𝐬 𝐨𝐟 𝐭𝐡𝐞 𝐀𝐈 𝐢𝐧𝐝𝐮𝐬𝐭𝐫𝐲.\n𝐓𝐡𝐞 𝐬𝐭𝐚𝐭𝐞𝐦𝐞𝐧𝐭 𝐝𝐢𝐝 𝐧𝐨𝐭 𝐬𝐚𝐲 𝐚𝐧𝐲𝐭𝐡𝐢𝐧𝐠 𝐚𝐛𝐨𝐮𝐭 𝐭𝐡𝐞 𝐧𝐮𝐦𝐛𝐞𝐫 𝐨𝐫 𝐬𝐜𝐚𝐥𝐞 𝐨𝐟 𝐝𝐚𝐭𝐚 𝐜𝐞𝐧𝐭𝐫𝐞𝐬 𝐭𝐡𝐚𝐭 𝐭𝐡𝐞 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐰𝐚𝐧𝐭𝐬 𝐭𝐨 𝐛𝐫𝐢𝐧𝐠 𝐭𝐨 𝐒𝐜𝐨𝐭𝐥𝐚𝐧𝐝, 𝐬𝐨 𝐭𝐡𝐞𝐫𝐞 𝐢𝐬 𝐧𝐨 𝐜𝐥𝐚𝐫𝐢𝐭𝐲 𝐚𝐛𝐨𝐮𝐭 𝐭𝐡𝐞 𝐭𝐨𝐭𝐚𝐥 𝐞𝐧𝐞𝐫𝐠𝐲 𝐮𝐬𝐞 𝐚𝐧𝐝, 𝐭𝐡𝐞𝐫𝐞𝐟𝐨𝐫𝐞, 𝐧𝐨 𝐜𝐥𝐚𝐫𝐢𝐭𝐲 𝐚𝐛𝐨𝐮𝐭 𝐡𝐨𝐰 𝐦𝐮𝐜𝐡 𝐦𝐨𝐫𝐞 𝐨𝐮𝐫 𝐜𝐨𝐧𝐬𝐭𝐢𝐭𝐮𝐞𝐧𝐭𝐬 𝐰𝐢𝐥𝐥 𝐡𝐚𝐯𝐞 𝐭𝐨 𝐩𝐚𝐲 𝐟𝐨𝐫 𝐭𝐡𝐞𝐢𝐫 𝐛𝐢𝐥𝐥𝐬. 𝐈𝐧 𝐈𝐫𝐞𝐥𝐚𝐧𝐝, 𝐩𝐞𝐨𝐩𝐥𝐞 𝐚𝐫𝐞 𝐩𝐚𝐲𝐢𝐧𝐠 𝐡𝐮𝐧𝐝𝐫𝐞𝐝𝐬 𝐨𝐟 𝐞𝐮𝐫𝐨𝐬 𝐦𝐨𝐫𝐞 𝐛𝐞𝐜𝐚𝐮𝐬𝐞 𝐨𝐟 𝐝𝐚𝐭𝐚 𝐜𝐞𝐧𝐭𝐫𝐞𝐬’ 𝐞𝐧𝐞𝐫𝐠𝐲 𝐝𝐞𝐦𝐚𝐧𝐝. 𝐖𝐡𝐞𝐧 𝐰𝐢𝐥𝐥 𝐭𝐡𝐞 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐠𝐢𝐯𝐞 𝐜𝐥𝐚𝐫𝐢𝐭𝐲 𝐨𝐧 𝐭𝐡𝐚𝐭 𝐢𝐬𝐬𝐮𝐞?\nGoodlad thanked him for his continued interest, and she also thanked members of the community, whose views she had heard,  'including those who are in the public gallery, watching with interest'.\nShe said that as far as Ireland is concerned, it isn't true to say that data centres have caused Ireland's high electricity prices - it's Ukraine/Russia having caused the price of steel and copper to rise, and the conflict in the Middle East raising the price of gas, Ireland being  more reliant on gas than the UK.\nDuncan Massey, Reform, asked her if she would confirm whether the use of grid electricity will meet her definition of green data centres?  She said it would.\nAlan Brown, SNP referred to a proposal in his constituency in East Ayrshire - the Rufus hyperscale data centre, the site of which is farmland.  He asked whether, because greenfield and farmland had been ruled out, that meant that the proposal was killed stone dead.\nGoodlad said:  \n𝐈 𝐮𝐧𝐝𝐞𝐫𝐬𝐭𝐚𝐧𝐝 𝐭𝐡𝐞 𝐬𝐞𝐧𝐭𝐢𝐦𝐞𝐧𝐭 𝐛𝐞𝐡𝐢𝐧𝐝 𝐌𝐫 𝐁𝐫𝐨𝐰𝐧’𝐬 𝐪𝐮𝐞𝐬𝐭𝐢𝐨𝐧. 𝐇𝐞 𝐰𝐢𝐥𝐥 𝐚𝐩𝐩𝐫𝐞𝐜𝐢𝐚𝐭𝐞 𝐭𝐡𝐚𝐭, 𝐚𝐬 𝐩𝐥𝐚𝐧𝐧𝐢𝐧𝐠 𝐦𝐢𝐧𝐢𝐬𝐭𝐞𝐫, 𝐈 𝐜𝐚𝐧𝐧𝐨𝐭 𝐠𝐢𝐯𝐞 𝐜𝐚𝐬𝐭-𝐢𝐫𝐨𝐧, 𝐜𝐨𝐧𝐜𝐫𝐞𝐭𝐞 𝐠𝐮𝐚𝐫𝐚𝐧𝐭𝐞𝐞𝐬 𝐨𝐧 𝐚𝐧𝐲 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭, 𝐛𝐮𝐭 𝐢𝐭 𝐢𝐬 𝐢𝐦𝐩𝐞𝐫𝐚𝐭𝐢𝐯𝐞 𝐭𝐨 𝐬𝐭𝐫𝐞𝐬𝐬 𝐭𝐡𝐚𝐭, 𝐚𝐬 𝐢𝐬 𝐨𝐮𝐭𝐥𝐢𝐧𝐞𝐝 𝐢𝐧 𝐨𝐮𝐫 𝐠𝐮𝐢𝐝𝐞𝐥𝐢𝐧𝐞𝐬, 𝐩𝐫𝐨𝐩𝐨𝐬𝐚𝐥𝐬 𝐟𝐨𝐫 𝐝𝐚𝐭𝐚 𝐜𝐞𝐧𝐭𝐫𝐞𝐬 𝐨𝐧 𝐩𝐫𝐢𝐦𝐞 𝐚𝐠𝐫𝐢𝐜𝐮𝐥𝐭𝐮𝐫𝐚𝐥 𝐥𝐚𝐧𝐝, 𝐚𝐫𝐞𝐚𝐬 𝐚𝐭 𝐫𝐢𝐬𝐤 𝐨𝐟 𝐟𝐥𝐨𝐨𝐝𝐢𝐧𝐠 𝐨𝐫 𝐠𝐫𝐞𝐞𝐧𝐟𝐢𝐞𝐥𝐝 𝐥𝐚𝐧𝐝 𝐰𝐢𝐥𝐥 𝐧𝐨𝐭 𝐛𝐞 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐞𝐝. 𝐏𝐫𝐨𝐩𝐨𝐬𝐚𝐥𝐬 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫𝐞𝐝 𝐨𝐧𝐥𝐲 𝐰𝐡𝐞𝐧 𝐝𝐚𝐭𝐚 𝐜𝐞𝐧𝐭𝐫𝐞𝐬 𝐚𝐫𝐞 𝐭𝐨 𝐛𝐞 𝐛𝐮𝐢𝐥𝐭 𝐨𝐧 𝐛𝐫𝐨𝐰𝐧𝐟𝐢𝐞𝐥𝐝 𝐬𝐢𝐭𝐞𝐬.\nRachael Hamilton, Cons. said that the SG had been far too slow giving answers to communities.  She also asked:\n𝐈 𝐡𝐚𝐯𝐞 𝐭𝐰𝐨 𝐪𝐮𝐞𝐬𝐭𝐢𝐨𝐧𝐬. 𝐅𝐢𝐫𝐬𝐭, 𝐰𝐢𝐥𝐥 𝐭𝐡𝐞 𝐦𝐢𝐧𝐢𝐬𝐭𝐞𝐫 𝐜𝐨𝐧𝐟𝐢𝐫𝐦 𝐰𝐡𝐞𝐭𝐡𝐞𝐫 𝐭𝐡𝐞 𝐟𝐫𝐚𝐦𝐞𝐰𝐨𝐫𝐤 𝐰𝐢𝐥𝐥 𝐜𝐨𝐧𝐬𝐢𝐝𝐞𝐫 𝐭𝐡𝐞 𝐜𝐮𝐦𝐮𝐥𝐚𝐭𝐢𝐯𝐞 𝐢𝐦𝐩𝐚𝐜𝐭 𝐨𝐟 𝐩𝐫𝐨𝐩𝐨𝐬𝐞𝐝 𝐝𝐚𝐭𝐚 𝐜𝐞𝐧𝐭𝐫𝐞𝐬 𝐚𝐥𝐨𝐧𝐠𝐬𝐢𝐝𝐞 𝐞𝐱𝐢𝐬𝐭𝐢𝐧𝐠 𝐚𝐧𝐝 𝐩𝐥𝐚𝐧𝐧𝐞𝐝 𝐞𝐧𝐞𝐫𝐠𝐲 𝐢𝐧𝐟𝐫𝐚𝐬𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐞, 𝐩𝐚𝐫𝐭𝐢𝐜𝐮𝐥𝐚𝐫𝐥𝐲 𝐢𝐧 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐭𝐡𝐚𝐭 𝐚𝐫𝐞 𝐚𝐥𝐫𝐞𝐚𝐝𝐲 𝐡𝐨𝐬𝐭𝐢𝐧𝐠 𝐦𝐨𝐫𝐞 𝐭𝐡𝐚𝐧 𝐭𝐡𝐞𝐢𝐫 𝐟𝐚𝐢𝐫 𝐬𝐡𝐚𝐫𝐞 𝐨𝐟 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭𝐬? 𝐒𝐞𝐜𝐨𝐧𝐝𝐥𝐲, 𝐝𝐨𝐞𝐬 𝐭𝐡𝐞 𝐦𝐢𝐧𝐢𝐬𝐭𝐞𝐫 𝐬𝐞𝐫𝐢𝐨𝐮𝐬𝐥𝐲 𝐛𝐞𝐥𝐢𝐞𝐯𝐞 𝐭𝐡𝐚𝐭 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐰𝐢𝐥𝐥 𝐡𝐚𝐯𝐞 𝐠𝐫𝐞𝐚𝐭𝐞𝐫 𝐜𝐨𝐧𝐟𝐢𝐝𝐞𝐧𝐜𝐞 𝐢𝐧 𝐭𝐡𝐞 𝐩𝐥𝐚𝐧𝐧𝐢𝐧𝐠 𝐬𝐲𝐬𝐭𝐞𝐦 𝐰𝐡𝐞𝐧 𝐝𝐞𝐜𝐢𝐬𝐢𝐨𝐧𝐬 𝐚𝐟𝐟𝐞𝐜𝐭𝐢𝐧𝐠 𝐭𝐡𝐞𝐢𝐫 𝐥𝐨𝐜𝐚𝐥 𝐚𝐫𝐞𝐚𝐬 𝐚𝐫𝐞 𝐭𝐚𝐤𝐞𝐧 𝐨𝐮𝐭 𝐨𝐟 𝐭𝐡𝐞 𝐡𝐚𝐧𝐝𝐬 𝐨𝐟 𝐭𝐡𝐞𝐢𝐫 𝐞𝐥𝐞𝐜𝐭𝐞𝐝 𝐜𝐨𝐮𝐧𝐜𝐢𝐥𝐥𝐨𝐫𝐬 𝐚𝐧𝐝 𝐩𝐮𝐭 𝐢𝐧𝐭𝐨 𝐭𝐡𝐞 𝐡𝐚𝐧𝐝𝐬 𝐨𝐟 𝐦𝐢𝐧𝐢𝐬𝐭𝐞𝐫𝐬 𝐢𝐧 𝐄𝐝𝐢𝐧𝐛𝐮𝐫𝐠𝐡?\nThis was Goodlad's response:\n𝐎𝐧 𝐭𝐡𝐞 𝐩𝐨𝐢𝐧𝐭 𝐚𝐛𝐨𝐮𝐭 𝐜𝐮𝐦𝐮𝐥𝐚𝐭𝐢𝐯𝐞 𝐢𝐦𝐩𝐚𝐜𝐭, 𝐰𝐞 𝐰𝐢𝐥𝐥 𝐭𝐚𝐤𝐞 𝐚 𝐰𝐡𝐨𝐥𝐞-𝐬𝐲𝐬𝐭𝐞𝐦 𝐚𝐩𝐩𝐫𝐨𝐚𝐜𝐡. 𝐎𝐧 𝐭𝐡𝐞 𝐩𝐨𝐢𝐧𝐭 𝐚𝐛𝐨𝐮𝐭 𝐞𝐧𝐞𝐫𝐠𝐲 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐠𝐫𝐢𝐝, 𝐢𝐭 𝐢𝐬 𝐢𝐦𝐩𝐨𝐫𝐭𝐚𝐧𝐭 𝐭𝐨 𝐮𝐧𝐝𝐞𝐫𝐬𝐭𝐚𝐧𝐝 𝐭𝐡𝐚𝐭 𝐜𝐨𝐥𝐥𝐚𝐛𝐨𝐫𝐚𝐭𝐢𝐨𝐧 𝐰𝐢𝐭𝐡 𝐭𝐡𝐞 𝐔𝐊 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐫𝐞𝐪𝐮𝐢𝐫𝐞𝐝, 𝐛𝐞𝐜𝐚𝐮𝐬𝐞, 𝐚𝐬 𝐑𝐚𝐜𝐡𝐚𝐞𝐥 𝐇𝐚𝐦𝐢𝐥𝐭𝐨𝐧 𝐮𝐧𝐝𝐞𝐫𝐬𝐭𝐚𝐧𝐝𝐬, 𝐰𝐞 𝐚𝐫𝐞 𝐧𝐨𝐭 𝐢𝐧 𝐜𝐨𝐧𝐭𝐫𝐨𝐥 𝐨𝐟 𝐰𝐡𝐞𝐫𝐞 𝐠𝐫𝐢𝐝 𝐜𝐨𝐧𝐧𝐞𝐜𝐭𝐢𝐨𝐧𝐬 𝐭𝐚𝐤𝐞 𝐩𝐥𝐚𝐜𝐞 𝐨𝐫 𝐭𝐡𝐞 𝐩𝐫𝐢𝐨𝐫𝐢𝐭𝐢𝐬𝐚𝐭𝐢𝐨𝐧 𝐢𝐧 𝐭𝐡𝐚𝐭 𝐫𝐞𝐠𝐚𝐫𝐝.\n𝐎𝐧 𝐭𝐡𝐞 𝐢𝐬𝐬𝐮𝐞 𝐨𝐟 𝐥𝐨𝐜𝐚𝐥 𝐜𝐨𝐮𝐧𝐜𝐢𝐥𝐬 𝐚𝐧𝐝 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐡𝐚𝐯𝐢𝐧𝐠 𝐜𝐨𝐧𝐟𝐢𝐝𝐞𝐧𝐜𝐞, 𝐰𝐞 𝐚𝐫𝐞 𝐭𝐚𝐥𝐤𝐢𝐧𝐠 𝐚𝐛𝐨𝐮𝐭 𝐚𝐧 𝐞𝐦𝐞𝐫𝐠𝐢𝐧𝐠 𝐭𝐞𝐜𝐡𝐧𝐨𝐥𝐨𝐠𝐲 𝐚𝐧𝐝 𝐭𝐡𝐞𝐫𝐞 𝐢𝐬 𝐧𝐨 𝐰𝐚𝐲 𝐭𝐡𝐚𝐭 𝐈 𝐚𝐦 𝐠𝐨𝐢𝐧𝐠 𝐭𝐨 𝐚𝐥𝐥𝐨𝐰 𝐚 𝐡𝐚𝐩𝐡𝐚𝐳𝐚𝐫𝐝, 𝐩𝐢𝐞𝐜𝐞𝐦𝐞𝐚𝐥 𝐚𝐩𝐩𝐫𝐨𝐚𝐜𝐡 𝐚𝐜𝐫𝐨𝐬𝐬 𝐨𝐮𝐫 𝐜𝐨𝐮𝐧𝐭𝐫𝐲. 𝐈𝐭 𝐢𝐬 𝐢𝐦𝐩𝐨𝐫𝐭𝐚𝐧𝐭 𝐭𝐡𝐚𝐭 𝐭𝐡𝐢𝐬 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐩𝐫𝐨𝐯𝐢𝐝𝐞𝐬 𝐭𝐡𝐞 𝐟𝐮𝐥𝐥 𝐜𝐨𝐧𝐟𝐢𝐝𝐞𝐧𝐜𝐞, 𝐜𝐚𝐩𝐚𝐜𝐢𝐭𝐲 𝐚𝐧𝐝 𝐜𝐚𝐩𝐚𝐛𝐢𝐥𝐢𝐭𝐲 𝐟𝐨𝐫 𝐨𝐮𝐫 𝐩𝐥𝐚𝐧𝐧𝐢𝐧𝐠 𝐬𝐲𝐬𝐭𝐞𝐦 𝐚𝐧𝐝 𝐠𝐮𝐢𝐝𝐞𝐥𝐢𝐧𝐞𝐬 𝐚𝐧𝐝, 𝐦𝐨𝐬𝐭 𝐢𝐦𝐩𝐨𝐫𝐭𝐚𝐧𝐭𝐥𝐲, 𝐟𝐨𝐫 𝐨𝐮𝐫 𝐩𝐥𝐚𝐧𝐧𝐢𝐧𝐠 𝐩𝐫𝐨𝐟𝐞𝐬𝐬𝐢𝐨𝐧𝐚𝐥𝐬. 𝐈 𝐰𝐢𝐥𝐥 𝐧𝐨𝐭 𝐥𝐞𝐭 𝐢𝐧𝐝𝐢𝐯𝐢𝐝𝐮𝐚𝐥 𝐜𝐨𝐮𝐧𝐜𝐢𝐥𝐬 𝐭𝐚𝐜𝐤𝐥𝐞 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐞𝐫𝐬 𝐚𝐥𝐨𝐧𝐞 𝐰𝐡𝐞𝐧 𝐭𝐡𝐢𝐧𝐠𝐬 𝐚𝐫𝐞 𝐦𝐨𝐯𝐢𝐧𝐠 𝐚𝐭 𝐚 𝐩𝐚𝐜𝐞 𝐭𝐡𝐚𝐭 𝐟𝐚𝐫 𝐞𝐱𝐜𝐞𝐞𝐝𝐬 𝐚𝐧𝐲𝐭𝐡𝐢𝐧𝐠 𝐰𝐞 𝐡𝐚𝐯𝐞 𝐬𝐞𝐞𝐧 𝐛𝐞𝐟𝐨𝐫𝐞.\n𝐈 𝐝𝐨 𝐧𝐨𝐭 𝐚𝐜𝐜𝐞𝐩𝐭 𝐭𝐡𝐞 𝐩𝐫𝐞𝐦𝐢𝐬𝐞 𝐨𝐟 𝐭𝐡𝐞 𝐪𝐮𝐞𝐬𝐭𝐢𝐨𝐧: 𝐈 𝐜𝐨𝐦𝐩𝐥𝐞𝐭𝐞𝐥𝐲 𝐝𝐢𝐬𝐚𝐠𝐫𝐞𝐞. 𝐓𝐡𝐞 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐢𝐬 𝐭𝐚𝐤𝐢𝐧𝐠 𝐚 𝐜𝐚𝐫𝐢𝐧𝐠 𝐚𝐧𝐝 𝐭𝐫𝐮𝐬𝐭𝐰𝐨𝐫𝐭𝐡𝐲 𝐚𝐩𝐩𝐫𝐨𝐚𝐜𝐡 𝐢𝐧 𝐨𝐫𝐝𝐞𝐫 𝐭𝐨 𝐠𝐢𝐯𝐞 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐜𝐨𝐧𝐟𝐢𝐝𝐞𝐧𝐜𝐞 𝐭𝐡𝐚𝐭 𝐰𝐞 𝐰𝐢𝐥𝐥 𝐬𝐭𝐚𝐧𝐝 𝐛𝐲 𝐭𝐡𝐞𝐦 𝐚𝐧𝐝 𝐝𝐨 𝐭𝐡𝐞 𝐫𝐢𝐠𝐡𝐭 𝐭𝐡𝐢𝐧𝐠.\nDavid Green, LD said that guidance alone will go only so far, and communities must still take part in planning decisions. He asked if the Government would give communities the support that they need, and will that support include funding for independent technical expertise to help them to participate on an equal footing?\nGoodlad's response to his question was to say that there is already access to experts and support for capability via the planning hub and Planning Aid Scotland, and she would I stay close to them as they work in this emerging sector to see how we can step up in that regard.\nAlex Kerr, SNP, said that there is a difference between data centres and hyperscale data centres, and would the SG put a stop to the latter.\nGoodlad said that applications must be decided on a case-by-case basis, but the draft policy sets high environmental standards, and that greenfield sites will not be supported, on principle.\nCarol Mochan, Lab. said:\n𝐀𝐦𝐚𝐳𝐢𝐧𝐠 𝐜𝐚𝐦𝐩𝐚𝐢𝐠𝐧𝐞𝐫𝐬 𝐚𝐧𝐝 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐡𝐚𝐯𝐞 𝐡𝐚𝐝 𝐚𝐧 𝐢𝐧𝐜𝐫𝐞𝐝𝐢𝐛𝐥𝐲 𝐝𝐢𝐟𝐟𝐢𝐜𝐮𝐥𝐭 𝐭𝐢𝐦𝐞, 𝐚𝐧𝐝 𝐭𝐨𝐝𝐚𝐲’𝐬 𝐬𝐭𝐚𝐭𝐞𝐦𝐞𝐧𝐭 𝐩𝐫𝐨𝐯𝐢𝐝𝐞𝐬 𝐧𝐨 𝐟𝐮𝐫𝐭𝐡𝐞𝐫 𝐜𝐥𝐚𝐫𝐢𝐭𝐲 𝐚𝐛𝐨𝐮𝐭 𝐭𝐡𝐞 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭’𝐬 𝐩𝐨𝐬𝐢𝐭𝐢𝐨𝐧. 𝐈 𝐚𝐦 𝐬𝐮𝐫𝐞 𝐭𝐡𝐚𝐭 𝐜𝐚𝐦𝐩𝐚𝐢𝐠𝐧𝐞𝐫𝐬 𝐰𝐢𝐥𝐥 𝐰𝐞𝐥𝐜𝐨𝐦𝐞 𝐭𝐡𝐚𝐭 𝐬𝐭𝐚𝐭𝐞𝐦𝐞𝐧𝐭, 𝐛𝐮𝐭 𝐰𝐡𝐚𝐭 𝐡𝐚𝐩𝐩𝐞𝐧𝐬 𝐧𝐞𝐱𝐭 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐚𝐛𝐬𝐨𝐥𝐮𝐭𝐞𝐥𝐲 𝐜𝐫𝐮𝐜𝐢𝐚𝐥. 𝐓𝐡𝐞 𝐦𝐢𝐧𝐢𝐬𝐭𝐞𝐫 𝐟𝐚𝐢𝐥𝐞𝐝 𝐭𝐨 𝐦𝐚𝐤𝐞 𝐚𝐧𝐲 𝐫𝐞𝐟𝐞𝐫𝐞𝐧𝐜𝐞 𝐭𝐨 𝐭𝐡𝐞 𝐩𝐨𝐭𝐞𝐧𝐭𝐢𝐚𝐥 𝐡𝐞𝐚𝐥𝐭𝐡 𝐢𝐦𝐩𝐚𝐜𝐭𝐬 𝐨𝐟 𝐀𝐈 𝐝𝐚𝐭𝐚 𝐜𝐞𝐧𝐭𝐫𝐞𝐬, 𝐝𝐞𝐬𝐩𝐢𝐭𝐞 𝐦𝐨𝐫𝐞 𝐭𝐡𝐚𝐧 𝟔𝟎 𝐡𝐞𝐚𝐥𝐭𝐡 𝐞𝐱𝐩𝐞𝐫𝐭𝐬 𝐚𝐧𝐝 𝐨𝐫𝐠𝐚𝐧𝐢𝐬𝐚𝐭𝐢𝐨𝐧𝐬 𝐰𝐫𝐢𝐭𝐢𝐧𝐠 𝐭𝐨 𝐭𝐡𝐞 𝐒𝐜𝐨𝐭𝐭𝐢𝐬𝐡 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐭𝐨 𝐜𝐚𝐥𝐥 𝐟𝐨𝐫 𝐚𝐧 𝐢𝐧𝐝𝐞𝐩𝐞𝐧𝐝𝐞𝐧𝐭 𝐚𝐬𝐬𝐞𝐬𝐬𝐦𝐞𝐧𝐭 𝐨𝐟 𝐭𝐡𝐞 𝐢𝐬𝐬𝐮𝐞. 𝐀𝐥𝐨𝐧𝐠𝐬𝐢𝐝𝐞 𝐭𝐡𝐞 𝐜𝐨𝐧𝐬𝐮𝐥𝐭𝐚𝐭𝐢𝐨𝐧, 𝐰𝐢𝐥𝐥 𝐭𝐡𝐞 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐜𝐨𝐦𝐦𝐢𝐭 𝐭𝐨 𝐜𝐨𝐦𝐦𝐢𝐬𝐬𝐢𝐨𝐧𝐢𝐧𝐠 𝐚𝐧 𝐢𝐧𝐝𝐞𝐩𝐞𝐧𝐝𝐞𝐧𝐭 𝐚𝐬𝐬𝐞𝐬𝐬𝐦𝐞𝐧𝐭, 𝐬𝐨 𝐭𝐡𝐚𝐭 𝐰𝐞 𝐜𝐚𝐧 𝐟𝐮𝐥𝐥𝐲 𝐮𝐧𝐝𝐞𝐫𝐬𝐭𝐚𝐧𝐝 𝐭𝐡𝐞 𝐩𝐨𝐭𝐞𝐧𝐭𝐢𝐚𝐥 𝐜𝐨𝐧𝐬𝐞𝐪𝐮𝐞𝐧𝐜𝐞𝐬 𝐨𝐟 𝐀𝐈 𝐝𝐚𝐭𝐚 𝐜𝐞𝐧𝐭𝐫𝐞𝐬 𝐟𝐨𝐫 𝐩𝐮𝐛𝐥𝐢𝐜 𝐡𝐞𝐚𝐥𝐭𝐡?\nGoodlad said that she couldn't have been clearer.  In answer to the specific question, she said:\n𝐎𝐧 𝐌𝐬 𝐌𝐨𝐜𝐡𝐚𝐧’𝐬 𝐬𝐩𝐞𝐜𝐢𝐟𝐢𝐜 𝐪𝐮𝐞𝐬𝐭𝐢𝐨𝐧 𝐚𝐛𝐨𝐮𝐭 𝐡𝐞𝐚𝐥𝐭𝐡, 𝐭𝐡𝐞 𝐢𝐦𝐩𝐚𝐜𝐭 𝐚𝐬𝐬𝐞𝐬𝐬𝐦𝐞𝐧𝐭, 𝐰𝐡𝐢𝐜𝐡 𝐦𝐞𝐦𝐛𝐞𝐫𝐬 𝐰𝐢𝐥𝐥 𝐧𝐨𝐭 𝐡𝐚𝐯𝐞 𝐬𝐞𝐞𝐧 𝐢𝐧 𝐭𝐡𝐞 𝐜𝐨𝐧𝐬𝐮𝐥𝐭𝐚𝐭𝐢𝐨𝐧, 𝐢𝐬 𝐜𝐨𝐦𝐢𝐧𝐠 𝐢𝐧 𝟐𝟎𝟐𝟕. 𝐈 𝐰𝐢𝐥𝐥 𝐞𝐧𝐬𝐮𝐫𝐞 𝐭𝐡𝐚𝐭 𝐰𝐞 𝐢𝐧𝐜𝐥𝐮𝐝𝐞 𝐡𝐞𝐚𝐥𝐭𝐡 𝐚𝐬 𝐩𝐚𝐫𝐭 𝐨𝐟 𝐭𝐡𝐞 𝐞𝐧𝐯𝐢𝐫𝐨𝐧𝐦𝐞𝐧𝐭𝐚𝐥 𝐢𝐦𝐩𝐚𝐜𝐭 𝐚𝐬𝐬𝐞𝐬𝐬𝐦𝐞𝐧𝐭. 𝐈 𝐚𝐦 𝐡𝐚𝐩𝐩𝐲 𝐭𝐨 𝐞𝐧𝐠𝐚𝐠𝐞 𝐰𝐢𝐭𝐡 𝐏𝐮𝐛𝐥𝐢𝐜 𝐇𝐞𝐚𝐥𝐭𝐡 𝐒𝐜𝐨𝐭𝐥𝐚𝐧𝐝 𝐨𝐧 𝐭𝐡𝐚𝐭. 𝐈𝐧𝐝𝐞𝐞𝐝, 𝐦𝐲 𝐨𝐟𝐟𝐢𝐜𝐢𝐚𝐥𝐬 𝐡𝐚𝐯𝐞 𝐚𝐥𝐫𝐞𝐚𝐝𝐲 𝐦𝐞𝐭 𝐏𝐮𝐛𝐥𝐢𝐜 𝐇𝐞𝐚𝐥𝐭𝐡 𝐒𝐜𝐨𝐭𝐥𝐚𝐧𝐝 𝐨𝐧 𝐭𝐡𝐞 𝐦𝐚𝐭𝐭𝐞𝐫, 𝐚𝐧𝐝 𝐭𝐡𝐚𝐭 𝐜𝐨𝐧𝐯𝐞𝐫𝐬𝐚𝐭𝐢𝐨𝐧 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐨𝐧𝐠𝐨𝐢𝐧𝐠. 𝐖𝐞 𝐰𝐢𝐥𝐥 𝐧𝐨𝐭 𝐥𝐞𝐚𝐯𝐞 𝐚𝐧𝐲 𝐬𝐭𝐨𝐧𝐞 𝐮𝐧𝐭𝐮𝐫𝐧𝐞𝐝 𝐨𝐧 𝐭𝐡𝐞 𝐢𝐬𝐬𝐮𝐞.\nStuart McMillan, SNP asked if back-up fossil fuel generation would be prohibited.  Goodlad said it would.\nMark Ruskell, Green, said:\n𝐀𝐭 𝐥𝐚𝐬𝐭, 𝐚𝐟𝐭𝐞𝐫 𝐬𝐢𝐱 𝐦𝐨𝐧𝐭𝐡𝐬 𝐨𝐟 𝐚𝐬𝐤𝐢𝐧𝐠, 𝐰𝐞 𝐟𝐢𝐧𝐚𝐥𝐥𝐲 𝐡𝐚𝐯𝐞 𝐚 𝐩𝐮𝐛𝐥𝐢𝐜 𝐜𝐨𝐧𝐬𝐮𝐥𝐭𝐚𝐭𝐢𝐨𝐧, 𝐰𝐡𝐢𝐜𝐡 𝐈 𝐰𝐞𝐥𝐜𝐨𝐦𝐞—𝐭𝐡𝐚𝐭 𝐢𝐬 𝐭𝐡𝐚𝐧𝐤𝐬 𝐭𝐨 𝐭𝐡𝐞 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐭𝐡𝐚𝐭 𝐡𝐚𝐯𝐞 𝐛𝐞𝐞𝐧 𝐚𝐛𝐬𝐨𝐥𝐮𝐭𝐞𝐥𝐲 𝐫𝐞𝐥𝐞𝐧𝐭𝐥𝐞𝐬𝐬 𝐨𝐧 𝐭𝐡𝐞 𝐢𝐬𝐬𝐮𝐞, 𝐦𝐚𝐧𝐲 𝐨𝐟 𝐰𝐡𝐨𝐦 𝐣𝐨𝐢𝐧 𝐮𝐬 𝐢𝐧 𝐭𝐡𝐞 𝐜𝐡𝐚𝐦𝐛𝐞𝐫.\n𝐇𝐨𝐰𝐞𝐯𝐞𝐫, 𝐭𝐡𝐞 𝐦𝐢𝐧𝐢𝐬𝐭𝐞𝐫 𝐡𝐚𝐬 𝐦𝐞𝐧𝐭𝐢𝐨𝐧𝐞𝐝 𝐬𝐞𝐯𝐞𝐫𝐚𝐥 𝐭𝐢𝐦𝐞𝐬 𝐭𝐡𝐚𝐭 𝐬𝐡𝐞 𝐝𝐨𝐞𝐬 𝐧𝐨𝐭 𝐞𝐱𝐩𝐞𝐜𝐭 𝐥𝐢𝐯𝐞 𝐚𝐩𝐩𝐥𝐢𝐜𝐚𝐭𝐢𝐨𝐧𝐬 𝐭𝐨 𝐛𝐞 𝐝𝐞𝐜𝐢𝐝𝐞𝐝 𝐛𝐞𝐟𝐨𝐫𝐞 𝐭𝐡𝐞 𝐠𝐮𝐢𝐝𝐚𝐧𝐜𝐞 𝐢𝐬 𝐟𝐢𝐧𝐚𝐥𝐢𝐬𝐞𝐝. 𝐖𝐢𝐥𝐥 𝐬𝐡𝐞 𝐛𝐞 𝐜𝐥𝐞𝐚𝐫𝐞𝐫 𝐚𝐧𝐝 𝐜𝐨𝐧𝐟𝐢𝐫𝐦 𝐭𝐡𝐚𝐭 𝐧𝐨 𝐝𝐞𝐜𝐢𝐬𝐢𝐨𝐧𝐬 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐦𝐚𝐝𝐞 𝐮𝐧𝐭𝐢𝐥 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐡𝐚𝐯𝐞 𝐡𝐚𝐝 𝐭𝐡𝐞𝐢𝐫 𝐬𝐚𝐲 𝐨𝐧 𝐭𝐡𝐞 𝐠𝐮𝐢𝐝𝐚𝐧𝐜𝐞?\nOn the specific question, Goodland responded:\n𝐀𝐬 𝐈 𝐬𝐚𝐢𝐝, 𝐈 𝐞𝐱𝐩𝐞𝐜𝐭 𝐭𝐡𝐚𝐭 𝐧𝐨𝐭 𝐨𝐧𝐞 𝐩𝐥𝐚𝐧𝐧𝐢𝐧𝐠 𝐝𝐞𝐜𝐢𝐬𝐢𝐨𝐧 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐭𝐚𝐤𝐞𝐧 𝐛𝐞𝐟𝐨𝐫𝐞 𝐂𝐡𝐫𝐢𝐬𝐭𝐦𝐚𝐬, 𝐚𝐧𝐝 𝐭𝐡𝐚𝐭 𝐬𝐭𝐚𝐧𝐝𝐬. 𝐈 𝐚𝐦 𝐬𝐭𝐚𝐧𝐝𝐢𝐧𝐠 𝐡𝐞𝐫𝐞 𝐭𝐨𝐝𝐚𝐲 𝐭𝐨 𝐬𝐚𝐲 𝐭𝐡𝐚𝐭 𝐈 𝐞𝐱𝐩𝐞𝐜𝐭 𝐭𝐡𝐚𝐭 𝐧𝐨𝐭 𝐨𝐧𝐞 𝐩𝐥𝐚𝐧𝐧𝐢𝐧𝐠 𝐝𝐞𝐜𝐢𝐬𝐢𝐨𝐧 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐭𝐚𝐤𝐞𝐧 𝐛𝐞𝐟𝐨𝐫𝐞 𝐭𝐡𝐞 𝐞𝐧𝐝 𝐨𝐟 𝐜𝐨𝐧𝐬𝐮𝐥𝐭𝐚𝐭𝐢𝐨𝐧.\nJamie Langan, Reform, asked, because guidance said no fossil-fuel back-up and data centres need to operate all the time, did that mean that the SG would be reconsidering nuclear.\nGoodlad said that data centres require baseload; that nuclear is one of the lazy options and that between offshore and onshore wind, battery storage and hydro - a mix of types of technology to flatten out intermittency, it was achievable.\nEmma Roddick, SNP, asked:\n𝐂𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐢𝐞𝐬 𝐚𝐜𝐫𝐨𝐬𝐬 𝐭𝐡𝐞 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝𝐬 𝐡𝐨𝐬𝐭 𝐞𝐱𝐭𝐞𝐧𝐬𝐢𝐯𝐞 𝐫𝐞𝐧𝐞𝐰𝐚𝐛𝐥𝐞 𝐢𝐧𝐟𝐫𝐚𝐬𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐞, 𝐲𝐞𝐭 𝐬𝐭𝐢𝐥𝐥 𝐟𝐚𝐜𝐞 𝐠𝐫𝐢𝐝 𝐛𝐨𝐭𝐭𝐥𝐞𝐧𝐞𝐜𝐤𝐬 𝐟𝐨𝐫 𝐩𝐫𝐨𝐣𝐞𝐜𝐭𝐬 𝐢𝐧𝐯𝐨𝐥𝐯𝐢𝐧𝐠 𝐭𝐫𝐚𝐧𝐬𝐩𝐨𝐫𝐭, 𝐡𝐨𝐮𝐬𝐢𝐧𝐠 𝐚𝐧𝐝 𝐛𝐮𝐬𝐢𝐧𝐞𝐬𝐬. 𝐇𝐨𝐰 𝐰𝐢𝐥𝐥 𝐭𝐡𝐞 𝐧𝐞𝐰 𝐟𝐫𝐚𝐦𝐞𝐰𝐨𝐫𝐤 𝐞𝐧𝐬𝐮𝐫𝐞 𝐭𝐡𝐚𝐭 𝐡𝐲𝐩𝐞𝐫𝐬𝐜𝐚𝐥𝐞 𝐝𝐚𝐭𝐚 𝐜𝐞𝐧𝐭𝐫𝐞 𝐚𝐩𝐩𝐥𝐢𝐜𝐚𝐭𝐢𝐨𝐧𝐬 𝐝𝐨 𝐧𝐨𝐭 𝐜𝐫𝐨𝐰𝐝 𝐨𝐮𝐭 𝐥𝐨𝐜𝐚𝐥 𝐠𝐫𝐢𝐝 𝐜𝐚𝐩𝐚𝐜𝐢𝐭𝐲 𝐢𝐧 𝐭𝐡𝐞 𝐇𝐢𝐠𝐡𝐥𝐚𝐧𝐝𝐬? 𝐖𝐡𝐚𝐭 𝐫𝐞𝐪𝐮𝐢𝐫𝐞𝐦𝐞𝐧𝐭𝐬 𝐰𝐢𝐥𝐥 𝐛𝐞 𝐩𝐥𝐚𝐜𝐞𝐝 𝐨𝐧 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐞𝐫𝐬 𝐭𝐨 𝐝𝐞𝐥𝐢𝐯𝐞𝐫 𝐚𝐜𝐭𝐮𝐚𝐥 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐛𝐞𝐧𝐞𝐟𝐢𝐭, 𝐫𝐚𝐭𝐡𝐞𝐫 𝐭𝐡𝐚𝐧 𝐭𝐫𝐞𝐚𝐭𝐢𝐧𝐠 𝐒𝐜𝐨𝐭𝐥𝐚𝐧𝐝 𝐩𝐮𝐫𝐞𝐥𝐲 𝐚𝐬 𝐚 𝐬𝐨𝐮𝐫𝐜𝐞 𝐨𝐟 𝐜𝐡𝐞𝐚𝐩 𝐞𝐧𝐞𝐫𝐠𝐲 𝐚𝐧𝐝 𝐥𝐚𝐧𝐝?\nGoodlad said that grid connections is the province of NESO, and that the SG would await the SSEP, and that the two governments should work in tandem.\nOn community benefit, she said that they couldn't mandate it, but they would be creative in exploring every avenue open.\nThe last question came from David Barratt, on waste heat.  He asked if the SG would lay down a clear requirement that developers should fund and develop heat networks.\nThis was Goodlad's answer to that:\n𝐓𝐡𝐞 𝐝𝐫𝐚𝐟𝐭 𝐝𝐞𝐟𝐢𝐧𝐢𝐭𝐢𝐨𝐧 𝐫𝐞𝐪𝐮𝐢𝐫𝐞𝐬 𝐫𝐞𝐮𝐬𝐞 𝐨𝐟 𝐞𝐱𝐜𝐞𝐬𝐬 𝐡𝐞𝐚𝐭, 𝐭𝐚𝐤𝐢𝐧𝐠 𝐢𝐧𝐭𝐨 𝐚𝐜𝐜𝐨𝐮𝐧𝐭 𝐢𝐭𝐬 𝐩𝐫𝐨𝐱𝐢𝐦𝐢𝐭𝐲 𝐭𝐨 𝐚𝐧 𝐞𝐱𝐢𝐬𝐭𝐢𝐧𝐠 𝐨𝐫 𝐩𝐨𝐭𝐞𝐧𝐭𝐢𝐚𝐥 𝐡𝐞𝐚𝐭 𝐧𝐞𝐭𝐰𝐨𝐫𝐤. 𝐓𝐡𝐫𝐨𝐮𝐠𝐡 𝐭𝐡𝐞 𝐜𝐨𝐧𝐬𝐮𝐥𝐭𝐚𝐭𝐢𝐨𝐧 𝐩𝐫𝐨𝐜𝐞𝐬𝐬, 𝐰𝐞 𝐜𝐚𝐧 𝐟𝐮𝐫𝐭𝐡𝐞𝐫 𝐞𝐱𝐩𝐥𝐨𝐫𝐞 𝐭𝐡𝐞 𝐩𝐫𝐚𝐜𝐭𝐢𝐜𝐚𝐥𝐢𝐭𝐢𝐞𝐬 𝐨𝐟 𝐝𝐞𝐥𝐢𝐯𝐞𝐫𝐲.",
-      "contentFingerprint": "a352130917b83e85b15694c7a2d6a2ea59a714dfa64eb7581fa716fce31e29bb",
-      "photos": [
-        "media/facebook/1602193418604619/photo_1.png"
+        "media/facebook/1636732121068063/photo_1.png"
       ],
       "mediaCount": 1,
       "categories": [
         "BESS",
         "Data Centre",
-        "Hybrid",
-        "Onshore Wind"
-      ]
-    },
-    {
-      "id": "1883928742647372",
-      "date": "2026-12-09",
-      "title": "Essex Suffolk Norfolk Pylons",
-      "provenance": {
-        "title": {
-          "method": "neutral"
-        },
-        "bodyText": {
-          "method": "content_before_first_comment"
-        },
-        "photos": {
-          "method": "screenshot"
-        },
-        "categories": {
-          "method": "keyword"
-        }
-      },
-      "source": {
-        "type": "facebook_group",
-        "name": "Essex Suffolk Norfolk Pylons",
-        "label": "Facebook · Essex Suffolk Norfolk Pylons",
-        "url": "https://www.facebook.com/groups/pylonseastanglia/posts/1883928742647372/"
-      },
-      "thin": false,
-      "bodyText": "As Richard Rout says here, infrastructure begets infrastructure.\nThe N2T pylons have always been about facilitating things like batteries and solar farms (although we have been told it is about N Sea wind…)\nData centre proposal at Bramford\nhttps://www.eadt.co.uk/.../26789171.suffolk-face-data.../...\nEADT.CO.UK Could Suffolk become the next battleground over controversial data centres?",
-      "contentFingerprint": "83903258fa8414ce7d7932a61db7554ca268cd52255e37508d719353f68901ff",
-      "photos": [
-        "media/facebook/1883928742647372/photo_1.png"
-      ],
-      "mediaCount": 1,
-      "links": [
-        {
-          "text": "https://www.eadt.co.uk/.../26789171.suffolk-face-data.../...",
-          "url": "https://www.eadt.co.uk/news/26789171.suffolk-face-data-centre-interest-opposition-grows/?ref=rss"
-        },
-        {
-          "text": "EADT.CO.UK Could Suffolk become the next battleground over controversial data centres?",
-          "url": "https://www.eadt.co.uk/news/26789171.suffolk-face-data-centre-interest-opposition-grows/?ref=rss"
-        }
-      ],
-      "categories": [
-        "Data Centre",
-        "OHL (Pylons)",
-        "Solar"
-      ]
-    },
-    {
-      "id": "30471586212443717",
-      "date": "2026-12-09",
-      "title": "Scotland Against Spin",
-      "provenance": {
-        "title": {
-          "method": "neutral"
-        },
-        "bodyText": {
-          "method": "content_before_first_comment"
-        },
-        "photos": {
-          "method": "screenshot"
-        }
-      },
-      "source": {
-        "type": "facebook_group",
-        "name": "Scotland Against Spin",
-        "label": "Facebook · Scotland Against Spin",
-        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30471586212443717/"
-      },
-      "thin": false,
-      "bodyText": "THE Scottish Government has announced a record amount of investment in climate action. As part of its proposed Budget for 2027-28, the Government announced that £5.1 billion would be invested in tackling the climate emergency, creating jobs and protecting communities on the frontline of climate change.\nSome £63.5 million has been allocated to supporting Scotland’s offshore wind industry and its supply chain, which the Scottish Government said could help create thousands of green jobs.\nTHENATIONAL.SCOT Scottish Government announces record £5.1bn investment in climate action",
-      "contentFingerprint": "87dbfc527d05b5c40f62d7230a165bd00346aa0835ac05976064e8df743abef5",
-      "photos": [
-        "media/facebook/30471586212443717/photo_1.png"
-      ],
-      "mediaCount": 1,
-      "links": [
-        {
-          "text": "THENATIONAL.SCOT Scottish Government announces record £5.1bn investment in climate action",
-          "url": "https://www.thenational.scot/news/26798156.scottish-government-announces-record-5-1bn-climate-investment/"
-        }
-      ]
-    },
-    {
-      "id": "1602138231943471",
-      "date": "2026-12-09",
-      "title": "Wind Energy's Absurd",
-      "provenance": {
-        "title": {
-          "method": "neutral"
-        },
-        "bodyText": {
-          "method": "content_before_first_comment"
-        },
-        "photos": {
-          "method": "screenshot"
-        },
-        "categories": {
-          "method": "keyword"
-        }
-      },
-      "source": {
-        "type": "facebook_group",
-        "name": "Wind Energy's Absurd",
-        "label": "Facebook · Wind Energy's Absurd",
-        "url": "https://www.facebook.com/WindEnergysAbsurd/posts/1602138231943471"
-      },
-      "thin": false,
-      "bodyText": "𝐓𝐡𝐞 𝐒𝐆'𝐬 𝐈𝐧𝐭𝐞𝐫𝐢𝐦 𝐏𝐥𝐚𝐧𝐧𝐢𝐧𝐠 𝐆𝐮𝐢𝐝𝐚𝐧𝐜𝐞\n𝐓𝐡𝐞 𝟓𝟎𝐌𝐖 𝐭𝐡𝐫𝐞𝐬𝐡𝐨𝐥𝐝\nThe Scottish Government has introduced a requirement for Environmental Impact Assessment for new data centres exceeding 50MW power capacity.\nIt also requires planning authorities to notify Scottish Ministers within seven days of validating an application exceeding that threshold.\nThe EIA requirement applies to applications already submitted but not yet determined when the relevant Direction came into force.\nBelow 50MW, EIA requirements are still considered on a case-by-case basis under the existing regulations.\nN.B. This is worth noting because the national framework itself asks whether its policy should apply to all large-scale data centres and whether a 50MW threshold should be specified.\nThe consultation is therefore still considering the scope of the final policy, even though the separate EIA Direction already establishes a 50MW threshold for that particular purpose.\n𝐆𝐫𝐢𝐝 𝐜𝐨𝐧𝐧𝐞𝐜𝐭𝐢𝐨𝐧\nParagraph 5.19 is particularly interesting. It expressly states that:\nAn existing grid connection is not however required for a planning application to be made and determined.\nThe guidance explains that grid connection is a separate process managed by NESO and the electricity network operators.\nIt also confirms that Scottish Ministers have no powers to direct NESO's reserved electricity-system functions.\nApplicants are encouraged to engage early with network operators, normally SSE and SPEN, and provide information on:\n- Anticipated final electricity demand.\n- Phasing arrangements.\n- Backup generation and energy storage.\n- Renewable and low-carbon energy opportunities.\n- The status of any connection application or offer.\n- Whether the development could help reduce electricity curtailment and support the wider electricity system.\n𝐁𝐚𝐜𝐤𝐮𝐩 𝐠𝐞𝐧𝐞𝐫𝐚𝐭𝐢𝐨𝐧 𝐚𝐧𝐝 𝐁𝐄𝐒𝐒\nThe guidance acknowledges that data centres require a substantial and continuous electricity supply and may need backup generation and storage, including BESS, to maintain continuity when grid supply is interrupted.\nIt also recognises that fossil-fuel backup generation would add greenhouse gas emissions which have not been accounted for in Scotland's Climate Change Plan.\nApplicants must provide information on expected operating hours and testing regimes for backup generation.\nThere is an interesting point of potential tension between the two documents here.\nThe draft framework's green data centre definition requires emergency backup arrangements which do not rely on fossil fuels.\nThe interim planning guidance, meanwhile, discusses combustion-based backup generation, including bio-based fuels, and the associated air quality and permitting requirements.\n𝐇𝐞𝐚𝐭 𝐫𝐞𝐜𝐨𝐯𝐞𝐫𝐲\nThe guidance places considerable emphasis on waste heat.\nApplicants are encouraged to consider heat network opportunities at the site-selection stage and engage with local authorities, heat network operators and major heat users.\nA Heat and Power Plan should demonstrate how recovered energy will be used.\nHowever, the guidance makes an interesting technical observation: heat recovery temperatures from data centres are not likely to be high enough to support electricity production.\nIt anticipates further Scottish Government guidance on Heat and Power Plans in spring 2027.\n𝐖𝐚𝐭𝐞𝐫 𝐜𝐨𝐧𝐬𝐮𝐦𝐩𝐭𝐢𝐨𝐧\nThis is another substantial issue. The guidance acknowledges growing pressures on Scotland's water resources, particularly in parts of the north and east.\nIt encourages:\n- Recycled or non-drinking water.\n- Closed-loop, non-evaporative cooling.\n- Water-neutral or low-impact solutions.\n- Early engagement with Scottish Water.\n- Assessment of wastewater requirements and potential impacts on existing customers.\nScottish Water considers data centre wastewater to be trade effluent, requiring appropriate consent.\nThe guidance also requires consideration of water availability during periods of scarcity and future climate change.\n𝐋𝐚𝐧𝐝𝐬𝐜𝐚𝐩𝐞, 𝐧𝐨𝐢𝐬𝐞 𝐚𝐧𝐝 𝐜𝐮𝐦𝐮𝐥𝐚𝐭𝐢𝐯𝐞 𝐞𝐟𝐟𝐞𝐜𝐭𝐬\nThere is a fairly comprehensive list of planning considerations.\nThe guidance specifically identifies the potential for industrial-looking buildings to affect landscape character and visual amenity.\nIt also recognises the potential for cumulative effects from data centres, BESS, overhead lines and other energy infrastructure.\nNoise assessments must consider cooling equipment, ventilation, transformers, substations and backup generation.\nTransport assessments must consider construction and operational traffic, including abnormal loads and interactions with associated energy and grid infrastructure.\nThe guidance also addresses biodiversity, protected sites, historic assets, flood risk, soils and climate resilience.\n𝐖𝐡𝐚𝐭 𝐡𝐚𝐩𝐩𝐞𝐧𝐬 𝐧𝐞𝐱𝐭?\nAs we said in Part 1, the consultation will go on until June next year.\nThe SG has said that during the consultation period,  there are several assessments to come:\nStrategic Environmental Assessment Environmental Report \nBusiness and Regulatory Impact Assessment \nEquality Impact Assessment \nFairer Scotland Duty \nChild Rights and Wellbeing Impact Assessment \nIsland Communities Impact Assessment",
-      "contentFingerprint": "d3f074123a937f013fb63bd4ef614fb21708b50025e940e2e8fa47ed4c647f2e",
-      "photos": [
-        "media/facebook/1602138231943471/photo_1.png"
-      ],
-      "mediaCount": 1,
-      "categories": [
-        "BESS",
-        "Data Centre",
-        "OHL (Pylons)",
         "Substation"
       ]
     },
     {
-      "id": "30471335625802109",
-      "date": "2026-12-09",
-      "title": "Scotland Against Spin",
+      "id": "1636643224410286",
+      "date": "2026-12-13",
+      "title": "Say No To Cato Data Centre",
       "provenance": {
         "title": {
           "method": "neutral"
@@ -401,22 +183,28 @@
       },
       "source": {
         "type": "facebook_group",
-        "name": "Scotland Against Spin",
-        "label": "Facebook · Scotland Against Spin",
-        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30471335625802109/"
+        "name": "Say No To Cato Data Centre",
+        "label": "Facebook · Say No To Cato Data Centre",
+        "url": "https://www.facebook.com/groups/1472242997516977/posts/1636643224410286/"
       },
       "thin": false,
-      "bodyText": "EnergyPathways CEO Ben Clube claims batteries won't be able to handle wind power's multi-day surpluses, and wants to build the UK's largest long-duration energy storage facility to do the job\nTo solve this, EnergyPathways is developing the Marram Energy Storage Hub (MESH), located in the East Irish Sea roughly 11 miles off the Lancashire coast and connected onshore at Barrow-in-Furness.\nUnderground salt caverns. Rather than using chemical batteries, MESH plans to carve massive caverns into natural salt layers beneath the seabed.\nCompressed air and hydrogen. Excess wind electricity will be used to pump compressed air into the caverns and produce green hydrogen. When wind generation drops, the stored air and gas are released to generate electricity.\nMassive scale. Designated as a project of \"National Significance\" by the UK government, the facility aims to deliver 300 MW of power output and 55 GWh of storage capacity—enough to supply continuous power for over 100 hours (more than four days).\nTimeline. Following engineering and design work with Jacobs and regulatory processes with Ofgem, EnergyPathways targets a final investment decision in 2028 and first operations around 2031",
-      "contentFingerprint": "dab32d4ddea8fe50aef6e15becb8ad029db1cf6c8c99ee106012be0590ccfa1c",
+      "bodyText": "Posting this here in case people haven't seen it. This is from the Raith Rovers News website. Might be worth exploring what community benefits previous ILI projects have delivered. Anyone up for undertaking some research, probably won't take long?\nRAITHROVERSNEWS.CO.UK Raith Rovers fans to vote on ILI Group stadium partnership",
+      "contentFingerprint": "2447f01466611632136ebe84962bca0564a699b100224ee8859d08d7e415282b",
       "photos": [
-        "media/facebook/30471335625802109/photo_1.png"
+        "media/facebook/1636643224410286/photo_1.png"
       ],
-      "mediaCount": 1
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "RAITHROVERSNEWS.CO.UK Raith Rovers fans to vote on ILI Group stadium partnership",
+          "url": "https://raithroversnews.co.uk/news/raith-rovers-ili-group-sponsorship-fan-vote-stadium"
+        }
+      ]
     },
     {
-      "id": "1602121748611786",
-      "date": "2026-12-09",
-      "title": "Wind Energy's Absurd",
+      "id": "1171349915294789",
+      "date": "2026-12-13",
+      "title": "Communities B4 Power Companies",
       "provenance": {
         "title": {
           "method": "neutral"
@@ -433,83 +221,141 @@
       },
       "source": {
         "type": "facebook_group",
-        "name": "Wind Energy's Absurd",
-        "label": "Facebook · Wind Energy's Absurd",
-        "url": "https://www.facebook.com/WindEnergysAbsurd/posts/1602121748611786"
+        "name": "Communities B4 Power Companies",
+        "label": "Facebook · Communities B4 Power Companies",
+        "url": "https://www.facebook.com/groups/221782186918238/posts/1171349915294789/"
       },
       "thin": false,
-      "bodyText": "We've now been through the Scottish Government's 𝐍𝐚𝐭𝐢𝐨𝐧𝐚𝐥 𝐃𝐚𝐭𝐚 𝐂𝐞𝐧𝐭𝐫𝐞 𝐅𝐫𝐚𝐦𝐞𝐰𝐨𝐫𝐤, out to consultation until 8 June 2027, and its interim guidance.  We're taking this in three parts.\n1.  The framework\n2.  The interim guidance\n3.  What was said in Holyrood yesterday.\nHannah Mary Goodlad announced that the SG was calling in the five large-scale data centre applications in the planning system - for determination by Ministers.\n𝐓𝐡𝐞 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭'𝐬 𝐬𝐭𝐚𝐭𝐞𝐝 𝐚𝐦𝐛𝐢𝐭𝐢𝐨𝐧\nThe Scottish Government wants to attract investment in data centres, citing:\n- Scotland's renewable energy resources.\n- Its skilled workforce and research base.\n- Opportunities for the digital economy and AI.\n- Greater security and resilience of public services.\n- Digital sovereignty and reduced dependence on a small number of global technology providers.\nThere is also an interesting reference to potential state equity investment in data centres, which could provide both greater data security and a source of revenue for the Scottish Government.\nThat is an option they say they will consider, rather than a firm commitment.\nHowever, the Government acknowledges public concerns about the effects of large-scale data centres on communities, the environment and infrastructure.\nIts proposed response is that only developments meeting high sustainability standards will be supported.\n𝐓𝐡𝐫𝐞𝐞 𝐭𝐞𝐬𝐭𝐬 𝐟𝐨𝐫 𝐬𝐮𝐩𝐩𝐨𝐫𝐭\nThe framework establishes three requirements. A proposal must:\n1. Qualify as a green data centre.\n2. Satisfy the statutory planning requirements, including NPF4 and the relevant Local Development Plan.\n3. Make a further contribution to the social and economic wellbeing of affected communities.\nOnce finalised and adopted, the relevant policy provisions are intended to become a material consideration in planning decisions.\n𝐖𝐡𝐚𝐭 𝐜𝐨𝐧𝐬𝐭𝐢𝐭𝐮𝐭𝐞𝐬 𝐚 𝐠𝐫𝐞𝐞𝐧 𝐝𝐚𝐭𝐚 𝐜𝐞𝐧𝐭𝐫𝐞?\nThe proposed definition has six requirements.\n1.  Energy         Exclusively renewable and low-carbon energy sources, with non-\n                                fossil fuel emergency back-up\n2.  Efficiency Energy-efficient design, with a target PUE of 1.3 or better\n3.  Land         Brownfield land reuse; expressly excluding prime agricultural land,  \n                                greenfield land, and flood-risk areas\n4.  Water         Minimise consumption, favour non-drinking water and closed-loop,\n                                non-evaporative cooling\n5.  Heat         Reuse surplus heat, considering existing or potential heat networks\n6.  Economic and social benefits \n                                Employment, Scottish supply-chain opportunities and  \n                                demonstrable community benefits\nThere are some interesting technical requirements in Annex A.\nApplicants are expected to provide information on:\n- Estimated annual electricity consumption.\n- Power supply arrangements and any co-located generation.\n- Network efficiency and flexible operating arrangements.\n- Backup generation, fuel, testing and anticipated operating hours.\n- Carbon Usage Effectiveness (CUE).\n- Power Usage Effectiveness (PUE).\n- Water Usage Effectiveness (WUE).\n- Forecast water consumption, including peak requirements.\n- Heat recovery arrangements.\n- Construction and permanent operational employment.\nOne important qualification: a PUE of 1.3 or better is a measure of facility energy efficiency, not a measure of the amount of electricity consumed. A very large data centre can have an excellent PUE and still consume enormous quantities of electricity. The framework itself recognises that distinction in its glossary.\n𝐒𝐩𝐚𝐭𝐢𝐚𝐥 𝐩𝐥𝐚𝐧𝐧𝐢𝐧𝐠 𝐚𝐧𝐝 𝐭𝐡𝐞 𝐞𝐥𝐞𝐜𝐭𝐫𝐢𝐜𝐢𝐭𝐲 𝐠𝐫𝐢𝐝\nThe Scottish Government says:\n- It does not expect data centres to be built in every part of Scotland.\n- It anticipates that only a very small number of large-scale developments will actually secure grid connections, obtain permission and be built.\n- It is not proposing a numerical cap or target at this stage.\n- Ministers will only support developments where need is clearly established, cumulative impacts are understood and capacity constraints are not breached.\nThe Government also says it will intervene directly to ensure that planning decisions are consistent with adopted development plan policies and take account of cumulative impacts at national level.\nIt references the proposed AI Growth Zone in Lanarkshire and the Strategic Spatial Energy Plan (SSEP), which is expected to provide evidence about where data centres might offer benefits to the energy system.\nThere is an interesting consultation question (7) here: should Scotland designate areas where data centres can be developed, or exclude particular areas, rather than simply considering applications individually?\n𝐓𝐡𝐞 𝐠𝐫𝐢𝐝 𝐜𝐨𝐧𝐧𝐞𝐜𝐭𝐢𝐨𝐧 𝐢𝐬𝐬𝐮𝐞\nThe framework acknowledges that strategic management of the electricity system is reserved to the UK Government and NESO and that Ministers can't direct NESO.\nThat is an important limitation when considering how much control the Scottish Government can actually exercise over the availability of electricity for these developments.\nThe interim guidance,  which we will post as Part 2, makes another particularly important point: a grid connection does not have to be in place before a planning application can be determined.\n𝐓𝐡𝐞 𝐏𝐮𝐛𝐥𝐢𝐜 𝐁𝐞𝐧𝐞𝐟𝐢𝐭𝐬 𝐅𝐫𝐚𝐦𝐞𝐰𝐨𝐫𝐤\nThe Government recognises that data centres can generate considerable construction expenditure and employment but have relatively small permanent workforces once operational.\nIt therefore wants developers to demonstrate lasting benefits for Scotland and the communities hosting these facilities.\nFive areas are identified:\n1. Construction and supply chains – opportunities for Scottish businesses, including SMEs, with reporting on how much expenditure goes to local and Scottish suppliers.\n2. Jobs, skills and fair work – apprenticeships, training and routes into employment, distinguishing construction jobs from permanent positions.\n3. Research and innovation – collaboration with universities, research organisations and Scottish businesses.\n4. Environmental monitoring and reporting – publication of forecast and actual electricity consumption, water consumption and emissions.\n5. Access to compute and digital capability – making computing capacity available to Scottish businesses and researchers, with details of the amount available and the terms of access.\n𝐂𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲 𝐩𝐚𝐲𝐦𝐞𝐧𝐭𝐬\nThe Government expects large-scale data centres to provide host communities with substantial, recurring financial contributions and proposes developing a Scottish reference point for payments, testing an index-linked contribution per MW of IT load per year.\nIt also proposes including any enabling renewable generation developed by the operator.\nIt says the contribution should be significantly higher than that associated with onshore wind developments.\nHowever, no actual payment rate has been set and the Government wants to work with communities, local authorities and industry to establish one.  (Cue Weasels Charter 2)\nBut...will they be enforceable?\nThe framework distinguishes between:\n- Contributions directly related to the planning decision, which can be secured through planning obligations.\n- Additional public benefits, which will be negotiated separately from the statutory planning process.\nDevelopers are expected to produce and publish voluntary Public Benefit Plans, with annual reporting on delivery.\nThe Government says that if existing legislation prevents it from securing sufficient benefits, it will consider introducing legislation.\nThe consultation also asks whether communities should have full or partial ownership stakes in data centre projects, or whether long-term income-sharing arrangements would be more practical.\n𝐌𝐨𝐧𝐢𝐭𝐨𝐫𝐢𝐧𝐠 𝐚𝐧𝐝 𝐚𝐜𝐜𝐨𝐮𝐧𝐭𝐚𝐛𝐢𝐥𝐢𝐭𝐲\nThe Government proposes establishing a national evidence base covering data centres from construction through to operation.\nIt wants to collect comparable information on:\n- Location and capacity.\n- Development phasing.\n- Forecast and actual electricity consumption.\n- Water consumption.\n- Emissions.\n- Heat reuse.\n- Public Benefit Plan commitments and actual delivery.\nThis is intended to help identify cumulative pressures on electricity and water infrastructure and establish whether the promised benefits are actually being delivered.\nThere is also an intention to explore non-domestic rates as another means of securing public value.",
-      "contentFingerprint": "19c1137004fa7040acba31228669245644a6a64fdeec9230a95d3603b9729086",
+      "bodyText": "Chaos forced on us by the clueless.\n\nThe chaotic day that shows Britain’s electricity grid is spiralling out of control\nBritain’s electricity grid is becoming unruly and expensive, with the engineers who run it increasingly forced to scramble to secure enough power to keep the lights on.\nSo far this year, the grid operator has issued 16 emergency notices warning of tight supplies – more than in the previous six years combined. Such notices tell power stations to fire up at short notice, with large fees for doing so.\nThe result is a multibillion-pound bill for consumers, who ultimately pay the tab, and a growing backlash over how the grid is being run.\nThe Conservatives claim the problems are a symptom of deep-seated issues within Britain’s energy system.\nAndrew Bowie, the shadow energy secretary, has accused the Government of “designing an electricity system, a national grid, that prioritises renewables, net zero and clean power over one that prioritises reliability and cost”.\nExperts agree that the shift to clean energy is making it harder to run the grid.\nBut the problem is being compounded by a crisis within the National Energy System Operator (Neso), the publicly owned body tasked with keeping our power supplies going at all times.\nSince the summer, Neso has been gripped by controversy over claims of a toxic culture. Management has been accused of deliberately playing down the risk of power cuts.\nLast week, its former chief executive was pushed out and his replacement has warned Neso may have “taken it for granted” that power was secure.\nThere are serious questions to be answered about the culture at Neso. But is the grid itself becoming unmanageable?\nOne chaotic day in late October shows just how difficult and costly it is becoming to manage Britain’s power system.\n100 km\nIn the days before Oct 27, Storm Austen hit southern Britain and Storm Boelo battered the North. On the day itself, the Met Office had a wind warning in force across Scotland from 3am to midnight, and the wind blew hard all day.\nKeeping Britain’s supply of electricity balanced with demand – crucial to keeping the system stable and preventing blackouts – cost £52m that day, in what became the most expensive month on record for balancing Britain’s grid.\nProblems with balancing the grid can often be traced back to Scotland, where many of Britain’s newest, biggest wind farms have been built.\nSince 2016, more wind power has been built in Scotland than in England and Wales combined. It now has almost half of Britain’s wind capacity with enough turbines to power about 49 million homes for a day, though in practice output rarely gets close to maximum.\nThe problem is that most of Britain’s electricity demand is in England and Wales, where more than nine in 10 people in Britain live. For power to get there from Scotland, it has to travel south through a small number of high-voltage cables.\nOnly three high-voltage links cross the border. Two are overhead power lines, one on each side of the country.\nThe third is a subsea cable, the Western Link, which runs down the Irish Sea to north Wales. But the capacity of all three has not kept pace with wind farm development.\nOn a windy day like Oct 27, Scotland’s wind farms can produce far more electricity than the links south can carry, and none of the links can be run flat out. Push too much power down a line and it overheats and sags, and Neso has to keep some spare capacity so that if one line fails, the others can take its load.\nNeso’s own forecasts showed that, left alone, almost 11 gigawatts (GW) would on average be trying to flow south at any given moment.\nAt the start of the day, the cables could carry 4.85GW out of Scotland at any one time, about a third of its wind capacity.\nAt 5am, that limit was cut to just 2.8GW – about a quarter of what was trying to get through.\nSo Neso reached for its usual fix: paying wind farms in Scotland to switch off.\nNeso instructed wind farms to reduce their output, holding back enough electricity to power around 23 million homes for a day.\nAt the same time, power stations in England and Wales, many of them gas-fired, were paid to start generating electricity.\nGas plants and Drax, a biomass generator, generated an extra 127 gigawatt-hours (GWh) of power that day.\nBritain also bought electricity from abroad. Through the interconnector cables landing in southern England, Neso bought 25GWh of electricity from the Netherlands, Belgium and France.\nMeanwhile, the North Sea Link brought in another 16.8GWh from Norway to Blyth, Northumberland.\nThese actions ensured that the system wasn’t overloaded and the lights stayed on. But it came at a heavy cost.\nWind farms were paid £6.4m to reduce their generation.\nGas power stations in England and Wales received £31.7m – five times as much – to increase their output.\nNeso also spent £6m buying electricity through interconnectors.\nDrax was paid another £3.4m to increase the output of its biomass units in North Yorkshire, which burn wood pellets.\nThe result was a huge bill for managing a problem that was, fundamentally, about getting electricity from one part of Britain to another.\nAll of these payments are recovered through the costs of running the electricity system, which ultimately feed into consumers’ bills.\nOne independent estimate suggests balancing the grid will add about £91 a year to a typical household electricity bill by 2030, more than double the £41 it added in 2025.\nCritics including Greg Jackson, the boss of Octopus Energy, have railed against the “grotesque” sums of cash spent on days like Oct 27, arguing that they are a sign of “broken” markets.\nGreg Jackson, chief executive of Octopus Energy, has criticised the ‘grotesque’ sums spent on powering down wind farms Credit: Charles McQuillan\nThis financial year alone, £2.8bn has already been spent on keeping the grid balanced.\nThe bill is near record levels and already 14.6pc higher than last year, with four months to go until the end of the financial year.\nExperts say this eye-popping bill is the product of a system that is struggling with the transition to green energy.\nIn the past, the grid was fed by a small number of large coal and gas-fired power plants that could easily power up or down to meet demand.\nNow, the grid is increasingly supplied by thousands of weather-dependent wind and solar farms supported by batteries, with gas plants called in to plug the gaps when renewable generation tumbles.\nThis has made the system far more complex and volatile.\n“Imagine trying to juggle lumps of jelly with wet hands,” says Richard Tice, Reform UK’s deputy leader and energy spokesman.\n“That is what Neso is doing daily with so many renewable generating sources coming into the system. It has never been done before.”\nBut Britain is also suffering from consequences of decisions taken years or even decades ago.\nPylons in front of Longannet, Scotland’s last coal-fired power station, which closed in 2016 Credit: Jeff J Mitchell/Getty Images\n“I think the broad problem here is how we’ve planned – or perhaps not planned – our electricity system over the last 15 years,” says Ben Watts, an independent energy consultant.\nThe Government’s “connect and manage” policy, first introduced in 2009, allows new power generators to connect to the high-voltage transmission network once they are ready instead of waiting for wider grid reinforcements.\nThe policy was designed to speed up the deployment of wind farms, which otherwise faced decade-long waits to begin generating.\nBut the unintended consequence has been huge congestion on today’s grid, with more wind power now being generated than the network can handle – forcing Neso to repeatedly pay generators to curtail their output.\nSince 2010, Scotland’s wind capacity has grown more than fivefold, from 2.7GW to 15.2GW.\nBut the capacity of the cables running south has not kept pace.\nScotland’s wind farms can now produce more than twice what the cables can carry. The next two new links to carry power south are not expected until 2027 and 2029.\nHowever, the market doesn’t reflect these physical constraints: under the existing national pricing system, electricity costs the same wherever you are in the country.\nIt means that a wind farm in Scotland could sell power to buyers in the South or Europe, even if there is no prospect of it getting there.\nThis is one of the factors behind the rising number of system warnings, known as electricity margin notices, and it causes havoc for Neso.\nThe problem begins when cheap but undeliverable wind makes Britain’s national electricity price artificially cheaper.\nThis encourages batteries to draw power from the grid and undersea interconnectors with France to import electricity from the UK.\nBattery storage units at Melksham, Wiltshire Credit: Jay Williams\nBut the fact that the power is undeliverable means supplies grow tight in the south of England, forcing Neso to step in and put all this right.\nKathryn Porter, of consultancy Watt-Logic, has dubbed this issue “phantom wind”.\nThat month, Neso handed Scottish wind farms £50.4m to turn down 1,936GWh of power – enough to supply some 720,000 homes for a year. Wind farms Moray West, Seagreen and Beatrice each received about £5m.\nSeagreen wind farm is off the coast of Montrose, Angus Credit: Andy Buchanan/AFP via Getty Images\nMeanwhile, Neso handed gas power stations in England and Wales another £538m to generate an extra 2,123GWh.\nSuch calculations – where to switch off, where to turn on, how much to generate – are constantly being made in Neso’s control room, and becoming increasingly hard to do.\n“If demand is higher than forecast, or the wind blows less, instability appears very quickly,” says Tice. “It is only a matter of time before the juggling fails and a major blackout occurs as a result.”\nWatts takes a less pessimistic view, arguing that some of the recent rise in system warnings can be put down to control room operators being “more prudent”.\nBut he adds: “It’s really hard for Neso to be in the control room operating the grid as it is today.”\nIt’s not just wind farms and cable bottlenecks that are creating problems for control room engineers. Neso itself is in crisis.\nEarlier this year, whistleblowers alleged management was covering up the risk of blackouts, prompting bosses to commission an independent investigation and Ofgem, the regulator, to launch its own inquiries.\nThe investigation by law firm Eversheds Sutherland reported back in October, saying lawyers could not substantiate the specific claims of a cover-up.\nBut the report did uncover a toxic culture where employees felt pressure to tell managers “everything’s fine”, or felt ignored and marginalised when they did raise concerns.\nControl room staff warned that the switch to renewables was making their job harder, but complained that senior managers did not seem to appreciate the difficulties.\nWorryingly, the report found signs that issuing system warnings – which should be decided based on technical data – had become politically fraught, with insiders worrying they had become linked to “bad press and lots of enquiries”.\nOne person told the law firm that electricity margin notices, described publicly by Neso as a routine and standard tool, were now seen internally as “almost the last resort”.\nThis tension burst into the open once again last week when Fintan Slye, Neso’s former chief executive, was pushed out. In formal statements, the grid operator insisted Slye’s departure with immediate effect had been mutually agreed.\nFintan Slye was pushed out of his role as Neso’s chief executive last week Credit: Andrew Matthews/PA\nThe timing raised eyebrows, however. Michael Shanks, the energy minister, issued a statement in Parliament at the same time saying he may have given incorrect assurances about the risk of blackouts during June’s heatwave.\nShanks blamed the error on information provided to him by Neso. “Subsequent analysis” done for Ofgem’s investigation had found the grid’s safety buffers “may not have been at the level required”.\nSince Slye’s departure, there are already signs of change within Neso. On an all-hands call with staff last week, Kayte O’Neill, the interim chief executive, vowed to redouble the organisation’s focus on security of supply.\n“We’ve probably talked more about ‘affordable’ and ‘sustainable’ than we have about ‘secure’. I wonder if we’ve taken it for granted a little bit,” she said.\nYet further allegations about Neso were raised by Lord Moynihan, the Conservatives’ shadow energy minister, in the Lords this week.\nHe claimed that a senior manager was under investigation for “hiring friends to undertake IT projects and paying up to £1,700 a day for two years.”\nThe peer added that it was “extraordinary” that executive bonuses were tied to “neither security of supply nor efficiency of the grid”.\nBowie, of the Conservatives, says the Neso board and ministers who accepted Slye’s assurances unquestioningly still have “serious questions” to answer.\n“Ministers must get on top of this. Urgently,” he said. “Neso has a hugely important job to do. They need to be focused on that, not on covering up wrongdoing to preserve the reputations of a few senior managers.”\nThe constant stream of controversy has led some to question whether deeper reform is required.\n“New leadership and fundamental reform is urgent,” says Tice. “Shifting the chairs on the Neso Titanic is not an option.”\nO’Neill was previously Neso’s operating chief under Slye. Craig Dyke, director of system operations, remains in post.\nIn recordings obtained by The Telegraph earlier this year, Dyke suggested whistleblowers at Neso had “let down” their colleagues.\n“Fintan [Slye] didn’t operate in a vacuum,” says Porter. “DESNZ [The Department for Energy Security and Net Zero] needs to clean house at Neso.”\nWhether ministers have the appetite for such root and branch reform remains to be seen.\nNeso was previously part of National Grid before it was nationalised in 2024 and given a key role delivering Labour’s net zero plans.\nSince then, Neso’s bosses have been accused of becoming too cosy with the Government and playing down the growing difficulties of managing the grid.\nOne example was Neso’s endorsement of Labour’s mission to have 95pc clean power generation by 2030. The target required a quadrupling of offshore wind capacity, a doubling of onshore wind, a tripling of solar and huge, multibillion-pound upgrades to the grid.\nEd Miliband, then energy secretary, at Little Cheyne Court wind farm in Kent in 2024 Credit: Zara Farrar/No 10 Downing Street\nNeso produced a report saying the policy was broadly achievable – albeit with so many caveats that many industry insiders dismissed the conclusion as a fantasy.\nIt gave Ed Miliband, the former energy secretary, the endorsement he was seeking in late 2024.\nBut just two years later, the Government is off track and widely expected to miss the target, because of delays in carrying out grid upgrades and procuring enough renewable energy capacity.\nMiatta Fahnbulleh, Mr Miliband’s successor, has conspicuously refused to say whether the goal will be achieved, instead describing it more recently as a “stretch target”.\n“As we all know, the grid obeys the laws of physics, not of politics,” Lord Moynihan told peers.\nSir Dieter Helm, professor of economic policy at Oxford University\nSir Dieter Helm, a professor of economic policy at Oxford University and a former government energy adviser, argues that Neso must be broken up to protect our energy supplies.\n“The damage is not staunched by this resignation,” he wrote in a recent post online after Slye’s exit.\n“On the contrary, we should all now feel less certain about our electricity supplies.”\nHe believes Neso has become too politicised since its nationalisation, largely because it is trying to balance its day-to-day engineering duties alongside a long-term policy role that requires it to be close to the Government – preventing it from doing either job properly.\nSir Dieter called for Neso to be reduced to an engineer-led organisation focused purely on keeping the lights on, with its policy functions absorbed by the Government’s energy department.\nWhile Neso was brought into public ownership under Labour, it was the previous Conservative government that started the process.\nBowie says the Tories recognised the need for a body answerable to Government that could manage the grid while also overseeing a plan for its future.\n“However, in recent months it has become clear that Neso, under its current management and structure, is failing on both fronts,” he says.\n“Dreadful forecasting, old software and a culture of bullying and intimidation that meant control room staff were unwilling to speak out have all contributed to this utterly unsustainable situation.\n“There is more to come out of Neso, of that I have no doubt.”\nA Neso spokesman said: “Neso’s role is to keep Britain’s electricity system secure and reliable, while doing everything within our control to minimise balancing costs.\n\"By working with industry, we've already avoided more than £2bn in additional costs through innovation and operational improvements. Reducing costs further depends above all on the timely delivery of new transmission infrastructure, supported by strategic energy planning and reforms to electricity markets.\n\"Neso's independence is enshrined in law and our advice is independent, impartial and evidence-based.\"\nDESNZ was contacted for comment.\nOthers believe it makes sense for Neso to retain a hand in planning, with one former control room veteran arguing that it should instead seek to strengthen its independence.\nAt the same time, warnings of tight supplies are getting more frequent\nAt £52m, Oct 27 was the most expensive day of the year at the time and cost more than six times as much as a typical day this year.\nBalancing across October as a whole cost £740m, the most expensive month on record.\nBut things are already getting worse, even before we reach the depths of winter. On Nov 26, balancing the grid cost £73.8m, according to Neso’s preliminary daily figures.\nBalancing costs, the payments made because the grid cannot carry power to where it is needed, have risen fourfold since 2018-19: from £700m to £2.9bn so far this financial year.\nNeso expects costs to keep climbing until new cables are built. Costs could be as high as £7.7bn in 2030, its forecast suggests.\nSo far in 2026, 16 electricity margin notices, which warn that the grid’s spare capacity is running low, have been issued. That is more than in the previous six years combined.\n“I think you’ve got to accept you’re in a political and a bureaucratic space but have the strength of governance to weather it,” they say.\n“What they need is a political heavyweight as chair – a Michael Heseltine-like figure – who can act as protector and give them some air cover and chart their own path.”\nWhat is unarguable, however, is that something needs to change. Oct 27 wasn’t a one-off. The cost of keeping the lights on is climbing rapidly – and some believe the risks are too.\nA surge in power from solar farms triggered blackouts that left more than 60 million people across the Iberian peninsula without power last year.\nPeople were forced to use torches during last year’s Spanish blackout Credit: Angel Garcia/Bloomberg\nThe power cut caused massive gridlock, left thousands stranded on trains and in elevators and was linked to several deaths.\nAddressing the House of Lords this week, Lord Moynihan suggested Britain could be heading for a similar fate.\n“We are increasingly risking power cuts: incubators in hospitals failing if back-up systems are inoperative, people stuck in high-rise lifts and the Underground failing,” he warned.\nIs there a risk of Spanish-style national blackouts this winter? Watts doesn’t believe so. But that’s not the same as saying national supply is totally secure.\nThere are many steps Neso could take to keep the lights on for most of Britain, Watts explains, such as reducing voltage, curtailing factory demand or – failing that – disconnecting small parts of the country.\nIn other words, lights could be dimmed, factories told to down tools and entire regions could be cut off.\n“I think that’s all quite plausible,” Watts says. “I think they need to take very urgent action but I don’t think people should be panicking.”\nTELEGRAPH.CO.UK The chaotic day that shows Britain’s electricity grid is spiralling out of control",
+      "contentFingerprint": "eff8682b4255241814f0c485f7d92e2f0fd1f415b7725959b1def2c2a4daeaf7",
       "photos": [
-        "media/facebook/1602121748611786/photo_1.png"
+        "media/facebook/1171349915294789/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "TELEGRAPH.CO.UK The chaotic day that shows Britain’s electricity grid is spiralling out of control",
+          "url": "https://www.telegraph.co.uk/business/2026/12/13/electricity-grid-wind-power-neso/"
+        }
+      ],
+      "categories": [
+        "BESS",
+        "OHL (Pylons)",
+        "Onshore Wind",
+        "Solar"
+      ]
+    },
+    {
+      "id": "1636403541100921",
+      "date": "2026-12-13",
+      "title": "Say No To Cato Data Centre",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Say No To Cato Data Centre",
+        "label": "Facebook · Say No To Cato Data Centre",
+        "url": "https://www.facebook.com/groups/1472242997516977/posts/1636403541100921/"
+      },
+      "thin": false,
+      "bodyText": "I have been asked by constituents in my ward - Lochgelly, Benarty and Cardenden - why Councillors did not tell residents about non disclosure agreements with ILI in repect of Cato.\nFor clarity. Fife is not one of the Councils which has signed an NDA, or forbidden its employees to discuss the issue in Public. Nor has any councillor requested it to do so. \nThe Scottish Greens say the one Council which has is West Lothian, and 3 others have neither confirmed or denied. Fife is not among them.",
+      "contentFingerprint": "54a6323e369e7dc1ef0aa7a11130452c6d63bbe60c0f65072ddae6efbc38686d",
+      "photos": [
+        "media/facebook/1636403541100921/photo_1.png"
+      ],
+      "mediaCount": 1
+    },
+    {
+      "id": "30520496377552700",
+      "date": "2026-12-13",
+      "title": "Scotland Against Spin",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Scotland Against Spin",
+        "label": "Facebook · Scotland Against Spin",
+        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30520496377552700/"
+      },
+      "thin": false,
+      "bodyText": "Herald letters\nYOUR-page spread by the three horse riders of the apocalypse – Colfescu, Patterson and Byrne – warn of fires, floods, drought, heat and “minus 30 degrees in Scotland” unless we do as\nthey say and continue our reckless pursuit to net zero by 2050.\nNothing good comes of climate change, they say, not even milder winters or a longer growing season. Millions will die. In fact, the danger of climate change is worse than the danger of nuclear war, we are told. But nowhere is the cost of their demands outlined in the article.\nI have been researching the cost and the efficiency of renewables generation and it’s a shocker. Just connecting new wind and solar farms to the National Grid cost £8.0 billion in 2024/25 and will rise to £25.3bn by 2030/31. New power lines and substations cost £4.2bn in 2024/25 and NESO expects them to be £13.6bn by 2030/31. “Balancing costs” were £2.5bn in 2024/25 and NESO forecasts these costs will rise to £7.3bn by 2030/31. The UK national debt is already over £3 trillion.\nExperts warn that trying to achieve net zero by 2050 means we have gone too far and too fast transitioning from coal and gas to wind and solar – and this puts the grid in danger. Earlier this month, the energy minister revealed the government was not told by NESO (National Energy System Operator) that the grid came close to failure in June. Following this, the NESO chief executive Fintan Slye (remuneration £773,650) resigned.\nThe Times newspaper has been running well-researched articles with input from engineer whistleblowers at NESO’S control room near Wokingham, on the possibility of grid failure this winter. Electrical engineers trump climate scientists any day.\nGas power stations have to remain on standby ready to fire up when NESO issues Electricity Margin Notices calling for power and these notices are becoming more frequent.\nBut most gas-fired plants are scheduled to shut down by 2030 under the unhinged net-zero project. For a week into December gas was generating 50-60% of UK electricity, wind 10-15%, and solar fluctuating from 10% to 0.\nThe government has been persuaded to authorise the construction of 16 huge battery yards for “long-range energy storage” to meet electricity shortages but we are not told how long that range is or how many billions this will cost, and, of course, these batteries will be bought from China. A battery storage yard will only supply electricity at full power for two hours. Dunkelflauten last for days.\nThe three climate scientists never mention the environmental costs of scarring the landscape with hill tracks, huge steel towers, millions of tons of concrete, and new power lines – and lowlands with battery yards and solar farms sometimes on fertile farmland.\nA coal-fired or a nuclear power station will deliver a huge amount of 365/24 power on a compact site near major electricity markets, regardless of wind and weather.\nThe government-funded scientists at St Andrews want Rosebank and indeed all oil production shut down. They oppose “the hugely profitable fossil fuel industry”. But just stop and consider what that means: no hydrocarbons to make plastics, medicines, surgical gowns and gloves, PPE, computers, phones, insulated cables, wind machine blades, and a million other essential products. No Avgas for planes, no fertiliser, no diesel for tractors. I might also add we need coal to manufacture quality steel and cement, the building blocks of the construction industry.\nNet zero is one of the most disastrous policies ever foisted on the taxpayer. In the belief that we can control the climate, and therefore the weather, successive governments, in thrall to the climate scare which is now even being used to frighten our children as a BBC documentary recently showed, is an exercise in monumental self-harm to save us from CO2, the life-giving gas which makes plant life and therefore all life on Earth possible.\nWilliam Loneskie, Berwickshire.",
+      "contentFingerprint": "0e4e607bcdcce15bde9f2658cfa4ff5ad3d51146c62fede82f3129b31bb43b59",
+      "photos": [
+        "media/facebook/30520496377552700/photo_1.png"
       ],
       "mediaCount": 1,
       "categories": [
-        "Data Centre",
+        "BESS",
+        "OHL (Pylons)",
+        "Solar",
+        "Substation"
+      ]
+    },
+    {
+      "id": "30520028800932791",
+      "date": "2026-12-13",
+      "title": "Scotland Against Spin",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Scotland Against Spin",
+        "label": "Facebook · Scotland Against Spin",
+        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30520028800932791/"
+      },
+      "thin": false,
+      "bodyText": "The Telegraph published a major investigation titled \"The chaotic day that shows Britain's electricity grid is spiralling out of control\", examining the mounting financial and operational strain caused by Britain's wind power infrastructure.\nRecord Balancing Costs. Keeping Britain’s electricity supply balanced with demand cost £52 million in a single day during a late-October storm event (October 27), contributing to the most expensive month on record for managing the national grid.\nTransmission Bottlenecks. Since 2016, Scotland has added more wind power capacity than England and Wales combined, accounting for nearly half of Britain's total wind capacity. However, over 90% of electricity demand sits in England and Wales, and the three high-voltage cross-border links cannot carry the surge of power generated during high winds.\nCurtailment & Replacement Power. During the October spike, the National Energy System Operator (Neso) had to restrict cross-border power flows to 2.8 gigawatts roughly a quarter of the nearly 11 gigawatts trying to flow south. To prevent lines from overheating, Neso paid Scottish wind farms to switch off (holding back enough power for roughly 23 million homes) while simultaneously paying gas-fired stations, Drax biomass, and European interconnectors (from France, Belgium, and the Netherlands) to supply 152 gigawatt-hours of replacement power to the south.\nTELEGRAPH.CO.UK The chaotic day that shows Britain’s electricity grid is spiralling out of control",
+      "contentFingerprint": "9e45e8c714e3cf9dc013702f9dc5c61d812f688abf5e33c8e7c7f0f1792b5393",
+      "photos": [
+        "media/facebook/30520028800932791/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "TELEGRAPH.CO.UK The chaotic day that shows Britain’s electricity grid is spiralling out of control",
+          "url": "https://www.telegraph.co.uk/business/2026/12/13/electricity-grid-wind-power-neso/"
+        }
+      ],
+      "categories": [
         "Onshore Wind"
       ]
     },
     {
-      "id": "1687527883083406",
-      "date": "2026-12-09",
-      "title": "Grampian Against Data Centres",
-      "provenance": {
-        "title": {
-          "method": "neutral"
-        },
-        "bodyText": {
-          "method": "content_before_first_comment"
-        },
-        "photos": {
-          "method": "screenshot"
-        }
-      },
-      "source": {
-        "type": "facebook_group",
-        "name": "Grampian Against Data Centres",
-        "label": "Facebook · Grampian Against Data Centres",
-        "url": "https://www.facebook.com/groups/1517407306762132/posts/1687527883083406/"
-      },
-      "thin": false,
-      "bodyText": "Movement in the right direction",
-      "contentFingerprint": "7386a51cf03ea78304765682c2da3c75b7b960951f5b9e097e2e9f82d369b7de",
-      "photos": [
-        "media/facebook/1687527883083406/photo_1.png"
-      ],
-      "mediaCount": 1
-    },
-    {
-      "id": "30471121919156813",
-      "date": "2026-12-09",
-      "title": "Scotland Against Spin",
-      "provenance": {
-        "title": {
-          "method": "neutral"
-        },
-        "bodyText": {
-          "method": "content_before_first_comment"
-        },
-        "photos": {
-          "method": "screenshot"
-        }
-      },
-      "source": {
-        "type": "facebook_group",
-        "name": "Scotland Against Spin",
-        "label": "Facebook · Scotland Against Spin",
-        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30471121919156813/"
-      },
-      "thin": false,
-      "bodyText": "Herald letters\nTHE recent resignation of the CEO of NESO (“Grid operator chief resigns amid governance concerns”, The Herald, December 4) begs a review of its whole management structure; this is an organisation fully funded by us the taxpayers.the Secretary of State as the only shareholder needs to instigate a total overhaul of the entire 10-member board, primarily because chartered power systems engineers are, critically, disproportionately under-represented.\nNESO in its own board skills assessment within its latest accounts in 2024/25 identified only four of 10 having skills in “energy sources, storage and distribution” and a mere two of 10 in “technology, digital and cyber”, which is a total imbalance.\nThe remainder of the 10 board members, including the non-executive directors whose job it is to keep an eye on the operation of the company, includes accountants, a biologist, a chemist, an economist and an HR specialist. In addition, Michael Shanks, the Minister for Energy, has a degree in history and politics. What are the chances of any of them knowing an amp from a volt?\nNotably AI lists only six MPS from our present 650 Westminster Members as having qualifications in electrical engineering.\nOfgem fairly recently sacked the National Grid Energy System Operator and created NESO (the National Energy System Operator); however it seems to include many staff who shuffled over from NGESO, including the recently departed CEO.\nNESO operates an Enduring Auction Capability (EAC) platform starting daily at 2pm for electricity delivery the following day to clear 12 frequency response and electricity reserve “products”. These include engineers addressing dynamic containment, dynamic moderation, dynamic regulation, balancing reserve, quick reserve and slow reserve, always addressing electricity of the correct type; for example sources with high inertia such as from gas-fired power stations may be essential to support Grid stability even though there is plenty of wind and sun – capability notably inadequate in the recent Spain and Portugal blackout. It has been reported in the technical press that some of the support software having to be utilised by engineers on the control desks was written last century – long before the added major complexity brought by the introduction of renewables, and they are regularly having to resort to hand calculations.\nThis is not resilience. It is roulette.\nIn addition the NESO top management appear to have been running Grid control operations with a bunker mentality.\nAs a chartered electrical engineer frequently published in the technical press agonising over the monumental shambles that the UK Grid has become since privatisation, the most apposite summary that I have read is that it is akin to an orchestra whose output is provided by independent participants motivated only by profit and conducted by a series of politicians who cannot read music.\nNESO needs to get a grip at the highest level or I fear one day there will be a serious miscalculation.\nDB Watson,\nCumbernauld.",
-      "contentFingerprint": "b9a4ade28b8dee729548a9dd2cfd341df5e6d1b33fcfd521e333a0291fd26a27",
-      "photos": [
-        "media/facebook/30471121919156813/photo_1.png"
-      ],
-      "mediaCount": 1
-    },
-    {
-      "id": "1632329088175033",
-      "date": "2026-12-09",
+      "id": "1636363521104923",
+      "date": "2026-12-13",
       "title": "Say No To Cato Data Centre",
       "provenance": {
         "title": {
@@ -526,19 +372,19 @@
         "type": "facebook_group",
         "name": "Say No To Cato Data Centre",
         "label": "Facebook · Say No To Cato Data Centre",
-        "url": "https://www.facebook.com/groups/1472242997516977/posts/1632329088175033/"
+        "url": "https://www.facebook.com/groups/1472242997516977/posts/1636363521104923/"
       },
       "thin": false,
-      "bodyText": "The Scottish Government will make the decision on the Auchtertool site. The Interim Guidance makes no reference to greenfield sites or flood risk areas being excluded from development despite Hannah Mary Goodlad stating this would be the case. There is also the grey area regarding land zoned as employment land. My fear is this may well be a fudge by the government to avoid making any unpopular decisions before the May council elections. The Scottish Government has a number of questions to answer and the Auchtertool Action Group will be asking our elected members to ask these questions. The Auchtertool fight is far from over.",
-      "contentFingerprint": "aab447cae1322d1f6cf94921d64e40740d0bad3d36e1b394f9bfe2f0e8c7986a",
+      "bodyText": "Raith Rovers Season Ticket Holders have until Monday 14th to vote for or against this proposal. \n#raithrovers #kirkcaldy #saynotocato #football #SportsNews",
+      "contentFingerprint": "7aef6de0fe9e9799b9a940f997a8d43f33b2240866eb3c9e6864a2ee9f0728e8",
       "photos": [
-        "media/facebook/1632329088175033/photo_1.png"
+        "media/facebook/1636363521104923/photo_1.png"
       ],
       "mediaCount": 1
     },
     {
-      "id": "30470950809173924",
-      "date": "2026-12-09",
+      "id": "30519695504299454",
+      "date": "2026-12-13",
       "title": "Scotland Against Spin",
       "provenance": {
         "title": {
@@ -555,38 +401,26 @@
         "type": "facebook_group",
         "name": "Scotland Against Spin",
         "label": "Facebook · Scotland Against Spin",
-        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30470950809173924/"
+        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30519695504299454/"
       },
       "thin": false,
-      "bodyText": "Environmental groups [Greenpeace](https://www.greenpeace.org/.../greenpeace-norden-og.../) and [ClientEarth](https://www.clientearth.org/.../campaigns/future-vs-equinor/) said on Wednesday that they were suing the Norwegian oil and gas giant Equinor to block it from developing new oil and gas fields worldwide.  https://uk.news.yahoo.com/environmental-groups-greenpeace...\nUK.NEWS.YAHOO.COM Environmental groups Greenpeace and ClientEarth sue Norway's Equinor to block new oil fields",
-      "contentFingerprint": "d7846509266d02100a790941cbe3b1740ce8afd7fb191282d3a566fd8d5fbee7",
+      "bodyText": "The parlous state of the GB electricity grid has received quite a lot of attention on Eigen Values and is now receiving coverage in the mainstream press. However, what has so far been largely overlooked is our increasingly fragile gas supply.\nDAVIDTURVER.SUBSTACK.COM It’s a Gas, Gas, Gas",
+      "contentFingerprint": "1e638334cc60a02332f3661baf9105b4d881194f412096eac63234f14c6a8bb1",
       "photos": [
-        "media/facebook/30470950809173924/photo_1.png"
+        "media/facebook/30519695504299454/photo_1.png"
       ],
       "mediaCount": 1,
       "links": [
         {
-          "text": "https://www.greenpeace.org/.../greenpeace-norden-og.../",
-          "url": "https://www.greenpeace.org/norway/nyheter/klimaendringer/greenpeace-norden-og-clientearth-varsler-soksmal-mot-equinor/?utm_id=97758_v0_s00_e0_tv4"
-        },
-        {
-          "text": "https://www.clientearth.org/.../campaigns/future-vs-equinor/",
-          "url": "https://www.clientearth.org/latest/campaigns/future-vs-equinor/"
-        },
-        {
-          "text": "https://uk.news.yahoo.com/environmental-groups-greenpeace...",
-          "url": "https://uk.news.yahoo.com/environmental-groups-greenpeace-clientearth-sue-062805212.html"
-        },
-        {
-          "text": "UK.NEWS.YAHOO.COM Environmental groups Greenpeace and ClientEarth sue Norway's Equinor to block new oil fields",
-          "url": "https://uk.news.yahoo.com/environmental-groups-greenpeace-clientearth-sue-062805212.html"
+          "text": "DAVIDTURVER.SUBSTACK.COM It’s a Gas, Gas, Gas",
+          "url": "https://davidturver.substack.com/p/its-a-gas-gas-gas-crossfire-hurricane?publication_id=1285567&post_id=226922719&isFreemail=true&r=6cjna4&triedRedirect=true&utm_id=97757_v0_s00_e0_tv2"
         }
       ]
     },
     {
-      "id": "30470810122521326",
-      "date": "2026-12-09",
-      "title": "Scotland Against Spin",
+      "id": "2081786242521448",
+      "date": "2026-12-13",
+      "title": "Better Cable Route (Strathpeffer & Contin)",
       "provenance": {
         "title": {
           "method": "neutral"
@@ -600,62 +434,21 @@
       },
       "source": {
         "type": "facebook_group",
-        "name": "Scotland Against Spin",
-        "label": "Facebook · Scotland Against Spin",
-        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30470810122521326/"
+        "name": "Better Cable Route (Strathpeffer & Contin)",
+        "label": "Facebook · Better Cable Route (Strathpeffer & Contin)",
+        "url": "https://www.facebook.com/groups/1166472997386115/posts/2081786242521448/"
       },
       "thin": false,
-      "bodyText": "Report commissioned by the industry body RenewableUK\nTHEGUARDIAN.COM Reform UK plans to scrap renewable energy subsidies ‘could cause bills to rise by up to £400 a year’",
-      "contentFingerprint": "a5bc5cea6dadc56836fff42569e5264ee4b6d716def2622ddaebdbac41445199",
+      "bodyText": "",
+      "contentFingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "photos": [
-        "media/facebook/30470810122521326/photo_1.png"
+        "media/facebook/2081786242521448/photo_1.png"
       ],
-      "mediaCount": 1,
-      "links": [
-        {
-          "text": "THEGUARDIAN.COM Reform UK plans to scrap renewable energy subsidies ‘could cause bills to rise by up to £400 a year’",
-          "url": "https://www.theguardian.com/environment/2026/dec/09/reform-uk-plans-to-scrap-renewable-energy-subsidies-could-cause-bills-to-rise-by-up-to-400-a-year"
-        }
-      ]
+      "mediaCount": 1
     },
     {
-      "id": "1632251318182810",
-      "date": "2026-12-09",
-      "title": "Say No To Cato Data Centre",
-      "provenance": {
-        "title": {
-          "method": "neutral"
-        },
-        "bodyText": {
-          "method": "content_before_first_comment"
-        },
-        "photos": {
-          "method": "screenshot"
-        },
-        "categories": {
-          "method": "keyword"
-        }
-      },
-      "source": {
-        "type": "facebook_group",
-        "name": "Say No To Cato Data Centre",
-        "label": "Facebook · Say No To Cato Data Centre",
-        "url": "https://www.facebook.com/groups/1472242997516977/posts/1632251318182810/"
-      },
-      "thin": false,
-      "bodyText": "Action to Protect Rural Scotland are delighted to report that the Scottish Government has announced a six month consultation period on a new framework for data centres and are calling in all applications in the meantime - this is an effective moratorium of at least 6 months on data centre decisions to allow the public to have a say. \nDr Kat Jones, Director of APRS, said:\n“As of today, Scotland is the first country in the world to get ahead of the game on hyperscale AI data centres, with Ministers acting before any are built.\n“Communities across Scotland will be sighing with relief after having spent months fighting proposals for gargantuan data centres in their areas. The Minister has listened to the campaigners, and she has listened to the concerns of MSPs from all parties.\n\"Importantly, a proper pause is now in place for at least six months, during which the public, civil society, business and others will get to have their say on these proposals.\n“Useful data centre infrastructure and academic supercomputers that bring benefits to Scotland will have nothing to fear, but the developers, speculators and tech giants who thought they could treat Scotland as a planning pushover will now have to think again.”",
-      "contentFingerprint": "5d758ef06d87a8c5928d496f8a131fb28636954ddc7088099459e88874c47d34",
-      "photos": [
-        "media/facebook/1632251318182810/photo_1.png"
-      ],
-      "mediaCount": 1,
-      "categories": [
-        "Data Centre"
-      ]
-    },
-    {
-      "id": "1459282333030674",
-      "date": "2026-12-09",
+      "id": "1463490412609866",
+      "date": "2026-12-13",
       "title": "Scottish Electricity Generating Stations",
       "provenance": {
         "title": {
@@ -672,15 +465,244 @@
         "type": "facebook_group",
         "name": "Scottish Electricity Generating Stations",
         "label": "Facebook · Scottish Electricity Generating Stations",
-        "url": "https://www.facebook.com/groups/443369301288654/posts/1459282333030674/"
+        "url": "https://www.facebook.com/groups/443369301288654/posts/1463490412609866/"
       },
       "thin": false,
-      "bodyText": "Pattack Hydro Scheme, Ardverikie Estate, Loch Laggan, Scotland\nThe Pattack hydro project is the largest storage project to be built in the Scottish highlands in recent years, and is the third scheme that Gilkes have been supplied equipment to on the Ardverikie estate. Previous schemes were in 1935 and 1986.\nThe project has a new mass concrete dam utilising 3,300m3 of concrete. It has created a new small lochan by impounding 196,000m3 of stored water, which is delivered to the turbine via a 6,500m penstock pipe.\nDue to the storage element of this scheme Francis turbines were selected as the most suitable, achieving a peak efficiency of over 92%. The Gilkes designed control system employs sophisticated programming and algorithms, fine-tuned on site by Gilkes commissioning team, to maximise the storage potential of the site.\nSCOPE OF SUPPLY: Full water to wire package including:\n• 2 x Gilkes Francis Turbines\n• 2 x 1000rpm Synchronous Generators\n• 2 x Main inlet valves (Hydraulic weight to close butterfly valve)\n• Control Panels\n• Hydraulic Control Modules\nThe small footprint of the Francis turbines, and by close co-operation with the civils designers, enabled the powerhouse size to be minimised and also partially buried. This minimises any visual impact in this beautiful area.\nKey statistics: Turbine 1\nTurbine type: Francis\nMechanical power: 3068kW\nElectrical power: 2995kW\nNet head: 142\nFlow: 2390 Ru\nRunner diamater: 625\nSpeed: 1000\nKey statistics: Turbine 2\nTurbine type: Francis\nMechanical power: 2053kW\nElectrical power: 1995kW\nNet head: 152\nFlow: 1525 Ru— at Ardverikie Estate.",
-      "contentFingerprint": "32454ff3d7ed9241c4dada206b62480a97c259df27a4b31a6aa6f77ab29ff417",
+      "bodyText": "The Glendoe Hydro Scheme is a 100 MW hydroelectric power station in the Scottish Highlands near Fort Augustus, above Loch Ness. Operated by SSE Renewables, it has the highest head (600 m drop) of any hydroelectric plant in the UK and can ramp up to full output rapidly to meet sudden spikes in electricity demand.\nKey Specs & Design\n• Capacity: 100 MW, generating roughly 175–180 GWh per year (enough for around 56,000 homes).\n• Head & Turbine: Around a 600 m drop from the reservoir to an underground cavern 250 m below ground, driving a Pelton turbine.\n• Dam & Tunnels: Held back by a rock-fill dam (roughly 35–36 m high and nearly 1 km long), with water routed through roughly 8–8.6 km of tunnels and aqueducts before discharging toward Loch Ness.\n• Fast Response: Built for grid flexibility, capable of reaching full generation quickly when demand jumps.\nTimeline & Tunnel Collapse\n• Planning & Build: Resurrected after 2001 renewable incentives, with construction led by HOCHTIEF starting in 2006. It was the first major hydro scheme built in Scotland in nearly 30 years.\n• Opening & Setback: Officially opened in June 2009, but a rockfall/collapse in the tunnel halted generation later that year.\n• Restart: Returned to service in summer 2012 after a bypass tunnel and major remedial repairs.\nA ceremony attended by Tony Blair, the British prime minister, and Jack McConnell, the First Minister of Scotland, marked the formal start of construction. They detonated an explosive charge, to begin the reshaping of the valley. A reservoir for the scheme was created by building a dam across the River Tarff. The dam is 3,150 feet (960 m) long, and some 115 feet (35 m) high where it crosses the original course of the river, but much lower at the sides. It is a rock fill dam, with most of the rock coming from a quarry which was flooded as the reservoir filled with water. The upstream side is faced with concrete, while the downstream side is exposed rock. The dam cannot be seen from any of the houses and public roads in the area.\nThe catchment for the reservoir is around 5.8 square miles (15 km2) as it is fed by the upper reaches of the River Tarff, the Caochan Uilleim, and runoff from the A' Chraidhleag bog. Water is collected from another 23 square miles (60 km2) by intakes constructed on numerous streams, and transporting the water to the reservoir by a network of underground pipes and tunnels.\nThe main tunnel is 5.3 miles (8.5 km) long, of which 4.3 miles (7 km) were constructed by the drill-and-blast method and lined with shotcrete. The rest was built using the cut-and-cover technique. There are a further 2.5 miles (4 km) of 6.6-foot (2 m) diameter pipe to complete the network. Water is collected from at least 14 intakes which feed into the network. When full, the reservoir covers around 0.58 square miles (1.5 km2) and its surface is at 2,070 feet (630 m) above Ordnance datum. (AOD). Water is drawn down to a maximum of 20 feet (6 m) below this level when the power station is operating, on environmental grounds.\nThe power station was constructed underground, in a cavern 125 by 59 feet (38 by 18 m) and 105 feet (32 m) high, excaved from solid rock by drill-and-blast. The cavern is 820 feet (250 m) below the surface, at a level where the tailrace to Loch Ness is almost horizontal. A 5.3-mile (8.5 km) tunnel connects the reservoir to Loch Ness, with the turbines about 1.2 miles (2 km) from the loch. Some of it was cut by drill-and-blast, but the majority was created by a 16-foot (5 m) diameter tunnel boring machine, 720 feet (220 m) long and named \"Eliza Jane\" after a competition by local schoolchildren.\nThere is a drop of 1,970 feet (600 m) from the reservoir to the turbine house, and most of the headrace tunnel slopes uphill at a gradient of 12 per cent. The hard rock tunnel boring machine started at the bottom end in September 2006 and worked continuously for 16 months to reach the top on 7 January 2008, having cut through 4.675 miles (7.524 km) of rock. There is a second smaller cavern which houses the transformers next to the turbine house cavern, and the complex is accessed by a tunnel 0.8 miles (1.3 km) long, running from near the B862 road from Fort Augustus.\nFor schemes between 50 MW and 100 MW, the tunnels would need to be a similar size, as making them smaller also makes building them more difficult. The cost of building either scheme is therefore similar, and SSE took the decision to go with the larger size, as it also has significant operational benefits. Consideration was given to using a fully-pressurised Francis turbine or a multi-jet Pelton turbine. While a Francis turbine can be brought online and offline more quickly, the slope of the ground between the reservoir and the turbine house meant that there were no suitable sites to build a surge shaft, and so the engineering needed to cope with pressure changes would have been complex. A Pelton turbine takes longer to bring online or offline, but deflectors can be used so that the turbine stops before the water flow does, which significantly reduces pressure surges. SSE decided that they could cope with the slower response time, as the benefits of the Pelton system's simplicity outweighed the complexity of the Francis system, They therefore chose to install an Andritz six-jet vertical-axis Pelton turbine which can generate up to 100 MW, from a peak flow of 660 cubic feet per second (18.6 m3/s).\nAlex Salmond in his role as First Minister of Scotland initiated the filling of the reservoir on 1 September 2008. Hochtief completed the contract two months early, and the station had been generating power since January 2009 when a formal opening of the scheme took place on 29 June  2009. The power station is operated remotely from SSE's control centre in Perth.— at Glendoe Hydro Scheme.",
+      "contentFingerprint": "72932b08a778a4ba63a9130de3b6f620a3b3cc9c92d023de53ba7030f72a412d",
       "photos": [
-        "media/facebook/1459282333030674/photo_1.png"
+        "media/facebook/1463490412609866/photo_1.png"
       ],
       "mediaCount": 1
+    },
+    {
+      "id": "1635980937809848",
+      "date": "2026-12-12",
+      "title": "Say No To Cato Data Centre",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Say No To Cato Data Centre",
+        "label": "Facebook · Say No To Cato Data Centre",
+        "url": "https://www.facebook.com/groups/1472242997516977/posts/1635980937809848/"
+      },
+      "thin": false,
+      "bodyText": "Hyperscale data centre + BESS planned at Mossmoran\nThis is what they want to put at mossmoran, next to a hyperscale data centre and a BESS.\nhttps://www.bbc.co.uk/news/articles/c6vg2xje8mz2o\nBBC.CO.UK Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+      "contentFingerprint": "d5966a952f521883ed1ec1cf117dd09b67971231885e419ab4e5556cdd09599e",
+      "photos": [
+        "media/facebook/1635980937809848/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o"
+        },
+        {
+          "text": "BBC.CO.UK Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o"
+        }
+      ],
+      "categories": [
+        "BESS",
+        "Data Centre"
+      ]
+    },
+    {
+      "id": "1468089018229871",
+      "date": "2026-12-12",
+      "title": "Worth Valley against Walshaw Moor Wind Farm",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Worth Valley against Walshaw Moor Wind Farm",
+        "label": "Facebook · Worth Valley against Walshaw Moor Wind Farm",
+        "url": "https://www.facebook.com/groups/735756034796510/posts/1468089018229871/"
+      },
+      "thin": false,
+      "bodyText": "INTERESTING DEVELOPMENT: THE PLANNING INSPECTORATE ASK CWFL TO SHOW THE PROPOSAL IS NOT A DEAD PARROT\nAt the end of this post is the very interesting latest Section 51 feedback from the Planning Inspectorate to Calderdale Wind Farm Ltd (CWFL). By the standards of the Planning Inspectorate, this is very stiff indeed. They are asking for proof of life.\nThe background\nCWFL have done nothing to set out a new plan. Deep Stoat, the Walshaw Turbines Research Group (WTRG) mole who monitors meetings between Natural England and CWFL, reports that there has been no contact at all since 10 July 2026. In particular, CWFL have still not informed Natural England of serious and material errors in the peat landslide assessment of Crow Hill, admitted in a letter to Haworth with Stanbury VC on 21 October 2026. CWFL cannot present plans to deal with the instability until they explain themselves to Natural England and the other statutory consultees. CWFL missed the 1989 bog burst on Crow Hill. The formal Stronger Together Crow Hill report is here.\nAddressing the instability of Crow Hill now requires intrusive investigation using a drilling rig travelling on a temporary bog mat track. CWFL must seek consent from Natural England for this major work. Since this activity could itself trigger a bog burst, Natural England may refuse consent. CWFL should have applied as soon as they were forced by WTRG to understand their instability problem on 29 April 2026. Their own desk work and evidence, once corrected, indicates widespread instability on Crow Hill in space and time. Intrusive investigation pre-consent is necessary now, but also likely to find even more problems. In any event, CWFL will not get consent for the period 1 March 1 – 31 July 2027, the ground-nesting bird season on the Crow Hill section of the Special Protection Area.\nInstead of coming clean in April, CWFL tried to run down the clock to November, hoping intrusive investigation would be pushed post-consent. Then, when in 2028 they discovered “unexpected instability”, they would have huge leverage for concrete piling under the Crow Hill tracks, with ongoing bog burst risk partly owned by the British people, because the Secretary of State, presently Miatta Fahnbulleh, had given consent for a massive wind farm. The reason they can’t ask for concrete pre-consent is that they had an alternative access via Halifax which nobody likes, but which is feasible and doesn’t require hundreds of concrete piles in a Special Area of Conservation. The reason they went for Crow Hill is that Dr Andy Mills said it had been stable since 1824.\nWTRG forced the issue on 19 October at 19:14 by threatening Dr Mills with a complaint to his professional body, the Geological Society of London. Project Director Christian Egal folded at 12:35 on 21 October and wrote to the clerk of Haworth with Stanbury VC. Dr Mills remains horribly exposed on Crow Hill because the 1989 bog burst is in his own world database of peat landslides…\nWHAT THE PLANNING INSPECTORATE SAY\n6 December 2026 Section 51 advice to CWFL\nThe following feedback was provided by the case team to the Applicant by email:\n• The Planning Inspectorate advises the Applicant to review whether the current programme provides sufficient detail regarding planned interactions with the Planning Inspectorate. In particular, the Programme Document does not presently identify any key milestones or planned engagement activities between July 2026 and the anticipated submission of the application in Q3 2027.\n• The Applicant should provide additional detail regarding the main events in pre-application, with dates and milestones demonstrating how the pre application process will be carried out up to submission date (Q3 2027).\n• The Planning Inspectorate advises the Applicant to consider including additional programme milestones where applicable to demonstrate the activities that will be undertaken between November 2026 and the DCO submission. This would assist all stakeholders in understanding the pathway to submission and provide greater transparency regarding the progression of key workstreams and application documents.\n• Please can the applicant ensure that the programme document is published to the project webpage as per the prospectus and that an updated version (in clean and tracked versions) is sent to the Planning Inspectorate prior to each Project Update Meeting.\n• The Planning Inspectorate advises the Applicant to provide an indication of the extent to which issues raised by statutory consultees are expected to be resolved before submission of the application. This would assist stakeholders in understanding the status of key matters and the likely scope of any remaining areas of disagreement.\n• The Planning Inspectorate advises the Applicant that “Approach to Stakeholder Engagement” be expanded upon, for example the inclusion of named stat bodies, communities and prescribed consultees.\n• The Planning Inspectorate advises the Applicant to clearly identify within the Programme Document which local authorities are expected to prepare and maintain Principal Areas of Disagreement Summary Statements (PADSS), or which authorities have already been invited to do so. This would provide clarity regarding ongoing engagement and the management of areas of disagreement.\n• The Planning Inspectorate considers that addressing the above matters in future iterations of the Programme Document would assist in ensuring that it provides a clear, transparent and comprehensive overview of the Applicant's pre-application programme, engagement activities and progression towards submission of the application.",
+      "contentFingerprint": "52ac1b9f2e0c7052868a4d5a6d3485174079494175a945fa562734eaf7a56711",
+      "photos": [
+        "media/facebook/1468089018229871/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "categories": [
+        "Onshore Wind"
+      ]
+    },
+    {
+      "id": "1199903172376500",
+      "date": "2026-12-12",
+      "title": "Say No to West Calder Hyperscale Data Centre",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Say No to West Calder Hyperscale Data Centre",
+        "label": "Facebook · Say No to West Calder Hyperscale Data Centre",
+        "url": "https://www.facebook.com/groups/1092406649792820/posts/1199903172376500/"
+      },
+      "thin": false,
+      "bodyText": "UPDATE STATEMENT - THE AI DATA CENTRE FIGHT GOES ON\nFirst of all, thank you to all our members who have thus far supported our part of a collective campaign that finally pressed the Scottish Government to put a proper pause on all AI Data Centre planning application decisions for six months. But please be aware that this is by no means the end of the fight. There’s quite a bit to say here, so we’d be grateful if you’d stick with it to the end. Thank you.\nWe welcome that the Scottish Government is starting to listen to both communities and experts strongly opposed to these monstrosities, and some of the New Guidance does help some communities, particularly where proposals were to be sited on greenfield land.\nHowever, the West Calder campaign must proceed with caution. There are no guarantees - and you might like to note that there won’t be any guarantees before you next cast your vote - the new guidance consultation period conveniently takes us past the May local elections.\nAnyway, we’ve taken a few days to check what Minister Goodlad actually said last Tuesday against the published documentation. We find that, whilst the Minister spoke with encouraging positivity, her verbal Statement was laced with the usual political language of obfuscation – ‘developers should’ instead of ‘developers must’; vagueness in areas where clarity was needed; still talking of “green data centres” – a term invented by the developer, Apatura – despite the fact that the use of vast quantities of still-polluting “low carbon” gas and (maybe) bio-fuels does not make an AI Data Centre green. A necessary Health Impact Assessment – even though mentioned in the verbal Statement – does not appear in the new documentation.\nSo what does all this mean for us? As far as we can tell from available information, the derelict Freeport buildings and car park cover “developed,” brownfield land – however, on either side, more than 50% of the whole site is greenfield. The area from the Five Sisters western boundary to where the Freeport buildings currently stand is greenfield. There is a BESS and Substation proposed on greenfield land beyond the Freeport buildings (but that is under a Section 36), so how is that to be treated? Will the negative impacts of the site as a whole be considered when the Section 36 land is not counted as part of the Planning Application that Apatura have said they expect to lodge ‘soon’? How will a mixed site like this fare under the new guidance? The documentation doesn’t make that plain.\nTherefore – it’s worth taking our time and seeing how things pan out over the next couple of months. You can (it’s open) but you don’t need to fill in your comments in the Scottish Government’s Consultation document quite yet – there’s a lot more research needs to be done to work out what we want most; to make sure we ask questions and make suggestions that cover the loopholes that the new guidance doesn’t.\nFinally, for the avoidance of doubt, and contrary to what some politicians have suggested, the hyperscale data centre site at West Calder is NOT roughly where the old Freeport buildings and car park stand - the latter cover 73 acres, if that, of a parcel of land that is 154 acres. The vast elevated field that runs up to the base of the Five sisters, and which you can see from numerous viewpoints around the village from the railway station to the back of the medical centre, will be filled with two gigantic industrial scale Data Halls, pumping station, fuel tanks, and supporting infrastructure. There will be noise pollution 24/7, there will be air pollution from generators,, there will be light pollution. It’s a public health matter not just for West Calder but for surrounding smaller communities. And, in the words of Apatura themselves, all of this has “the potential for the campus to alter the character of West Calder”. The campaign continues, and thank you for your support.",
+      "contentFingerprint": "b3d8a7e17fac5b2fe0a5612505d31b2f86092509556279cedbfc6bf08a5094aa",
+      "photos": [
+        "media/facebook/1199903172376500/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "categories": [
+        "BESS",
+        "Data Centre",
+        "Substation"
+      ]
+    },
+    {
+      "id": "1463191045973136",
+      "date": "2026-12-12",
+      "title": "Scottish Electricity Generating Stations",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Scottish Electricity Generating Stations",
+        "label": "Facebook · Scottish Electricity Generating Stations",
+        "url": "https://www.facebook.com/groups/443369301288654/posts/1463191045973136/"
+      },
+      "thin": false,
+      "bodyText": "For years, Britain's grid connection queue worked on a first-come, first-served basis.\nProjects could hold their place even if it wasn't ready to build, while others that were ready sat behind it. NESO changed the rules to prioritise projects that are ready and needed.\nSanquhar II Windfarm spans East Ayrshire and Dumfries and Galloway, is among the first to start exporting to the transmission network under this new system.\nThe wind farm will have 44 turbines when it's finished. This week's milestone is first power output not the whole site running at full capacity.\nThere are two priorities: \n• Fixing the queue gets ready projects connected.\n• Upgrading the network gives more room to move that electricity to where it’s needed— in Sanquhar.",
+      "contentFingerprint": "bf0c48647458b9e79251b039aeb3519cafd486890984c7fd17e8bb84781f691c",
+      "photos": [
+        "media/facebook/1463191045973136/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "categories": [
+        "Onshore Wind"
+      ]
+    },
+    {
+      "id": "30513768901558781",
+      "date": "2026-12-12",
+      "title": "Scotland Against Spin",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Scotland Against Spin",
+        "label": "Facebook · Scotland Against Spin",
+        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30513768901558781/"
+      },
+      "thin": false,
+      "bodyText": "THE developer behind the proposed Aspen Floating Offshore Wind Farm has declared their offer of £5.6 million in community benefits over the life of the project – but community leaders are not satisfied it is as generous as they would hope.",
+      "contentFingerprint": "13a60c9fc826798b96355e74fc655c96f5ceb56c6cbeab30000342e7dae402d4",
+      "photos": [
+        "media/facebook/30513768901558781/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "categories": [
+        "Onshore Wind"
+      ]
+    },
+    {
+      "id": "1511648284432936",
+      "date": "2026-12-12",
+      "title": "Smart Design Protects Nature - No BESS Or AI Data Centre (Devon)",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Smart Design Protects Nature - No BESS Or AI Data Centre (Devon)",
+        "label": "Facebook · Smart Design Protects Nature - No BESS Or AI Data Centre (Devon)",
+        "url": "https://www.facebook.com/groups/1367957378802028/posts/1511648284432936/"
+      },
+      "thin": false,
+      "bodyText": "The Welsh could do with some support \nThey want to build a massive data centre close to schools\nCHANGE.ORG Sign the Petition",
+      "contentFingerprint": "50b3454f43be269fbe3ac6cfeb43f6dfe220a7c78512d80b47b8cd60b654fe97",
+      "photos": [
+        "media/facebook/1511648284432936/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "CHANGE.ORG Sign the Petition",
+          "url": "https://c.org/mVF7J6sn86"
+        }
+      ],
+      "categories": [
+        "Data Centre"
+      ]
     }
   ]
 }
