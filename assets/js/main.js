@@ -44,6 +44,8 @@ let savedRange = state.range;
 // but the dropdown's displayed value would otherwise lag on first paint).
 let wasSearching = false;
 let batchLimit = BATCH_SIZE;
+// True while the current history entry is one select() added, so there is a list to go back to.
+let postPushed = false;
 
 init();
 
@@ -121,6 +123,14 @@ async function init() {
       e.preventDefault();
       select(id);
     }
+  });
+
+  // 2026-12-16 mobile fix: an open post is its own history entry, so the phone's Back button closes it.
+  window.addEventListener("popstate", () => {
+    const sel = readState().sel;
+    postPushed = !!sel;
+    if (sel) select(sel, { silent: true });
+    else if (document.body.classList.contains("pd-showing-detail")) closeDetail();
   });
 
   buildTechChips();
@@ -223,20 +233,30 @@ function select(id, { silent = false } = {}) {
   const rec = ALL.find((r) => r.id === id);
   if (!rec) return;
   state.sel = id;
+  if (!silent && !document.body.classList.contains("pd-showing-detail")) {
+    history.pushState(null, "", location.href);
+    postPushed = true;
+  }
   document.body.classList.add("pd-showing-detail");
   renderDetail(els.detail, rec, {
     hasMirror: MIRROR_IDS.has(id),
     onBack: () => {
-      state.sel = null;
-      document.body.classList.remove("pd-showing-detail");
-      writeState(state);
-      apply();
+      if (!postPushed) return closeDetail();
+      postPushed = false;
+      history.back();
     },
   });
   if (MIRROR_IDS.has(id)) loadMirror(id);
   // reflect selection in feed
   els.feed.querySelectorAll(".pd-card").forEach((c) => c.classList.toggle("is-selected", c.dataset.id === id));
   if (!silent) writeState(state);
+}
+
+function closeDetail() {
+  state.sel = null;
+  document.body.classList.remove("pd-showing-detail");
+  writeState(state);
+  apply();
 }
 
 async function loadMirror(id) {
