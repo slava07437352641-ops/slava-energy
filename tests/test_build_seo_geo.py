@@ -47,6 +47,10 @@ def test_no_post_text_in_any_output():
     checked = 0
     for r in idx["records"]:
         body = norm_text(r.get("bodyText") or "")
+        # A body that opens with its own group's name would match that name in feed titles, which is not post text.
+        name = norm_text(((r.get("source") or {}).get("name")) or "")
+        if name and body.startswith(name):
+            body = body[len(name):].lstrip(" -:·|")
         if len(body) < 40 or r["id"] in sg.BLOCKED_POST_IDS:
             continue
         checked += 1
