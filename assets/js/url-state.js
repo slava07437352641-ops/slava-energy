@@ -5,6 +5,7 @@ const KEYS = {
   tech: "tech",
   topic: "topic",
   council: "council",
+  nation: "nation",
   range: "range",
   sel: "sel",
   watch: "watch",
@@ -20,6 +21,7 @@ export function readState(search = location.search) {
     tech: csv(KEYS.tech),
     topic: csv(KEYS.topic),
     council: csv(KEYS.council),
+    nation: csv(KEYS.nation),
     range: p.get(KEYS.range) || "6m",
     sel: p.get(KEYS.sel) || null,
     watch: pipe(KEYS.watch),
@@ -33,6 +35,7 @@ export function writeState(state, { replace = true } = {}) {
   if (state.tech?.length) p.set(KEYS.tech, state.tech.join(","));
   if (state.topic?.length) p.set(KEYS.topic, state.topic.join(","));
   if (state.council?.length) p.set(KEYS.council, state.council.join(","));
+  if (state.nation?.length) p.set(KEYS.nation, state.nation.join(","));
   if (state.range && state.range !== "6m") p.set(KEYS.range, state.range);
   if (state.sel) p.set(KEYS.sel, state.sel);
   if (state.onlyWatched) p.set(KEYS.watched, "1");

@@ -1,6 +1,6 @@
 // Bootstrap for the UK Renewable & Grid Public Discussions dashboard (2026-12-22 zero-login growth & welding edition).
-import { readState, writeState } from "./url-state.js?v=20261222a";
-import { applyAll, facetCounts, tokenize, TECH_CATEGORIES } from "./filters.js?v=20261222a";
+import { readState, writeState } from "./url-state.js?v=20261222b";
+import { applyAll, facetCounts, tokenize, TECH_CATEGORIES } from "./filters.js?v=20261222b";
 import { renderFeed, renderDetail, renderMirror } from "./feed.js?v=20261222a";
 import { buildShareWatchUrl, normalizeWatchList, readStoredWatch, toggleProjectWatch, writeStoredWatch } from "./watchlist.js?v=20261222a";
 
@@ -14,6 +14,7 @@ const els = {
   search: document.getElementById("pd-search"),
   tech: document.getElementById("pd-tech"),
   count: document.getElementById("pd-count"),
+  nation: document.getElementById("pd-nation"),
   range: document.getElementById("pd-range"),
   footerMirrorCaveat: document.getElementById("pd-footer-mirror-caveat"),
   newsPanel: document.querySelector(".pd-news-panel"),
@@ -81,6 +82,15 @@ async function init() {
 
   els.search.value = state.q;
   els.range.value = state.range;
+  if (els.nation) {
+    els.nation.value = state.nation[0] || "";
+    els.nation.addEventListener("change", () => {
+      state.nation = els.nation.value ? [els.nation.value] : [];
+      state.sel = null;
+      batchLimit = BATCH_SIZE;
+      apply();
+    });
+  }
   els.search.addEventListener("input", debounce(() => {
     state.q = els.search.value.trim();
     state.sel = null;
@@ -260,7 +270,7 @@ function buildTechChips() {
 }
 
 function apply() {
-  const isSearching = tokenize(state.q).length > 0 || state.onlyWatched;
+  const isSearching = tokenize(state.q).length > 0 || state.onlyWatched || (state.nation && state.nation.length > 0);
 
   if (isSearching && !wasSearching) {
     savedRange = state.range;

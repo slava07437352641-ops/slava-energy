@@ -51,7 +51,7 @@
 
   <header class="pd-header">
     <h1>Public discussions on UK renewable &amp; grid projects</h1>
-    <p class="pd-sub">100% free, no-login public record of community discussions across UK onshore &amp; offshore wind, solar, battery storage, hydro, grid lines and data centres — linked directly to the <a href="https://slava.energy/">interactive UK project map</a> and <a href="https://slava.energy/uk-renewable-projects">14,963 government REPD project pages</a>. Topic hubs: <a href="/renewables-wind/">Wind, solar &amp; storage</a> &middot; <a href="/pylons-grid/">Pylons &amp; grid</a> &middot; <a href="/data-centres/">Data centres</a>.</p>
+    <p class="pd-sub">100% free, no-login public record of community discussions across UK onshore &amp; offshore wind, solar, battery storage, hydro, grid lines and data centres — linked directly to the <a href="https://slava.energy/">interactive UK project map</a> and <a href="https://slava.energy/uk-renewable-projects">14,964 government REPD project pages</a>. Hubs: <a href="/renewables-wind/">Wind, solar &amp; storage</a> &middot; <a href="/pylons-grid/">Pylons &amp; grid</a> &middot; <a href="/data-centres/">Data centres</a> &middot; <a href="/england/">England</a> &middot; <a href="/wales/">Wales</a> &middot; <a href="https://slava.energy/weekly/community-pulse">Monthly Pulse</a>.</p>
   </header>
 
   <section id="pd-watchlist-hub" class="pd-watchlist-hub" aria-label="Zero-login watched projects and feeds" hidden></section>
@@ -60,6 +60,14 @@
     <div class="pd-controls-row">
       <label for="pd-search" class="pd-visually-hidden">Search posts</label>
       <input id="pd-search" type="search" class="pd-search" placeholder="Search post text, title, location, project, council&hellip;" autocomplete="off" />
+      <label class="pd-range-wrap">Nation
+        <select id="pd-nation" class="pd-range" aria-label="Filter by UK nation">
+          <option value="">All UK</option>
+          <option value="England">England</option>
+          <option value="Wales">Wales</option>
+          <option value="Scotland">Scotland</option>
+        </select>
+      </label>
       <label class="pd-range-wrap">Show
         <select id="pd-range" class="pd-range">
           <option value="30d">last 30 days</option>
@@ -99,6 +107,6 @@
 </footer>
 
   <script type="module" src="assets/js/news.js?v=20261114d"></script>
-  <script type="module" src="assets/js/main.js?v=20261222a"></script>
+  <script type="module" src="assets/js/main.js?v=20261222b"></script>
 </body>
 </html>

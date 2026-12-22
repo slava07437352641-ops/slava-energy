@@ -34,10 +34,24 @@ export function effectiveCategories(r) {
   return [...raw];
 }
 
+const ENGLAND_RX = /\b(?:england|english|norfolk|suffolk|essex|lincolnshire|yorkshire|sussex|kent|cornwall|devon|somerset|cumbria|northumberland|durham|lancashire|cheshire|nottinghamshire|cambridgeshire|oxfordshire|dorset|hampshire|east\s+pye|thorpe\s+marsh|rampion|sizewell|norwich\s+to\s+tilbury|kirkby\s+moor|scroby\s+sands|hornsea|dogger\s+bank|pins\b|nsip\b|planning\s+inspectorate)\b/i;
+const WALES_RX = /\b(?:wales|welsh|powys|carmarthenshire|cardiff|gwynedd|ceredigion|pembrokeshire|monmouthshire|swansea|anglesey|ynys\s+m[oô]n|conwy|denbighshire|flintshire|mynydd\s+maen|foel\s+trawsnant|bryn\s+rhodyn|tryweryn|cymru)\b/i;
+const SCOTLAND_RX = /\b(?:scotland|scottish|highland|aberdeenshire|fife|angus|perth|argyll|dumfries|galloway|borders|ayrshire|lanarkshire|caithness|sutherland|orkney|shetland|moray|stirling|renfrewshire|ecu\b|dpea\b|ssen\b|spen\b|scotwind|sanquhar|berwick\s+bank|seagreen|whitelee|glen\s+earrach|ditcher\s+law|hagshaw)\b/i;
+
+export function detectNations(r) {
+  const blob = `${r.project || ""} ${r.council || ""} ${r.authority || ""} ${r.location || ""} ${r.title || ""} ${(r.bodyText || "").slice(0, 600)}`;
+  const out = [];
+  if (ENGLAND_RX.test(blob)) out.push("England");
+  if (WALES_RX.test(blob)) out.push("Wales");
+  if (SCOTLAND_RX.test(blob) || out.length === 0) out.push("Scotland");
+  return out;
+}
+
 export const FACETS = {
   tech: (r) => effectiveCategories(r),
   topic: (r) => r.topics || [],
   council: (r) => (r.council ? [r.council] : []),
+  nation: (r) => detectNations(r),
   project: (r) => (r.project ? [r.project] : []),
 };
 
@@ -101,7 +115,7 @@ export function withinRange(record, range, now = new Date()) {
 }
 
 export function effectiveRange(state) {
-  return tokenize(state.q).length > 0 || (state.watch && state.watch.length > 0 && state.onlyWatched) ? "all" : state.range;
+  return tokenize(state.q).length > 0 || (state.watch && state.watch.length > 0 && state.onlyWatched) || (state.nation && state.nation.length > 0) ? "all" : state.range;
 }
 
 export function applyAll(records, state, now = new Date()) {
