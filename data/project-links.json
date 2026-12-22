@@ -1,0 +1,311 @@
+{
+  "Abhainn Dubh Wind Farm": {
+    "oid": 7411,
+    "repd": "11357",
+    "repdName": "Abhainn Dubh Wind Farm"
+  },
+  "Acheilidh Wind Farm": {
+    "oid": 7753,
+    "repd": "11936",
+    "repdName": "Acheilidh Wind Farm (Previously known as Lairg III)"
+  },
+  "Allt Duine Wind Farm": {
+    "oid": 4560,
+    "repd": "4581",
+    "repdName": "Allt Duine Wind Farm"
+  },
+  "Ardeer": {
+    "oid": 3994,
+    "repd": "3584",
+    "repdName": "Ardeer"
+  },
+  "Arecleoch": {
+    "oid": 156,
+    "repd": "3258",
+    "repdName": "Arecleoch Windfarm"
+  },
+  "Berwick Bank Offshore Wind Farm": {
+    "oid": 6698,
+    "repd": "9873",
+    "repdName": "Berwick Bank Offshore Wind Farm"
+  },
+  "Boat of Garten BESS": {
+    "oid": 7045,
+    "repd": "10700",
+    "repdName": "Boat of Garten - Battery Energy Storage"
+  },
+  "Carn Fearna Wind Farm": {
+    "oid": 9330,
+    "repd": "14288",
+    "repdName": "Carn Fearna Wind Farm"
+  },
+  "Chalmerston": {
+    "oid": 3799,
+    "repd": "3216",
+    "repdName": "Chalmerston"
+  },
+  "Chirmorie Wind Farm": {
+    "oid": 3559,
+    "repd": "2767",
+    "repdName": "Chirmorie Wind Farm"
+  },
+  "Clashindarroch 2": {
+    "oid": 5963,
+    "repd": "8004",
+    "repdName": "Clashindarroch Wind Farm Extension"
+  },
+  "Creag Dhubh": {
+    "oid": 5670,
+    "repd": "7459",
+    "repdName": "Creag Dhubh"
+  },
+  "Crystal Rig Solar Farm": {
+    "oid": 155,
+    "repd": "3440",
+    "repdName": "Crystal Rig Wind Farm Phase 2a"
+  },
+  "Crystal Rig Wind Farm": {
+    "oid": 155,
+    "repd": "3440",
+    "repdName": "Crystal Rig Wind Farm Phase 2a"
+  },
+  "Ditcher Law": {
+    "oid": 6115,
+    "repd": "8376",
+    "repdName": "Ditcher Law Wind Farm"
+  },
+  "Dun Law Wind Farm": {
+    "oid": 68,
+    "repd": "3579",
+    "repdName": "Dun Law Extension"
+  },
+  "East Pye Solar Farm": {
+    "oid": 11625,
+    "repd": "17494",
+    "repdName": "East Pye Solar Farm"
+  },
+  "Enoch Hill": {
+    "oid": 918,
+    "repd": "3502",
+    "repdName": "Enoch Hill"
+  },
+  "Euchanhead Wind Farm": {
+    "oid": 3995,
+    "repd": "3586",
+    "repdName": "Euchanhead Wind Farm"
+  },
+  "Foel Trawsnant": {
+    "oid": 4624,
+    "repd": "4764",
+    "repdName": "Foel Trawsnant"
+  },
+  "Forsinain Wind Farm": {
+    "oid": 32437,
+    "repd": "14991",
+    "repdName": "Forsinain Forest Wind Farm"
+  },
+  "Giants Burn Wind Farm": {
+    "oid": 10596,
+    "repd": "16077",
+    "repdName": "Giants Burn Wind Farm-"
+  },
+  "Glen Earrach Pumped Storage Hydro": {
+    "oid": 10872,
+    "repd": "16442",
+    "repdName": "Glen Earrach Pumped Storage Hydro"
+  },
+  "Glenvernoch": {
+    "oid": 9665,
+    "repd": "14761",
+    "repdName": "Glenvernoch Wind Farm"
+  },
+  "Golticlay Wind Farm": {
+    "oid": 4746,
+    "repd": "5195",
+    "repdName": "Golticlay Wind Farm"
+  },
+  "Green Knowes": {
+    "oid": 3943,
+    "repd": "3488",
+    "repdName": "Green Knowes Extension"
+  },
+  "Grudie Bridge": {
+    "oid": 2134,
+    "repd": "493",
+    "repdName": "Grudie"
+  },
+  "Hagshaw Hill": {
+    "ecu": "/ecu/hagshaw-hill-wind-farm-repowering",
+    "oid": 5668,
+    "repd": "7456",
+    "repdName": "Hagshaw Hill (Repowering)"
+  },
+  "Hare Hill Extension Wind Farm": {
+    "oid": 10091,
+    "repd": "15385",
+    "repdName": "Hare Hill  Wind Farm Repowering"
+  },
+  "Hawthorn Pit -Solar Farm": {
+    "oid": 6663,
+    "repd": "9799",
+    "repdName": "Hawthorn Pit -Solar Farm"
+  },
+  "Inch Cape": {
+    "oid": 3447,
+    "repd": "2527",
+    "repdName": "Inch Cape"
+  },
+  "Kilbraur Wind Farm": {
+    "oid": 72,
+    "repd": "3202",
+    "repdName": "Kilbraur Windfarm"
+  },
+  "Killean": {
+    "oid": 9834,
+    "repd": "14997",
+    "repdName": "Killean Wind Farm"
+  },
+  "Kirkby Moor": {
+    "oid": 4024,
+    "repd": "3637",
+    "repdName": "Kirkby Moor Repowering"
+  },
+  "Kype Muir": {
+    "oid": 801,
+    "repd": "4643",
+    "repdName": "Kype Muir Wind Farm"
+  },
+  "Lairg II Wind Farm": {
+    "oid": 6258,
+    "repd": "8884",
+    "repdName": "Lairg 2 Wind Farm"
+  },
+  "Leithenwater Wind Energy Hub - Wind Farm": {
+    "oid": 7973,
+    "repd": "12283",
+    "repdName": "Leithenwater Wind Energy Hub - Wind Farm"
+  },
+  "Logiealmond": {
+    "oid": 3611,
+    "repd": "2905",
+    "repdName": "Logiealmond"
+  },
+  "Mochrum Fell Wind Farm": {
+    "oid": 4482,
+    "repd": "4466",
+    "repdName": "Mochrum Fell Wind Farm"
+  },
+  "Mossy Hill Wind Farm": {
+    "oid": 5185,
+    "repd": "6384",
+    "repdName": "Mossy Hill"
+  },
+  "Mynydd Maen - Wind Farm": {
+    "oid": 6737,
+    "repd": "9961",
+    "repdName": "Mynydd Maen - Wind Farm"
+  },
+  "New Deer BESS Station": {
+    "ecu": "/ecu/new-deer-2-bess"
+  },
+  "Newlands Hill Wind Energy Hub": {
+    "oid": 7977,
+    "repd": "12289",
+    "repdName": "Newlands Hill Wind Energy Hub"
+  },
+  "North Kyle Energy Project": {
+    "oid": 917,
+    "repd": "6607",
+    "repdName": "North Kyle Energy Project"
+  },
+  "Norwich to Tilbury (East Anglia GREEN)": {
+    "oid": 5438,
+    "repd": "7048",
+    "repdName": "Tilbury Energy Centre"
+  },
+  "Rampion Offshore Wind Farm": {
+    "oid": 5789,
+    "repd": "7698",
+    "repdName": "Rampion Wind Farm (Extension), (Rampion 2)"
+  },
+  "Redshaw Battery Energy Storage": {
+    "oid": 10902,
+    "repd": "16473",
+    "repdName": "Redshaw Battery Energy Storage"
+  },
+  "River Pattack": {
+    "oid": 3034,
+    "repd": "411",
+    "repdName": "River Pattack Hydro Scheme"
+  },
+  "Rowancraig Wind Farm": {
+    "oid": 7678,
+    "repd": "11811",
+    "repdName": "Rowancraig North - Wind Farm"
+  },
+  "Sanquhar II Wind Farm": {
+    "oid": 5240,
+    "repd": "6629",
+    "repdName": "Sanquhar 2 Community Wind Farm"
+  },
+  "Scoop Hill Wind Farm": {
+    "oid": 5667,
+    "repd": "7454",
+    "repdName": "Scoop Hill Wind Farm"
+  },
+  "Scroby Sands": {
+    "oid": 1043,
+    "repd": "2498",
+    "repdName": "Scroby Sands"
+  },
+  "Seagreen": {
+    "oid": 3453,
+    "repd": "2540",
+    "repdName": "Seagreen"
+  },
+  "Shinness Wind Farm": {
+    "oid": 7818,
+    "repd": "12027",
+    "repdName": "Shinness Wind Farm"
+  },
+  "Sizewell C": {
+    "oid": 13665,
+    "repd": "20504",
+    "repdName": "Beach View Holiday Park, Sizewell Common - Solar Arrays"
+  },
+  "South Clyde Energy Centre": {
+    "oid": 65,
+    "repd": "4011",
+    "repdName": "Clyde Wind Farm"
+  },
+  "Spiorad Na Mara Offshore Wind Farm": {
+    "oid": 8939,
+    "repd": "13735",
+    "repdName": "Spiorad na Mara"
+  },
+  "Thorpe Marsh Energy Park": {
+    "oid": 8077,
+    "repd": "12453",
+    "repdName": "Thorpe Marsh Power Station - Battery Energy Storage"
+  },
+  "Tormsdale Windfarm": {
+    "oid": 5318,
+    "repd": "6833",
+    "repdName": "Tormsdale -Wind Farm"
+  },
+  "Watten Wind Farm": {
+    "oid": 7486,
+    "repd": "11479",
+    "repdName": "Watten Wind Farm"
+  },
+  "West Torrisdale": {
+    "oid": 6179,
+    "repd": "8490",
+    "repdName": "West Torrisdale Wind Farm"
+  },
+  "Whitelee": {
+    "oid": 4,
+    "repd": "3489",
+    "repdName": "Whitelee"
+  }
+}

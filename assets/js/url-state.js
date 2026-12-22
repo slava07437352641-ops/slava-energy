@@ -1,18 +1,20 @@
-// Shareable, human-readable URL <-> app state (spec §30).
-// Only compact keys; never serialise datasets.
+// Shareable, human-readable URL <-> app state (including zero-login ?watch=ProjectA|ProjectB portfolio links).
 
 const KEYS = {
-  q: "q", // search text
-  tech: "tech", // csv of technology categories
-  topic: "topic", // csv of topics
-  council: "council", // csv of councils
-  range: "range", // 30d | 3m | 6m | 1y | all
-  sel: "sel", // selected discussion id
+  q: "q",
+  tech: "tech",
+  topic: "topic",
+  council: "council",
+  range: "range",
+  sel: "sel",
+  watch: "watch",
+  watched: "watched",
 };
 
-export function readState() {
-  const p = new URLSearchParams(location.search);
+export function readState(search = location.search) {
+  const p = new URLSearchParams(search);
   const csv = (k) => (p.get(k) ? p.get(k).split(",").map((s) => s.trim()).filter(Boolean) : []);
+  const pipe = (k) => (p.get(k) ? p.get(k).split("|").map((s) => s.trim()).filter(Boolean) : []);
   return {
     q: p.get(KEYS.q) || "",
     tech: csv(KEYS.tech),
@@ -20,6 +22,8 @@ export function readState() {
     council: csv(KEYS.council),
     range: p.get(KEYS.range) || "6m",
     sel: p.get(KEYS.sel) || null,
+    watch: pipe(KEYS.watch),
+    onlyWatched: p.get(KEYS.watched) === "1",
   };
 }
 
@@ -31,6 +35,7 @@ export function writeState(state, { replace = true } = {}) {
   if (state.council?.length) p.set(KEYS.council, state.council.join(","));
   if (state.range && state.range !== "6m") p.set(KEYS.range, state.range);
   if (state.sel) p.set(KEYS.sel, state.sel);
+  if (state.onlyWatched) p.set(KEYS.watched, "1");
   const url = `${location.pathname}${p.toString() ? "?" + p.toString() : ""}`;
   history[replace ? "replaceState" : "pushState"](null, "", url);
 }

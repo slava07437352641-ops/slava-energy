@@ -1,30 +1,46 @@
-// Faceted filtering + full-text search (spec §5-§7).
+// Faceted filtering + full-text search with accurate UK renewable technology taxonomy (2026-12-22).
 // Rule: OR within a filter group, AND between different groups.
-// Extensible: add a facet by adding one entry to FACETS.
 
-// Kept in sync BY HAND with build-discussions/derive/classify-technology.mjs's
-// own TECH_CATEGORIES -- this frontend copy drives only the chip list (see
-// main.js's buildTechChips()); the actual filter/count logic below matches
-// generically against record.categories and needs no changes when a
-// category is added. A real bug (found live-verifying U4's "Data Centre"
-// addition): the build-time list was updated but this one wasn't, so
-// posts were correctly tagged but had no chip to filter them by.
-export const TECH_CATEGORIES = ["Onshore Wind", "BESS", "OHL (Pylons)", "Substation", "Solar", "Hybrid", "Data Centre"];
+export const TECH_CATEGORIES = [
+  "Onshore Wind",
+  "Offshore Wind",
+  "Solar",
+  "BESS",
+  "Hydro & PSH",
+  "OHL (Pylons)",
+  "Substation",
+  "Hybrid",
+  "Data Centre",
+];
 
-// Each facet: how to get the set of values a record has for that facet.
+const OFFSHORE_RX = /\b(?:offshore\s+wind|scotwind|intog|berwick\s+bank|seagreen|dogger\s+bank|bowdun|ossian\s+offshore|moray\s+west|moray\s+east|inch\s+cape|neart\s+na\s+gaoithe|hornsea|east\s+anglia\s+(?:one|two|three))\b/i;
+const HYDRO_RX = /\b(?:pumped\s+storage|pumped-storage|\bpsh\b|hydro\s+scheme|hydroelectric|glen\s+earrach|coire\s+glas|earba\s+pumped|balliemeanoch|cruachan|foyers\s+pumped|loch\s+emp|fearna\s+pumped)\b/i;
+
+export function effectiveCategories(r) {
+  const raw = new Set(r.categories || []);
+  const projAndTitle = `${r.project || ""} ${r.title || ""}`;
+  const full = `${projAndTitle} ${(r.bodyText || "").slice(0, 500)}`;
+
+  if (raw.has("Offshore Wind") || OFFSHORE_RX.test(projAndTitle) || (/\boffshore\s+wind\b/i.test(full) && !/\bonshore\s+wind\b/i.test(projAndTitle))) {
+    raw.add("Offshore Wind");
+    // Pure offshore projects (e.g. Berwick Bank Offshore Wind Farm, Seagreen, Dogger Bank, Bowdun) were previously bucketed under Onshore Wind.
+    if (OFFSHORE_RX.test(r.project || "") && !/\bonshore\b/i.test(r.project || "")) {
+      raw.delete("Onshore Wind");
+    }
+  }
+  if (HYDRO_RX.test(projAndTitle) || /\bpumped\s+storage\s+hydro\b/i.test(full)) {
+    raw.add("Hydro & PSH");
+  }
+  return [...raw];
+}
+
 export const FACETS = {
-  tech: (r) => r.categories || [],
+  tech: (r) => effectiveCategories(r),
   topic: (r) => r.topics || [],
   council: (r) => (r.council ? [r.council] : []),
+  project: (r) => (r.project ? [r.project] : []),
 };
 
-// Reviewed aliases for records that already carry a verified `project` field
-// (10 of 3,243) -- covers real spelling variants found in the data itself,
-// e.g. two records for the same project spelled "Giant's Burn Wind Farm" and
-// "Giants Burn Wind Farm". Never used to attribute a project to a record
-// that doesn't already have one -- see item #3 of the 2026-09-25 brief:
-// "do not infer project matches; identify records whose project is unknown
-// or unverified" instead.
 const PROJECT_ALIASES = {
   "Giant's Burn Wind Farm": ["Giants Burn Wind Farm", "Giants Burn"],
   "Giants Burn Wind Farm": ["Giant's Burn Wind Farm", "Giant's Burn"],
@@ -39,7 +55,6 @@ export function tokenize(s) {
     .filter(Boolean);
 }
 
-// Build a searchable text blob from the PUBLIC indexed fields only.
 export function searchBlob(r) {
   return [
     r.title,
@@ -52,7 +67,7 @@ export function searchBlob(r) {
     r.authority,
     r.externalSource,
     ...(r.topics || []),
-    ...(r.categories || []),
+    ...effectiveCategories(r),
     ...(PROJECT_ALIASES[r.project] || []),
   ]
     .filter(Boolean)
@@ -69,10 +84,9 @@ export function matchesSearch(record, query) {
 export function matchesFacets(record, active) {
   for (const [facet, getValues] of Object.entries(FACETS)) {
     const selected = active[facet] || [];
-    if (selected.length === 0) continue; // group inactive
+    if (selected.length === 0) continue;
     const has = new Set(getValues(record));
-    // OR within group
-    if (!selected.some((v) => has.has(v))) return false; // AND between groups
+    if (!selected.some((v) => has.has(v))) return false;
   }
   return true;
 }
@@ -86,27 +100,22 @@ export function withinRange(record, range, now = new Date()) {
   return (now - d) / 86400000 <= days;
 }
 
-// A search must reliably cover the entire archive, not just whatever the
-// date-range dropdown happens to be set to -- so once a query is active,
-// filtering behaves as "all time" regardless of the dropdown's own value
-// (the dropdown itself is kept in sync with this by main.js's apply()).
-// Guards on tokenize().length, not state.q.trim().length, so a
-// punctuation-only query (e.g. "?") -- which matchesSearch treats as no
-// query at all -- doesn't spuriously widen the range too.
 export function effectiveRange(state) {
-  return tokenize(state.q).length > 0 ? "all" : state.range;
+  return tokenize(state.q).length > 0 || (state.watch && state.watch.length > 0 && state.onlyWatched) ? "all" : state.range;
 }
 
 export function applyAll(records, state, now = new Date()) {
   const range = effectiveRange(state);
+  const watchSet = state.onlyWatched && state.watch?.length ? new Set(state.watch) : null;
   return records.filter(
-    (r) => withinRange(r, range, now) && matchesFacets(r, state) && matchesSearch(r, state.q)
+    (r) =>
+      withinRange(r, range, now) &&
+      (!watchSet || (r.project && watchSet.has(r.project))) &&
+      matchesFacets(r, state) &&
+      matchesSearch(r, state.q)
   );
 }
 
-// Counts for each value of each facet, computed against the OTHER active
-// filters (so a facet's own counts don't collapse when you pick one of its
-// values) -- standard faceted-search behaviour.
 export function facetCounts(records, state, now = new Date()) {
   const out = {};
   for (const facet of Object.keys(FACETS)) {

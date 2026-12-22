@@ -1,18 +1,12 @@
-// Bootstrap for the Public objections & discussions dashboard (Pilot v0.1).
-import { readState, writeState } from "./url-state.js?v=20260926b";
-import { applyAll, facetCounts, tokenize, FACETS, TECH_CATEGORIES } from "./filters.js?v=20260926b";
-import { renderFeed, renderDetail, renderMirror } from "./feed.js?v=20261114d";
+// Bootstrap for the UK Renewable & Grid Public Discussions dashboard (2026-12-22 zero-login growth & welding edition).
+import { readState, writeState } from "./url-state.js?v=20261222a";
+import { applyAll, facetCounts, tokenize, TECH_CATEGORIES } from "./filters.js?v=20261222a";
+import { renderFeed, renderDetail, renderMirror } from "./feed.js?v=20261222a";
+import { buildShareWatchUrl, normalizeWatchList, readStoredWatch, toggleProjectWatch, writeStoredWatch } from "./watchlist.js?v=20261222a";
 
-// Must match news.js's NEWS_PANEL_LIMIT -- kept as a separate constant
-// rather than a cross-module import so this file never depends on
-// news.js's auto-init side effect running exactly once (see html-rules-v1.1
-// Rule 3, no duplicate posts: the Recent News panel and the main feed below
-// must never show the same record).
 const NEWS_PANEL_LIMIT = 4;
-
-// How many cards render per "page" of results, and how many more a Load
-// More click reveals -- see BATCH_SIZE usage in apply()/select() below.
 const BATCH_SIZE = 50;
+const BASE_TITLE = document.title;
 
 const els = {
   feed: document.getElementById("pd-feed"),
@@ -23,28 +17,20 @@ const els = {
   range: document.getElementById("pd-range"),
   footerMirrorCaveat: document.getElementById("pd-footer-mirror-caveat"),
   newsPanel: document.querySelector(".pd-news-panel"),
+  watchToggle: document.getElementById("pd-watch-toggle"),
+  watchHub: document.getElementById("pd-watchlist-hub"),
 };
 
 let ALL = [];
 let NEWS_IDS = new Set();
 let MIRROR_IDS = new Set();
+let PROJECT_LINKS = {};
 let state = readState();
-// Tracks the range the user had selected before a search auto-switched the
-// dropdown to "all time", so clearing the search can restore it (see
-// apply()'s edge-triggered transition below). Starts equal to the range
-// read from the URL/default, same as state.range itself.
+let watched = state.watch.length ? writeStoredWatch([...readStoredWatch(), ...state.watch]) : readStoredWatch();
+state.watch = watched;
 let savedRange = state.range;
-// Forced false (not derived from the initial state.q) so the very first
-// apply() call always evaluates the empty->non-empty transition fresh --
-// this matters for a shared URL that already has a query in it (e.g.
-// ?q=turbine&range=6m): without this, wasSearching would start already
-// "true" and the transition guard would never fire, leaving the dropdown
-// showing "6m" while results actually cover all time (effectiveRange in
-// filters.js doesn't need this fix -- it's re-derived every filter call --
-// but the dropdown's displayed value would otherwise lag on first paint).
 let wasSearching = false;
 let batchLimit = BATCH_SIZE;
-// True while the current history entry is one select() added, so there is a list to go back to.
 let postPushed = false;
 
 init();
@@ -68,11 +54,13 @@ async function init() {
   }
   ALL = index.records;
 
-  // Track whatever the Recent News panel is showing (news.js, same
-  // NEWS_PANEL_LIMIT) so the default browse view can exclude it (no record
-  // rendered twice on the page). ALL itself stays the full dataset --
-  // search must still be able to find these records; only the panel is
-  // hidden while searching (see apply()), not removed from the dataset.
+  try {
+    const pres = await fetch("data/project-links.json", { cache: "no-cache" });
+    if (pres.ok) PROJECT_LINKS = await pres.json();
+  } catch {
+    PROJECT_LINKS = {};
+  }
+
   try {
     const nres = await fetch("data/news-index.json", { cache: "no-cache" });
     if (nres.ok) {
@@ -80,23 +68,16 @@ async function init() {
       NEWS_IDS = new Set((newsIndex.records || []).slice(0, NEWS_PANEL_LIMIT).map((r) => r.id));
     }
   } catch {
-    // news panel data unavailable -- main feed just shows everything, no dedup needed
+    // news panel optional
   }
 
-  // Manually-curated original-post mirrors (see data/mirror/README.md) -- opt-in
-  // per record, never populated by an automated fetch.
   try {
     const mres = await fetch("data/mirror/manifest.json", { cache: "no-cache" });
     if (mres.ok) MIRROR_IDS = new Set(await mres.json());
   } catch {
     MIRROR_IDS = new Set();
   }
-  // The privacy footer's blanket "no comments/identities published" claim
-  // stops being accurate the moment even one mirror exists -- show the
-  // caveat immediately, not once coverage reaches any particular size
-  // (plan U10-D; unlike the "featured" badge wording, this is a factual
-  // accuracy question, not a framing-at-scale one).
-  els.footerMirrorCaveat.hidden = MIRROR_IDS.size === 0;
+  if (els.footerMirrorCaveat) els.footerMirrorCaveat.hidden = MIRROR_IDS.size === 0;
 
   els.search.value = state.q;
   els.range.value = state.range;
@@ -107,16 +88,24 @@ async function init() {
     apply();
   }, 180));
   els.range.addEventListener("change", () => {
-    // A manual change while not searching is also the range to restore to
-    // once a future search ends (see apply()'s edge-triggered transition).
     state.range = els.range.value;
     savedRange = els.range.value;
     batchLimit = BATCH_SIZE;
     apply();
   });
 
-  // The Recent Posts panel (news.js) asks for a post by id. Open it through the same path as a click in the list, so it
-  // is marked as selected and gets its own address (?sel=<id>) in the address bar there too.
+  if (els.watchToggle && els.watchHub) {
+    if (state.onlyWatched) {
+      els.watchHub.hidden = false;
+      els.watchToggle.setAttribute("aria-expanded", "true");
+    }
+    els.watchToggle.addEventListener("click", () => {
+      const open = els.watchHub.hidden;
+      els.watchHub.hidden = !open;
+      els.watchToggle.setAttribute("aria-expanded", String(open));
+    });
+  }
+
   document.addEventListener("pd:open-post", (e) => {
     const id = e.detail && e.detail.id;
     if (id && ALL.some((r) => r.id === id)) {
@@ -125,7 +114,23 @@ async function init() {
     }
   });
 
-  // 2026-12-16 mobile fix: an open post is its own history entry, so the phone's Back button closes it.
+  // Escape closes an open post detail overlay or the watchlist panel.
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") {
+      if (document.body.classList.contains("pd-showing-detail")) {
+        e.preventDefault();
+        if (!postPushed) closeDetail();
+        else {
+          postPushed = false;
+          history.back();
+        }
+      } else if (els.watchHub && !els.watchHub.hidden) {
+        els.watchHub.hidden = true;
+        els.watchToggle?.setAttribute("aria-expanded", "false");
+      }
+    }
+  });
+
   window.addEventListener("popstate", () => {
     const sel = readState().sel;
     postPushed = !!sel;
@@ -134,9 +139,108 @@ async function init() {
   });
 
   buildTechChips();
+  syncWatchUI();
   apply({ initial: true });
 
   if (state.sel) select(state.sel, { silent: true });
+}
+
+function handleToggleWatch(projectName) {
+  watched = writeStoredWatch(toggleProjectWatch(watched, projectName));
+  state.watch = watched;
+  if (!watched.length) state.onlyWatched = false;
+  syncWatchUI();
+  apply();
+  if (state.sel) select(state.sel, { silent: true });
+}
+
+function syncWatchUI() {
+  if (els.watchToggle) {
+    els.watchToggle.textContent = watched.length ? `★ Watched (${watched.length})` : "☆ Watchlist";
+  }
+  if (!els.watchHub) return;
+  els.watchHub.replaceChildren();
+  const card = document.createElement("div");
+  card.className = "pd-watch-box";
+  const head = document.createElement("div");
+  head.className = "pd-watch-head";
+  const title = document.createElement("strong");
+  title.textContent = `Watched UK projects (${watched.length}) — saved in this browser, free, no login`;
+  head.appendChild(title);
+
+  if (watched.length) {
+    const filterBtn = document.createElement("button");
+    filterBtn.type = "button";
+    filterBtn.className = "pd-chip" + (state.onlyWatched ? " is-active" : "");
+    filterBtn.textContent = state.onlyWatched ? "Showing watched only (click for all)" : "Filter feed to watched projects";
+    filterBtn.addEventListener("click", () => {
+      state.onlyWatched = !state.onlyWatched;
+      batchLimit = BATCH_SIZE;
+      syncWatchUI();
+      apply();
+    });
+    head.appendChild(filterBtn);
+
+    const copyBtn = document.createElement("button");
+    copyBtn.type = "button";
+    copyBtn.className = "pd-chip";
+    copyBtn.textContent = "Copy shareable watchlist link";
+    copyBtn.addEventListener("click", async () => {
+      const shareUrl = buildShareWatchUrl(location.origin, location.pathname, watched);
+      try {
+        await navigator.clipboard.writeText(shareUrl);
+        copyBtn.textContent = "Watchlist link copied!";
+      } catch {
+        copyBtn.textContent = shareUrl;
+      }
+      setTimeout(() => { copyBtn.textContent = "Copy shareable watchlist link"; }, 2500);
+    });
+    head.appendChild(copyBtn);
+  }
+  card.appendChild(head);
+
+  if (watched.length) {
+    const list = document.createElement("div");
+    list.className = "pd-watch-pills";
+    for (const p of watched) {
+      const chip = document.createElement("span");
+      chip.className = "pd-watch-item";
+      const searchBtn = document.createElement("button");
+      searchBtn.type = "button";
+      searchBtn.className = "pd-watch-jump";
+      searchBtn.textContent = p;
+      searchBtn.addEventListener("click", () => {
+        state.q = p;
+        els.search.value = p;
+        batchLimit = BATCH_SIZE;
+        apply();
+      });
+      chip.appendChild(searchBtn);
+      const info = PROJECT_LINKS[p];
+      if (info?.repd) {
+        const a = document.createElement("a");
+        a.href = `https://slava.energy/uk-renewable-projects/repd-${encodeURIComponent(info.repd)}`;
+        a.className = "pd-proj-link";
+        a.textContent = `REPD ${info.repd}`;
+        chip.appendChild(a);
+      }
+      const rm = document.createElement("button");
+      rm.type = "button";
+      rm.className = "pd-watch-rm";
+      rm.setAttribute("aria-label", `Remove ${p} from watchlist`);
+      rm.textContent = "×";
+      rm.addEventListener("click", () => handleToggleWatch(p));
+      chip.appendChild(rm);
+      list.appendChild(chip);
+    }
+    card.appendChild(list);
+  } else {
+    const empty = document.createElement("p");
+    empty.className = "pd-watch-empty";
+    empty.textContent = "Click “☆ Watch” on any project card below to track UK wind, solar, BESS, hydro or grid projects in your browser and share a live portfolio link — 100% free, zero login.";
+    card.appendChild(empty);
+  }
+  els.watchHub.appendChild(card);
 }
 
 function buildTechChips() {
@@ -146,9 +250,6 @@ function buildTechChips() {
   els.tech.querySelectorAll(".pd-chip").forEach((b) => {
     b.addEventListener("click", () => {
       const v = b.dataset.tech;
-      // Mutually exclusive, like a radio group: picking a category replaces
-      // whatever was selected rather than adding to it. Clicking the
-      // already-active one clears back to "All".
       if (!v) state.tech = [];
       else state.tech = state.tech.length === 1 && state.tech[0] === v ? [] : [v];
       state.sel = null;
@@ -158,22 +259,9 @@ function buildTechChips() {
   });
 }
 
-function apply({ initial = false } = {}) {
-  // Guard on tokenize().length, not state.q.trim().length: a punctuation-only
-  // query (e.g. "?") tokenizes to nothing and must not be treated as an
-  // active search -- matchesSearch already ignores it, and treating it as
-  // "searching" here would needlessly flip the range to all-time and hide
-  // Recent Posts for a query that matches everything anyway.
-  const isSearching = tokenize(state.q).length > 0;
+function apply() {
+  const isSearching = tokenize(state.q).length > 0 || state.onlyWatched;
 
-  // Edge-triggered range auto-switch (fires only on the empty<->non-empty
-  // transition, never on every keystroke, so narrowing the range back down
-  // mid-search stays possible): starting a search remembers whatever range
-  // was active and switches to all-time, so search reliably covers the
-  // whole archive; clearing the search restores it. filters.js's
-  // effectiveRange() applies the same "all-time while searching" rule to
-  // the actual filtering -- this block only keeps the dropdown's displayed
-  // value honest about what's happening, per state.range.
   if (isSearching && !wasSearching) {
     savedRange = state.range;
     state.range = "all";
@@ -185,20 +273,12 @@ function apply({ initial = false } = {}) {
   wasSearching = isSearching;
   els.range.classList.toggle("is-auto", isSearching);
 
-  // The default browse view excludes whatever Recent Posts is showing (so
-  // nothing renders twice on the page) -- but that panel is hidden the
-  // moment a search is active, so the exclusion no longer serves its
-  // purpose then and would otherwise make the newest posts unsearchable.
   const pool = isSearching ? ALL : ALL.filter((r) => !NEWS_IDS.has(r.id));
   const filtered = applyAll(pool, state).sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
   const counts = facetCounts(pool, state);
 
-  // Recent Posts is a fixed, unfiltered curated panel -- it never reacts to
-  // search, so leaving it visible while searching makes real (possibly rare)
-  // matches easy to miss below it. Hide it whenever a search is active.
   if (els.newsPanel) els.newsPanel.hidden = isSearching;
 
-  // tech chip active states
   els.tech.querySelectorAll(".pd-chip").forEach((b) => {
     const v = b.dataset.tech;
     b.classList.toggle("is-active", v ? state.tech.includes(v) : state.tech.length === 0);
@@ -211,7 +291,7 @@ function apply({ initial = false } = {}) {
   const shown = Math.min(batchLimit, filtered.length);
   els.count.textContent =
     `${filtered.length.toLocaleString()} discussion${filtered.length === 1 ? "" : "s"}` +
-    (isSearching ? " · all dates" : "") +
+    (state.onlyWatched ? " · watched projects" : isSearching ? " · all dates" : "") +
     (filtered.length > shown ? ` (showing ${shown})` : "");
 
   renderFeed(els.feed, filtered.slice(0, batchLimit), {
@@ -220,6 +300,9 @@ function apply({ initial = false } = {}) {
     mirrorIds: MIRROR_IDS,
     query: state.q,
     totalCount: filtered.length,
+    projectLinks: PROJECT_LINKS,
+    watchedSet: new Set(watched),
+    onToggleWatch: handleToggleWatch,
     onLoadMore: () => {
       batchLimit += BATCH_SIZE;
       apply();
@@ -238,8 +321,12 @@ function select(id, { silent = false } = {}) {
     postPushed = true;
   }
   document.body.classList.add("pd-showing-detail");
+  document.title = `${rec.project ? rec.project + ": " : ""}${rec.title || "Discussion"} · slava.it.com`;
   renderDetail(els.detail, rec, {
     hasMirror: MIRROR_IDS.has(id),
+    projectLinks: PROJECT_LINKS,
+    watchedSet: new Set(watched),
+    onToggleWatch: handleToggleWatch,
     onBack: () => {
       if (!postPushed) return closeDetail();
       postPushed = false;
@@ -247,13 +334,13 @@ function select(id, { silent = false } = {}) {
     },
   });
   if (MIRROR_IDS.has(id)) loadMirror(id);
-  // reflect selection in feed
   els.feed.querySelectorAll(".pd-card").forEach((c) => c.classList.toggle("is-selected", c.dataset.id === id));
   if (!silent) writeState(state);
 }
 
 function closeDetail() {
   state.sel = null;
+  document.title = BASE_TITLE;
   document.body.classList.remove("pd-showing-detail");
   writeState(state);
   apply();
@@ -266,7 +353,7 @@ async function loadMirror(id) {
     const mirror = await res.json();
     if (state.sel === id) renderMirror(els.detail, mirror, { totalMirrorCount: MIRROR_IDS.size });
   } catch {
-    // no mirror available -- detail panel simply has no "Original post" section
+    // optional mirror
   }
 }
 

@@ -38,8 +38,34 @@ body {
   backdrop-filter: blur(8px);
   position: sticky; top: 0; z-index: 40;
 }
+.pd-brand-wrap { display: inline-flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 .pd-brand { font-family: var(--font-serif); font-weight: 700; font-size: 1.05rem; color: var(--text-primary); text-decoration: none; }
-.pd-nav-links { display: flex; gap: 8px; flex-wrap: wrap; }
+.pd-free-pill {
+  font-family: var(--font-sans); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.02em;
+  color: #2F5D3B; background: rgba(78, 124, 89, 0.13);
+  border: 1px solid rgba(78, 124, 89, 0.32); padding: 2px 9px; border-radius: 980px; white-space: nowrap;
+}
+.pd-watch-pill {
+  font-family: var(--font-sans); font-size: 0.75rem; font-weight: 700; cursor: pointer;
+  color: #A74B2A; background: rgba(200, 90, 50, 0.1);
+  border: 1px solid rgba(200, 90, 50, 0.34); padding: 3px 10px; border-radius: 980px; white-space: nowrap;
+}
+.pd-watch-pill:hover { background: rgba(200, 90, 50, 0.18); }
+.pd-watchlist-hub { padding: 10px 28px 0; max-width: 1400px; margin: 0 auto; }
+.pd-watch-box { padding: 14px 16px; border: 1px solid var(--card-border); border-radius: 12px; background: var(--card-bg); }
+.pd-watch-head { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; }
+.pd-watch-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.pd-watch-item { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border-radius: 980px; background: var(--bg-paper-2); border: 1px solid var(--card-border); font-size: 0.8rem; }
+.pd-watch-jump, .pd-watch-rm { border: 0; background: transparent; font: inherit; font-weight: 600; color: var(--text-primary); cursor: pointer; padding: 0 2px; }
+.pd-watch-empty { margin: 8px 0 0; font-size: 0.85rem; color: var(--text-secondary); }
+.pd-proj-actions { display: inline-flex; flex-wrap: wrap; gap: 5px; margin-left: 6px; vertical-align: middle; }
+.pd-proj-link, .pd-proj-watch {
+  font-size: 0.73rem; font-weight: 600; text-decoration: none; padding: 2px 8px; border-radius: 980px;
+  border: 1px solid var(--card-border); background: var(--bg-paper-2); color: var(--text-primary); cursor: pointer;
+}
+.pd-proj-link:hover, .pd-proj-watch:hover { border-color: var(--accent-terracotta); }
+.pd-proj-watch.is-watched { background: var(--accent-terracotta); color: #fff; border-color: var(--accent-terracotta); }
+.pd-nav-links { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
 .pd-nav-links a {
   font-size: 0.83rem; font-weight: 600; text-decoration: none;
   color: var(--text-secondary);

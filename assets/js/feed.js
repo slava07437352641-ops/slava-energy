@@ -1,6 +1,8 @@
 // Dated Outlook-style discussion feed + detailed right-hand view (spec §3, §25).
 // Cards show ONLY available fields -- no author, no "no data", no empty rows.
 
+import { effectiveCategories } from "./filters.js?v=20261222a";
+
 const fmtHeader = (iso) =>
   new Date(iso + "T00:00:00Z").toLocaleDateString("en-GB", {
     day: "numeric",
@@ -12,6 +14,29 @@ const fmtHeader = (iso) =>
 function field(label, value) {
   if (!value) return "";
   return `<div class="pd-field"><span>${label}</span> ${escapeHtml(value)}</div>`;
+}
+
+function projectField(projectName, projectLinks = {}, watchedSet = new Set()) {
+  if (!projectName) return "";
+  const linkInfo = projectLinks[projectName] || null;
+  const searchHref = `https://slava.energy/uk-renewable-projects`;
+  const pills = [];
+  if (linkInfo?.repd) {
+    pills.push(`<a class="pd-proj-link" href="https://slava.energy/uk-renewable-projects/repd-${encodeURIComponent(linkInfo.repd)}">REPD ${escapeHtml(linkInfo.repd)} &rarr;</a>`);
+  }
+  if (linkInfo?.oid != null) {
+    pills.push(`<a class="pd-proj-link" href="https://slava.energy/#site=${encodeURIComponent(String(linkInfo.oid))}">Open on map &rarr;</a>`);
+  } else {
+    pills.push(`<a class="pd-proj-link" href="${searchHref}">UK directory &rarr;</a>`);
+  }
+  if (linkInfo?.ecu) {
+    pills.push(`<a class="pd-proj-link" href="https://slava.energy${escapeHtml(linkInfo.ecu)}">ECU layout &rarr;</a>`);
+  }
+  const isWatched = watchedSet.has(projectName);
+  pills.push(
+    `<button type="button" class="pd-proj-watch${isWatched ? " is-watched" : ""}" data-watch-project="${escapeHtml(projectName)}">${isWatched ? "&#9733; Watching" : "&#9734; Watch"}</button>`
+  );
+  return `<div class="pd-field pd-field--project"><span>Project</span> <strong>${escapeHtml(projectName)}</strong> <span class="pd-proj-actions">${pills.join(" ")}</span></div>`;
 }
 function escapeHtml(s) {
   return String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -89,8 +114,9 @@ function prettySource(name) {
 export function verificationLine(r) {
   const isOfficial = Boolean(r.source?.type) && r.source.type !== "facebook_group";
   const kind = isOfficial ? "Formal objection" : "Community discussion";
-  const status = isOfficial ? "via an official planning source" : "not independently verified";
-  return `${kind} &middot; ${escapeHtml(r.source.label)} &middot; ${status}`;
+  return isOfficial
+    ? `${kind} &middot; ${escapeHtml(r.source.label)} &middot; via an official planning source`
+    : `${kind} &middot; ${escapeHtml(r.source.label)}`;
 }
 function truncate(s, n) {
   return s.length <= n ? s : s.slice(0, n).replace(/\s+\S*$/, "") + "…";
@@ -192,7 +218,7 @@ export function makeCardKeyboardAccessible(card, title, onActivate) {
   });
 }
 
-export function renderFeed(container, records, { selectedId, onSelect, mirrorIds, query = "", totalCount, onLoadMore }) {
+export function renderFeed(container, records, { selectedId, onSelect, mirrorIds, query = "", totalCount, onLoadMore, projectLinks = {}, watchedSet = new Set(), onToggleWatch }) {
   container.innerHTML = "";
   if (records.length === 0) {
     container.innerHTML = query.trim()
@@ -223,16 +249,23 @@ export function renderFeed(container, records, { selectedId, onSelect, mirrorIds
       <h3 class="pd-card-title">${escapeHtml(r.title)}${isExactPhraseMatch(r, query) ? `<span class="pd-tag pd-tag--exact">Exact match</span>` : ""}</h3>
       ${excerpt ? `<p class="pd-card-summary${isSearchCard ? "" : " pd-clamp"}">${excerpt}</p>` : ""}
       <div class="pd-card-meta">
-        ${(r.categories || []).map((c) => `<span class="pd-tag pd-tag--tech">${escapeHtml(c)}</span>`).join("")}
+        ${effectiveCategories(r).map((c) => `<span class="pd-tag pd-tag--tech">${escapeHtml(c)}</span>`).join("")}
         ${(r.topics || []).slice(0, 3).map((t) => `<span class="pd-tag">${escapeHtml(t)}</span>`).join("")}
       </div>
       ${field("Location", r.location)}
-      ${field("Project", r.project)}
+      ${projectField(r.project, projectLinks, watchedSet)}
       ${field("Developer", r.developer)}
       ${field("Council", r.council)}
       ${field("Authority", r.authority)}
       <div class="pd-card-source">Source: Facebook</div>
     `;
+    card.querySelectorAll(".pd-proj-link").forEach((a) => a.addEventListener("click", (ev) => ev.stopPropagation()));
+    card.querySelectorAll("[data-watch-project]").forEach((btn) =>
+      btn.addEventListener("click", (ev) => {
+        ev.stopPropagation();
+        if (onToggleWatch) onToggleWatch(btn.dataset.watchProject);
+      })
+    );
     card.addEventListener("click", () => onSelect(r.id));
     makeCardKeyboardAccessible(card, r.title, () => onSelect(r.id));
     container.appendChild(card);
@@ -266,22 +299,6 @@ function detailPhotos(record) {
     return `<div class="pd-detail-photos"><img src="${safeUrl(record.previewImage)}" alt="Preview image from the linked article"></div>`;
   }
   return "";
-}
-
-// Documents attached to the Facebook post itself (for example a PDF slide deck).
-// Each one is a file the site holds under media/facebook/<id>/attachments/ and is linked, not embedded.
-function detailAttachments(record) {
-  const list = Array.isArray(record.attachments) ? record.attachments.filter((a) => a && a.href) : [];
-  if (!list.length) return "";
-  const items = list
-    .map((a) => {
-      const meta = [a.type, a.pages ? `${a.pages} pages` : "", a.bytes ? `${(a.bytes / 1048576).toFixed(1)} MB` : ""]
-        .filter(Boolean)
-        .join(", ");
-      return `<li><a href="${safeUrl(a.href)}" target="_blank" rel="noopener">${escapeHtml(a.name)}</a>${meta ? ` <span class="pd-attach-meta">(${escapeHtml(meta)})</span>` : ""}${a.note ? `<div class="pd-attach-note">${escapeHtml(a.note)}</div>` : ""}</li>`;
-    })
-    .join("");
-  return `<section class="pd-detail-attachments" aria-label="Attached documents"><h3>Document attached to the post</h3><ul>${items}</ul></section>`;
 }
 
 // When the archive captured nothing to show (no body text, no summary, no
@@ -327,7 +344,7 @@ function linkifiedBody(record) {
   return out + escapeHtml(text.slice(i));
 }
 
-export function renderDetail(panel, record, { onBack, hasMirror = false }) {
+export function renderDetail(panel, record, { onBack, hasMirror = false, projectLinks = {}, watchedSet = new Set(), onToggleWatch }) {
   // Every post has its own permanent address: this page + ?sel=<post id> (url-state.js opens that post on load).
   // Only `sel` is kept, so the link never carries the visitor's current search or filters.
   const permalink = `${location.origin}${location.pathname}?sel=${encodeURIComponent(record.id)}`;
@@ -337,16 +354,15 @@ export function renderDetail(panel, record, { onBack, hasMirror = false }) {
       <div class="pd-detail-date">${fmtHeader(record.date)}</div>
       <h2>${escapeHtml(record.title)}</h2>
       ${detailPhotos(record)}
-      ${detailAttachments(record)}
       ${record.bodyText ? `<p class="pd-detail-body">${linkifiedBody(record)}</p>` : ""}
       ${record.summary ? `<p class="pd-detail-summary">${escapeHtml(record.summary)}</p>` : ""}
       ${detailTextNote(record, hasMirror)}
       <div class="pd-card-meta">
-        ${(record.categories || []).map((c) => `<span class="pd-tag pd-tag--tech">${escapeHtml(c)}</span>`).join("")}
+        ${effectiveCategories(record).map((c) => `<span class="pd-tag pd-tag--tech">${escapeHtml(c)}</span>`).join("")}
         ${(record.topics || []).map((t) => `<span class="pd-tag">${escapeHtml(t)}</span>`).join("")}
       </div>
       ${field("Location", record.location)}
-      ${record.project ? field("Project", record.project) : `<div class="pd-field pd-field--unknown"><span>Project</span> not identified</div>`}
+      ${projectField(record.project, projectLinks, watchedSet)}
       ${field("Developer", record.developer)}
       ${field("Council", record.council)}
       ${field("Authority", record.authority)}
@@ -370,6 +386,11 @@ export function renderDetail(panel, record, { onBack, hasMirror = false }) {
       <div id="pd-mirror-slot"></div>
     </article>`;
   panel.querySelector(".pd-back").addEventListener("click", onBack);
+  panel.querySelectorAll("[data-watch-project]").forEach((btn) =>
+    btn.addEventListener("click", () => {
+      if (onToggleWatch) onToggleWatch(btn.dataset.watchProject);
+    })
+  );
   const copyBtn = panel.querySelector(".pd-copylink");
   copyBtn.addEventListener("click", async () => {
     try {
@@ -393,7 +414,7 @@ export function renderDetail(panel, record, { onBack, hasMirror = false }) {
 // called unless the site owner has explicitly published that record's
 // mirror file -- either by hand (a screenshot) or via promote-to-mirror.mjs
 // (U10-C), always a deliberate per-record decision either way.
-const MIRROR_CONTACT_EMAIL = "bd@slava.energy";
+const MIRROR_CONTACT_EMAIL = "slava@atlasglobal.energy";
 
 // "Featured" is honest while mirrors are the hand-picked few the 2026-09-11
 // decision scoped this to; past a rough threshold the same badge would
