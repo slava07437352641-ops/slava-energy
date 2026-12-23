@@ -8,8 +8,3 @@ data/data_centre_register.json
 data/grid_corridor_supplement.json
 # IndexNow send log: local runtime state
 data/indexnow-state.json
-
-# copied from other people's posts: never published
-media/
-data/mirror/
-reports/

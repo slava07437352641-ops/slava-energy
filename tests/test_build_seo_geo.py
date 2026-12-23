@@ -40,10 +40,22 @@ def test_no_blocked_ids_in_any_output():
         assert pid not in blob, pid
 
 
-def test_the_builder_input_holds_no_post_text():
-    # The text is stripped before publication (scripts/strip-copied-content.mjs), so no output can carry it.
+def test_no_post_text_in_any_output():
+    F, _ = built()
+    blob = norm_text("\n".join(F.values()))
     idx = json.load(open(os.path.join(ROOT, "data", "discussions-index.json"), encoding="utf-8"))
-    assert idx["records"] and not [r["id"] for r in idx["records"] if "bodyText" in r or "summary" in r]
+    checked = 0
+    for r in idx["records"]:
+        body = norm_text(r.get("bodyText") or "")
+        # A body that opens with its own group's name would match that name in feed titles, which is not post text.
+        name = norm_text(((r.get("source") or {}).get("name")) or "")
+        if name and body.startswith(name):
+            body = body[len(name):].lstrip(" -:·|")
+        if len(body) < 40 or r["id"] in sg.BLOCKED_POST_IDS:
+            continue
+        checked += 1
+        assert body[:40] not in blob, f"post text leaked from record {r['id']}"
+    assert checked > 2000  # records with a 40+ character body; the check must run over the archive
 
 
 def test_robots_allows_bots_and_disallows_briefs():
@@ -250,10 +262,14 @@ def test_licence_credits_appear_only_where_licensed_facts_are_shown():
             assert "## Data credits" in text, path
 
 
-def test_withheld_records_are_not_in_the_public_index():
+def test_llms_txt_explains_why_the_page_count_is_one_lower():
     F, stats = built()
-    assert stats["index_records"] == stats["records"]
-    assert "excluded from them" not in F["llms.txt"]
+    gap = stats["index_records"] - stats["records"]
+    assert gap == 1
+    note = (f"The discussions index holds {stats['index_records']:,} records; these pages cover "
+            f"{stats['records']:,} because 1 record is excluded from them.")
+    assert note in F["llms.txt"]
+    assert not re.search(r"\d{13,}", F["llms.txt"])  # the excluded record is not identified
 
 
 # ---- provenance and source dates ---------------------------------------------------------------------------

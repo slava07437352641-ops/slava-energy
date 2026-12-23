@@ -1,1 +1,695 @@
-{"generated":"2026-12-20T20:55:17.000Z","counts":{"records":18},"dateRange":{"from":"2026-12-20","to":"2026-12-20"},"records":[{"id":"1471449851813922","date":"2026-12-20","title":"Scottish Electricity Generating Stations","source":{"type":"facebook_group","name":"Scottish Electricity Generating Stations","label":"Facebook · Scottish Electricity Generating Stations","url":"https://www.facebook.com/groups/443369301288654/posts/1471449851813922/"},"tech":[],"nations":["Scotland"]},{"id":"30612844334984570","date":"2026-12-20","categories":["Onshore Wind","Substation"],"title":"Scotland Against Spin","source":{"type":"facebook_group","name":"Scotland Against Spin","label":"Facebook · Scotland Against Spin","url":"https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30612844334984570/"},"tech":["Onshore Wind","Substation","Offshore Wind"],"nations":["Scotland"]},{"id":"1471432201815687","date":"2026-12-20","title":"Scottish Electricity Generating Stations","source":{"type":"facebook_group","name":"Scottish Electricity Generating Stations","label":"Facebook · Scottish Electricity Generating Stations","url":"https://www.facebook.com/groups/443369301288654/posts/1471432201815687/"},"tech":[],"nations":["Scotland"]},{"id":"1179083234521457","date":"2026-12-20","categories":["Data Centre","Onshore Wind"],"title":"Communities B4 Power Companies","source":{"type":"facebook_group","name":"Communities B4 Power Companies","label":"Facebook · Communities B4 Power Companies","url":"https://www.facebook.com/groups/221782186918238/posts/1179083234521457/"},"tech":["Data Centre","Onshore Wind"],"nations":["Scotland"]},{"id":"1471366915155549","date":"2026-12-20","categories":["Onshore Wind","Substation"],"title":"Scottish Electricity Generating Stations","source":{"type":"facebook_group","name":"Scottish Electricity Generating Stations","label":"Facebook · Scottish Electricity Generating Stations","url":"https://www.facebook.com/groups/443369301288654/posts/1471366915155549/"},"tech":["Onshore Wind","Substation","Offshore Wind"],"nations":["Scotland"]},{"id":"1471313985160842","date":"2026-12-20","title":"Scottish Electricity Generating Stations","source":{"type":"facebook_group","name":"Scottish Electricity Generating Stations","label":"Facebook · Scottish Electricity Generating Stations","url":"https://www.facebook.com/groups/443369301288654/posts/1471313985160842/"},"tech":[],"nations":["Scotland"]},{"id":"1471286861830221","date":"2026-12-20","title":"Scottish Electricity Generating Stations","source":{"type":"facebook_group","name":"Scottish Electricity Generating Stations","label":"Facebook · Scottish Electricity Generating Stations","url":"https://www.facebook.com/groups/443369301288654/posts/1471286861830221/"},"tech":[],"nations":["Scotland"]},{"id":"1178859861210461","date":"2026-12-20","title":"Communities B4 Power Companies","source":{"type":"facebook_group","name":"Communities B4 Power Companies","label":"Facebook · Communities B4 Power Companies","url":"https://www.facebook.com/groups/221782186918238/posts/1178859861210461/"},"tech":[],"nations":["Scotland"]},{"id":"1614468090710485","date":"2026-12-20","title":"Wind Energy's Absurd","source":{"type":"facebook_group","name":"Wind Energy's Absurd","label":"Facebook · Wind Energy's Absurd","url":"https://www.facebook.com/WindEnergysAbsurd/posts/1614468090710485"},"tech":[],"nations":["Scotland"]},{"id":"1178749147888199","date":"2026-12-20","title":"Communities B4 Power Companies","source":{"type":"facebook_group","name":"Communities B4 Power Companies","label":"Facebook · Communities B4 Power Companies","url":"https://www.facebook.com/groups/221782186918238/posts/1178749147888199/"},"tech":[],"nations":["Scotland"]},{"id":"1614422117381749","date":"2026-12-20","categories":["BESS","Data Centre"],"title":"Wind Energy's Absurd","source":{"type":"facebook_group","name":"Wind Energy's Absurd","label":"Facebook · Wind Energy's Absurd","url":"https://www.facebook.com/WindEnergysAbsurd/posts/1614422117381749"},"tech":["BESS","Data Centre"],"nations":["Scotland"]},{"id":"1105469542517843","date":"2026-12-20","categories":["Data Centre"],"title":"NO to East Havering Data Centre in Upminster (Residents Group)","source":{"type":"facebook_group","name":"NO to East Havering Data Centre in Upminster (Residents Group)","label":"Facebook · NO to East Havering Data Centre in Upminster (Residents Group)","url":"https://www.facebook.com/groups/366637746401030/posts/1105469542517843/"},"tech":["Data Centre"],"nations":["Scotland"]},{"id":"1532634552059333","date":"2026-12-20","categories":["Data Centre"],"title":"Dunbar Against Massive Datacentres (DAMD)","source":{"type":"facebook_group","name":"Dunbar Against Massive Datacentres (DAMD)","label":"Facebook · Dunbar Against Massive Datacentres (DAMD)","url":"https://www.facebook.com/groups/1316627133660077/posts/1532634552059333/"},"tech":["Data Centre"],"nations":["Scotland"]},{"id":"1614347007389260","date":"2026-12-20","categories":["Solar"],"title":"Wind Energy's Absurd","source":{"type":"facebook_group","name":"Wind Energy's Absurd","label":"Facebook · Wind Energy's Absurd","url":"https://www.facebook.com/WindEnergysAbsurd/posts/1614347007389260"},"tech":["Solar"],"nations":["Scotland"]},{"id":"1614327047391256","date":"2026-12-20","title":"Wind Energy's Absurd","source":{"type":"facebook_group","name":"Wind Energy's Absurd","label":"Facebook · Wind Energy's Absurd","url":"https://www.facebook.com/WindEnergysAbsurd/posts/1614327047391256"},"tech":[],"nations":["Scotland"]},{"id":"30606992682236402","date":"2026-12-20","categories":["Data Centre"],"title":"Scotland Against Spin","source":{"type":"facebook_group","name":"Scotland Against Spin","label":"Facebook · Scotland Against Spin","url":"https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30606992682236402/"},"tech":["Data Centre"],"nations":["Scotland"]},{"id":"30606158802319790","date":"2026-12-20","title":"Scotland Against Spin","source":{"type":"facebook_group","name":"Scotland Against Spin","label":"Facebook · Scotland Against Spin","url":"https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30606158802319790/"},"tech":[],"nations":["Scotland"]},{"id":"29589253530728056","date":"2026-12-20","title":"Environmentalists Against Wind Turbines","source":{"type":"facebook_group","name":"Environmentalists Against Wind Turbines","label":"Facebook · Environmentalists Against Wind Turbines","url":"https://www.facebook.com/groups/835899539823505/posts/29589253530728056/"},"tech":[],"nations":["Scotland"]}],"selection":"strict global recency (most recent records first, across all tracked sources)"}
+{
+  "generated": "2026-12-20T20:55:17.000Z",
+  "sourceFilter": [
+    "Scotland Against Spin",
+    "Environmentalists Against Wind Turbines",
+    "Grampian Against Data Centres",
+    "Communities B4 Power Companies",
+    "Not A Just Transition",
+    "Mey BESS Action Group",
+    "7000 Acres Group",
+    "Better Cable Route (Strathpeffer & Contin)",
+    "Thirsk Against Battery Storage",
+    "Suffolk Energy Action Solutions (SEAS)",
+    "Smart Design Protects Nature - No BESS Or AI Data Centre (Devon)",
+    "Essex Suffolk Norfolk Pylons",
+    "Scottish Electricity Generating Stations",
+    "Worth Valley against Walshaw Moor Wind Farm",
+    "Wind Energy's Absurd",
+    "Rural Scotland (APRS)",
+    "Our Power",
+    "Say NO to Cockenzie Data Centre",
+    "Say No To Cato Data Centre",
+    "West Edinburgh Against AI Data Centre",
+    "Help Save Mochrum Fell",
+    "Save Our Hills - Dumfries and Galloway",
+    "Say No to West Calder Hyperscale Data Centre",
+    "NO to East Havering Data Centre in Upminster (Residents Group)",
+    "No Pylons Lincolnshire",
+    "Deeside Against Pylons",
+    "RE-Think Wales",
+    "North Carlisle Against Pylons and Substation",
+    "STOP EAST LINCOLNSHIRE PYLONS",
+    "Say NO to Chapelcross AI Data Centre",
+    "Hurlford Rufus Data Centre Community Group",
+    "Dunbar Against Massive Datacentres (DAMD)",
+    "WISBECH WITHOUT INCINERATION (WisWIN)",
+    "HOPE for Britain's countryside",
+    "Angus Pylon Action Group",
+    "Say No to One Earth Solar Farm",
+    "Sunnica Community Action Group",
+    "LEAVE OUR HILLS ALONE!",
+    "Save Fyrish"
+  ],
+  "selection": "strict global recency (most recent records first, across all tracked sources)",
+  "counts": {
+    "records": 18,
+    "Scottish Electricity Generating Stations": 5,
+    "Scotland Against Spin": 3,
+    "Communities B4 Power Companies": 3,
+    "Wind Energy's Absurd": 4,
+    "NO to East Havering Data Centre in Upminster (Residents Group)": 1,
+    "Dunbar Against Massive Datacentres (DAMD)": 1,
+    "Environmentalists Against Wind Turbines": 1
+  },
+  "dateRange": {
+    "from": "2026-12-20",
+    "to": "2026-12-20"
+  },
+  "records": [
+    {
+      "id": "1471449851813922",
+      "date": "2026-12-20",
+      "title": "Scottish Electricity Generating Stations",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Scottish Electricity Generating Stations",
+        "label": "Facebook · Scottish Electricity Generating Stations",
+        "url": "https://www.facebook.com/groups/443369301288654/posts/1471449851813922/"
+      },
+      "thin": false,
+      "bodyText": "David Thompson’s grandfather worked on the hydro schemes for Balfour Beatty from early 1920s through to the 1960s. David has very kindly shared around 150 photographs of equipment, people, construction and general views.\nSee if you recognise any of the hydro station structures under construction, please let me know.— at Scottish Highlands.",
+      "contentFingerprint": "63bce535174dfd23347d95e88d19d4e22a4538662120a98394ac13e9bc552ea1",
+      "photos": [
+        "media/facebook/1471449851813922/photo_1.png"
+      ],
+      "mediaCount": 1
+    },
+    {
+      "id": "30612844334984570",
+      "date": "2026-12-20",
+      "title": "Scotland Against Spin",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Scotland Against Spin",
+        "label": "Facebook · Scotland Against Spin",
+        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30612844334984570/"
+      },
+      "thin": false,
+      "bodyText": "THE developer behind the proposed Bowdun Offshore Wind Farm has submitted their appeal for the associated national onshore infrastructure including the export cable landfall at Benholm, cable circuits, erection of substation and associated works.\nThisle Wind Partners [submitted their appeal](https://dpea.scotland.gov.uk/CaseDetails.aspx?ID=129353) on the grounds of non-determination of the planning application on Friday – just one day after councillors had made a site visit encompassing various locations within the extensive development site.\nWhile the decision on the proposals will now sit with the Planning and Environmental Appeals Division, Aberdeenshire Council have confirmed the council will still have to declare its position on the planning application, so the application will still come before the Infrastructure Services Committee in the new year.  https://www.thebellman.co.uk/.../20/bowdun-appeal-submitted/",
+      "contentFingerprint": "966ef64358a0c03917e4cde1b391c7282aca49116a795f9ebd5b3a48d5a21dce",
+      "photos": [
+        "media/facebook/30612844334984570/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "https://dpea.scotland.gov.uk/CaseDetails.aspx?ID=129353",
+          "url": "https://dpea.scotland.gov.uk/CaseDetails.aspx?ID=129353"
+        },
+        {
+          "text": "https://www.thebellman.co.uk/.../20/bowdun-appeal-submitted/",
+          "url": "https://www.thebellman.co.uk/2026/12/20/bowdun-appeal-submitted/"
+        }
+      ],
+      "categories": [
+        "Onshore Wind",
+        "Substation"
+      ]
+    },
+    {
+      "id": "1471432201815687",
+      "date": "2026-12-20",
+      "title": "Scottish Electricity Generating Stations",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Scottish Electricity Generating Stations",
+        "label": "Facebook · Scottish Electricity Generating Stations",
+        "url": "https://www.facebook.com/groups/443369301288654/posts/1471432201815687/"
+      },
+      "thin": false,
+      "bodyText": "Five regional groups run Britain's distribution grid, yet 546 competing contractors build most new connections and 27 independent operators adopt them.\nThe work sits across three layers:\nFive DNO groups run the 14 regional licence areas. They own and run the existing network in their regions.\n27 IDNOs (independent distribution network operators) compete across Great Britain to adopt new networks. Their trade body says they take 70 to 80% of new connections.\n546 ICPs (independent connection providers) sit on the NERS register to design and build them. 404 hold at least one fully accredited scope, 132 are partial, 10 have expired, and 92 hold full approval at 132kV.\nWhy do IDNOs exist? Ofgem created the regime in 2004 to bring competition into new connections rather than leaving each region with one monopoly.\nA new connection comes together in three steps:\n• The developer hires an accredited ICP to design and build it.\n• The developer picks who owns it, weighing upfront cost and speed. An IDNO can pay an upfront asset value to adopt the network and often offers faster, more flexible delivery, while the host DNO follows fixed charging rules.\n• The host DNO approves the design, works on its own network and inspects before energisation.\nThe build market is fragmented: even the broadest ICP, Aureos, holds under 2% of fully accredited scopes, and the top 10 hold about 10%. Ownership is consolidating: Macquarie owns Last Mile, has agreed to buy Energy Assets, and Ofgem opened an IDNO review on 7 December.\nWith £47.3bn proposed for distribution networks from 2028, all three layers need to move faster for new homes, EV hubs and batteries.",
+      "contentFingerprint": "9b373f36e7d34c73cb318c82d1da5b4fff35fa772cc9816b53bd062f4ab4ea2c",
+      "photos": [
+        "media/facebook/1471432201815687/photo_1.png"
+      ],
+      "mediaCount": 1
+    },
+    {
+      "id": "1179083234521457",
+      "date": "2026-12-20",
+      "title": "Communities B4 Power Companies",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Communities B4 Power Companies",
+        "label": "Facebook · Communities B4 Power Companies",
+        "url": "https://www.facebook.com/groups/221782186918238/posts/1179083234521457/"
+      },
+      "thin": false,
+      "bodyText": "The trolls are out in force again.\nGetting a bit fed up having to say this but I'll try one more time.\nThis is a campaign page. Not a debating page. \nYou may not like what we say or what is happening right now with the greedy unsustainable elements of the energy industry having rugs being pulled from under them but we are DELIGHTED! \nFor us here as unpaid volunteers - not paid by the oil and gas industry or the Labour party (yes really we have been accused of that in last couple of days) - we have been consistent in our message and campaigning. From day one we said there was NO NEED to decimate rural Scotland  for profit or allow the likes of SSEN to colonise us. We said SSEN will not doing any meaningful negotiation with anyone. \nWe were criticised by many - most of whom now agree with us. \nWe haven't changed our position but the political will facilitating them just may have. \nIt should certainly give wind developers a wake up call. The party looks like it is over and not before time. \nWe hear on the grapevine that Gillian Martin and the Scottish government are apoplectic \n.\nPoor things. What on earth will they do to continue destroying the natural world and communities lives and burdening consumers for their Big 'green' Energy buddies wealth?\nNow back to the trolls - its now one strike and you’re out - used to be two but we’ve run out of patience!\nNo arguing with you. If you come in to try and disrupt our campaign or insult us or our members you are gone. \nOne more mention out of the wind weasel’s propaganda handbook about cats, cars and windows killing more birds than wind turbines you will be bounced.\nWe would remind you that:\n1. There are millions more cats, cars and windows than turbines so do the bloody maths before boring this group with your pointless wittering on. \n2. None of them will kill any number of endangered and protected raptors, seabirds or the millions of bats and insects that wind turbines do and that are so important to ecosystems that you conveniently forget to mention. \n3. You are either wilfully blind because you are uneducated or have vested interests in a deceitful secretive industry that has:\ni) No legal requirement to log and report casualties \nii) Inadequate search zones around turbines \niii) no daily monitoring of turbines for dead or injured birds and bats resulting in a rural fast food outlet for predators that will remove evidence. \nNow go away! \nPS As I am not an illustrator I made this image using the AI that is available now. That does not mean I support the next generation of super-sized Data Centres. What we have now does most things we need and it will not be reversed. It is being used against us so we will do what we have to, to get the message across.",
+      "contentFingerprint": "15fb94002a3c7d33d52d64bda5c054a7e935b5de06da3904bafa457c297f6534",
+      "photos": [
+        "media/facebook/1179083234521457/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "categories": [
+        "Data Centre",
+        "Onshore Wind"
+      ]
+    },
+    {
+      "id": "1471366915155549",
+      "date": "2026-12-20",
+      "title": "Scottish Electricity Generating Stations",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Scottish Electricity Generating Stations",
+        "label": "Facebook · Scottish Electricity Generating Stations",
+        "url": "https://www.facebook.com/groups/443369301288654/posts/1471366915155549/"
+      },
+      "thin": false,
+      "bodyText": "East Anglia 3 Offshore Windfarm \nMasdar and ScottishPower Renewables have started producing electricity from the East Anglia THREE offshore wind farm even before completion of the scheme. The $5.1 billion (£4 billion) wind farm, located in the southern North Sea, is due to provide 1.4 GW of electricity\nOnce fully operational, East Anglia THREE will provide electricity for more than 1.3 million U.K. homes. It is being developed by Abu Dhabi Future Energy Company PJSC, known as Masdar, and ScottishPower Renewables (part of Iberdrola Group).\nEast Anglia THREE is a 1.4 GW offshore wind farm in the southern North Sea—about 69 km off the Suffolk coast—developed by ScottishPower Renewables (Iberdrola) with Masdar, which delivered its first power to the UK grid in December 2026.\nKey specs & scale\n• Capacity & output: 1.4 GW installed capacity, designed to power more than 1.3 million homes once fully operational.\n• Turbines: 95 Siemens Gamesa wind turbines (up to 262 m tip height, 230–236 m rotor diameter) with 115-metre blades.\n• Area & investment: Covers roughly 305 km² on a £4 billion project (co-invested 50/50 by Iberdrola/ScottishPower and Masdar).\n• Operating life: Planned for up to 25 years.\nGrid connection & onshore route\n• HVDC export: Uses a high-voltage direct current (HVDC) link (320 kV cable system) from an offshore converter station to reduce transmission losses over distance.\n• Landfall & substation: Makes landfall at Bawdsey, running more than 37 km through underground ducts (shared with East Anglia ONE) to an onshore converter station and the National Grid substation at Bramford.\nRecent milestones\n• April 2025: First monopile and transition piece placed offshore.\n• October 2025: 10,700-tonne HVDC transformer installed.\n• April 2026: First wind turbine installed.\n• September 2026: Installation of all 95 monopile foundations and transition pieces completed.\n• December 2026: First power delivered to the UK grid, with 85 turbines (over 1.2 GW) already installed at the milestone announcement.",
+      "contentFingerprint": "9eae057f4dcb91cc956b22f8d084318e2653f4685cf94ef5a5ac70570124cbf9",
+      "photos": [
+        "media/facebook/1471366915155549/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "categories": [
+        "Onshore Wind",
+        "Substation"
+      ]
+    },
+    {
+      "id": "1471313985160842",
+      "date": "2026-12-20",
+      "title": "Scottish Electricity Generating Stations",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Scottish Electricity Generating Stations",
+        "label": "Facebook · Scottish Electricity Generating Stations",
+        "url": "https://www.facebook.com/groups/443369301288654/posts/1471313985160842/"
+      },
+      "thin": false,
+      "bodyText": "Anyone got photos of Yoker power station\nGot any photos of the Clyde Valley Power Company Yoker station? Close to the Renfrew ferry on the Yoker/Clydebank side and not to be confused with Braehead station on the Renfrew side. 70 years ago and my first memory at 3 years old!\nCoal fired station on the riverside with lots of chimneys. It said Clyde Valley Power Company on the side facing the river.",
+      "contentFingerprint": "936609ef28ff4cfba622a7fe2ff7d150137ac16d98523cc293896b7ca1ad8ffd",
+      "photos": [
+        "media/facebook/1471313985160842/photo_1.png"
+      ],
+      "mediaCount": 1
+    },
+    {
+      "id": "1471286861830221",
+      "date": "2026-12-20",
+      "title": "Scottish Electricity Generating Stations",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Scottish Electricity Generating Stations",
+        "label": "Facebook · Scottish Electricity Generating Stations",
+        "url": "https://www.facebook.com/groups/443369301288654/posts/1471286861830221/"
+      },
+      "thin": false,
+      "bodyText": "Long gone now.\nThe Barony Power Station Auchinleck Ayrshire, operated by the BEA.\n I took this photo back in 1980.\nAs an Ayr based  BR Goods Guard I often worked trains of coal slurry into here.",
+      "contentFingerprint": "1cbf8e22afcc3c7eb7dbb52a427723fd537943efb2ac232e1ace59f1d093ab8c",
+      "photos": [
+        "media/facebook/1471286861830221/photo_1.png"
+      ],
+      "mediaCount": 1
+    },
+    {
+      "id": "1178859861210461",
+      "date": "2026-12-20",
+      "title": "Communities B4 Power Companies",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Communities B4 Power Companies",
+        "label": "Facebook · Communities B4 Power Companies",
+        "url": "https://www.facebook.com/groups/221782186918238/posts/1178859861210461/"
+      },
+      "thin": false,
+      "bodyText": "In a country on the verge of bankruptcy can we afford to ignore the benefits, providing the  highest  environmental standards are regulated and approval is dependent on them? \nWe cannot continue with the gross hypocrisy of buying in gas and oil from less regulated sources that also come with transportation costs, emissions and risks.\nSCOTSMAN.COM Scottish Chambers of Commerce call for Rosebank approval over energy fears",
+      "contentFingerprint": "6dd3705d0279ed2e2f45ddd700afaa6cdfa410435a7020107ca3ceccd9409967",
+      "photos": [
+        "media/facebook/1178859861210461/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "SCOTSMAN.COM Scottish Chambers of Commerce call for Rosebank approval over energy fears",
+          "url": "https://www.scotsman.com/news/scottish-news/scottish-chambers-of-commerce-for-rosebank-approval-over-fears-of-mounting-pressure-on-energy-network-9516919"
+        }
+      ]
+    },
+    {
+      "id": "1614468090710485",
+      "date": "2026-12-20",
+      "title": "Wind Energy's Absurd",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Wind Energy's Absurd",
+        "label": "Facebook · Wind Energy's Absurd",
+        "url": "https://www.facebook.com/WindEnergysAbsurd/posts/1614468090710485"
+      },
+      "thin": false,
+      "bodyText": "Almost every day, something surfaces which is worse than that which came to light (no pun intended) on the days before.\nThe Mail had a piece yesterday entitled 'Grid is plunged into crisis as 'hostile state accessed IT system from abroad with stolen laptop' and the Mail on Sunday has followed through today. \nWhistleblowers have been blowing the whistle, again.  And it looks as if NESO covered up, again - we are talking about 2025!  \nIt's quite extraordinary.  The stolen laptop belonged to none other than.....NESO - an Indian connection.  We note that the second person to leave NESO was   Shubhi Rajnish.  We are reminded of what Juliet Samuel said in the Times, three days ago:\n𝐌𝐞𝐚𝐧𝐰𝐡𝐢𝐥𝐞, 𝐭𝐡𝐞 𝐞𝐱𝐞𝐜𝐮𝐭𝐢𝐯𝐞 𝐢𝐧 𝐜𝐡𝐚𝐫𝐠𝐞 𝐨𝐟 𝐛𝐮𝐲𝐢𝐧𝐠 𝐚𝐧𝐝 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐢𝐧𝐠 𝐧𝐞𝐰 𝐬𝐨𝐟𝐭𝐰𝐚𝐫𝐞 𝐚𝐭 𝐍𝐞𝐬𝐨, 𝐒𝐡𝐮𝐛𝐡𝐢 𝐑𝐚𝐣𝐧𝐢𝐬𝐡, 𝐡𝐚𝐬 𝐪𝐮𝐢𝐭 𝐚𝐬 𝐜𝐡𝐢𝐞𝐟 𝐢𝐧𝐟𝐨𝐫𝐦𝐚𝐭𝐢𝐨𝐧 𝐨𝐟𝐟𝐢𝐜𝐞𝐫. 𝐒𝐡𝐞 𝐚𝐩𝐩𝐞𝐚𝐫𝐬 𝐭𝐨 𝐡𝐚𝐯𝐞 𝐪𝐮𝐢𝐭 𝐰𝐡𝐢𝐥𝐞 𝐨𝐧 𝐡𝐨𝐥𝐢𝐝𝐚𝐲 𝐢𝐧 𝐈𝐧𝐝𝐢𝐚, 𝐚𝐦𝐢𝐝 𝐚 𝐃𝐞𝐥𝐨𝐢𝐭𝐭𝐞 𝐢𝐧𝐯𝐞𝐬𝐭𝐢𝐠𝐚𝐭𝐢𝐨𝐧 𝐢𝐧𝐭𝐨 𝐩𝐫𝐨𝐜𝐮𝐫𝐞𝐦𝐞𝐧𝐭 𝐩𝐫𝐚𝐜𝐭𝐢𝐜𝐞𝐬.  𝐡𝐚𝐯𝐞 𝐛𝐥𝐨𝐰𝐧 𝐭𝐡𝐞 𝐰𝐡𝐢𝐬𝐭𝐥𝐞 𝐨𝐧𝐜𝐞 𝐚𝐠𝐚𝐢𝐧.\nAnd:\n𝐓𝐡𝐞 𝐩𝐞𝐞𝐫 (Lord Moynihan) 𝐩𝐨𝐬𝐞𝐝 𝐚𝐧𝐨𝐭𝐡𝐞𝐫 𝐯𝐞𝐫𝐲 𝐢𝐧𝐭𝐞𝐫𝐞𝐬𝐭𝐢𝐧𝐠 𝐪𝐮𝐞𝐬𝐭𝐢𝐨𝐧 𝐭𝐡𝐢𝐬 𝐰𝐞𝐞𝐤. 𝐇𝐞 𝐚𝐬𝐤𝐞𝐝 “𝐰𝐡𝐞𝐭𝐡𝐞𝐫 𝐬𝐨𝐦𝐞 𝐍𝐞𝐬𝐨 𝐜𝐨𝐧𝐭𝐫𝐚𝐜𝐭𝐬 𝐚𝐰𝐚𝐫𝐝𝐞𝐝 𝐭𝐨 𝐬𝐮𝐛𝐜𝐨𝐧𝐭𝐫𝐚𝐜𝐭𝐨𝐫𝐬 𝐦𝐚𝐲 𝐡𝐚𝐯𝐞 𝐩𝐫𝐨𝐯𝐢𝐝𝐞𝐝 𝐚𝐜𝐜𝐞𝐬𝐬 𝐭𝐨 𝐭𝐡𝐞 𝐨𝐩𝐞𝐫𝐚𝐭𝐢𝐨𝐧 𝐨𝐟 𝐭𝐡𝐞 𝐠𝐫𝐢𝐝 𝐰𝐢𝐭𝐡𝐨𝐮𝐭 𝐜𝐨𝐦𝐩𝐫𝐞𝐡𝐞𝐧𝐬𝐢𝐯𝐞 𝐬𝐞𝐜𝐮𝐫𝐢𝐭𝐲 𝐜𝐥𝐞𝐚𝐫𝐚𝐧𝐜𝐞”. 𝐈𝐭’𝐬 𝐭𝐡𝐞 𝐬𝐨𝐫𝐭 𝐨𝐟 𝐪𝐮𝐞𝐬𝐭𝐢𝐨𝐧 𝐬𝐨𝐦𝐞𝐨𝐧𝐞 𝐦𝐢𝐠𝐡𝐭 𝐥𝐢𝐤𝐞 𝐭𝐨 𝐚𝐬𝐤 𝐆𝐂𝐇𝐐 𝐭𝐨 𝐥𝐨𝐨𝐤 𝐢𝐧𝐭𝐨, 𝐢𝐟 𝐭𝐡𝐞𝐲’𝐫𝐞 𝐧𝐨𝐭 𝐭𝐨𝐨 𝐛𝐮𝐬𝐲.\nKathryn Porter has commented on X:\n𝐎𝐧 𝐚𝐧 𝐞𝐯𝐞𝐧𝐢𝐧𝐠 𝐢𝐧 𝐰𝐡𝐢𝐜𝐡 𝐭𝐡𝐞 𝐍𝐄𝐒𝐎 𝐝𝐞𝐦𝐚𝐧𝐝 𝐟𝐨𝐫𝐞𝐜𝐚𝐬𝐭 𝐰𝐚𝐬 𝐮𝐭𝐭𝐞𝐫 𝐠𝐚𝐫𝐛𝐚𝐠𝐞 (𝐧𝐨, 𝐰𝐞'𝐫𝐞 𝐧𝐨𝐭 𝐠𝐨𝐢𝐧𝐠 𝐭𝐨 𝐡𝐚𝐯𝐞 𝐳𝐞𝐫𝐨 𝐝𝐞𝐦𝐚𝐧𝐝 𝐟𝐫𝐨𝐦 𝟏-𝟑 𝐚𝐦) 𝐭𝐡𝐞 @𝐃𝐚𝐢𝐥𝐲𝐌𝐚𝐢𝐥 𝐫𝐞𝐩𝐨𝐫𝐭𝐬 𝐭𝐡𝐚𝐭 𝐚 𝐡𝐨𝐬𝐭𝐢𝐥𝐞 𝐬𝐭𝐚𝐭𝐞 𝐰𝐚𝐬 𝐚𝐛𝐥𝐞 𝐭𝐨 𝐠𝐞𝐭 𝐢𝐧𝐬𝐢𝐝𝐞 𝐨𝐮𝐫 𝐜𝐫𝐢𝐭𝐢𝐜𝐚𝐥 𝐧𝐚𝐭𝐢𝐨𝐧𝐚𝐥 𝐞𝐥𝐞𝐜𝐭𝐫𝐢𝐜𝐢𝐭𝐲 𝐢𝐧𝐟𝐫𝐚𝐬𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐞 𝐝𝐮𝐞 𝐭𝐨 𝐰𝐞𝐚𝐤 𝐈𝐓 𝐬𝐞𝐜𝐮𝐫𝐢𝐭𝐲\n𝐓𝐡𝐢𝐬 𝐢𝐬 𝐬𝐞𝐫𝐢𝐨𝐮𝐬𝐥𝐲 𝐰𝐨𝐫𝐫𝐲𝐢𝐧𝐠. 𝐖𝐡𝐲 𝐰𝐞𝐫𝐞 𝐍𝐄𝐒𝐎'𝐬 𝐜𝐨𝐧𝐭𝐫𝐨𝐥𝐬 𝐬𝐨 𝐰𝐞𝐚𝐤 𝐭𝐡𝐢𝐬 𝐰𝐚𝐬 𝐩𝐨𝐬𝐬𝐢𝐛𝐥𝐞 𝐚𝐧𝐝 𝐰𝐡𝐲 𝐰𝐚𝐬 𝐢𝐭 𝐜𝐨𝐯𝐞𝐫𝐞𝐝 𝐮𝐩?\nand:\n𝐂𝐚𝐧 𝐍𝐄𝐒𝐎 𝐚𝐧𝐬𝐰𝐞𝐫 𝐭𝐡𝐢𝐬 𝐪𝐮𝐞𝐬𝐭𝐢𝐨𝐧...\n𝐖𝐚𝐬 𝐭𝐨𝐝𝐚𝐲'𝐬 𝐝𝐞𝐦𝐚𝐧𝐝 𝐟𝐨𝐫𝐞𝐜𝐚𝐬𝐭 𝐟𝐨𝐫 𝟎 𝐆𝐖 𝐟𝐨𝐫 𝐬𝐞𝐯𝐞𝐫𝐚𝐥 𝐡𝐨𝐮𝐫𝐬 𝐚 𝐫𝐚𝐧𝐝𝐨𝐦 𝐛𝐮𝐠, 𝐭𝐡𝐞 𝐫𝐞𝐬𝐮𝐥𝐭 𝐨𝐟 𝐛𝐚𝐝 𝐜𝐨𝐝𝐞 𝐛𝐲 𝐝𝐞𝐯𝐞𝐥𝐨𝐩𝐞𝐫𝐬 𝐰𝐡𝐨 𝐥𝐚𝐜𝐤 𝐞𝐱𝐩𝐞𝐫𝐢𝐞𝐧𝐜𝐞 𝐨𝐟 𝐞𝐥𝐞𝐜𝐭𝐫𝐢𝐜𝐢𝐭𝐲 𝐦𝐚𝐫𝐤𝐞𝐭𝐬 𝐨𝐫 𝐦𝐚𝐥𝐢𝐜𝐢𝐨𝐮𝐬 𝐜𝐨𝐝𝐞 𝐛𝐲 𝐚 𝐡𝐨𝐬𝐭𝐢𝐥𝐞 𝐚𝐜𝐭𝐨𝐫?\n𝐂𝐥𝐞𝐚𝐫𝐥𝐲 𝐭𝐡𝐞 𝐠𝐨𝐯𝐞𝐫𝐧𝐚𝐧𝐜𝐞 𝐚𝐭 𝐍𝐄𝐒𝐎 𝐡𝐚𝐬 𝐟𝐚𝐢𝐥𝐞𝐝. 𝐃𝐄𝐒𝐍𝐙 𝐦𝐮𝐬𝐭 𝐧𝐨𝐰 𝐬𝐭𝐞𝐩 𝐢𝐧 𝐛𝐞𝐟𝐨𝐫𝐞 𝐰𝐞 𝐡𝐚𝐯𝐞 𝐛𝐥𝐚𝐜𝐤𝐨𝐮𝐭𝐬 𝐚𝐧𝐝 𝐩𝐞𝐨𝐩𝐥𝐞 𝐝𝐢𝐞\n𝐖𝐡𝐲, 𝐟𝐨𝐫 𝐞𝐱𝐚𝐦𝐩𝐥𝐞 𝐝𝐨𝐞𝐬 𝐭𝐡𝐞 𝐂𝐈𝐒𝐎 𝐫𝐞𝐩𝐨𝐫𝐭 𝐭𝐨 𝐭𝐡𝐞 𝐂𝐈𝐎? 𝐓𝐡𝐞 𝐡𝐞𝐚𝐝 𝐨𝐟 𝐈𝐓 𝐬𝐞𝐜𝐮𝐫𝐢𝐭𝐲 𝐬𝐡𝐨𝐮𝐥𝐝 𝐡𝐚𝐯𝐞 𝐚 𝐬𝐞𝐩𝐚𝐫𝐚𝐭𝐞 𝐫𝐞𝐩𝐨𝐫𝐭𝐢𝐧𝐠 𝐥𝐢𝐧𝐞 𝐬𝐩𝐞𝐜𝐢𝐟𝐢𝐜𝐚𝐥𝐥𝐲 𝐭𝐨 𝐫𝐞𝐝𝐮𝐜𝐞 𝐭𝐡𝐞𝐬𝐞 𝐭𝐲𝐩𝐞𝐬 𝐨𝐟 𝐫𝐢𝐬𝐤𝐬 \n𝐏𝐮𝐛𝐥𝐢𝐜 𝐬𝐚𝐟𝐞𝐭𝐲 𝐢𝐬 𝐚𝐭 𝐫𝐢𝐬𝐤. 𝐓𝐡𝐞 𝐞𝐧𝐭𝐢𝐫𝐞 𝐍𝐄𝐒𝐎 𝐛𝐨𝐚𝐫𝐝 𝐚𝐧𝐝 𝐞𝐱𝐞𝐜𝐮𝐭𝐢𝐯𝐞 𝐧𝐞𝐞𝐝 𝐭𝐨 𝐠𝐨 𝐰𝐢𝐭𝐡 𝐢𝐧𝐭𝐞𝐫𝐢𝐦 𝐦𝐚𝐧𝐚𝐠𝐞𝐦𝐞𝐧𝐭 𝐟𝐫𝐨𝐦 𝐃𝐄𝐒𝐍𝐙 𝐚𝐧𝐝 𝐍𝐚𝐭𝐢𝐨𝐧𝐚𝐥 𝐆𝐫𝐢𝐝 𝐬𝐭𝐞𝐩𝐩𝐢𝐧𝐠 𝐢𝐧 𝐮𝐧𝐭𝐢𝐥 𝐚 𝐩𝐞𝐫𝐦𝐚𝐧𝐞𝐧𝐭 𝐬𝐨𝐥𝐮𝐭𝐢𝐨𝐧 𝐢𝐬 𝐟𝐨𝐮𝐧𝐝",
+      "contentFingerprint": "ed4f25e2f5aaa3aafe1c1506fb489264efd44827d520f8319f78b607e7e010d3",
+      "photos": [
+        "media/facebook/1614468090710485/photo_1.png"
+      ],
+      "mediaCount": 1
+    },
+    {
+      "id": "1178749147888199",
+      "date": "2026-12-20",
+      "title": "Communities B4 Power Companies",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Communities B4 Power Companies",
+        "label": "Facebook · Communities B4 Power Companies",
+        "url": "https://www.facebook.com/groups/221782186918238/posts/1178749147888199/"
+      },
+      "thin": false,
+      "bodyText": "How safe is our electricity system?\nDAILYMAIL.COM Grid plunged into crisis as 'hostile state accessed system'",
+      "contentFingerprint": "b04c8d3bd0e39a84d46b88dbcde90857a770a6ab8bb31efe9bb8065544c65680",
+      "photos": [
+        "media/facebook/1178749147888199/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "DAILYMAIL.COM Grid plunged into crisis as 'hostile state accessed system'",
+          "url": "https://mol.im/a/16382767"
+        }
+      ]
+    },
+    {
+      "id": "1614422117381749",
+      "date": "2026-12-20",
+      "title": "Wind Energy's Absurd",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Wind Energy's Absurd",
+        "label": "Facebook · Wind Energy's Absurd",
+        "url": "https://www.facebook.com/WindEnergysAbsurd/posts/1614422117381749"
+      },
+      "thin": false,
+      "bodyText": "𝐎𝐅𝐆𝐄𝐌'𝐒 𝐃𝐀𝐓𝐀 𝐂𝐄𝐍𝐓𝐑𝐄 𝐂𝐎𝐍𝐍𝐄𝐂𝐓𝐈𝐎𝐍 𝐂𝐇𝐀𝐑𝐆𝐄𝐒 – 𝐓𝐀𝐂𝐊𝐋𝐈𝐍𝐆 𝐒𝐏𝐄𝐂𝐔𝐋𝐀𝐓𝐈𝐎𝐍 𝐎𝐑 𝐂𝐑𝐄𝐀𝐓𝐈𝐍𝐆 𝐀 '𝐃𝐄𝐄𝐏𝐄𝐒𝐓 𝐏𝐎𝐂𝐊𝐄𝐓𝐒 𝐖𝐈𝐍' 𝐂𝐎𝐍𝐍𝐄𝐂𝐓𝐈𝐎𝐍𝐒 𝐌𝐀𝐑𝐊𝐄𝐓?\nFollowing our July post on Ofgem's proposed reforms to data centre connections, today's Telegraph reports growing disagreement over the proposed financial commitments which developers would have to provide to secure their place in the electricity connections queue.\nThe proposals were introduced under Ofgem's Curate reforms, with the intention of discouraging speculative and non-viable projects from occupying valuable grid capacity.\nThe scale of the problem is considerable. The Telegraph now reports 373 data centre proposals seeking a combined 75.8 GW of connections, yet only eight are under construction.\nOfgem's proposed commitment fee is substantial: between £237,500 and £712,500 per MW of requested capacity. For a 100 MW project, that represents financial security of approximately £23.75 million to £71.25 million.\nThe security is intended to be returned if the project progresses in accordance with the requirements. It is not simply an upfront charge which every developer automatically loses.\nHowever, consultation responses reveal some important differences of opinion.\n𝐌𝐈𝐂𝐑𝐎𝐒𝐎𝐅𝐓: 𝐒𝐔𝐏𝐏𝐎𝐑𝐓𝐒 𝐓𝐇𝐄 𝐏𝐑𝐎𝐏𝐎𝐒𝐄𝐃 𝐂𝐇𝐀𝐑𝐆𝐄𝐒\nMicrosoft supports Ofgem's preferred Option 1A, arguing that the substantial upfront security commitment would provide an effective deterrent to speculative projects without discouraging serious developers confident of progressing to energisation.\nIt also wants the 40 MW threshold lowered. Its concern is that speculative applications could otherwise migrate from the transmission connections queue into the distribution queue.\nMicrosoft supports the proposed fee range of 2.5%–7.5% of average capital costs, but recommends allowing parent company guarantees as an alternative form of security.\nIt also wants queue management milestones applied more widely, including to smaller projects, so that developers cannot avoid scrutiny simply by falling below the financial commitment threshold.\n𝐍𝐀𝐓𝐈𝐎𝐍𝐀𝐋 𝐆𝐑𝐈𝐃 𝐄𝐋𝐄𝐂𝐓𝐑𝐈𝐂𝐈𝐓𝐘 𝐓𝐑𝐀𝐍𝐒𝐌𝐈𝐒𝐒𝐈𝐎𝐍: 𝐓𝐇𝐄 '𝐃𝐄𝐄𝐏𝐄𝐒𝐓 𝐏𝐎𝐂𝐊𝐄𝐓𝐒 𝐖𝐈𝐍' 𝐖𝐀𝐑𝐍𝐈𝐍𝐆\nThe Telegraph quotes National Grid Electricity Transmission (NGET) as warning that the proposals could favour developers with the greatest financial resources.\nIts consultation response goes considerably further than the brief quotation in the newspaper.\nNGET does not oppose the commitment fee. Indeed, it considers both Ofgem's Options 1A and 1B to have merit, although it suggests Option 1B, which incentivises timely progression through queue management milestones, could be less financially burdensome for smaller developers.\nIts central concern is that the proposed financial mechanism may not distinguish between a genuinely viable project and a speculative application backed by a very wealthy developer.\nIt warns that a low-to-moderate commitment fee could be negligible to a financially powerful hyperscaler, while being prohibitively expensive for a smaller developer.\nNGET describes the desired connections regime as one which should operate on merit, not become a 'deepest pockets win' exercise.\nIt also questions the assumptions behind Ofgem's fee calculations, particularly the estimated average capital cost of £9.5 million per MW. The calculation relies heavily on information supplied by developers themselves, who could have an incentive to quote lower capital costs.\nNGET wants the methodology to be transparent, objectively verifiable and kept under review.\nIt also warns that setting the fee too high could deter commercially credible projects which are not yet fully financed, while setting it too low could simply become another cost of retaining optional grid capacity for the largest developers.\n𝐓𝐇𝐄 𝟒𝟎 𝐌𝐖 𝐓𝐇𝐑𝐄𝐒𝐇𝐎𝐋𝐃\nThere is some common ground between the organisations here, although their emphasis differs.\nMicrosoft wants the threshold lowered to prevent speculative applications moving into distribution.\nNGET accepts 40 MW as a reasonable interim threshold but points out that smaller embedded demand projects can still trigger upstream transmission works assessments, potentially at single-digit MW levels in some areas.\nIt also warns that developers could adjust applications to fall just below the threshold, creating situations where otherwise comparable projects of 39.9 MW and 40 MW receive fundamentally different treatment.\nNGET therefore recommends reviewing the threshold and aligning it with the relevant Transmission Entry Assessment arrangements.\n𝐍𝐀𝐓𝐈𝐎𝐍𝐀𝐋 𝐆𝐑𝐈𝐃 𝐄𝐋𝐄𝐂𝐓𝐑𝐈𝐂𝐈𝐓𝐘 𝐃𝐈𝐒𝐓𝐑𝐈𝐁𝐔𝐓𝐈𝐎𝐍: 𝐈𝐌𝐏𝐋𝐄𝐌𝐄𝐍𝐓𝐀𝐓𝐈𝐎𝐍 𝐀𝐍𝐃 𝐂𝐎𝐍𝐒𝐔𝐌𝐄𝐑 𝐑𝐈𝐒𝐊𝐒\nThe response from National Grid Electricity Distribution (NGED), which is a separate National Grid business, also supports the principle of commitment fees and queue management milestones.\nHowever, it identifies a number of practical and financial risks.\nThese include the possibility of stranded network reinforcement costs where developers terminate projects after network operators have committed expenditure, uncertainty over recovering those costs, potential legal challenges arising from changes to existing connection agreements, and the ongoing administrative burden of operating the new regime.\nNGED also questions whether distribution network operators have the necessary commercial and legal expertise to assess financial capability and verify whether applicants are genuinely data centre developers.\nImportantly, NGED argues that stronger queue-entry requirements and milestones should apply to all major demand projects, not just data centres.\n𝐖𝐇𝐎 𝐏𝐀𝐘𝐒 𝐖𝐇𝐄𝐍 𝐏𝐑𝐎𝐉𝐄𝐂𝐓𝐒 𝐖𝐈𝐓𝐇𝐃𝐑𝐀𝐖?\nOne particularly important aspect of the NGET response concerns cancellation costs.\nNGET argues that developers terminating projects should remain liable for other cancellation charges. Otherwise, the cost of stranded transmission investment could ultimately fall on consumers through Transmission Network Use of System (TNUoS) charges.\nIt refers to previous opportunities for projects to leave the queue at low or zero cost, including the TEC Amnesty and Gate 1 terminations, where consumers ultimately bore the consequences.\nThis is an important warning. Removing speculative projects from the queue should not mean transferring the financial consequences of their decisions to electricity bill payers.\n𝐓𝐇𝐄 𝐁𝐈𝐆𝐆𝐄𝐑 𝐐𝐔𝐄𝐒𝐓𝐈𝐎𝐍: 𝐓𝐇𝐈𝐒 𝐈𝐒 𝐍𝐎𝐓 𝐉𝐔𝐒𝐓 𝐀𝐁𝐎𝐔𝐓 𝐃𝐀𝐓𝐀 𝐂𝐄𝐍𝐓𝐑𝐄𝐒\nPerhaps the most significant aspect of the NGET response is its argument that the problems being addressed by Ofgem extend beyond data centres.\nIt specifically refers to battery storage, another technology which has experienced substantial oversubscription.\nNGET wants more consistent queue management requirements across technologies, including evidence of a credible route to market, operational readiness and early procurement of long-lead equipment.\nIt also points out that data centres are not currently subject to the same strategic alignment through capacity limits or targets as generation projects under Connections Reform.\nIts recommendation is for a more comprehensive approach involving capacity signals, financial mechanisms, market-entry requirements and contract management, rather than relying on measures directed at one technology alone.\n𝐖𝐇𝐀𝐓 𝐖𝐄𝐀 𝐒𝐀𝐘𝐒\nThere is a legitimate need to remove speculative projects from the electricity connections queue. The present system has allowed developers to seek and retain valuable grid capacity without necessarily demonstrating that they have the intention or financial capability to build the infrastructure proposed.\nHowever, a substantial financial commitment is not necessarily a reliable test of project viability.\nA mechanism which smaller developers struggle to afford may do little to deter the largest, best-capitalised companies from retaining speculative applications.\nThere is also the question of who ultimately pays for network reinforcement when projects fail to proceed, and whether consumers are adequately protected from the resulting costs.\nBut even if Ofgem succeeds in removing hundreds of speculative applications, a much bigger question remains.\nHow much genuine data centre demand is Britain actually prepared to accommodate, where will the electricity come from, and what generation and network infrastructure will be required to supply it?\nThe proposed charges may help clear the connections queue. They do not, by themselves, resolve Britain's growing electricity demand problem.\nOfgem needs to establish a connections regime which rewards genuine project progression, protects consumers from unnecessary network expenditure and makes efficient use of scarce grid capacity.\nWhether the proposed Curate reforms achieve that remains to be seen.\nWe have pulled out various of the other responses and will be evaluating them over the next few days.\nhttps://www.telegraph.co.uk/.../microsoft-national.../...\n'Microsoft and National Grid are at odds over plans to clear Britain’s congested grid queue by requiring data centre companies to pay new connection fees up front.\nOfgem, the energy regulator, plans to require developers to pay high up-front charges when applying for grid connections, to discourage speculative applications.\nIt is hoped the plans will help clear a grid queue that has seen connection dates stretch into the 2040s.\nHowever, the plans have provoked an outcry from parts of the industry that have warned they will favour well-resourced US tech giants at the expense of British developers.\nIn a submission to an Ofgem consultation, the National Grid’s electricity transmission arm said that the plans would amount to a “deepest pockets win” situation.\nIt also warned that the fees would not discourage tech giants from making applications they do not intend to follow through on, given many of the biggest US hyperscalers are worth trillions of dollars.\n“For those developers with inherent liquidity due to their scale or business models, a low-to-moderate scale of commitment fee would be a negligible concern and thus provide very little deterrent for speculative applications,” it said.\nOfgem is proposing to charge deposits of between £237,500 and £712,500 per megawatt when data centres apply for grid connections. This could lead to bills of hundreds of millions for some projects.\nMicrosoft said it supported the plans, saying they would provide a “deterrent for speculative projects”.\nThe company called on Ofgem to go further by reducing the threshold at which companies would pay the fees. Under the current proposals, only data centres demanding above 40 megawatts would pay the charges.\nHowever, a slew of other developers criticised the plans.\n“This proposal seems to target small and less funded developers and impose an excessively penalising threshold so that only large international hyperscalers can afford to develop projects in the UK,” real estate company Prologis said.\n“Applying these fees to smaller data centres will make virtually all smaller projects ﬁnancially unviable.”\nLondon-headquartered Colt Data Centre Services said: “This could dramatically change the market dynamics in the UK and make development only viable to the hyperscalers – a complete u-turn to the current set-up where the majority of development is undertaken by dedicated data centre developers.”\nClearstone Energy, which said it is developing three data centres around London, told the regulator: “Our operator partners have told us directly that they could not progress projects under the proposals as drafted.”\nThe objections present a challenge to Andy Burnham’s hopes of becoming less reliant on Silicon Valley. Last week the Prime Minister promised to “end the country’s dependence on AI developed and owned overseas”.\nAccording to Mr Burnham’s 10-year plan: “Britain must have enough data centres to run our most sensitive AI workloads without dependence on overseas sources.”\nFigures show 373 data centre proposals have applied for a combined 75.8 gigawatts of connections, although just eight are under construction.\nDevelopers have been accused of applying for speculative grid connections in an attempt to make their land more valuable, without proper plans to make the sites viable.\nOfgem has already pushed through a series of separate reforms to axe “zombie projects” and clear the queue. Last week it said it planned to reset the waiting list for projects due to connect after 2030.\nIt recently told MPs that it would consider the impact of the data centre deposit proposals on British-owned projects.\nA National Grid spokesman said: “We support Ofgem’s ambition to improve the grid connections process for data centres and help viable projects progress. Our consultation response highlighted the importance of ensuring any reforms are proportionate and fair to all customers.”",
+      "contentFingerprint": "8e132da75e29f19d2fc0d83c1f2b2798e87716780a00de7d92a588fb80b044bb",
+      "photos": [
+        "media/facebook/1614422117381749/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "https://www.telegraph.co.uk/.../microsoft-national.../...",
+          "url": "https://www.telegraph.co.uk/business/2026/12/20/microsoft-national-grid-at-odds-over-uk-data-centre-rules/?WT.mc_id=e_DM1179071&WT.tsrc=email&etype=Edi_Cit_New_v2&utmsource=email"
+        }
+      ],
+      "categories": [
+        "BESS",
+        "Data Centre"
+      ]
+    },
+    {
+      "id": "1105469542517843",
+      "date": "2026-12-20",
+      "title": "NO to East Havering Data Centre in Upminster (Residents Group)",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "NO to East Havering Data Centre in Upminster (Residents Group)",
+        "label": "Facebook · NO to East Havering Data Centre in Upminster (Residents Group)",
+        "url": "https://www.facebook.com/groups/366637746401030/posts/1105469542517843/"
+      },
+      "thin": false,
+      "bodyText": "SURFACE LEVEL APPEASEMENT AT IT'S FINEST.\nSHEPWEDD.COM The Data Centre Covenant",
+      "contentFingerprint": "adabad6ecea85708729265f374bb675e88273ab07e0464c0e244ed7e1d9af727",
+      "photos": [
+        "media/facebook/1105469542517843/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "SHEPWEDD.COM The Data Centre Covenant",
+          "url": "https://share.google/2eJAXkxmyeVYl9Ocg"
+        }
+      ],
+      "categories": [
+        "Data Centre"
+      ]
+    },
+    {
+      "id": "1532634552059333",
+      "date": "2026-12-20",
+      "title": "Dunbar Against Massive Datacentres (DAMD)",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Dunbar Against Massive Datacentres (DAMD)",
+        "label": "Facebook · Dunbar Against Massive Datacentres (DAMD)",
+        "url": "https://www.facebook.com/groups/1316627133660077/posts/1532634552059333/"
+      },
+      "thin": false,
+      "bodyText": "Prime grade 2 farmland at risk in Dunbar\nThe proposed Hyperscale AI development site in Dunbar is high quality agricultural land (prime grade 2) and should not be built on. We would like to thank Minister for Public Finance for Scotland, Hannah Mary Goodlad, who announced in the recent draft data centre framework/guidelines that large scale data centres should only be allowed on brownfield land NOT agricultural land. We need the Scottish Government and East Lothian Council to stand by this announcement and leave this land farmed for future generations.\nHere are the leeks being harvested today \nJohn Swinney\nHannah Mary Goodlad for Shetland\nPaul McLennan MSP\nQ Manivannan MSP\nAngela Ross MSP\nKate Nevens - Scottish Greens\nMiles Briggs MSP\nKatherine Sangster MSP for Edinburgh and Lothians East",
+      "contentFingerprint": "ef1a9646791a70706ee006ab2ce77807045f8f2b56657e78e264e134e5936a5e",
+      "photos": [
+        "media/facebook/1532634552059333/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "categories": [
+        "Data Centre"
+      ]
+    },
+    {
+      "id": "1614347007389260",
+      "date": "2026-12-20",
+      "title": "Wind Energy's Absurd",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Wind Energy's Absurd",
+        "label": "Facebook · Wind Energy's Absurd",
+        "url": "https://www.facebook.com/WindEnergysAbsurd/posts/1614347007389260"
+      },
+      "thin": false,
+      "bodyText": "UPDATE to include a paragraph we forgot to insert:\nAlthough much of the coverage focuses on solar panels, the disruption is not confined to solar generation. The Feed-in Tariff scheme also covered small-scale wind, hydro, anaerobic digestion and micro-CHP installations, so the implications extend well beyond households generating electricity from solar panels.\n𝐎𝐟𝐠𝐞𝐦 𝐡𝐢𝐭 𝐛𝐲 𝐚𝐭𝐭𝐞𝐦𝐩𝐭𝐞𝐝 𝐜𝐲𝐛𝐞𝐫 𝐚𝐭𝐭𝐚𝐜𝐤 – 𝐞𝐧𝐞𝐫𝐠𝐲 𝐬𝐞𝐫𝐯𝐢𝐜𝐞𝐬 𝐭𝐚𝐤𝐞𝐧 𝐨𝐟𝐟𝐥𝐢𝐧𝐞\nOfgem has confirmed that it was forced to take a number of its online services offline following attempts by hackers to exploit a vulnerability in Microsoft software.\nThe incident began on 10 December, when the regulator took its Central Feed-in Tariff Register offline as a precaution. The register is used by energy suppliers to check existing Feed-in Tariff registrations.\nThe disruption is now creating a backlog of applications, with thousands of households potentially affected. Suppliers are experiencing difficulties registering customers for the Smart Export Guarantee (SEG), which allows households to receive payments for surplus electricity exported from their solar panels.\nOther services relating to renewable heating schemes have also been affected, including websites used to submit meter readings. Ofgem has warned that some disruption could continue into the new year.\nThe financial implications are not yet clear. Ofgem says it is assessing the impact on payments and will contact affected customers.\nThere is an interesting - and ironic - coincidence in the timing.\nOn 14 December, just four days after the register was taken offline, Ofgem issued advice to energy companies on strengthening their cyber security and resilience. Its recommendations included following National Cyber Security Centre guidance, improving incident response arrangements and strengthening protection against cyber threats.\nOf course, taking vulnerable systems offline can be the correct precautionary response. But the incident raises legitimate questions about the resilience of the regulator's own IT infrastructure.\nWith Britain's electricity system becoming increasingly digital, interconnected and dependent on complex IT systems, cyber security is no longer simply an issue for individual energy companies. It is a fundamental part of national energy infrastructure security.\nThe physical grid needs protecting, but so do the systems responsible for administering and regulating it.\nhttps://utilityweek.co.uk/attempted-cyber-attack-forces.../\n𝐎𝐟𝐠𝐞𝐦 𝐡𝐚𝐬 𝐩𝐮𝐥𝐥𝐞𝐝 𝐭𝐡𝐞 𝐂𝐞𝐧𝐭𝐫𝐚𝐥 𝐅𝐞𝐞𝐝-𝐈𝐧 𝐓𝐚𝐫𝐢𝐟𝐟 𝐑𝐞𝐠𝐢𝐬𝐭𝐞𝐫 𝐨𝐟𝐟𝐥𝐢𝐧𝐞 𝐢𝐧𝐝𝐞𝐟𝐢𝐧𝐢𝐭𝐞𝐥𝐲 𝐟𝐨𝐥𝐥𝐨𝐰𝐢𝐧𝐠 𝐚𝐧 𝐚𝐭𝐭𝐞𝐦𝐩𝐭𝐞𝐝 𝐜𝐲𝐛𝐞𝐫 𝐚𝐭𝐭𝐚𝐜𝐤, 𝐥𝐞𝐚𝐯𝐢𝐧𝐠 𝐬𝐮𝐩𝐩𝐥𝐢𝐞𝐫𝐬 𝐮𝐧𝐚𝐛𝐥𝐞 𝐭𝐨 𝐩𝐫𝐨𝐜𝐞𝐬𝐬 𝐧𝐞𝐰 𝐜𝐮𝐬𝐭𝐨𝐦𝐞𝐫 𝐫𝐞𝐠𝐢𝐬𝐭𝐫𝐚𝐭𝐢𝐨𝐧𝐬. 𝐓𝐡𝐞 𝐨𝐮𝐭𝐚𝐠𝐞 𝐡𝐚𝐬 𝐛𝐫𝐨𝐮𝐠𝐡𝐭 𝐨𝐰𝐧𝐞𝐫𝐬𝐡𝐢𝐩 𝐭𝐫𝐚𝐧𝐬𝐟𝐞𝐫𝐬, 𝐚𝐜𝐜𝐨𝐮𝐧𝐭 𝐮𝐩𝐝𝐚𝐭𝐞𝐬 𝐚𝐧𝐝 𝐞𝐱𝐩𝐨𝐫𝐭 𝐩𝐚𝐲𝐦𝐞𝐧𝐭𝐬 𝐭𝐨 𝐚 𝐬𝐭𝐚𝐧𝐝𝐬𝐭𝐢𝐥𝐥 𝐚𝐜𝐫𝐨𝐬𝐬 𝐭𝐡𝐞 𝐛𝐨𝐚𝐫𝐝. 𝐇𝐨𝐰 𝐪𝐮𝐢𝐜𝐤𝐥𝐲 𝐭𝐡𝐞 𝐫𝐞𝐠𝐮𝐥𝐚𝐭𝐨𝐫 𝐜𝐚𝐧 𝐫𝐞𝐬𝐨𝐥𝐯𝐞 𝐭𝐡𝐞 𝐮𝐧𝐝𝐞𝐫𝐥𝐲𝐢𝐧𝐠 𝐬𝐨𝐟𝐭𝐰𝐚𝐫𝐞 𝐟𝐥𝐚𝐰 𝐰𝐢𝐥𝐥 𝐝𝐞𝐭𝐞𝐫𝐦𝐢𝐧𝐞 𝐭𝐡𝐞 𝐬𝐜𝐚𝐥𝐞 𝐨𝐟 𝐭𝐡𝐞 𝐦𝐨𝐮𝐧𝐭𝐢𝐧𝐠 𝐛𝐚𝐜𝐤𝐥𝐨𝐠.\nhttps://www.telegraph.co.uk/.../solar-power-scheme.../...\n'Thousands of households have been left unable to make money from their solar panels after hackers targeted Britain’s energy watchdog.\nOfgem, which regulates the energy sector, has shut down a database used by suppliers to register payments to homeowners who sell energy created by their solar panels, following an attempted cyber attack last week.\nHouseholds with solar panels can sell electricity they do not use under a government scheme.\nHowever, The Telegraph understands that thousands of customers are caught up in a growing backlog of applications to register the payments, potentially leaving them out of pocket.\nOfgem confirmed details of the disruption in an email to energy suppliers this week, days after the system was taken offline on Dec 10.\nIt is unclear when it will be restored or whether households will be compensated for electricity they have supplied to the grid while their applications are held up.\nThe regulator signalled in correspondence that disruption could last until the new year.\nPayments under the solar panel scheme, known as the Smart Export Guarantee system, more than doubled to £128.7m in the year to March, according to Ofgem.\nHowever, without access to the database, suppliers are struggling to check whether new customers are already being paid under an older subsidy scheme.\nThe attack also threatens to disrupt payments to households that installed heat pumps in return for government subsidies.\nThe scheme paid out almost £94m in the year to March. Eligible households receive payments every three months.\nTwo websites used by households and businesses to submit meter readings for green heating systems remain offline.\nAnother service, used to administer subsidies for insulating poorer households’ homes, was restored on Wednesday.\nThe disruption comes as Labour seeks to install solar panels on up to three million more homes across Britain in an effort to cut energy bills.\nMinisters launched a scheme in October offering households interest-free and low-interest loans to install solar panels, heat pumps and batteries.\nAlmost 150,000 solar panel installations were recorded in the first six months of this year alone.\nOfgem said hackers had attempted to exploit a weakness in Microsoft software, forcing the regulator to take some of its systems offline as a precaution.\nCyber security experts warned that advances in AI were making it harder to fend off attacks.\nDon Smith, the vice-president of threat intelligence at cyber security company Sophos, said: “What we have been seeing in the UK in recent weeks is that the floodgates have opened in terms of the volume of attacks.”\nMr Smith added that AI was allowing criminals to carry out sophisticated attacks that would previously have been beyond their capabilities.\nHe said: “Security that we would have regarded as good enough until recently is now no longer good enough, and everyone’s going to have to get a lot better.”\nMr Smith warned that the public would have to become used to online services being temporarily shut down while organisations investigated attacks and ensured their systems were safe.\nThe Telegraph revealed last week that a Russian cyber attack had taken a British power plant offline during the summer.\nAndy Burnham blamed a unit of the Kremlin’s Federal Security Service, saying: “This is the first Russian state-inspired attack on UK energy infrastructure.”\nThe attack on Ofgem is not connected to that incident.\nLast month, hackers also targeted the Department for Work and Pensions, leaving benefit claimants unable to access their online accounts or submit new claims.\nMinisters have since confirmed that the attackers used AI and ordered a review of cyber defences across Whitehall.\nThe Government pledged to backdate benefit claims so that households would not lose out as a result of the disruption.\nAn Ofgem spokesman said: “We recognise the disruption this is causing for people who rely on these services and apologise for the inconvenience.\n“We temporarily took a small number of online services offline after identifying attempts to exploit a vulnerability in Microsoft software. This was a precaution to protect our systems and users.\n“We are working to restore the remaining services as quickly as it is safe to do so and are contacting registered users directly with updates. We are also assessing any impact on payments and will contact those affected.” '",
+      "contentFingerprint": "e37c7e24ecc5d796a1215265aee856a6662fc7e522e2514ccd9fcdcdd425e647",
+      "photos": [
+        "media/facebook/1614347007389260/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "https://utilityweek.co.uk/attempted-cyber-attack-forces.../",
+          "url": "https://utilityweek.co.uk/attempted-cyber-attack-forces-feed-in-tariff-register-offline/"
+        },
+        {
+          "text": "https://www.telegraph.co.uk/.../solar-power-scheme.../...",
+          "url": "https://www.telegraph.co.uk/business/2026/12/20/solar-power-scheme-used-850000-taken-offline-cyber-attack/?WT.mc_id=e_DM1179071&WT.tsrc=email&etype=Edi_Cit_New_v2&utmsource=email"
+        }
+      ],
+      "categories": [
+        "Solar"
+      ]
+    },
+    {
+      "id": "1614327047391256",
+      "date": "2026-12-20",
+      "title": "Wind Energy's Absurd",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Wind Energy's Absurd",
+        "label": "Facebook · Wind Energy's Absurd",
+        "url": "https://www.facebook.com/WindEnergysAbsurd/posts/1614327047391256"
+      },
+      "thin": false,
+      "bodyText": "And the second Sunday Before Christmas (wry) Smiles comes from David Turver.\nDAVIDTURVER.SUBSTACK.COM The Ghosts of Energy Past, Present and Yet to Come",
+      "contentFingerprint": "41a3e5c2db6bc3595f1fde32bfc2ef8fa8e010cb9cf5480e3828a41fe63f7ca9",
+      "photos": [
+        "media/facebook/1614327047391256/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "DAVIDTURVER.SUBSTACK.COM The Ghosts of Energy Past, Present and Yet to Come",
+          "url": "https://davidturver.substack.com/p/christmas-carol-ghosts-of-energy-past-present-and-yet-to-come?r=npq0o&utm_id=97757_v0_s00_e0_tv2"
+        }
+      ]
+    },
+    {
+      "id": "30606992682236402",
+      "date": "2026-12-20",
+      "title": "Scotland Against Spin",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        },
+        "categories": {
+          "method": "keyword"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Scotland Against Spin",
+        "label": "Facebook · Scotland Against Spin",
+        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30606992682236402/"
+      },
+      "thin": false,
+      "bodyText": "Herald letters\nTHE main problem that has escaped discussion so far is not whether data centres use renewable energy, but that their additional demand makes it more likely that the grid will have to rely more heavily on gas generation, meaning it will be longer before the UK can generate electricity largely without gas.\nThe large amount of electricity consumed by data centres is not necessarily a major issue in Scotland, given our renewable-generating capacity. However, under the present wholesale pricing system, any electricity generated using gas determines the wholesale price across the UK.\nIf the UK and Scottish governments are eager to encourage data centres that have the potential to absorb surplus electricity and thereby reduce constraint payments, then surely we should have zonal pricing, which would not penalise Scottish customers for electricity generated outwith Scotland using gas.\nIt is highly unlikely that data centres will be paying anything approaching the 34.39p per unit that some domestic consumers may soon be paying.\nPerhaps we would be more enthusiastic about welcoming data centres if households could also benefit from similarly competitive electricity prices.\nDespite the billions of pounds raised by the windfall tax on wholesale energy producers, consumers in the north of Scotland continue to face disproportionately high energy costs, even though they live in an area rich in renewable energy.\nThese customers are still expected to contribute proportionately more towards upgrading the National Grid because of their much higher energy costs. As consumers, we will ultimately fund these upgrades through our electricity bills, while privately owned network companies and their shareholders stand to benefit from the resulting financial returns.\nThis seems perverse when the government could borrow to bring the electricity transmission infrastructure into public ownership, allowing future profits to be retained for the benefit of the country and potentially reducing electricity bills.\nZonal pricing, with realistic\nelectricity prices in Scotland, would encourage businesses to establish themselves here, helping to counter the drift of industry out of Scotland. It would also encourage the uptake of heat pumps, which would then be much cheaper to run than gas heating.\nThe excess heat from the data centres should also be used for district heating where possible.\nIain Mcintyre,\nSauchie.",
+      "contentFingerprint": "8191ed36eb0876a6c16af66efb39fced9e5448389fb79875f75a881c81e1e142",
+      "photos": [
+        "media/facebook/30606992682236402/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "categories": [
+        "Data Centre"
+      ]
+    },
+    {
+      "id": "30606158802319790",
+      "date": "2026-12-20",
+      "title": "Scotland Against Spin",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Scotland Against Spin",
+        "label": "Facebook · Scotland Against Spin",
+        "url": "https://www.facebook.com/groups/ScotlandAgainstSpin/posts/30606158802319790/"
+      },
+      "thin": false,
+      "bodyText": "This year’s Christmas Special is a glimpse of our grim energy future told in the style of Dickens’ Christmas Carol. May I take this opportunity to wish all my subscribers a very merry Christmas and a happy New Year.\nhttps://davidturver.substack.com/.../christmas-carol...\nDAVIDTURVER.SUBSTACK.COM The Ghosts of Energy Past, Present and Yet to Come",
+      "contentFingerprint": "137f7e8d8edae934b343d3f160150b8d742f58bd86c5f5e40c497d73c24ab58a",
+      "photos": [
+        "media/facebook/30606158802319790/photo_1.png"
+      ],
+      "mediaCount": 1,
+      "links": [
+        {
+          "text": "https://davidturver.substack.com/.../christmas-carol...",
+          "url": "https://davidturver.substack.com/p/christmas-carol-ghosts-of-energy-past-present-and-yet-to-come?publication_id=1285567&post_id=225645664&isFreemail=true&r=6cjna4&triedRedirect=true&utm_id=97758_v0_s00_e0_tv0"
+        },
+        {
+          "text": "DAVIDTURVER.SUBSTACK.COM The Ghosts of Energy Past, Present and Yet to Come",
+          "url": "https://davidturver.substack.com/p/christmas-carol-ghosts-of-energy-past-present-and-yet-to-come?publication_id=1285567&post_id=225645664&isFreemail=true&r=6cjna4&triedRedirect=true&utm_id=97757_v0_s00_e0_tv2"
+        }
+      ]
+    },
+    {
+      "id": "29589253530728056",
+      "date": "2026-12-20",
+      "title": "Environmentalists Against Wind Turbines",
+      "provenance": {
+        "title": {
+          "method": "neutral"
+        },
+        "bodyText": {
+          "method": "content_before_first_comment"
+        },
+        "photos": {
+          "method": "screenshot"
+        }
+      },
+      "source": {
+        "type": "facebook_group",
+        "name": "Environmentalists Against Wind Turbines",
+        "label": "Facebook · Environmentalists Against Wind Turbines",
+        "url": "https://www.facebook.com/groups/835899539823505/posts/29589253530728056/"
+      },
+      "thin": false,
+      "bodyText": "",
+      "contentFingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "photos": [
+        "media/facebook/29589253530728056/photo_1.png"
+      ],
+      "mediaCount": 1
+    }
+  ]
+}
