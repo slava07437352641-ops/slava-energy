@@ -1,7 +1,7 @@
 // Render news panel from news-index.json (U4 of feat-daily-news-panel-plan.md)
 // Loads Scotland Against Spin and APR Scotland posts and displays them in the news panel.
 
-import { renderDetail, makeCardKeyboardAccessible } from "./feed.js?v=20261114d";
+import { renderDetail, makeCardKeyboardAccessible, displayPhotos, SHOW_COPIED_TEXT } from "./feed.js?v=20261223t";
 
 // Single source of truth for how many items the Recent News panel shows --
 // main.js imports this too, to exclude the same IDs from the main feed
@@ -61,7 +61,7 @@ function renderNewsCards(container, records) {
     card.className = "pd-card";
     card.dataset.id = r.id;
 
-    const thumb = (r.photos && r.photos[0]) || r.previewImage;
+    const thumb = displayPhotos(r)[0] || r.previewImage;
     const excerpt = cardExcerpt(r);
 
     card.innerHTML = `
@@ -120,7 +120,7 @@ function truncate(s, n) {
 
 function cardExcerpt(r) {
   if (r.summary) return r.summary;
-  if (r.bodyText) return truncate(r.bodyText.replace(/\s+/g, " ").trim(), 220);
+  if (SHOW_COPIED_TEXT && r.bodyText) return truncate(r.bodyText.replace(/\s+/g, " ").trim(), 220);
   return "";
 }
 

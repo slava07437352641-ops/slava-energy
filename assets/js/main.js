@@ -1,8 +1,8 @@
 // Bootstrap for the UK Renewable & Grid Public Discussions dashboard (2026-12-22 zero-login growth & welding edition).
-import { readState, writeState } from "./url-state.js?v=20261222b";
-import { applyAll, facetCounts, tokenize, TECH_CATEGORIES } from "./filters.js?v=20261222b";
-import { renderFeed, renderDetail, renderMirror } from "./feed.js?v=20261222a";
-import { buildShareWatchUrl, normalizeWatchList, readStoredWatch, toggleProjectWatch, writeStoredWatch } from "./watchlist.js?v=20261222a";
+import { readState, writeState } from "./url-state.js?v=20261223t";
+import { applyAll, facetCounts, tokenize, TECH_CATEGORIES } from "./filters.js?v=20261223t";
+import { renderFeed, renderDetail, renderMirror } from "./feed.js?v=20261223t";
+import { buildShareWatchUrl, normalizeWatchList, readStoredWatch, toggleProjectWatch, writeStoredWatch } from "./watchlist.js?v=20261223t";
 
 const NEWS_PANEL_LIMIT = 4;
 const BATCH_SIZE = 50;
@@ -16,7 +16,6 @@ const els = {
   count: document.getElementById("pd-count"),
   nation: document.getElementById("pd-nation"),
   range: document.getElementById("pd-range"),
-  footerMirrorCaveat: document.getElementById("pd-footer-mirror-caveat"),
   newsPanel: document.querySelector(".pd-news-panel"),
   watchToggle: document.getElementById("pd-watch-toggle"),
   watchHub: document.getElementById("pd-watchlist-hub"),
@@ -72,13 +71,6 @@ async function init() {
     // news panel optional
   }
 
-  try {
-    const mres = await fetch("data/mirror/manifest.json", { cache: "no-cache" });
-    if (mres.ok) MIRROR_IDS = new Set(await mres.json());
-  } catch {
-    MIRROR_IDS = new Set();
-  }
-  if (els.footerMirrorCaveat) els.footerMirrorCaveat.hidden = MIRROR_IDS.size === 0;
 
   els.search.value = state.q;
   els.range.value = state.range;

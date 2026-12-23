@@ -171,7 +171,8 @@ body {
 .pd-card {
   border: 1px solid var(--card-border); border-radius: 12px; background: var(--card-bg);
   padding: 13px 15px; cursor: pointer; transition: border-color 0.15s, transform 0.15s;
-  height: 300px; overflow: hidden; display: flex; flex-direction: column;
+  /* was height: 300px (room for the 140px screenshot thumbnail); cards without a thumbnail or excerpt now size to their content */
+  min-height: 112px; max-height: 300px; overflow: hidden; display: flex; flex-direction: column;
 }
 .pd-card:hover { border-color: var(--accent-ochre); }
 .pd-card:focus-visible { outline: 2px solid var(--accent-terracotta); outline-offset: 2px; }
@@ -290,3 +291,9 @@ body.pd-showing-detail .pd-detail-panel { display: block; }
 @media (prefers-reduced-motion: reduce) { .pd-card { transition: none; } }
 /* 2026-12-16 mobile fix: on phones the header wraps to three rows; let it scroll away instead of covering the page. */
 @media (max-width: 700px), (max-height: 500px) { .pd-global-nav { position: static; } }
+
+/* About and removal pages */
+.pd-page { max-width: 720px; margin: 0 auto; padding: 24px 20px 40px; line-height: 1.6; }
+.pd-page h1 { margin: 0 0 16px; }
+.pd-page h2 { margin: 28px 0 8px; font-size: 1.15rem; }
+.pd-page p, .pd-page ul { margin: 0 0 12px; }

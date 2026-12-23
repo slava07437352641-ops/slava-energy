@@ -17,6 +17,7 @@ const OFFSHORE_RX = /\b(?:offshore\s+wind|scotwind|intog|berwick\s+bank|seagreen
 const HYDRO_RX = /\b(?:pumped\s+storage|pumped-storage|\bpsh\b|hydro\s+scheme|hydroelectric|glen\s+earrach|coire\s+glas|earba\s+pumped|balliemeanoch|cruachan|foyers\s+pumped|loch\s+emp|fearna\s+pumped)\b/i;
 
 export function effectiveCategories(r) {
+  if (Array.isArray(r.tech)) return r.tech; // set by scripts/strip-copied-content.mjs
   const raw = new Set(r.categories || []);
   const projAndTitle = `${r.project || ""} ${r.title || ""}`;
   const full = `${projAndTitle} ${(r.bodyText || "").slice(0, 500)}`;
@@ -39,6 +40,7 @@ const WALES_RX = /\b(?:wales|welsh|powys|carmarthenshire|cardiff|gwynedd|ceredig
 const SCOTLAND_RX = /\b(?:scotland|scottish|highland|aberdeenshire|fife|angus|perth|argyll|dumfries|galloway|borders|ayrshire|lanarkshire|caithness|sutherland|orkney|shetland|moray|stirling|renfrewshire|ecu\b|dpea\b|ssen\b|spen\b|scotwind|sanquhar|berwick\s+bank|seagreen|whitelee|glen\s+earrach|ditcher\s+law|hagshaw)\b/i;
 
 export function detectNations(r) {
+  if (Array.isArray(r.nations)) return r.nations;
   const blob = `${r.project || ""} ${r.council || ""} ${r.authority || ""} ${r.location || ""} ${r.title || ""} ${(r.bodyText || "").slice(0, 600)}`;
   const out = [];
   if (ENGLAND_RX.test(blob)) out.push("England");

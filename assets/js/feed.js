@@ -121,12 +121,24 @@ export function verificationLine(r) {
 function truncate(s, n) {
   return s.length <= n ? s : s.slice(0, n).replace(/\s+\S*$/, "") + "…";
 }
+// Images from posts are never published (23 Dec 2026): no screenshots, no photos.
+export function isScreenshotCard() {
+  return true;
+}
+export function displayPhotos() {
+  return [];
+}
+// Copied post text (23 Dec 2026, branch preview/no-card-images): while this is false the poster's own words are not shown --
+// not on cards, not in search-result excerpts, not on the post page, not in the hand-mirrored "original post" panel.
+// The group name, date, tags, place fields and the link to the
+// original post stay.
+export const SHOW_COPIED_TEXT = false;
 // A card's preview line: prefer the AI summary when one was generated, else
 // fall back to the poster's own captured words (real archive content, just
 // never previously shown on the card) -- only omitted when neither exists.
 function cardExcerpt(r) {
   if (r.summary) return r.summary;
-  if (r.bodyText) return truncate(r.bodyText.replace(/\s+/g, " ").trim(), 220);
+  if (SHOW_COPIED_TEXT && r.bodyText) return truncate(r.bodyText.replace(/\s+/g, " ").trim(), 220);
   return "";
 }
 function escapeRegExp(s) {
@@ -150,7 +162,7 @@ function tokenizeForHighlight(s) {
 // <mark>, so a query can never inject markup.
 function searchExcerpt(r, query) {
   const terms = tokenizeForHighlight(query).filter((t) => t.length > 1);
-  const text = (r.summary || r.bodyText || "").replace(/\s+/g, " ").trim();
+  const text = (r.summary || (SHOW_COPIED_TEXT ? r.bodyText : "") || "").replace(/\s+/g, " ").trim();
   if (!text) return "";
   if (terms.length === 0) return escapeHtml(truncate(text, 220));
 
@@ -240,11 +252,11 @@ export function renderFeed(container, records, { selectedId, onSelect, mirrorIds
     const card = document.createElement("article");
     card.className = "pd-card" + (r.id === selectedId ? " is-selected" : "");
     card.dataset.id = r.id;
-    const thumb = (r.photos && r.photos[0]) || r.previewImage;
+    const thumb = displayPhotos(r)[0] || r.previewImage;
     const isSearchCard = Boolean(query.trim());
     const excerpt = isSearchCard ? searchExcerpt(r, query) : escapeHtml(cardExcerpt(r));
     card.innerHTML = `
-      ${mirrorIds?.has(r.id) ? `<span class="pd-tag pd-tag--featured">&#9733; ${mirrorBadgeLabel(mirrorIds.size)}</span>` : ""}
+      ${SHOW_COPIED_TEXT && mirrorIds?.has(r.id) ? `<span class="pd-tag pd-tag--featured">&#9733; ${mirrorBadgeLabel(mirrorIds.size)}</span>` : ""}
       ${thumb ? `<img class="pd-card-thumb" src="${safeUrl(thumb)}" alt="" loading="lazy">` : ""}
       <h3 class="pd-card-title">${escapeHtml(r.title)}${isExactPhraseMatch(r, query) ? `<span class="pd-tag pd-tag--exact">Exact match</span>` : ""}</h3>
       ${excerpt ? `<p class="pd-card-summary${isSearchCard ? "" : " pd-clamp"}">${excerpt}</p>` : ""}
@@ -290,8 +302,9 @@ export function scrollFeedTo(container, id) {
 // fall back to the linked article's own preview image (still the source's own
 // picture, not generated or guessed).
 function detailPhotos(record) {
-  if (record.photos && record.photos.length) {
-    return `<div class="pd-detail-photos">${record.photos
+  const shown = displayPhotos(record);
+  if (shown.length) {
+    return `<div class="pd-detail-photos">${shown
       .map((p) => `<img src="${safeUrl(p)}" alt="Photo from the post">`)
       .join("")}</div>`;
   }
@@ -307,8 +320,8 @@ function detailPhotos(record) {
 // invents content, just makes "go look on Facebook" the obvious, designed
 // next step rather than something that reads as broken.
 function detailTextNote(record, hasMirror) {
-  if (record.bodyText || record.summary || hasMirror) return "";
-  const hasPhoto = (record.photos && record.photos.length) || record.previewImage;
+  if ((SHOW_COPIED_TEXT && (record.bodyText || hasMirror)) || record.summary) return "";
+  const hasPhoto = displayPhotos(record).length || record.previewImage;
   if (hasPhoto) return ""; // a photo is already enough content on its own
 
   const context = record.externalSource
@@ -354,7 +367,7 @@ export function renderDetail(panel, record, { onBack, hasMirror = false, project
       <div class="pd-detail-date">${fmtHeader(record.date)}</div>
       <h2>${escapeHtml(record.title)}</h2>
       ${detailPhotos(record)}
-      ${record.bodyText ? `<p class="pd-detail-body">${linkifiedBody(record)}</p>` : ""}
+      ${SHOW_COPIED_TEXT && record.bodyText ? `<p class="pd-detail-body">${linkifiedBody(record)}</p>` : ""}
       ${record.summary ? `<p class="pd-detail-summary">${escapeHtml(record.summary)}</p>` : ""}
       ${detailTextNote(record, hasMirror)}
       <div class="pd-card-meta">
@@ -414,7 +427,7 @@ export function renderDetail(panel, record, { onBack, hasMirror = false, project
 // called unless the site owner has explicitly published that record's
 // mirror file -- either by hand (a screenshot) or via promote-to-mirror.mjs
 // (U10-C), always a deliberate per-record decision either way.
-const MIRROR_CONTACT_EMAIL = "slava@atlasglobal.energy";
+const MIRROR_CONTACT_EMAIL = "bd@slava.energy";
 
 // "Featured" is honest while mirrors are the hand-picked few the 2026-09-11
 // decision scoped this to; past a rough threshold the same badge would
@@ -438,9 +451,10 @@ export function renderMirror(panel, mirror, { totalMirrorCount = 1 } = {}) {
   const slot = panel.querySelector("#pd-mirror-slot");
   if (!slot) return; // panel has moved on (user navigated back) -- drop it
   const photos = (mirror.photos || [])
+    .filter((p) => !isScreenshotCard(p))
     .map((p) => `<img src="${escapeHtml(p)}" alt="Photo from the original Facebook post" loading="lazy">`)
     .join("");
-  const comments = (mirror.comments || [])
+  const comments = (SHOW_COPIED_TEXT ? mirror.comments || [] : [])
     .map(
       (c) => `<div class="pd-mirror-comment">
         <div class="pd-mirror-comment-author">${escapeHtml(c.author)}</div>
@@ -449,11 +463,13 @@ export function renderMirror(panel, mirror, { totalMirrorCount = 1 } = {}) {
       </div>`
     )
     .join("");
+  // With copied text switched off there is nothing left to show unless the mirror has a real photo.
+  if (!SHOW_COPIED_TEXT && !photos) { slot.innerHTML = ""; return; }
   slot.innerHTML = `
     <section class="pd-mirror">
       <span class="pd-tag pd-tag--featured">&#9733; ${mirrorBadgeLabel(totalMirrorCount)}</span>
       <h4 class="pd-mirror-heading">Original Facebook post</h4>
-      ${mirror.postText ? `<p class="pd-mirror-text">${escapeHtml(mirror.postText)}</p>` : ""}
+      ${SHOW_COPIED_TEXT && mirror.postText ? `<p class="pd-mirror-text">${escapeHtml(mirror.postText)}</p>` : ""}
       ${photos ? `<div class="pd-mirror-photos">${photos}</div>` : ""}
       ${comments ? `<div class="pd-mirror-comments">${comments}</div>` : ""}
       ${
