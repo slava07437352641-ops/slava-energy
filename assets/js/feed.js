@@ -431,7 +431,7 @@ function provenanceLine(mirror) {
     mirror.capturedMethod === "rescrape_pipeline"
       ? "Captured via an authorized archive re-scrape"
       : "Manually captured by the site owner from Facebook";
-  return `${label}${mirror.capturedAt ? ` on ${escapeHtml(mirror.capturedAt)}` : ""} &mdash; published individually, never automatically or in bulk.`;
+  return `${label}${mirror.capturedAt ? ` on ${escapeHtml(mirror.capturedAt)}` : ""}. Published individually, never automatically or in bulk.`;
 }
 
 export function renderMirror(panel, mirror, { totalMirrorCount = 1 } = {}) {

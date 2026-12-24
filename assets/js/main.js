@@ -175,7 +175,7 @@ function syncWatchUI() {
   const head = document.createElement("div");
   head.className = "pd-watch-head";
   const title = document.createElement("strong");
-  title.textContent = `Watched UK projects (${watched.length}) — saved in this browser, free, no login`;
+  title.textContent = `Watched UK projects (${watched.length}), saved in this browser, free, no login`;
   head.appendChild(title);
 
   if (watched.length) {
@@ -247,7 +247,7 @@ function syncWatchUI() {
   } else {
     const empty = document.createElement("p");
     empty.className = "pd-watch-empty";
-    empty.textContent = "Click “☆ Watch” on any project card below to track UK wind, solar, BESS, hydro or grid projects in your browser and share a live portfolio link — 100% free, zero login.";
+    empty.textContent = "Click “☆ Watch” on any project card below to track UK wind, solar, BESS, hydro or grid projects in your browser and share a live portfolio link. 100% free, zero login.";
     card.appendChild(empty);
   }
   els.watchHub.appendChild(card);

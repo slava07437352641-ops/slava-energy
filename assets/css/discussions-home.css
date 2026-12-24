@@ -84,3 +84,19 @@ body.pd-home .pd-footer-browse { margin: 0 0 0.9rem; line-height: 1.7; }
   body.pd-home .pd-options .pd-count { text-align: center; }
   body.pd-home .pd-options .pd-range { padding-inline: 4px; }
 }
+
+/* ---- the archive in figures (2026-12-24, owner: "less text and more data") ---- */
+body.pd-home .pd-stats { margin: 22px auto 0; max-width: 860px; }
+body.pd-home .pd-stats-main { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 40px; margin: 0; }
+body.pd-home .pd-stats-main div { display: flex; flex-direction: column-reverse; align-items: center; min-width: 96px; }
+body.pd-home .pd-stats-main dd { margin: 0; font-size: clamp(26px, 3.2vw, 36px); font-weight: 600; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; color: #1d1d1f; }
+body.pd-home .pd-stats-main dt { font-size: 14px; color: #66666b; }
+body.pd-home .pd-stats-main dt a, body.pd-home .pd-stats-hubs a { color: #0066cc; text-decoration: none; }
+body.pd-home .pd-stats-main dt a:hover, body.pd-home .pd-stats-hubs a:hover { text-decoration: underline; }
+body.pd-home .pd-stats-topics { margin: 14px 0 0; font-size: 15px; color: #1d1d1f; font-variant-numeric: tabular-nums; }
+body.pd-home .pd-stats-hubs { margin: 6px 0 0; font-size: 14px; color: #66666b; }
+@media (max-width: 600px) {
+  body.pd-home .pd-stats-main { gap: 8px 22px; }
+  body.pd-home .pd-stats-main div { min-width: 72px; }
+  body.pd-home .pd-stats-topics { font-size: 14px; }
+}

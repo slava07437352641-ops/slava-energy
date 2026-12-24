@@ -61,3 +61,30 @@ document.addEventListener("keydown", (e) => {
     menuBtn.focus();
   }
 });
+
+// The archive in figures under the title: the HTML carries the figures of the 24 Dec build so the strip reads without
+// JavaScript; here they are refreshed from the same index the cards come from, so every Facebook update keeps them current.
+const TOPICS = [["Onshore Wind", "Onshore wind"], ["Data Centre", "Data centres"], ["OHL (Pylons)", "Pylons"], ["Substation", "Substations"], ["BESS", "Battery"], ["Solar", "Solar"]];
+const nf = new Intl.NumberFormat("en-GB");
+async function refreshStats() {
+  const box = document.getElementById("pd-stats");
+  if (!box) return;
+  try {
+    const res = await fetch("data/discussions-index.json");
+    if (!res.ok) return;
+    const d = await res.json();
+    const recs = Array.isArray(d.records) ? d.records : [];
+    if (!recs.length) return;
+    const set = (k, v) => { const el = box.querySelector('[data-stat="' + k + '"]'); if (el && v) el.textContent = v; };
+    set("posts", nf.format((d.counts && d.counts.records) || recs.length));
+    set("sources", nf.format(new Set(recs.map((r) => r.source && r.source.name).filter(Boolean)).size));
+    const from = d.dateRange && d.dateRange.from ? new Date(d.dateRange.from + "T00:00:00Z") : null;
+    if (from && !isNaN(from)) set("from", from.toLocaleDateString("en-GB", { month: "short", year: "numeric", timeZone: "UTC" }));
+    const n = {};
+    for (const r of recs) for (const c of r.categories || []) n[c] = (n[c] || 0) + 1;
+    set("topics", TOPICS.filter(([k]) => n[k]).map(([k, label]) => label + " " + nf.format(n[k])).join(" \u00b7 "));
+  } catch {
+    // the figures in the HTML stay
+  }
+}
+refreshStats();
