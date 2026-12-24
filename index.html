@@ -25,20 +25,22 @@
   <link rel="alternate" type="application/rss+xml" title="slava.it.com — all UK energy discussions" href="https://slava.it.com/feed.xml" />
   <link rel="icon" href="https://slava.energy/icon-64.png" />
   <link rel="stylesheet" href="assets/css/public-discussions.css?v=20261222a" />
+  <link rel="stylesheet" href="assets/css/discussions-home.css?v=20261224a" />
 <!-- seo-geo:jsonld:start -->
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "slava.it.com", "url": "https://slava.it.com/", "isAccessibleForFree": true, "description": "Free, no-login searchable archive of public UK community discussions on onshore and offshore wind, solar, BESS, hydro, grid infrastructure and data centres, cross-linked with slava.energy."}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "UK renewable energy & infrastructure public discussion archive", "description": "Tracked public community posts across UK energy projects (onshore wind, offshore wind, solar, BESS, pumped hydro, pylons/grid and data centres), linked to official REPD planning records and maps on slava.energy.", "url": "https://slava.it.com/", "dateModified": "2026-12-22", "keywords": ["Onshore Wind", "Offshore Wind", "Solar", "BESS", "Hydro & PSH", "OHL (Pylons)", "Substation", "Hybrid", "Data Centre"], "isAccessibleForFree": true, "creator": {"@type": "Organization", "name": "slava.energy", "url": "https://slava.energy/"}}</script>
 <!-- seo-geo:jsonld:end -->
 </head>
-<body>
+<body class="pd-home">
   <a class="pd-skip" href="#pd-main">Skip to the main content</a>
   <nav class="pd-global-nav" aria-label="Global navigation">
     <span class="pd-brand-wrap">
       <a href="/" class="pd-brand">slava.it.com</a>
-      <span class="pd-free-pill" title="100% free public record, no account or login required">Free &middot; No login</span>
+      <span class="pd-free-pill" hidden title="100% free public record, no account or login required">Free &middot; No login</span>
       <button type="button" id="pd-watch-toggle" class="pd-watch-pill" aria-expanded="false" aria-controls="pd-watchlist-hub">&#9734; Watchlist</button>
     </span>
-    <div class="pd-nav-links">
+    <button type="button" id="pd-menu-btn" class="pd-menu-btn" aria-expanded="false" aria-controls="pd-nav-links">Menu</button>
+    <div id="pd-nav-links" class="pd-nav-links">
       <a href="https://slava.energy/">Project map</a>
       <a href="https://slava.energy/report.html">Site report</a>
       <a href="https://slava.energy/grid-queue.html">Grid queue</a>
@@ -50,16 +52,20 @@
   </nav>
 
   <header class="pd-header">
-    <h1>Public discussions on UK renewable &amp; grid projects</h1>
-    <p class="pd-sub">100% free, no-login public record of community discussions across UK onshore &amp; offshore wind, solar, battery storage, hydro, grid lines and data centres — linked directly to the <a href="https://slava.energy/">interactive UK project map</a> and <a href="https://slava.energy/uk-renewable-projects">14,964 government REPD project pages</a>. Hubs: <a href="/renewables-wind/">Wind, solar &amp; storage</a> &middot; <a href="/pylons-grid/">Pylons &amp; grid</a> &middot; <a href="/data-centres/">Data centres</a> &middot; <a href="/england/">England</a> &middot; <a href="/wales/">Wales</a> &middot; <a href="https://slava.energy/weekly/community-pulse">Monthly Pulse</a>.</p>
+    <h1>UK energy projects</h1>
+    <p class="pd-tagline">Community perspectives</p>
   </header>
 
   <section id="pd-watchlist-hub" class="pd-watchlist-hub" aria-label="Zero-login watched projects and feeds" hidden></section>
 
   <section class="pd-controls">
-    <div class="pd-controls-row">
+    <div class="pd-find"><svg width="22" height="22" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg>
       <label for="pd-search" class="pd-visually-hidden">Search posts</label>
-      <input id="pd-search" type="search" class="pd-search" placeholder="Search post text, title, location, project, council&hellip;" autocomplete="off" />
+      <input id="pd-search" type="search" class="pd-search" placeholder="Search discussions" autocomplete="off" />
+      <button type="button" id="pd-filters-btn" class="pd-filters-btn" aria-controls="pd-options" aria-expanded="false"><svg width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24"><path d="M2 7h5m5 0h10M2 17h10m5 0h5"/><circle cx="9.5" cy="7" r="2.5"/><circle cx="14.5" cy="17" r="2.5"/></svg>Filters</button>
+    </div>
+    <div id="pd-options" class="pd-options" hidden>
+    <div class="pd-controls-row">
       <label class="pd-range-wrap">Nation
         <select id="pd-nation" class="pd-range" aria-label="Filter by UK nation">
           <option value="">All UK</option>
@@ -68,7 +74,7 @@
           <option value="Scotland">Scotland</option>
         </select>
       </label>
-      <label class="pd-range-wrap">Show
+      <label class="pd-range-wrap">Date range
         <select id="pd-range" class="pd-range">
           <option value="30d">last 30 days</option>
           <option value="3m">last 3 months</option>
@@ -80,11 +86,12 @@
       <span id="pd-count" class="pd-count">&mdash;</span>
     </div>
     <div id="pd-tech" class="pd-tech"><span class="pd-skel-chip" aria-hidden="true"></span><span class="pd-skel-chip" aria-hidden="true"></span><span class="pd-skel-chip" aria-hidden="true"></span><span class="pd-skel-chip" aria-hidden="true"></span><span class="pd-skel-chip" aria-hidden="true"></span><span class="pd-skel-chip" aria-hidden="true"></span><span class="pd-skel-chip" aria-hidden="true"></span><span class="pd-skel-chip" aria-hidden="true"></span><span class="pd-skel-chip" aria-hidden="true"></span></div>
+    </div>
   </section>
 
   <section class="pd-news-panel" aria-label="Recent posts">
     <div class="pd-news-header">
-      <h2>Recent Posts</h2>
+      <h2>Latest discussions</h2>
     </div>
     <div id="pd-news-feed" class="pd-news-feed" aria-live="polite"><div class="pd-skel-card" aria-hidden="true"></div><div class="pd-skel-card" aria-hidden="true"></div><div class="pd-skel-card" aria-hidden="true"></div><div class="pd-skel-card" aria-hidden="true"></div></div>
   </section>
@@ -98,6 +105,7 @@
   <div id="pd-detail" class="pd-detail-panel"></div>
 
   <footer class="pd-footer">
+    <nav class="pd-footer-browse" aria-label="Browse discussions"><a href="/renewables-wind/">Wind, solar &amp; storage</a> &middot; <a href="/pylons-grid/">Pylons &amp; grid</a> &middot; <a href="/data-centres/">Data centres</a> &middot; <a href="/england/">England</a> &middot; <a href="/wales/">Wales</a> &middot; <a href="https://slava.energy/weekly/community-pulse">Monthly Pulse</a></nav>
     <p>100% free public archive with no login or registration wall. Drawn from public UK community groups and pages; content is not independently verified or endorsed.</p>
     <p id="pd-footer-mirror-caveat" hidden>A small number of posts also show their original Facebook text, photos and named commenters, published individually with the site owner's review &mdash; see "Original post available" on those records.</p>
     <p>For correction, privacy, public link suggestions or removal requests: <a href="mailto:bd@slava.energy">bd@slava.energy</a>.</p>
@@ -108,5 +116,6 @@
 
   <script type="module" src="assets/js/news.js?v=20261114d"></script>
   <script type="module" src="assets/js/main.js?v=20261222b"></script>
+  <script type="module" src="assets/js/discussions-home.js?v=20261224a"></script>
 </body>
 </html>

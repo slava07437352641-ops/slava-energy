@@ -1,0 +1,86 @@
+/* Discussions home page only (index.html, <body class="pd-home">): the v2.4 minimalist header.
+   Every rule starts with body.pd-home so the 200 post pages that share public-discussions.css are not touched.
+   The cards (.pd-card), their images, text, colours and sizes are not styled here. */
+
+body.pd-home { background: #fff; }
+
+/* ---- navigation: slim white bar, content centred within 1280 px ---- */
+body.pd-home .pd-global-nav {
+  background: rgba(255, 255, 255, 0.95); border-bottom-color: #eee;
+  padding: 9px max(28px, calc((100% - 1280px) / 2 + 28px));
+}
+body.pd-home .pd-brand, body.pd-home .pd-watch-pill, body.pd-home .pd-nav-links a, body.pd-home .pd-menu-btn,
+body.pd-home .pd-header, body.pd-home .pd-news-header h2, body.pd-home .pd-controls {
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; color: #1d1d1f;
+}
+body.pd-home .pd-brand { font-size: 19px; letter-spacing: -0.04em; }
+body.pd-home .pd-watch-pill, body.pd-home .pd-nav-links a, body.pd-home .pd-menu-btn {
+  border: 0; background: none; font-size: 14px; font-weight: 400; padding: 10px; border-radius: 8px;
+}
+body.pd-home .pd-watch-pill, body.pd-home .pd-nav-links a.is-current, body.pd-home .pd-menu-btn { color: #0066cc; background: none; }
+body.pd-home .pd-nav-links a:hover, body.pd-home .pd-watch-pill:hover, body.pd-home .pd-menu-btn:hover { background: #f5f5f7; }
+body.pd-home .pd-nav-links a:focus-visible, body.pd-home .pd-watch-pill:focus-visible, body.pd-home .pd-menu-btn:focus-visible,
+body.pd-home .pd-brand:focus-visible, body.pd-home .pd-filters-btn:focus-visible {
+  outline: 2px solid #0066cc; outline-offset: 2px;
+}
+body.pd-home .pd-menu-btn { display: none; cursor: pointer; }
+
+/* ---- heading ---- */
+body.pd-home .pd-header { max-width: 1280px; margin-inline: auto; text-align: center; padding: 48px 12px 0; }
+body.pd-home .pd-header h1 {
+  font-family: inherit; font-size: clamp(29px, 5vw, 56px); line-height: 1.08; letter-spacing: -0.05em; margin: 0;
+}
+body.pd-home .pd-tagline { font-size: clamp(19px, 2.3vw, 26px); color: #66666b; letter-spacing: -0.025em; margin: 8px 0 0; }
+
+/* ---- search field and the collapsible filters ---- */
+body.pd-home .pd-controls, body.pd-home .pd-news-panel, body.pd-home .pd-layout { max-width: 1280px; margin-inline: auto; }
+body.pd-home .pd-controls { padding-block: 24px 20px; }
+body.pd-home .pd-find {
+  display: flex; align-items: center; max-width: 640px; margin: auto;
+  padding: 4px 8px 4px 18px; border-radius: 18px; background: #f5f5f7; color: #68686e;
+}
+body.pd-home .pd-find:focus-within { box-shadow: 0 0 0 3px #0071e3; }
+body.pd-home .pd-find .pd-search {
+  flex: 1; min-width: 0; padding: 12px; border: 0; border-radius: 0; background: none; appearance: none;
+  font: 400 17px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; color: #1d1d1f;
+}
+body.pd-home .pd-find .pd-search:focus { outline: none; } /* the ring is drawn on the field (.pd-find:focus-within) */
+body.pd-home .pd-filters-btn {
+  display: flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 10px; border: 0; border-radius: 10px;
+  background: none; cursor: pointer; white-space: nowrap; color: #0066cc;
+  font: 400 15px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+}
+body.pd-home .pd-filters-btn[data-active]:not([data-active=""])::after {
+  content: attr(data-active); background: #0066cc; color: #fff; border-radius: 12px; padding: 2px 7px; font-size: 13px;
+}
+body.pd-home .pd-options { margin: 20px auto 0; max-width: 960px; }
+body.pd-home .pd-tech, body.pd-home .pd-options .pd-controls-row { justify-content: center; }
+body.pd-home .pd-chip.is-active { background: #0066cc; border-color: #0066cc; }
+
+/* ---- latest discussions and the dated feed ---- */
+body.pd-home .pd-news-header h2 { letter-spacing: -0.035em; font-size: 23px; }
+body.pd-home .pd-date-header { background: #fff; }
+
+/* ---- footer links moved from the old introduction ---- */
+body.pd-home .pd-footer-browse { margin: 0 0 0.9rem; line-height: 1.7; }
+
+/* ---- tablet and phone ---- */
+@media (max-width: 960px) {
+  body.pd-home .pd-menu-btn { display: block; min-height: 44px; }
+  body.pd-home .pd-menu-btn[aria-expanded="false"] + .pd-nav-links { display: none; }
+  body.pd-home .pd-nav-links { width: 100%; }
+  body.pd-home .pd-global-nav { padding: 4px 16px; gap: 4px; }
+}
+@media (max-width: 650px) {
+  body.pd-home .pd-header { padding-top: 34px; }
+  body.pd-home .pd-header h1 { font-size: clamp(29px, 8.8vw, 40px); }
+  body.pd-home .pd-controls, body.pd-home .pd-layout, body.pd-home .pd-news-panel { padding-inline: 16px; }
+  body.pd-home .pd-controls { padding-block: 20px 6px; }
+  body.pd-home .pd-news-header h2 { font-size: 20px; }
+  body.pd-home .pd-find { padding: 2px 2px 2px 12px; }
+  body.pd-home .pd-find .pd-search { padding: 8px; font-size: 16px; }
+  body.pd-home .pd-filters-btn { font-size: 14px; padding: 0 8px; gap: 4px; }
+  body.pd-home .pd-options .pd-range-wrap { display: grid; flex: 1; }
+  body.pd-home .pd-options .pd-count { text-align: center; }
+  body.pd-home .pd-options .pd-range { padding-inline: 4px; }
+}
