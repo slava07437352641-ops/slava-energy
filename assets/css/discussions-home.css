@@ -4,26 +4,12 @@
 
 body.pd-home { background: #fff; }
 
-/* ---- navigation: slim white bar, content centred within 1280 px ---- */
-body.pd-home .pd-global-nav {
-  background: rgba(255, 255, 255, 0.95); border-bottom-color: #eee;
-  padding: 9px max(28px, calc((100% - 1280px) / 2 + 28px));
-}
-body.pd-home .pd-brand, body.pd-home .pd-watch-pill, body.pd-home .pd-nav-links a, body.pd-home .pd-menu-btn,
+/* ---- navigation: the top bar is the slava.energy bar from public-discussions.css (owner 2026-12-25);
+   nothing here styles it, so the home page and the post pages show the same bar ---- */
 body.pd-home .pd-header, body.pd-home .pd-news-header h2, body.pd-home .pd-controls {
   font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; color: #1d1d1f;
 }
-body.pd-home .pd-brand { font-size: 19px; letter-spacing: -0.04em; }
-body.pd-home .pd-watch-pill, body.pd-home .pd-nav-links a, body.pd-home .pd-menu-btn {
-  border: 0; background: none; font-size: 14px; font-weight: 400; padding: 10px; border-radius: 8px;
-}
-body.pd-home .pd-watch-pill, body.pd-home .pd-nav-links a.is-current, body.pd-home .pd-menu-btn { color: #0066cc; background: none; }
-body.pd-home .pd-nav-links a:hover, body.pd-home .pd-watch-pill:hover, body.pd-home .pd-menu-btn:hover { background: #f5f5f7; }
-body.pd-home .pd-nav-links a:focus-visible, body.pd-home .pd-watch-pill:focus-visible, body.pd-home .pd-menu-btn:focus-visible,
-body.pd-home .pd-brand:focus-visible, body.pd-home .pd-filters-btn:focus-visible {
-  outline: 2px solid #0066cc; outline-offset: 2px;
-}
-body.pd-home .pd-menu-btn { display: none; cursor: pointer; }
+body.pd-home .pd-filters-btn:focus-visible { outline: 2px solid #0066cc; outline-offset: 2px; }
 
 /* ---- heading ---- */
 body.pd-home .pd-header { max-width: 1280px; margin-inline: auto; text-align: center; padding: 48px 12px 0; }
@@ -65,12 +51,6 @@ body.pd-home .pd-date-header { background: #fff; }
 body.pd-home .pd-footer-browse { margin: 0 0 0.9rem; line-height: 1.7; }
 
 /* ---- tablet and phone ---- */
-@media (max-width: 960px) {
-  body.pd-home .pd-menu-btn { display: block; min-height: 44px; }
-  body.pd-home .pd-menu-btn[aria-expanded="false"] + .pd-nav-links { display: none; }
-  body.pd-home .pd-nav-links { width: 100%; }
-  body.pd-home .pd-global-nav { padding: 4px 16px; gap: 4px; }
-}
 @media (max-width: 650px) {
   body.pd-home .pd-header { padding-top: 34px; }
   body.pd-home .pd-header h1 { font-size: clamp(29px, 8.8vw, 40px); }

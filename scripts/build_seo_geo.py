@@ -360,6 +360,44 @@ def dataset_ld(name, desc, url, date, keywords):
             "creator": {"@type": "Organization", "name": "slava.it.com", "url": SITE_URL}}
 
 
+# The slava.energy top bar, value for value (owner 2026-12-25: every slava.it.com page shows the same bar as slava.energy;
+# source pipeline/site_header.py in the slava.energy repo). Only the name differs: slava.it.com. Public discussions is current.
+BAR_LINKS = (
+    ("https://slava.energy/", "Project map"),
+    ("https://slava.energy/report.html", "Site report"),
+    ("https://slava.energy/grid-queue.html", "Grid queue"),
+    ("https://slava.energy/ecu", "ECU maps"),
+    ("https://slava.energy/weekly", "Weekly digest"),
+    ("/", "Public discussions"),
+)
+BAR_CSS = (
+    "html{overflow-x:clip}"
+    ".pd-global-nav{box-sizing:border-box;width:100vw;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;"
+    "margin:-1rem calc(50% - 50vw) 1rem;padding:10px 20px;position:sticky;top:0;z-index:40;background:rgba(250,246,237,.9);"
+    "backdrop-filter:blur(8px);border-bottom:5px solid #C05630;line-height:normal}"
+    ".pd-brand-wrap{display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap}"
+    ".pd-brand{font-family:\"Iowan Old Style\",\"Palatino Linotype\",Palatino,Georgia,\"Times New Roman\",serif;font-weight:700;font-size:1.05rem;color:#261A14;text-decoration:none;padding-block:0}"
+    ".pd-free-pill{font-family:system-ui,-apple-system,sans-serif;font-size:.72rem;font-weight:700;letter-spacing:.02em;color:#2F5D3B;"
+    "background:rgba(78,124,89,.13);border:1px solid rgba(78,124,89,.32);padding:2px 9px;border-radius:980px;white-space:nowrap}"
+    ".pd-nav-links{display:flex;gap:4px;flex-wrap:wrap;align-items:center}"
+    ".pd-nav-links a{font-family:system-ui,-apple-system,sans-serif;font-size:.82rem;font-weight:600;text-decoration:none;color:#594436;"
+    "padding:5px 10px;border-radius:980px;border:1px solid transparent;white-space:nowrap}"
+    ".pd-nav-links a:hover{border-color:rgba(160,130,100,.28)}"
+    ".pd-nav-links a.is-current{background:#C05630;color:#fff}"
+    "@media(max-width:700px){.pd-global-nav{position:static;gap:6px;padding:6px 14px}.pd-nav-links{gap:0}.pd-nav-links a{padding:8px 7px}}"
+)
+
+
+def bar_html():
+    links = "".join(
+        f'<a href="{href}" class="is-current" aria-current="page">{esc(label)}</a>' if href == "/" else f'<a href="{href}">{esc(label)}</a>'
+        for href, label in BAR_LINKS)
+    return ('<nav class="pd-global-nav" aria-label="slava.it.com and slava.energy">'
+            '<span class="pd-brand-wrap"><a href="/" class="pd-brand">slava.it.com</a>'
+            '<span class="pd-free-pill" title="100% free public record, no account or login required">Free &middot; No login</span></span>'
+            f'<div class="pd-nav-links">{links}</div></nav>')
+
+
 def nav_html():
     return ('<nav><a href="/">Archive</a> · <a href="/pylons-grid/">Pylons and grid</a> · '
             '<a href="/data-centres/">Data centres</a> · <a href="/renewables-wind/">Wind, solar and storage</a></nav>')
@@ -552,8 +590,8 @@ def page(title, desc, canonical, body, lds, extra_css=""):
         "table{border-collapse:collapse;width:100%;margin:.5rem 0}th,td{border:1px solid #d8cfc0;padding:.35rem .5rem;text-align:left;vertical-align:top}"
         "a{color:#a2421f}.skip{position:absolute;left:.5rem;top:-4rem;z-index:5;padding:.5rem .9rem;background:#fff;color:#222;border:2px solid #a2421f;border-radius:6px;font-weight:600;text-decoration:none}.skip:focus{top:.5rem}"
         ".seo-follow{margin:1.5rem 0 0;font-size:.95em;padding:.75rem 1rem;border:1px solid #d8cfc0;border-radius:6px}"
-        "nav a,footer a,.seo-follow a{display:inline-block;padding-block:.4rem}" + extra_css + "</style>\n"
-        f"</head>\n<body>\n<a class=\"skip\" href=\"#main\">Skip to the main content</a>\n{nav_html()}\n<main id=\"main\">\n{body}\n</main>\n"
+        "nav a,footer a,.seo-follow a{display:inline-block;padding-block:.4rem}" + BAR_CSS + extra_css + "</style>\n"
+        f"</head>\n<body>\n<a class=\"skip\" href=\"#main\">Skip to the main content</a>\n{bar_html()}\n{nav_html()}\n<main id=\"main\">\n{body}\n</main>\n"
         f"<footer><p>{FOOTER_SENTENCE}</p>{map_link_html()}{contact_html()}</footer>\n"
         f"{follow_html()}\n</body>\n</html>\n")
 
